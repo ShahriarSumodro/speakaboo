@@ -18,3 +18,4 @@
 | Experiments & Telemetry | `backend/engine/experiments.py`, `backend/engine/telemetry.py`, `backend/routes/telemetry.py`, `backend/engine/backup.py` | `app/lib/services/analytics_service.dart`, `app/lib/services/offline_sync_service.dart` |
 | Database | `backend/repositories/sqlite_repo.py`, `backend/models/user.py`, `learning.py` | — |
 | Config & Secrets | `backend/config.py`, `.env.example` | `app/lib/config/app_config.dart`, `app/lib/config/theme.dart` |
+| Sticker Pop Theme & UI Kit | — | `app/lib/theme/speakaboo_theme.dart`, `app/lib/widgets/sticker/sticker.dart`, `app/lib/screens/debug_gallery_screen.dart` |

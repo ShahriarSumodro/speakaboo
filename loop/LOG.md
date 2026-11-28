@@ -53,3 +53,12 @@
 - **Proof:** Verified in `test_content_studio.py` + full backend suite (`check_docs.py` pass).
 - **Scores:** P2-04 completeness `9.5/10`.
 - **Next:** Execute **P2-05** (Sticker Pop design tokens, fonts, shared component library & gallery).
+
+## Round 6 — 2026-11-28 (P2-05: Sticker Pop Design System & Component Library)
+- **Actions:**
+  - Replaced legacy tokens in `app/lib/theme/speakaboo_theme.dart` with the Sticker Pop Light/Dark theme (`#F7F5EE`/`#FFFFFF`/`#121116`/`#55535C`, Dark `#1B1A21`/`#26242E`/`#F7F5EE`/`#BAB7C4`/`#F4F1E8`/`#000000`, accents `#E8641C`/`#D4F03C`/`#FFCC3D`/`#3FC0EA`, `Bricolage Grotesque` + `DM Sans` + `Hind Siliguri`, 2px outlines, `(4,5)` zero-blur shadows).
+  - Built 16 shared components in `app/lib/widgets/sticker/` (`DotBackground`, `StickerCard`, `PopButton`, `PillLabel`, `HighlightHeadline`, `CharacterStage`, `StatSticker`, `TopicTicker`, `StickerHeader`, `StickerBottomNav`, `StickerInput`, `StickerSheet`, `StickerDialog`, `StickerProgressBar`, `StickerEmptyState`, `StickerLoadingState`, `StickerErrorState`).
+  - Rewrote `DebugGalleryScreen` and updated Light/Dark token + WCAG contrast + gallery tests. Restored uncommitted glitch in `topics_screen.dart`.
+- **Proof:** Zero hardcoded `Color(0x` outside `lib/theme/`; `check_docs.py` PASSED; `dart analyze lib test` clean; `flutter test --no-pub` `59/59 passed`.
+- **Scores:** P2-05 completeness `9.5/10`.
+- **Next:** Execute **P2-06** (Sticker Pop Home Screen Light + Dark + Design Approval Gate screenshots).

@@ -603,6 +603,7 @@ void main() {
     expect(find.text('88%'), findsOneWidget);
     expect(find.text('Approximate Clarity'), findsOneWidget);
     expect(find.text('High learner talk time'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Past tense consistency'), 100);
     expect(find.text('Past tense consistency'), findsOneWidget);
 
     await tester.scrollUntilVisible(find.text('Repeat-the-Task Fluency Drill'), 100);
@@ -784,41 +785,54 @@ void main() {
     expect(find.text('Got it!'), findsOneWidget);
   });
 
-  test('Theme has correct colors', () {
-    expect(SpeakabooTheme.background, const Color(0xFFFFF8F0));
+  test('Sticker Pop Light Theme has correct palette tokens and contrast', () {
+    expect(SpeakabooTheme.background, const Color(0xFFF7F5EE));
     expect(SpeakabooTheme.surface, const Color(0xFFFFFFFF));
-    expect(SpeakabooTheme.accent, const Color(0xFF6C4DF6));
-    expect(SpeakabooTheme.textPrimary, const Color(0xFF2B2140));
+    expect(SpeakabooTheme.ink, const Color(0xFF121116));
+    expect(SpeakabooTheme.textPrimary, const Color(0xFF121116));
+    expect(SpeakabooTheme.textSecondary, const Color(0xFF55535C));
+    expect(SpeakabooTheme.orange, const Color(0xFFE8641C));
+    expect(SpeakabooTheme.lime, const Color(0xFFD4F03C));
+    expect(SpeakabooTheme.yellow, const Color(0xFFFFCC3D));
+    expect(SpeakabooTheme.blue, const Color(0xFF3FC0EA));
   });
 
-  test('Dark Theme (Phase 8) has correct 60-30-10 tokens and contrast >= 4.5:1', () {
-    // Playful Dark tokens
-    expect(SpeakabooTheme.darkBackground, const Color(0xFF17132A));
-    expect(SpeakabooTheme.darkSurface, const Color(0xFF241E3D));
-    expect(SpeakabooTheme.darkAccent, const Color(0xFFA18CFF));
-    expect(SpeakabooTheme.darkTextPrimary, const Color(0xFFF6F2FF));
-    expect(SpeakabooTheme.darkTextSecondary, const Color(0xFFB8B0D4));
+  test('Sticker Pop Dark Theme has correct palette tokens and WCAG >= 4.5:1 contrast', () {
+    expect(SpeakabooTheme.darkBackground, const Color(0xFF1B1A21));
+    expect(SpeakabooTheme.darkSurface, const Color(0xFF26242E));
+    expect(SpeakabooTheme.darkTextPrimary, const Color(0xFFF7F5EE));
+    expect(SpeakabooTheme.darkTextSecondary, const Color(0xFFBAB7C4));
+    expect(SpeakabooTheme.darkOutline, const Color(0xFFF4F1E8));
+    expect(SpeakabooTheme.darkShadow, const Color(0xFF000000));
 
     // Tap target minimum 48px
     expect(SpeakabooTheme.minTapTarget, greaterThanOrEqualTo(48.0));
+    expect(SpeakabooTheme.buttonHeight, greaterThanOrEqualTo(56.0));
+    expect(SpeakabooTheme.outlineWidth, 2.0);
+    expect(SpeakabooTheme.shadowOffset, const Offset(4, 5));
 
     // ThemeExtension registered
-    final colors = SpeakabooTheme.darkTheme.extension<SpeakabooColors>();
-    expect(colors, isNotNull);
-    expect(colors!.background, SpeakabooTheme.darkBackground);
-    expect(colors.surface, SpeakabooTheme.darkSurface);
+    final lightColors = SpeakabooTheme.theme.extension<SpeakabooColors>();
+    final darkColors = SpeakabooTheme.darkTheme.extension<SpeakabooColors>();
+    expect(lightColors, isNotNull);
+    expect(darkColors, isNotNull);
+    expect(darkColors!.background, SpeakabooTheme.darkBackground);
+    expect(darkColors.surface, SpeakabooTheme.darkSurface);
+    expect(darkColors.outline, SpeakabooTheme.darkOutline);
 
     // WCAG Contrast ratio verification: (L1 + 0.05) / (L2 + 0.05)
-    double luminance(Color c) => c.computeLuminance();
-    final lText = luminance(SpeakabooTheme.darkTextPrimary);
-    final lBg = luminance(SpeakabooTheme.darkBackground);
-    final lSurface = luminance(SpeakabooTheme.darkSurface);
+    double contrast(Color a, Color b) {
+      final la = a.computeLuminance();
+      final lb = b.computeLuminance();
+      return la > lb ? (la + 0.05) / (lb + 0.05) : (lb + 0.05) / (la + 0.05);
+    }
 
-    final contrastBg = (lText + 0.05) / (lBg + 0.05);
-    final contrastSurface = (lText + 0.05) / (lSurface + 0.05);
-
-    expect(contrastBg, greaterThan(4.5)); // Well above 4.5:1 (actually ~15:1)
-    expect(contrastSurface, greaterThan(4.5)); // Well above 4.5:1 (actually ~11:1)
+    expect(contrast(SpeakabooTheme.darkTextPrimary, SpeakabooTheme.darkBackground), greaterThan(4.5));
+    expect(contrast(SpeakabooTheme.darkTextPrimary, SpeakabooTheme.darkSurface), greaterThan(4.5));
+    expect(contrast(SpeakabooTheme.darkTextSecondary, SpeakabooTheme.darkSurface), greaterThan(4.5));
+    expect(contrast(SpeakabooTheme.ink, SpeakabooTheme.lime), greaterThan(4.5));
+    expect(contrast(SpeakabooTheme.ink, SpeakabooTheme.yellow), greaterThan(4.5));
+    expect(contrast(SpeakabooTheme.ink, SpeakabooTheme.blue), greaterThan(4.5));
   });
 
   test('ApiService creates without error', () {

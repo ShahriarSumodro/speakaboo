@@ -7,8 +7,8 @@
 | P2-02 | AI plug room (`brain`, `ears`, `voice`, `pronunciation` switchboard, zero provider leaks, cost logging, rate-limit handling, swap test) | done | `183` pytest pass, `test_ai_plug_room.py` + `test_ai_plug_room_provider_isolation` pass, `test_echo` swap proven, zero `groq` outside `providers/` & `config.py` |
 | P2-03 | DB migrations, offline-safe progress, dropped-connection resume, 16+ privacy/delete-my-data, backups, error reporting | done | `186` pytest pass, `check_docs.py` pass, `dart analyze` clean, `61` flutter tests pass |
 | P2-04 | Data-driven Content System + Content Studio web UI (owner login, `draft`/`ai_checked`/`teacher_checked`) | done | `188` pytest pass (`test_content_studio.py` + `check_docs.py` pass); `/studio` UI + `/api/content/items` honest status badges |
-| P2-05 | Sticker Pop design tokens, fonts (`Bricolage Grotesque`, `DM Sans`, `Hind Siliguri`), and shared component library + gallery | doing | |
-| P2-06 | Sticker Pop Home screen (Light + Dark) + screenshots/recording for owner approval | todo | |
+| P2-05 | Sticker Pop design tokens, fonts (`Bricolage Grotesque`, `DM Sans`, `Hind Siliguri`), and shared component library + gallery | done | Zero `Color(0x` outside `lib/theme/`; `check_docs.py` pass; `dart analyze` clean; `59/59` flutter tests pass (`playful_components_test.dart` + `widget_test.dart` Light & Dark tokens/WCAG) |
+| P2-06 | Sticker Pop Home screen (Light + Dark) + screenshots/recording for owner approval | doing | |
 | P3-01 | Start: 16+ onboarding, try-before-signup, 4-skill diagnostic (band range), adaptive "Today" study plan | todo | |
 | P3-02 | Speaking: Parts 1/2/3, Learn vs. Mock, 4-criteria report (honest pronunciation note), band 8 rewrite, compare attempts, mic check, real situations | todo | |
 | P3-03 | Writing: Academic T1, General T1, Task 2, timer, word count, draft saving, 2x T2 weighting, line-by-line fixes, rewrite & compare | todo | |
