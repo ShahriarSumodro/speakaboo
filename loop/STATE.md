@@ -1,14 +1,14 @@
 # Speakaboo Loop State
 
 - **Current Phase:** Phase 2 — Foundation
-- **Current Task:** P2-04 — Data-driven Content System + Content Studio web UI (owner login, `draft`/`ai_checked`/`teacher_checked`)
-- **Next Exact Action:** Design & implement `backend/engine/content_store.py` (strict JSON schema for lessons, questions, answers, explanations, audio scripts, characters, missions, mock sets with `review_status`: `draft`/`ai_checked`/`teacher_checked` + Content Loop validator), `backend/routes/studio.py` (Content API + owner-authenticated Content Studio web page `/studio`), verify with tests, and commit on `speakaboo-v4`.
+- **Current Task:** P2-05 — Sticker Pop design tokens, fonts (`Bricolage Grotesque`, `DM Sans`, `Hind Siliguri`), and shared component library + gallery
+- **Next Exact Action:** Implement Sticker Pop design tokens in `app/lib/theme/speakaboo_theme.dart` (Light `#F7F5EE`/`#FFFFFF`/`#121116`/`#55535C`, Dark `#1B1A21`/`#26242E`/`#F7F5EE`/`#BAB7C4`/`#F4F1E8`/`#000000`, accents `#E8641C`/`#D4F03C`/`#FFCC3D`/`#3FC0EA`, `Bricolage Grotesque` + `DM Sans` + `Hind Siliguri`, 2px outlines, `(4,5)` zero-blur offset shadows), build `lib/widgets/sticker/` (`StickerCard`, `PopButton`, `PillLabel`, `HighlightHeadline`, `DotBackground`, `CharacterStage`, `StatSticker`, `TopicTicker`, header, bottom nav, input, sheet, dialog, empty, loading, error), showcase in `DebugGalleryScreen`, verify with `dart analyze` + `flutter test`, and commit on `speakaboo-v4`.
 - **Last Verified Baseline:**
-  - Backend pytest: `186 passed` (2026-11-28)
+  - Backend pytest: `188 passed` (2026-11-28)
   - `check_docs.py`: `PASSED`
   - Flutter analyze: `No issues found!`
-  - Flutter test: verifying P2-03 (`offline_sync_test.dart` + full suite)
-- **Open Blockers for Owner (non-blocking for Phase 2 backend/foundation work):**
+  - Flutter test: `61/61 passed`
+- **Open Blockers for Owner (non-blocking for Phase 2 Foundation & Phase 3 logic/content):**
   - `design/reference/reference.jpg` missing (using Section 9 written spec meanwhile)
   - Android phone not connected via USB (`adb devices` empty)
   - Accept Groq Orpheus TTS terms in Groq Console (`canopylabs/orpheus-v1-english`)

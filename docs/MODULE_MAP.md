@@ -14,6 +14,7 @@
 | Shadowing, Scenarios, Topics | `backend/engine/shadowing.py`, `scenarios.py`, `topics.py`, `backend/routes/learning.py` | `app/lib/screens/shadowing_screen.dart`, `scenarios_screen.dart`, `topics_screen.dart` |
 | Payments & Billing | `backend/providers/payment.py`, `backend/routes/payment.py` | `app/lib/services/billing/billing_provider.dart`, `app/lib/widgets/unlock_sheet.dart` |
 | Privacy & Data Portability | `backend/routes/privacy.py` | `app/lib/screens/settings_screen.dart` |
+| Content System & Studio | `backend/engine/content_store.py`, `backend/routes/studio.py` | — |
 | Experiments & Telemetry | `backend/engine/experiments.py`, `backend/engine/telemetry.py`, `backend/routes/telemetry.py`, `backend/engine/backup.py` | `app/lib/services/analytics_service.dart`, `app/lib/services/offline_sync_service.dart` |
 | Database | `backend/repositories/sqlite_repo.py`, `backend/models/user.py`, `learning.py` | — |
 | Config & Secrets | `backend/config.py`, `.env.example` | `app/lib/config/app_config.dart`, `app/lib/config/theme.dart` |

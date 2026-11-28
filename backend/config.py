@@ -84,6 +84,11 @@ class CostConfig:
 
 
 @dataclass(frozen=True)
+class StudioConfig:
+    owner_password: str = ""
+
+
+@dataclass(frozen=True)
 class SafetyConfig:
     enabled: bool = True
 
@@ -124,6 +129,7 @@ class Settings:
     tts: TtsConfig = field(default_factory=TtsConfig)
     pronunciation: PronunciationConfig = field(default_factory=PronunciationConfig)
     cost: CostConfig = field(default_factory=CostConfig)
+    studio: StudioConfig = field(default_factory=StudioConfig)
     safety: SafetyConfig = field(default_factory=SafetyConfig)
     usage: UsageConfig = field(default_factory=UsageConfig)
     database: DatabaseConfig = field(default_factory=DatabaseConfig)
@@ -240,6 +246,9 @@ def load_settings() -> Settings:
         cost=CostConfig(
             daily_user_cost_limit_usd=_env_float("DAILY_USER_COST_LIMIT_USD", 0.25),
             daily_global_cost_limit_usd=_env_float("DAILY_GLOBAL_COST_LIMIT_USD", 25.0),
+        ),
+        studio=StudioConfig(
+            owner_password=_env("STUDIO_OWNER_PASSWORD", ""),
         ),
         safety=SafetyConfig(
             enabled=_env_bool("SAFETY_ENABLED", True),

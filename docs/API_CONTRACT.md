@@ -68,3 +68,10 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 - `PUT /api/reliability/checkpoint/{user_id}` — Save draft/session checkpoint
 - `GET /api/reliability/checkpoint/{user_id}/{session_key}` — Load checkpoint for dropped-connection resume
 - `DELETE /api/reliability/checkpoint/{user_id}/{session_key}` — Clear checkpoint
+
+## Content System & Owner Studio (`/studio`, `/api/studio`, `/api/content`)
+- `GET /studio` — Owner Content Studio web page
+- `POST /api/studio/login` — Owner login for Content Studio
+- `GET /api/studio/items` / `POST /api/studio/items` / `DELETE /api/studio/items/{kind}/{item_id}` — Content CRUD
+- `POST /api/studio/items/{kind}/{item_id}/ai-check` — Run structural Content Loop check
+- `GET /api/content/items` / `GET /api/content/items/{kind}/{item_id}` — Public student feed with honest `review_status` & `review_badge`

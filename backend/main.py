@@ -10,12 +10,13 @@ from collections import defaultdict, deque
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request, HTTPException
+from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from backend.config import load_settings, validate_providers
-from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes
+from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, studio
 from backend.engine.telemetry import telemetry
 
 # Ring buffer of last 30 HTTP requests for /api/debug/last_requests
@@ -143,7 +144,7 @@ async def security_and_rate_limit_middleware(request: Request, call_next):
 async def validation_exception_handler(request: Request, exc: RequestValidationError):
     """Log exact 422 validation errors (without secrets) before returning FastAPI 422."""
     logger.warning(f"422 ValidationError on {request.method} {request.url.path}: {exc.errors()}")
-    return JSONResponse(status_code=422, content={"detail": exc.errors()})
+    return JSONResponse(status_code=422, content={"detail": jsonable_encoder(exc.errors())})
 
 
 @app.exception_handler(HTTPException)
@@ -186,3 +187,4 @@ app.include_router(payment.router)
 app.include_router(privacy.router)
 app.include_router(debug.router)
 app.include_router(telemetry_routes.router)
+app.include_router(studio.router)
