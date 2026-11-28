@@ -1,5 +1,4 @@
-/// Data models for Speakaboo 4-skill diagnostic and adaptive IELTS Study Plan.
-/// Strictly UI-independent (never import package:flutter/material.dart).
+/// Pure Dart data models for Speakaboo 4-skill diagnostic and adaptive IELTS Study Plan.
 library;
 
 class ExamTrack {

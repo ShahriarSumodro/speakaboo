@@ -82,3 +82,11 @@
 - **Proof:** `194/194` pytest pass; `check_docs.py` PASSED; `dart analyze` No issues found; `63/63` Flutter tests pass.
 - **Scores:** P3-01 completeness `9.5/10`.
 - **Next:** Execute **P3-02** (Full IELTS Speaking Parts 1/2/3, Learn vs. Mock, 4-criteria report, compare attempts, mic check, real situations).
+
+## Round 9 — 2026-11-29 (P3-02: IELTS Speaking Parts 1/2/3, Learn vs. Mock, 4-Criteria Honest Report)
+- **Actions:**
+  - Built `backend/engine/ielts_speaking.py` with 4 original 3-Part IELTS Speaking sets (Part 1, Part 2 cue card 60s prep + 120s talk, Part 3), Learn Mode `"Stuck?"` scaffold vs. Mock Mode strict refusal, `READ_ALOUD_SCRIPTS`, custom `"Practise my real situation"` builder, PCM16/dBFS `analyze_mic_level` noise check, honest 4-criteria reporting (explicit `pronunciation_scored: False` — *"Pronunciation not scored"*), verbatim user transcript quotes, 1–3 fixes, Band 8 sample rewrite, and attempt comparison.
+  - Added `speaking_attempts` table + `delete_user_data` purge in `sqlite_repo.py`, API routes in `backend/routes/speaking_ielts.py`, Flutter models (`ielts_speaking_models.dart`), `ApiService` endpoints, `IeltsSpeakingScreen`, and `ielts_speaking_test.dart`.
+- **Proof:** `196/196` pytest pass; `check_docs.py` PASSED; `dart analyze` No issues found; `64/64` Flutter tests pass.
+- **Scores:** P3-02 completeness `9.5/10`.
+- **Next:** Execute **P3-03** (IELTS Writing: Academic T1 charts/process/map, General T1 letters, Task 2 essays, timers, word limits, draft checkpoints, 2x weighting, line-by-line fixes, Band 8 rewrite & compare).

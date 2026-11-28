@@ -493,6 +493,24 @@ class SqliteRepository(BaseRepository):
                 PRIMARY KEY (user_id, date, task_id),
                 FOREIGN KEY (user_id) REFERENCES users(id)
             );
+
+            -- v4 Phase 3: IELTS Speaking Attempts (Compare & Retry)
+            CREATE TABLE IF NOT EXISTS speaking_attempts (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                set_id TEXT NOT NULL,
+                part TEXT NOT NULL,
+                mode TEXT NOT NULL,
+                prompt TEXT NOT NULL,
+                transcript TEXT NOT NULL,
+                duration_seconds REAL DEFAULT 0.0,
+                word_count INTEGER DEFAULT 0,
+                band_low REAL,
+                band_high REAL,
+                report_json TEXT NOT NULL,
+                created_at REAL NOT NULL,
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
             
             CREATE INDEX IF NOT EXISTS idx_users_device ON users(device_id);
             CREATE INDEX IF NOT EXISTS idx_conversations_user ON conversations(user_id);
@@ -1337,6 +1355,7 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM session_checkpoints WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM diagnostic_results WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM study_plan_progress WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM speaking_attempts WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM users WHERE id = ?", (user_id,))
         self._conn.commit()
         return True
@@ -1587,6 +1606,77 @@ class SqliteRepository(BaseRepository):
             (user_id, target_date),
         ).fetchall()
         return {r["task_id"] for r in rows}
+
+    # --- IELTS Speaking Attempts (v4 Phase 3.2) ---
+    async def save_speaking_attempt(
+        self,
+        user_id: str,
+        set_id: str,
+        part: str,
+        mode: str,
+        prompt: str,
+        transcript: str,
+        duration_seconds: float,
+        report: Dict[str, Any],
+    ) -> str:
+        import uuid
+        attempt_id = str(uuid.uuid4())
+        self._conn.execute(
+            """
+            INSERT INTO speaking_attempts (
+                id, user_id, set_id, part, mode, prompt, transcript,
+                duration_seconds, word_count, band_low, band_high, report_json, created_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (
+                attempt_id,
+                user_id,
+                set_id,
+                part,
+                mode,
+                prompt,
+                transcript,
+                duration_seconds,
+                int(report.get("word_count", 0)),
+                report.get("band_low"),
+                report.get("band_high"),
+                json.dumps(report),
+                time.time(),
+            ),
+        )
+        self._conn.commit()
+        return attempt_id
+
+    async def list_speaking_attempts(
+        self,
+        user_id: str,
+        set_id: Optional[str] = None,
+        part: Optional[str] = None,
+        limit: int = 20,
+    ) -> List[Dict[str, Any]]:
+        query = "SELECT * FROM speaking_attempts WHERE user_id = ?"
+        params: list[Any] = [user_id]
+        if set_id:
+            query += " AND set_id = ?"
+            params.append(set_id)
+        if part:
+            query += " AND part = ?"
+            params.append(part)
+        query += " ORDER BY created_at DESC LIMIT ?"
+        params.append(limit)
+        rows = self._conn.execute(query, tuple(params)).fetchall()
+        out = []
+        for r in rows:
+            rep = json.loads(r["report_json"])
+            rep["id"] = r["id"]
+            rep["set_id"] = r["set_id"]
+            rep["part"] = r["part"]
+            rep["mode"] = r["mode"]
+            rep["prompt"] = r["prompt"]
+            rep["transcript"] = r["transcript"]
+            rep["created_at"] = r["created_at"]
+            out.append(rep)
+        return out
 
     # --- Helpers ---
     @staticmethod

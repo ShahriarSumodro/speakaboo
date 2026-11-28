@@ -12,6 +12,7 @@ import '../models/learning_models.dart';
 import '../models/usage_info.dart';
 import '../models/payment_models.dart';
 import '../models/diagnostic_models.dart';
+import '../models/ielts_speaking_models.dart';
 import 'auth_storage.dart';
 
 /// Result of a conversation turn from the backend.
@@ -1256,6 +1257,132 @@ class ApiService {
       throw ApiException('Failed to complete study task', response.statusCode);
     }
     return StudyPlanResponse.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  /// Fetch 3-part IELTS Speaking sets and Read-Aloud scripts.
+  Future<({List<IeltsSpeakingSet> sets, List<ReadAloudScript> readAloud})> getIeltsSpeakingSets() async {
+    final response = await _client.get(
+      Uri.parse('$baseUrl/api/ielts-speaking/sets'),
+      headers: _headers(),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to load IELTS speaking sets', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    final sets = (data['sets'] as List<dynamic>? ?? [])
+        .map((e) => IeltsSpeakingSet.fromJson(e as Map<String, dynamic>))
+        .toList();
+    final readAloud = (data['read_aloud_scripts'] as List<dynamic>? ?? [])
+        .map((e) => ReadAloudScript.fromJson(e as Map<String, dynamic>))
+        .toList();
+    return (sets: sets, readAloud: readAloud);
+  }
+
+  /// Fetch 'Stuck?' scaffolding hint in Learn mode (400 in Mock mode).
+  Future<Map<String, dynamic>> getSpeakingHint({
+    required String setId,
+    required String part,
+    required String mode,
+    bool banglaHelpEnabled = true,
+  }) async {
+    final response = await _client.post(
+      Uri.parse('$baseUrl/api/ielts-speaking/hint'),
+      headers: _headers(),
+      body: jsonEncode({
+        'set_id': setId,
+        'part': part,
+        'mode': mode,
+        'bangla_help_enabled': banglaHelpEnabled,
+      }),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Hints are unavailable in Mock mode', response.statusCode);
+    }
+    return jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+  }
+
+  /// Evaluate IELTS Speaking response with 4-criteria honest report & comparison.
+  Future<SpeakingEvalResult> evaluateIeltsSpeaking({
+    String? userId,
+    required String setId,
+    required String part,
+    required String mode,
+    required String prompt,
+    required String transcript,
+    double durationSeconds = 60.0,
+  }) async {
+    final response = await _client.post(
+      Uri.parse('$baseUrl/api/ielts-speaking/evaluate'),
+      headers: _headers(),
+      body: jsonEncode({
+        'user_id': userId,
+        'set_id': setId,
+        'part': part,
+        'mode': mode,
+        'prompt': prompt,
+        'transcript': transcript,
+        'duration_seconds': durationSeconds,
+      }),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to evaluate IELTS speaking attempt', response.statusCode);
+    }
+    return SpeakingEvalResult.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  /// Fetch user's past IELTS Speaking attempts for Compare view.
+  Future<List<Map<String, dynamic>>> getSpeakingAttempts(String userId) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.get(
+        Uri.parse('$baseUrl/api/ielts-speaking/attempts/$userId'),
+        headers: _headers(),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to load speaking attempts', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return (data['attempts'] as List<dynamic>? ?? []).cast<Map<String, dynamic>>();
+  }
+
+  /// Generate custom practice prompts for the learner's own real-life situation.
+  Future<Map<String, dynamic>> createRealSituationPractice({
+    required String situation,
+    String goal = '',
+    bool banglaHelpEnabled = true,
+  }) async {
+    final response = await _client.post(
+      Uri.parse('$baseUrl/api/ielts-speaking/real-situation'),
+      headers: _headers(),
+      body: jsonEncode({
+        'situation': situation,
+        'goal': goal,
+        'bangla_help_enabled': banglaHelpEnabled,
+      }),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to prepare real situation practice', response.statusCode);
+    }
+    return jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+  }
+
+  /// Check mic volume / noise level before a Mock or Part 2 talk.
+  Future<Map<String, dynamic>> checkMicrophoneLevel({
+    String pcm16Base64 = '',
+    double? clientRmsDb,
+  }) async {
+    final response = await _client.post(
+      Uri.parse('$baseUrl/api/ielts-speaking/mic-check'),
+      headers: _headers(),
+      body: jsonEncode({
+        'pcm16_base64': pcm16Base64,
+        'client_rms_db': clientRmsDb,
+      }),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Mic check failed', response.statusCode);
+    }
+    return jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
   }
 
   void dispose() {
