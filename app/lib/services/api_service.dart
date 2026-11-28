@@ -15,6 +15,7 @@ import '../models/diagnostic_models.dart';
 import '../models/ielts_speaking_models.dart';
 import '../models/ielts_writing_models.dart';
 import '../models/ielts_listening_models.dart';
+import '../models/ielts_reading_models.dart';
 import 'auth_storage.dart';
 
 /// Result of a conversation turn from the backend.
@@ -1551,6 +1552,127 @@ class ApiService {
     }
     final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
     return (data['attempts'] as List<dynamic>? ?? []).cast<Map<String, dynamic>>();
+  }
+
+  /// List Academic or General 40-question Reading papers.
+  Future<List<ReadingSummary>> getReadingTests({String? examType}) async {
+    final uri = examType == null
+        ? Uri.parse('$baseUrl/api/ielts-reading/tests')
+        : Uri.parse('$baseUrl/api/ielts-reading/tests?exam_type=$examType');
+    final response = await _client.get(uri, headers: _headers());
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to fetch reading tests', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return (data['tests'] as List<dynamic>? ?? [])
+        .map((e) => ReadingSummary.fromJson(e as Map<String, dynamic>))
+        .toList();
+  }
+
+  /// Fetch full 3-passage 40-question Reading paper.
+  Future<ReadingTestPaper> getReadingTest(String testId) async {
+    final response = await _client.get(
+      Uri.parse('$baseUrl/api/ielts-reading/tests/$testId'),
+      headers: _headers(),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to fetch reading test', response.statusCode);
+    }
+    return ReadingTestPaper.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  /// Grade Reading answers and return approximate band + proving sentences.
+  Future<ReadingGradeReport> gradeReadingTest({
+    String? userId,
+    required String testId,
+    String mode = 'learn',
+    required Map<String, String> answers,
+  }) async {
+    final response = await _client.post(
+      Uri.parse('$baseUrl/api/ielts-reading/grade'),
+      headers: _headers(),
+      body: jsonEncode({
+        'user_id': userId,
+        'test_id': testId,
+        'mode': mode,
+        'answers': answers,
+      }),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to grade reading test', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return ReadingGradeReport.fromJson((data['report'] as Map<String, dynamic>? ?? {}));
+  }
+
+  /// Fetch past Reading attempts.
+  Future<List<Map<String, dynamic>>> getReadingAttempts(String userId) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.get(
+        Uri.parse('$baseUrl/api/ielts-reading/attempts/$userId'),
+        headers: _headers(),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to load reading attempts', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return (data['attempts'] as List<dynamic>? ?? []).cast<Map<String, dynamic>>();
+  }
+
+  /// Save passage highlight/note.
+  Future<Map<String, dynamic>> saveReadingAnnotation({
+    required String userId,
+    required String testId,
+    required String passageId,
+    required String quoteText,
+    String noteText = '',
+  }) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.post(
+        Uri.parse('$baseUrl/api/ielts-reading/annotations'),
+        headers: _headers(),
+        body: jsonEncode({
+          'user_id': userId,
+          'test_id': testId,
+          'passage_id': passageId,
+          'quote_text': quoteText,
+          'note_text': noteText,
+        }),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to save highlight', response.statusCode);
+    }
+    return jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+  }
+
+  /// Fetch highlights & notes for a Reading test.
+  Future<List<Map<String, dynamic>>> getReadingAnnotations(String userId, String testId) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.get(
+        Uri.parse('$baseUrl/api/ielts-reading/annotations/$userId/$testId'),
+        headers: _headers(),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to load highlights', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return (data['annotations'] as List<dynamic>? ?? []).cast<Map<String, dynamic>>();
+  }
+
+  /// Delete a saved Reading highlight/note.
+  Future<void> deleteReadingAnnotation(String annotationId, String userId) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.delete(
+        Uri.parse('$baseUrl/api/ielts-reading/annotations/$annotationId?user_id=$userId'),
+        headers: _headers(),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to delete highlight', response.statusCode);
+    }
   }
 
   void dispose() {

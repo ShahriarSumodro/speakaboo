@@ -1,0 +1,86 @@
+{
+  "id": "read_gen_4",
+  "exam_type": "ielts_general",
+  "title": "IELTS General Reading Test 4 — Home Composting, Delivery Drivers & Ferry Libraries",
+  "bangla_title": "জেনারেল রিডিং টেস্ট ৪ — কম্পোস্টিং, ডেলিভারি নীতি ও ভাসমান পাঠাগার",
+  "duration_minutes": 60,
+  "passages": [
+    {
+      "id": "gen4_p1",
+      "passage_number": 1,
+      "title": "Section 1: Municipal Balcony Compost Bin Rebate Scheme",
+      "paragraphs": [
+        "Paragraph A: Ward 17 distributes sealed twenty-liter kitchen bokashi buckets at seventy percent subsidy — costing residents only 250 Taka — to divert vegetable peels away from street waste carts.",
+        "Paragraph B: Keep fruit rinds and crushed eggshells inside buckets cleanly; avoid raw fish bones or meat grease inside balcony apartments to eliminate fruit flies.",
+        "Paragraph C: Drained liquid fertilizer may be diluted 1:50 with tap water for balcony herbs, while solid compost matures fully after burial inside clay planter pots for three weeks."
+      ],
+      "questions": [
+        {"id": "q1", "number": 1, "type": "short_answer", "prompt": "What size in liters are the subsidized kitchen buckets?", "answer": "20", "accepted_variants": ["20", "twenty"], "proving_sentence": "Ward 17 distributes sealed twenty-liter kitchen bokashi buckets...", "explanation": "Twenty-liter buckets."},
+        {"id": "q2", "number": 2, "type": "table_completion", "prompt": "Ward subsidy discount: ________%", "answer": "70%", "accepted_variants": ["70", "70%", "seventy"], "proving_sentence": "...at seventy percent subsidy...", "explanation": "70% subsidy."},
+        {"id": "q3", "number": 3, "type": "table_completion", "prompt": "Resident cost per bucket: ________ Taka", "answer": "250", "proving_sentence": "...costing residents only 250 Taka...", "explanation": "250 Taka."},
+        {"id": "q4", "number": 4, "type": "note_completion", "prompt": "Method type printed on municipal buckets: ________", "answer": "bokashi", "proving_sentence": "...kitchen bokashi buckets...", "explanation": "Bokashi buckets."},
+        {"id": "q5", "number": 5, "type": "multiple_choice", "prompt": "Why must apartment dwellers keep fish bones and grease out?", "options": ["Corrode plastic", "Prevent fruit flies indoors", "Stain spoons"], "answer": "Prevent fruit flies indoors", "proving_sentence": "...avoid raw fish bones or meat grease inside balcony apartments to eliminate fruit flies.", "explanation": "Eliminates fruit flies."},
+        {"id": "q6", "number": 6, "type": "short_answer", "prompt": "At what ratio should drained liquid be diluted with water before feeding herbs?", "answer": "1:50", "proving_sentence": "Drained liquid fertilizer may be diluted 1:50 with tap water for balcony herbs...", "explanation": "1:50 ratio."},
+        {"id": "q7", "number": 7, "type": "short_answer", "prompt": "For how many weeks must buried solids mature inside planter pots?", "answer": "3", "accepted_variants": ["3", "three"], "proving_sentence": "...for three weeks.", "explanation": "Three weeks."},
+        {"id": "q8", "number": 8, "type": "true_false_not_given", "prompt": "Ward 17 residents pay 1,000 Taka full retail rate per bokashi bin.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "...costing residents only 250 Taka...", "explanation": "250 Taka with subsidy."},
+        {"id": "q9", "number": 9, "type": "sentence_completion", "prompt": "Crushed ________ and vegetable peels belong inside balcony compost bins.", "answer": "eggshells", "proving_sentence": "Keep fruit rinds and crushed eggshells inside buckets cleanly...", "explanation": "Crushed eggshells."},
+        {"id": "q10", "number": 10, "type": "true_false_not_given", "prompt": "Only residents owning sports cars qualify for compost bins.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "Ward 17 distributes sealed twenty-liter kitchen bokashi buckets at seventy percent subsidy — costing residents only 250 Taka...", "explanation": "Distributed to Ward 17 residents."},
+        {"id": "q11", "number": 11, "type": "matching_information", "prompt": "Which paragraph details fertilizer dilution and planter burial time?", "options": ["Paragraph A", "Paragraph B", "Paragraph C"], "answer": "Paragraph C", "proving_sentence": "Drained liquid fertilizer may be diluted 1:50... for three weeks.", "explanation": "Paragraph C."},
+        {"id": "q12", "number": 12, "type": "diagram_label_completion", "prompt": "Balcony Diagram (Material used for final burial containers): ________ pots", "answer": "clay", "proving_sentence": "...burial inside clay planter pots for three weeks.", "explanation": "Clay planter pots."},
+        {"id": "q13", "number": 13, "type": "true_false_not_given", "prompt": "Compost clubs host an annual autumn herb trophy show.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "NOT GIVEN", "proving_sentence": "Drained liquid fertilizer may be diluted 1:50 with tap water for balcony herbs...", "explanation": "Herb show not mentioned."}
+      ]
+    },
+    {
+      "id": "gen4_p2",
+      "passage_number": 2,
+      "title": "Section 2: Electric Cargo Cycle Delivery Shift Guidelines",
+      "paragraphs": [
+        "Paragraph A: Neighborhood parcel hubs supply weatherproof three-wheel electric cargo cycles capped at 25 kilometers per hour along side streets. Couriers check tire tread depth and lithium battery locks before logging morning departures.",
+        "Paragraph B: Morning dispatch follows four fixed checks: (1) scan waterproof barcode seals on insulated boxes; (2) balance heavy jugs low inside front steel baskets; (3) tap bell politely behind narrow alley pedestrians; (4) photograph doorstep drop-offs when recipients miss three doorbell rings.",
+        "Paragraph C: Couriers receive guaranteed hourly base wages plus 400 Taka monthly hydration stipends during warm May through September afternoons."
+      ],
+      "questions": [
+        {"id": "q14", "number": 14, "type": "short_answer", "prompt": "What top speed limit (in km/h) restricts electric cargo cycles?", "answer": "25", "proving_sentence": "...capped at 25 kilometers per hour along side streets.", "explanation": "25 km/h."},
+        {"id": "q15", "number": 15, "type": "note_completion", "prompt": "Number of wheels on cargo cycle: ________", "answer": "3", "accepted_variants": ["3", "three", "three-wheel"], "proving_sentence": "...three-wheel electric cargo cycles...", "explanation": "Three wheels."},
+        {"id": "q16", "number": 16, "type": "flow_chart_completion", "prompt": "Dispatch Step 1: Scan waterproof ________ seals.", "answer": "barcode", "proving_sentence": "(1) scan waterproof barcode seals on insulated boxes...", "explanation": "Barcode seals."},
+        {"id": "q17", "number": 17, "type": "flow_chart_completion", "prompt": "Dispatch Step 2: Place heavy jugs low inside ________ steel baskets.", "answer": "front", "proving_sentence": "(2) balance heavy jugs low inside front steel baskets...", "explanation": "Front steel baskets."},
+        {"id": "q18", "number": 18, "type": "flow_chart_completion", "prompt": "Dispatch Step 3: Ring ________ gently behind alley walkers.", "answer": "bell", "proving_sentence": "(3) tap bell politely behind narrow alley pedestrians...", "explanation": "Tap bell."},
+        {"id": "q19", "number": 19, "type": "flow_chart_completion", "prompt": "Dispatch Step 4: Photograph doorstep after ________ missed rings.", "answer": "3", "accepted_variants": ["3", "three"], "proving_sentence": "(4) photograph doorstep drop-offs when recipients miss three doorbell rings.", "explanation": "Three missed doorbell rings."},
+        {"id": "q20", "number": 20, "type": "table_completion", "prompt": "Warm-season hydration stipend per month: ________ Taka", "answer": "400", "proving_sentence": "...plus 400 Taka monthly hydration stipends during warm May through September afternoons.", "explanation": "400 Taka."},
+        {"id": "q21", "number": 21, "type": "matching_headings", "prompt": "Best heading for Paragraph C:", "options": ["i. Guaranteed base pay & summer hydration aid", "ii. Motorbike gear shifting", "iii. Plastic recycling rates"], "answer": "i. Guaranteed base pay & summer hydration aid", "proving_sentence": "Couriers receive guaranteed hourly base wages plus 400 Taka monthly hydration stipends...", "explanation": "Wages and hydration stipend."},
+        {"id": "q22", "number": 22, "type": "multiple_choice", "prompt": "During which months does the hydration stipend apply?", "options": ["December to February", "May through September", "March only"], "answer": "May through September", "proving_sentence": "...during warm May through September afternoons.", "explanation": "May through September."},
+        {"id": "q23", "number": 23, "type": "true_false_not_given", "prompt": "Couriers rely exclusively on customer tips with zero hourly base wage.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "Couriers receive guaranteed hourly base wages...", "explanation": "Guaranteed hourly base wage."},
+        {"id": "q24", "number": 24, "type": "matching_sentence_endings", "prompt": "Couriers place heavy liquid jugs inside front baskets to...", "options": ["maintain low center balance while riding", "reach 80 km/h", "skip barcode scans"], "answer": "maintain low center balance while riding", "proving_sentence": "(2) balance heavy jugs low inside front steel baskets...", "explanation": "Keeps heavy weight balanced low."},
+        {"id": "q25", "number": 25, "type": "sentence_completion", "prompt": "Before departing, couriers inspect tire tread and ________ battery locks.", "answer": "lithium", "proving_sentence": "Couriers check tire tread depth and lithium battery locks before logging morning departures.", "explanation": "Lithium battery locks."},
+        {"id": "q26", "number": 26, "type": "matching_features", "prompt": "Match Check — Insulated parcels:", "options": ["Carry waterproof barcode seals", "Cost 250 Taka", "Sit in clay pots"], "answer": "Carry waterproof barcode seals", "proving_sentence": "(1) scan waterproof barcode seals on insulated boxes...", "explanation": "Insulated boxes carry waterproof barcode seals."}
+      ]
+    },
+    {
+      "id": "gen4_p3",
+      "passage_number": 3,
+      "title": "Section 3: Solar-Powered Riverboat Classrooms Across Floodplains",
+      "paragraphs": [
+        "Paragraph A: Every rainy season from July to October, swollen river tributaries submerge unpaved footbridges across northern char islands, forcing village secondary students to miss weeks of high-school math and science.",
+        "Paragraph B: Architect Rezwanul Haque fitted flat-bottom wooden country hulls with rooftop 1.2-kilowatt solar arrays powering quiet reading lamps, laptop racks, and a two-thousand-book bilingual lending shelf.",
+        "Paragraph C: Boats pick up twenty-eight students from riverside mud landings each morning, turning cabin benches into floating classrooms moored gently beside tall bamboo clusters while parents borrow afternoon health pamphlets.",
+        "Paragraph D: District exam inspectors reported attendance among enrolled riverboat pupils stayed above ninety-one percent across monsoon months — matching dry-season dryland schools cleanly."
+      ],
+      "questions": [
+        {"id": "q27", "number": 27, "type": "table_completion", "prompt": "Peak monsoon flooding season: July to ________", "answer": "October", "proving_sentence": "Every rainy season from July to October, swollen river tributaries submerge unpaved footbridges...", "explanation": "July to October."},
+        {"id": "q28", "number": 28, "type": "note_completion", "prompt": "Hull building material: flat-bottom ________ boats", "answer": "wooden", "proving_sentence": "Architect Rezwanul Haque fitted flat-bottom wooden country hulls...", "explanation": "Wooden country hulls."},
+        {"id": "q29", "number": 29, "type": "short_answer", "prompt": "What capacity in kilowatts does each boat's solar roof generate?", "answer": "1.2", "proving_sentence": "...with rooftop 1.2-kilowatt solar arrays...", "explanation": "1.2 kilowatts."},
+        {"id": "q30", "number": 30, "type": "short_answer", "prompt": "How many books line each boat's bilingual lending shelf?", "answer": "2000", "accepted_variants": ["2000", "2,000", "two thousand", "two-thousand"], "proving_sentence": "...and a two-thousand-book bilingual lending shelf.", "explanation": "2,000 books."},
+        {"id": "q31", "number": 31, "type": "short_answer", "prompt": "How many students board each boat per morning route?", "answer": "28", "accepted_variants": ["28", "twenty-eight"], "proving_sentence": "Boats pick up twenty-eight students from riverside mud landings each morning...", "explanation": "Twenty-eight students."},
+        {"id": "q32", "number": 32, "type": "sentence_completion", "prompt": "Floating cabins anchor beside shady lakeside ________ clusters during lessons.", "answer": "bamboo", "proving_sentence": "...moored gently beside tall bamboo clusters...", "explanation": "Bamboo clusters."},
+        {"id": "q33", "number": 33, "type": "short_answer", "prompt": "What percentage attendance did boat pupils maintain through monsoon months?", "answer": "91%", "accepted_variants": ["91", "91%", "ninety-one"], "proving_sentence": "...attendance among enrolled riverboat pupils stayed above ninety-one percent across monsoon months...", "explanation": "Above 91%."},
+        {"id": "q34", "number": 34, "type": "matching_features", "prompt": "Who designed the solar-equipped wooden school hulls?", "options": ["Rezwanul Haque", "Hasan Mia", "Nabil Ahmed"], "answer": "Rezwanul Haque", "proving_sentence": "Architect Rezwanul Haque fitted flat-bottom wooden country hulls with rooftop 1.2-kilowatt solar arrays...", "explanation": "Rezwanul Haque."},
+        {"id": "q35", "number": 35, "type": "multiple_choice", "prompt": "What extra community service runs on moored boats in the afternoons?", "options": ["Bicycle tire repair", "Parents borrow health pamphlets", "Solar panel sales"], "answer": "Parents borrow health pamphlets", "proving_sentence": "...while parents borrow afternoon health pamphlets.", "explanation": "Afternoon health pamphlets."},
+        {"id": "q36", "number": 36, "type": "yes_no_not_given", "prompt": "Exam inspectors noticed boat pupils missed far more classes than mainland schools in dry months.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NO", "proving_sentence": "...stayed above ninety-one percent across monsoon months — matching dry-season dryland schools cleanly.", "explanation": "Matched dry-season schools cleanly."},
+        {"id": "q37", "number": 37, "type": "yes_no_not_given", "prompt": "All twenty-eight pupils go on to win architecture scholarships abroad.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NOT GIVEN", "proving_sentence": "District exam inspectors reported attendance among enrolled riverboat pupils stayed above ninety-one percent...", "explanation": "Future scholarships aren't discussed."},
+        {"id": "q38", "number": 38, "type": "matching_information", "prompt": "Which paragraph reports district attendance data?", "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"], "answer": "Paragraph D", "proving_sentence": "District exam inspectors reported attendance among enrolled riverboat pupils stayed above ninety-one percent...", "explanation": "Paragraph D."},
+        {"id": "q39", "number": 39, "type": "matching_headings", "prompt": "Best heading for Paragraph A:", "options": ["i. How seasonal floods cut off island schooling", "ii. Boat engine pricing", "iii. Dry winter wheat"], "answer": "i. How seasonal floods cut off island schooling", "proving_sentence": "Every rainy season from July to October, swollen river tributaries submerge unpaved footbridges across northern char islands, forcing village secondary students to miss weeks...", "explanation": "Explains monsoon isolation problem."},
+        {"id": "q40", "number": 40, "type": "summary_completion", "prompt": "Roof solar panels run quiet lamps, ________ racks, and 2,000 lending books.", "answer": "laptop", "proving_sentence": "...powering quiet reading lamps, laptop racks, and a two-thousand-book bilingual lending shelf.", "explanation": "Laptop racks."}
+      ]
+    }
+  ]
+}

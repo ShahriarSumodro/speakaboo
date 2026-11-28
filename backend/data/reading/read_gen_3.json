@@ -1,0 +1,84 @@
+{
+  "id": "read_gen_3",
+  "exam_type": "ielts_general",
+  "title": "IELTS General Reading Test 3 — Clinic Appointments, Apprenticeship Guide & Canoe Trails",
+  "bangla_title": "জেনারেল রিডিং টেস্ট ৩ — ক্লিনিক বুকিং, প্রশিক্ষণ ও ক্যানো ট্রেইল",
+  "duration_minutes": 60,
+  "passages": [
+    {
+      "id": "gen3_p1",
+      "passage_number": 1,
+      "title": "Section 1: Dhanmondi Community Dental Clinic Notices",
+      "paragraphs": [
+        "Paragraph A: Walk-in emergency toothache slots open daily at 8:00 AM, though scheduled checkups booked via SMS portal 4412 receive priority confirmation.",
+        "Paragraph B: Annual preventive scaling costs 800 Taka for general adults; senior residents aged sixty-five and over pay half price upon bringing national ID.",
+        "Paragraph C: Kindly reschedule missed slots at least six hours ahead so urgent walk-in patients can fill empty chairs cleanly without waiting penalties."
+      ],
+      "questions": [
+        {"id": "q1", "number": 1, "type": "short_answer", "prompt": "What time do walk-in emergency dental slots open daily?", "answer": "8:00 AM", "accepted_variants": ["8:00", "8 am", "8:00 am"], "proving_sentence": "Walk-in emergency toothache slots open daily at 8:00 AM...", "explanation": "8:00 AM."},
+        {"id": "q2", "number": 2, "type": "form_completion", "prompt": "SMS booking portal short code: ________", "answer": "4412", "proving_sentence": "...booked via SMS portal 4412 receive priority confirmation.", "explanation": "4412."},
+        {"id": "q3", "number": 3, "type": "table_completion", "prompt": "Standard adult annual scaling fee: ________ Taka", "answer": "800", "proving_sentence": "Annual preventive scaling costs 800 Taka for general adults...", "explanation": "800 Taka."},
+        {"id": "q4", "number": 4, "type": "short_answer", "prompt": "Starting at what age do seniors qualify for half-price care?", "answer": "65", "accepted_variants": ["65", "sixty-five"], "proving_sentence": "...senior residents aged sixty-five and over pay half price upon bringing national ID.", "explanation": "65 and over."},
+        {"id": "q5", "number": 5, "type": "note_completion", "prompt": "Required senior verification card: national ________", "answer": "ID", "proving_sentence": "...upon bringing national ID.", "explanation": "National ID."},
+        {"id": "q6", "number": 6, "type": "short_answer", "prompt": "How many hours' notice avoids missed-slot delays for others?", "answer": "6", "accepted_variants": ["6", "six"], "proving_sentence": "Kindly reschedule missed slots at least six hours ahead...", "explanation": "Six hours ahead."},
+        {"id": "q7", "number": 7, "type": "true_false_not_given", "prompt": "SMS portal checkups receive priority over unscheduled bookings.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "TRUE", "proving_sentence": "...scheduled checkups booked via SMS portal 4412 receive priority confirmation.", "explanation": "Priority confirmation."},
+        {"id": "q8", "number": 8, "type": "true_false_not_given", "prompt": "The clinic gives free gold crowns to all teenagers.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "NOT GIVEN", "proving_sentence": "Annual preventive scaling costs 800 Taka for general adults...", "explanation": "Crowns not mentioned."},
+        {"id": "q9", "number": 9, "type": "multiple_choice", "prompt": "Why does Paragraph C ask patients to reschedule early?", "options": ["Lower electricity bills", "Let urgent walk-ins take unused chairs", "Wash floors early"], "answer": "Let urgent walk-ins take unused chairs", "proving_sentence": "...so urgent walk-in patients can fill empty chairs cleanly...", "explanation": "Lets urgent walk-ins use chairs."},
+        {"id": "q10", "number": 10, "type": "sentence_completion", "prompt": "Adults aged 65+ pay ________ price for annual scaling.", "answer": "half", "proving_sentence": "...pay half price upon bringing national ID.", "explanation": "Half price."},
+        {"id": "q11", "number": 11, "type": "matching_information", "prompt": "Which paragraph lists preventive scaling costs?", "options": ["Paragraph A", "Paragraph B", "Paragraph C"], "answer": "Paragraph B", "proving_sentence": "Annual preventive scaling costs 800 Taka...", "explanation": "Paragraph B."},
+        {"id": "q12", "number": 12, "type": "matching_headings", "prompt": "Best heading for Paragraph A:", "options": ["i. Emergency hours & SMS scheduling", "ii. Dental paste sales", "iii. Nurse pensions"], "answer": "i. Emergency hours & SMS scheduling", "proving_sentence": "Walk-in emergency toothache slots open daily at 8:00 AM, though scheduled checkups booked via SMS portal 4412...", "explanation": "Opening time & SMS booking."},
+        {"id": "q13", "number": 13, "type": "true_false_not_given", "prompt": "Preventive cleanings are offered strictly once every ten years.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "Annual preventive scaling costs 800 Taka...", "explanation": "Annual (once per year)."}
+      ]
+    },
+    {
+      "id": "gen3_p2",
+      "passage_number": 2,
+      "title": "Section 2: Junior Electrical Technician Onboarding Checklist",
+      "paragraphs": [
+        "Paragraph A: First-year apprentices rotate through lighting circuits before touching main breaker panels. Follow four bench steps cleanly: (1) isolate switch locks using padlock tags; (2) verify zero voltage with two-pole testers; (3) strip copper insulation strictly 12 millimeters; (4) torque terminal screws with insulated drivers.",
+        "Paragraph B: Supervisors sign logbooks every Friday at 4:00 PM; trainees logging forty spotless lab hours unlock paid field rides."
+      ],
+      "questions": [
+        {"id": "q14", "number": 14, "type": "note_completion", "prompt": "Initial circuits assigned to first-year apprentices: ________ circuits", "answer": "lighting", "proving_sentence": "First-year apprentices rotate through lighting circuits before touching main breaker panels.", "explanation": "Lighting circuits."},
+        {"id": "q15", "number": 15, "type": "flow_chart_completion", "prompt": "Step 1: Lock switch gear using ________ tags.", "answer": "padlock", "proving_sentence": "(1) isolate switch locks using padlock tags...", "explanation": "Padlock tags."},
+        {"id": "q16", "number": 16, "type": "flow_chart_completion", "prompt": "Step 2: Confirm zero volts with ________-pole testers.", "answer": "two", "accepted_variants": ["two", "2"], "proving_sentence": "(2) verify zero voltage with two-pole testers...", "explanation": "Two-pole testers."},
+        {"id": "q17", "number": 17, "type": "flow_chart_completion", "prompt": "Step 3: Strip wire coat strictly ________ millimeters.", "answer": "12", "proving_sentence": "(3) strip copper insulation strictly 12 millimeters...", "explanation": "12 millimeters."},
+        {"id": "q18", "number": 18, "type": "flow_chart_completion", "prompt": "Step 4: Tighten screws using ________ drivers.", "answer": "insulated", "proving_sentence": "(4) torque terminal screws with insulated drivers.", "explanation": "Insulated drivers."},
+        {"id": "q19", "number": 19, "type": "short_answer", "prompt": "What day and time do supervisors inspect logbooks?", "answer": "Friday at 4:00 PM", "accepted_variants": ["friday 4:00 pm", "friday at 4:00 pm", "friday"], "proving_sentence": "Supervisors sign logbooks every Friday at 4:00 PM...", "explanation": "Friday at 4:00 PM."},
+        {"id": "q20", "number": 20, "type": "table_completion", "prompt": "Clean lab hours needed for paid field rides: ________ hours", "answer": "40", "accepted_variants": ["40", "forty"], "proving_sentence": "...trainees logging forty spotless lab hours unlock paid field rides.", "explanation": "Forty hours."},
+        {"id": "q21", "number": 21, "type": "diagram_label_completion", "prompt": "Wire Diagram Label: Exposed bare ________ conductor (12 mm)", "answer": "copper", "proving_sentence": "(3) strip copper insulation strictly 12 millimeters...", "explanation": "Copper wire."},
+        {"id": "q22", "number": 22, "type": "true_false_not_given", "prompt": "Apprentices wire live main breaker boards on day one without testing.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "First-year apprentices rotate through lighting circuits before touching main breaker panels... verify zero voltage...", "explanation": "Rotate on lighting first and always verify zero volts."},
+        {"id": "q23", "number": 23, "type": "multiple_choice", "prompt": "What reward unlocks after 40 spotless lab hours?", "options": ["Free multimeter", "Paid field ride assignments", "Extra holidays"], "answer": "Paid field ride assignments", "proving_sentence": "...unlock paid field rides.", "explanation": "Paid field rides."},
+        {"id": "q24", "number": 24, "type": "matching_sentence_endings", "prompt": "Every bench step enforces safety because trainees must...", "options": ["check zero voltage before cutting insulation", "wire motors blindfolded", "skip logbooks"], "answer": "check zero voltage before cutting insulation", "proving_sentence": "(2) verify zero voltage with two-pole testers; (3) strip copper insulation...", "explanation": "Zero voltage verified first."},
+        {"id": "q25", "number": 25, "type": "matching_features", "prompt": "Who reviews weekly logbooks on Friday afternoon?", "options": ["Supervisors", "Walk-in patients", "Ticket clerks"], "answer": "Supervisors", "proving_sentence": "Supervisors sign logbooks every Friday at 4:00 PM...", "explanation": "Supervisors."},
+        {"id": "q26", "number": 26, "type": "summary_completion", "prompt": "Before stripping ________ millimeters off copper leads, trainees isolate switches cleanly.", "answer": "12", "proving_sentence": "...strip copper insulation strictly 12 millimeters...", "explanation": "12 millimeters."}
+      ]
+    },
+    {
+      "id": "gen3_p3",
+      "passage_number": 3,
+      "title": "Section 3: Eco-Canoe Trails Through Restored Reed Marshes",
+      "paragraphs": [
+        "Paragraph A: Silted drainage ponds outside Gazipur once caught dumped factory sacks until local youths cleared thirty tons of plastic waste in 2023 and replanted tall khagra reeds along mud embankments.",
+        "Paragraph B: Guide Hasan Mia launched quiet fiberglass two-seat canoes running 4-kilometer dawn loops past returning purple swamphens and dragonflies. Unlike noisy petrol motorboats that erode muddy banks, smooth paddles preserve quiet water clarity.",
+        "Paragraph C: Ticket fees fund twelve part-time marsh rangers while elementary classes visit free every Tuesday morning for reed-planting field trips."
+      ],
+      "questions": [
+        {"id": "q27", "number": 27, "type": "short_answer", "prompt": "How many tons of plastic waste did local youths remove in 2023?", "answer": "30", "accepted_variants": ["30", "thirty"], "proving_sentence": "...cleared thirty tons of plastic waste in 2023...", "explanation": "Thirty tons."},
+        {"id": "q28", "number": 28, "type": "note_completion", "prompt": "Tall local plant restored along mud banks: ________ reeds", "answer": "khagra", "proving_sentence": "...and replanted tall khagra reeds along mud embankments.", "explanation": "Khagra reeds."},
+        {"id": "q29", "number": 29, "type": "short_answer", "prompt": "How long in kilometers is the dawn canoe loop?", "answer": "4", "accepted_variants": ["4", "four"], "proving_sentence": "...running 4-kilometer dawn loops...", "explanation": "4 kilometers."},
+        {"id": "q30", "number": 30, "type": "sentence_completion", "prompt": "Boats carry two passengers inside lightweight ________ hulls.", "answer": "fiberglass", "accepted_variants": ["fiberglass", "fibreglass"], "proving_sentence": "Guide Hasan Mia launched quiet fiberglass two-seat canoes...", "explanation": "Fiberglass canoes."},
+        {"id": "q31", "number": 31, "type": "multiple_choice", "prompt": "Why did organizers ban petrol motorboats on marsh channels?", "options": ["Too slow", "Motor wakes erode mud banks and disturb wildlife", "No fuel stations"], "answer": "Motor wakes erode mud banks and disturb wildlife", "proving_sentence": "Unlike noisy petrol motorboats that erode muddy banks, smooth paddles preserve quiet water clarity.", "explanation": "Noisy engines erode muddy banks."},
+        {"id": "q32", "number": 32, "type": "short_answer", "prompt": "How many part-time rangers do canoe ticket sales pay?", "answer": "12", "accepted_variants": ["12", "twelve"], "proving_sentence": "Ticket fees fund twelve part-time marsh rangers...", "explanation": "Twelve rangers."},
+        {"id": "q33", "number": 33, "type": "table_completion", "prompt": "Free school field trip morning: every ________ morning", "answer": "Tuesday", "proving_sentence": "...while elementary classes visit free every Tuesday morning for reed-planting field trips.", "explanation": "Tuesday morning."},
+        {"id": "q34", "number": 34, "type": "matching_features", "prompt": "Who launched the two-seat dawn canoe route?", "options": ["Hasan Mia", "Nusrat Zahan", "Dr. Begum"], "answer": "Hasan Mia", "proving_sentence": "Guide Hasan Mia launched quiet fiberglass two-seat canoes...", "explanation": "Hasan Mia."},
+        {"id": "q35", "number": 35, "type": "yes_no_not_given", "prompt": "Purple swamphens returned after reed embankments recovered.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "YES", "proving_sentence": "...running 4-kilometer dawn loops past returning purple swamphens and dragonflies.", "explanation": "Returning purple swamphens."},
+        {"id": "q36", "number": 36, "type": "yes_no_not_given", "prompt": "Elementary school groups pay triple price on Tuesday field trips.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NO", "proving_sentence": "...while elementary classes visit free every Tuesday morning...", "explanation": "School classes visit free."},
+        {"id": "q37", "number": 37, "type": "yes_no_not_given", "prompt": "Canoe tickets also include five-course hotel lunches.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NOT GIVEN", "proving_sentence": "Ticket fees fund twelve part-time marsh rangers...", "explanation": "Hotel lunches aren't mentioned."},
+        {"id": "q38", "number": 38, "type": "matching_information", "prompt": "Which paragraph describes youths clearing dumped factory plastic?", "options": ["Paragraph A", "Paragraph B", "Paragraph C"], "answer": "Paragraph A", "proving_sentence": "...until local youths cleared thirty tons of plastic waste in 2023...", "explanation": "Paragraph A."},
+        {"id": "q39", "number": 39, "type": "matching_headings", "prompt": "Best heading for Paragraph C:", "options": ["i. Rangers funded & free school ecology mornings", "ii. Canoe racing trophies", "iii. Concrete bridge tolls"], "answer": "i. Rangers funded & free school ecology mornings", "proving_sentence": "Ticket fees fund twelve part-time marsh rangers while elementary classes visit free every Tuesday morning...", "explanation": "Ranger funding & free school visits."},
+        {"id": "q40", "number": 40, "type": "summary_completion", "prompt": "Gentle paddling preserves quiet water ________ along restored channels.", "answer": "clarity", "proving_sentence": "...smooth paddles preserve quiet water clarity.", "explanation": "Water clarity."}
+      ]
+    }
+  ]
+}

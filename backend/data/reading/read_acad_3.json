@@ -1,0 +1,85 @@
+{
+  "id": "read_acad_3",
+  "exam_type": "ielts_academic",
+  "title": "IELTS Academic Reading Test 3 — Tidal Turbines, Saffron Soils & Night Cooling",
+  "bangla_title": "একাডেমিক রিডিং টেস্ট ৩ — জোয়ারের টারবাইন, মাটি ও রাতের শীতলীকরণ",
+  "duration_minutes": 60,
+  "passages": [
+    {
+      "id": "acad3_p1",
+      "passage_number": 1,
+      "title": "Passage 1: Low-Head Tidal Turbines in Estuaries",
+      "paragraphs": [
+        "Paragraph A: Unlike wind turbines exposed to erratic gusts, estuarine tidal currents reverse rhythmically every six hours along predictable lunar cycles. Compact cross-flow water turbines tethered beneath river barges can spin steadily at flow speeds of 1.6 meters per second.",
+        "Paragraph B: Biofouling remains a persistent hurdle: barnacles and green algae colonize steel blades within seven weeks, increasing fluid drag by eighteen percent unless crews lift barges twice a year.",
+        "Paragraph C: Coating aluminum foils with silicone-oil polymer reduced barnacle grip cleanly, enabling fast brushing under low-tide dock checks rather than harsh copper anti-fouling paint that poisons shellfish larvae."
+      ],
+      "questions": [
+        {"id": "q1", "number": 1, "type": "short_answer", "prompt": "How often in hours do estuary tidal currents reverse direction?", "answer": "6", "accepted_variants": ["6", "six"], "proving_sentence": "...estuarine tidal currents reverse rhythmically every six hours along predictable lunar cycles.", "explanation": "Every six hours."},
+        {"id": "q2", "number": 2, "type": "note_completion", "prompt": "Minimum steady flow velocity (m/s): ________", "answer": "1.6", "proving_sentence": "...spin steadily at flow speeds of 1.6 meters per second.", "explanation": "1.6 m/s."},
+        {"id": "q3", "number": 3, "type": "short_answer", "prompt": "Within how many weeks do barnacles colonize untreated blades?", "answer": "7", "accepted_variants": ["7", "seven"], "proving_sentence": "...barnacles and green algae colonize steel blades within seven weeks...", "explanation": "Seven weeks."},
+        {"id": "q4", "number": 4, "type": "table_completion", "prompt": "Fluid drag increase from biofouling: ________%", "answer": "18%", "accepted_variants": ["18", "18%", "eighteen"], "proving_sentence": "...increasing fluid drag by eighteen percent...", "explanation": "18% fluid drag."},
+        {"id": "q5", "number": 5, "type": "true_false_not_given", "prompt": "Estuarine tidal cycles follow erratic gusts impossible to forecast.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "Unlike wind turbines exposed to erratic gusts, estuarine tidal currents reverse rhythmically every six hours along predictable lunar cycles.", "explanation": "Tides follow predictable lunar cycles."},
+        {"id": "q6", "number": 6, "type": "sentence_completion", "prompt": "Engineers coated foil blades with ________-oil polymer instead of toxic copper.", "answer": "silicone", "proving_sentence": "Coating aluminum foils with silicone-oil polymer reduced barnacle grip cleanly...", "explanation": "Silicone-oil polymer."},
+        {"id": "q7", "number": 7, "type": "multiple_choice", "prompt": "Why did teams reject traditional copper anti-fouling paint?", "options": ["High weight", "It poisons shellfish larvae", "It fades white"], "answer": "It poisons shellfish larvae", "proving_sentence": "...rather than harsh copper anti-fouling paint that poisons shellfish larvae.", "explanation": "Copper poisons shellfish larvae."},
+        {"id": "q8", "number": 8, "type": "matching_information", "prompt": "Which paragraph compares wind variability with lunar predictability?", "options": ["Paragraph A", "Paragraph B", "Paragraph C"], "answer": "Paragraph A", "proving_sentence": "Unlike wind turbines exposed to erratic gusts, estuarine tidal currents reverse rhythmically...", "explanation": "Paragraph A."},
+        {"id": "q9", "number": 9, "type": "summary_completion", "prompt": "Surface maintenance crews lift river ________ twice yearly unless slippery polymers assist dock brushing.", "answer": "barges", "proving_sentence": "...unless crews lift barges twice a year.", "explanation": "Lift river barges."},
+        {"id": "q10", "number": 10, "type": "diagram_label_completion", "prompt": "Turbine Geometry Label: Cross-flow ________ foils coated in silicone-oil", "answer": "aluminum", "proving_sentence": "Coating aluminum foils with silicone-oil polymer...", "explanation": "Aluminum foils."},
+        {"id": "q11", "number": 11, "type": "yes_no_not_given", "prompt": "Silt-free mountain streams need estuarine tidal barges.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NOT GIVEN", "proving_sentence": "Compact cross-flow water turbines tethered beneath river barges can spin steadily...", "explanation": "Mountain streams not discussed."},
+        {"id": "q12", "number": 12, "type": "matching_headings", "prompt": "Best heading for Paragraph B:", "options": ["i. Biological growth slowing spinning blades", "ii. Wind farm cable costs", "iii. Fishing boat licensing"], "answer": "i. Biological growth slowing spinning blades", "proving_sentence": "Biofouling remains a persistent hurdle: barnacles and green algae colonize steel blades within seven weeks...", "explanation": "Paragraph B discusses biofouling drag."},
+        {"id": "q13", "number": 13, "type": "matching_sentence_endings", "prompt": "Slick silicone coatings let crews clear algae using...", "options": ["fast brushing during low-tide checks", "strong hydrochloric acid baths", "high-voltage sandblasters"], "answer": "fast brushing during low-tide checks", "proving_sentence": "...enabling fast brushing under low-tide dock checks...", "explanation": "Fast brushing at low tide."}
+      ]
+    },
+    {
+      "id": "acad3_p2",
+      "passage_number": 2,
+      "title": "Passage 2: Aeroponic Spice Cultivation Inside Modular Chambers",
+      "paragraphs": [
+        "Paragraph A: High-value culinary herbs and Kashmiri saffron crocus struggle during wet lowland monsoons when root rot fungi ruin open clay flowerbeds within days.",
+        "Paragraph B: Agronomists built climate-sealed aeroponic towers misting exposed corms cleanly inside four steps: (1) hang dormant bulbs inside dark breathable mesh collars; (2) spray nutrient mist for twelve seconds every fifteen minutes; (3) shine chilled LED blue-red spectrum strips to imitate autumn mountain daylight; (4) harvest dried crimson stigmas cleanly inside dust-free tents.",
+        "Paragraph C: Compared with open mountain terraces, closed aeroponic units achieved four flowering cycles yearly instead of one while conserving ninety-four percent of irrigation water."
+      ],
+      "questions": [
+        {"id": "q14", "number": 14, "type": "short_answer", "prompt": "What fungal problem destroys lowland crocus flowerbeds in rainy months? (2 words)", "answer": "root rot", "proving_sentence": "...when root rot fungi ruin open clay flowerbeds within days.", "explanation": "Root rot."},
+        {"id": "q15", "number": 15, "type": "flow_chart_completion", "prompt": "Step 1: Suspend bulbs inside breathable ________ collars.", "answer": "mesh", "proving_sentence": "(1) hang dormant bulbs inside dark breathable mesh collars...", "explanation": "Mesh collars."},
+        {"id": "q16", "number": 16, "type": "flow_chart_completion", "prompt": "Step 2: Mist nutrients for ________ seconds every quarter hour.", "answer": "12", "accepted_variants": ["12", "twelve"], "proving_sentence": "(2) spray nutrient mist for twelve seconds every fifteen minutes...", "explanation": "Twelve seconds."},
+        {"id": "q17", "number": 17, "type": "flow_chart_completion", "prompt": "Step 3: Mimic mountain ________ light via chilled LED strips.", "answer": "autumn", "proving_sentence": "(3) shine chilled LED blue-red spectrum strips to imitate autumn mountain daylight...", "explanation": "Autumn mountain daylight."},
+        {"id": "q18", "number": 18, "type": "flow_chart_completion", "prompt": "Step 4: Collect crimson ________ inside clean tents.", "answer": "stigmas", "proving_sentence": "...(4) harvest dried crimson stigmas cleanly inside dust-free tents.", "explanation": "Crimson stigmas."},
+        {"id": "q19", "number": 19, "type": "table_completion", "prompt": "Annual flowering harvests achieved indoors: ________ cycles", "answer": "4", "accepted_variants": ["4", "four"], "proving_sentence": "...achieved four flowering cycles yearly instead of one...", "explanation": "Four cycles yearly."},
+        {"id": "q20", "number": 20, "type": "table_completion", "prompt": "Water savings vs open terraces: ________%", "answer": "94%", "accepted_variants": ["94", "94%", "ninety-four"], "proving_sentence": "...while conserving ninety-four percent of irrigation water.", "explanation": "94% water saved."},
+        {"id": "q21", "number": 21, "type": "true_false_not_given", "prompt": "Nutrients mist continuously without pause 24 hours daily.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "(2) spray nutrient mist for twelve seconds every fifteen minutes...", "explanation": "Misted for 12s every 15 minutes."},
+        {"id": "q22", "number": 22, "type": "sentence_completion", "prompt": "Dormant saffron corms sit in dark breathable ________ collars above spray nozzles.", "answer": "mesh", "proving_sentence": "...hang dormant bulbs inside dark breathable mesh collars...", "explanation": "Mesh collars."},
+        {"id": "q23", "number": 23, "type": "multiple_choice", "prompt": "Why does Paragraph B emphasize LED blue-red spectra?", "options": ["Keep worms warm", "Imitate mountain autumn daylight", "Dry metal trays"], "answer": "Imitate mountain autumn daylight", "proving_sentence": "...shine chilled LED blue-red spectrum strips to imitate autumn mountain daylight...", "explanation": "Simulates autumn daylight."},
+        {"id": "q24", "number": 24, "type": "matching_headings", "prompt": "Best heading for Paragraph C:", "options": ["i. Harvest frequency & water gains", "ii. Bulb smuggling bans", "iii. River shipping ports"], "answer": "i. Harvest frequency & water gains", "proving_sentence": "...achieved four flowering cycles yearly instead of one while conserving ninety-four percent of irrigation water.", "explanation": "Yield & water savings."},
+        {"id": "q25", "number": 25, "type": "diagram_label_completion", "prompt": "Harvest Chamber Label (Final enclosed drying hood): Dust-________ tent", "answer": "free", "proving_sentence": "...inside dust-free tents.", "explanation": "Dust-free tent."},
+        {"id": "q26", "number": 26, "type": "yes_no_not_given", "prompt": "Aeroponic units eliminated root soil completely.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "YES", "proving_sentence": "...misting exposed corms cleanly... hang dormant bulbs inside dark breathable mesh collars...", "explanation": "Corms hang exposed in air/mist."}
+      ]
+    },
+    {
+      "id": "acad3_p3",
+      "passage_number": 3,
+      "title": "Passage 3: Passive Radiative Cooling Ceramics",
+      "paragraphs": [
+        "Paragraph A: Even in humid climates, certain porous alumina ceramics beam mid-infrared warmth straight out through atmospheric sky windows into deep cold space, chilling panel surfaces slightly below ambient shade air without compressor motors.",
+        "Paragraph B: Physicist Dr. Samir Bose crafted honeycomb-pored alumina tiles inspired by desert beetle shells. Tiny air voids scatter blinding noon sunlight at 98.4 percent reflectance while emitting heat cleanly between wavelengths eight and thirteen micrometers.",
+        "Paragraph C: Tested on shaded rooftop cold-storage sheds in Rajshahi, passive ceramic cladding cut daytime fruit-chill electricity bills by twenty-nine percent, though humid monsoon cloud cover dulled radiative night sky cooling briefly during July."
+      ],
+      "questions": [
+        {"id": "q27", "number": 27, "type": "note_completion", "prompt": "Porous tile compound beaming infrared outward: ________", "answer": "alumina", "proving_sentence": "...certain porous alumina ceramics beam mid-infrared warmth straight out through atmospheric sky windows...", "explanation": "Porous alumina."},
+        {"id": "q28", "number": 28, "type": "short_answer", "prompt": "Which insect inspired Dr. Samir Bose's tile geometry? (2 words)", "answer": "desert beetle", "proving_sentence": "Physicist Dr. Samir Bose crafted honeycomb-pored alumina tiles inspired by desert beetle shells.", "explanation": "Desert beetle."},
+        {"id": "q29", "number": 29, "type": "short_answer", "prompt": "What solar reflectance percentage did honeycomb alumina reach?", "answer": "98.4%", "accepted_variants": ["98.4", "98.4%"], "proving_sentence": "Tiny air voids scatter blinding noon sunlight at 98.4 percent reflectance...", "explanation": "98.4% reflectance."},
+        {"id": "q30", "number": 30, "type": "table_completion", "prompt": "Lower emission wavelength band edge: ________ micrometers", "answer": "8", "accepted_variants": ["8", "eight"], "proving_sentence": "...between wavelengths eight and thirteen micrometers.", "explanation": "8 micrometers."},
+        {"id": "q31", "number": 31, "type": "table_completion", "prompt": "Upper emission wavelength band edge: ________ micrometers", "answer": "13", "accepted_variants": ["13", "thirteen"], "proving_sentence": "...between wavelengths eight and thirteen micrometers.", "explanation": "13 micrometers."},
+        {"id": "q32", "number": 32, "type": "short_answer", "prompt": "In which city were Rajshahi fruit-chill sheds tested?", "answer": "Rajshahi", "proving_sentence": "Tested on shaded rooftop cold-storage sheds in Rajshahi...", "explanation": "Rajshahi."},
+        {"id": "q33", "number": 33, "type": "short_answer", "prompt": "By what percent did daytime cooling electricity drop?", "answer": "29%", "accepted_variants": ["29", "29%", "twenty-nine"], "proving_sentence": "...cut daytime fruit-chill electricity bills by twenty-nine percent...", "explanation": "29% bill drop."},
+        {"id": "q34", "number": 34, "type": "sentence_completion", "prompt": "Humid monsoon cloud cover briefly weakened sky cooling in ________.", "answer": "July", "proving_sentence": "...dulled radiative night sky cooling briefly during July.", "explanation": "July cloud cover."},
+        {"id": "q35", "number": 35, "type": "multiple_choice", "prompt": "How do porous ceramics cool below shade temperature?", "options": ["Pumping ice water", "Radiating mid-infrared waves toward cold space", "Spinning wind blades"], "answer": "Radiating mid-infrared waves toward cold space", "proving_sentence": "...beam mid-infrared warmth straight out through atmospheric sky windows into deep cold space...", "explanation": "Mid-infrared emission to space."},
+        {"id": "q36", "number": 36, "type": "yes_no_not_given", "prompt": "Passive alumina cladding works silently without electric compressors.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "YES", "proving_sentence": "...chilling panel surfaces slightly below ambient shade air without compressor motors.", "explanation": "Works without compressor motors."},
+        {"id": "q37", "number": 37, "type": "yes_no_not_given", "prompt": "Thick cloud cover improves night sky radiative emissions.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NO", "proving_sentence": "...though humid monsoon cloud cover dulled radiative night sky cooling briefly during July.", "explanation": "Clouds dulled cooling."},
+        {"id": "q38", "number": 38, "type": "matching_information", "prompt": "Which paragraph describes Rajshahi field trials?", "options": ["Paragraph A", "Paragraph B", "Paragraph C"], "answer": "Paragraph C", "proving_sentence": "Tested on shaded rooftop cold-storage sheds in Rajshahi...", "explanation": "Paragraph C."},
+        {"id": "q39", "number": 39, "type": "matching_features", "prompt": "Who designed the honeycomb alumina tiles?", "options": ["Dr. Samir Bose", "Farmers in Bogura", "Urban bus planners"], "answer": "Dr. Samir Bose", "proving_sentence": "Physicist Dr. Samir Bose crafted honeycomb-pored alumina tiles...", "explanation": "Dr. Samir Bose."},
+        {"id": "q40", "number": 40, "type": "summary_completion", "prompt": "Microscopic air voids bounce back harsh noon sunlight while exporting mid-infrared heat through sky ________.", "answer": "windows", "proving_sentence": "...beam mid-infrared warmth straight out through atmospheric sky windows...", "explanation": "Sky windows."}
+      ]
+    }
+  ]
+}

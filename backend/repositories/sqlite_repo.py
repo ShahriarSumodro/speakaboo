@@ -551,6 +551,34 @@ class SqliteRepository(BaseRepository):
                 PRIMARY KEY (user_id, test_id, part_number),
                 FOREIGN KEY (user_id) REFERENCES users(id)
             );
+
+            -- v4 Phase 3.5: IELTS Reading Attempts & Passage Highlights/Notes
+            CREATE TABLE IF NOT EXISTS reading_attempts (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                test_id TEXT NOT NULL,
+                exam_type TEXT NOT NULL,
+                mode TEXT NOT NULL,
+                correct_count INTEGER NOT NULL,
+                total_questions INTEGER NOT NULL,
+                approx_band REAL NOT NULL,
+                answers_json TEXT NOT NULL,
+                report_json TEXT NOT NULL,
+                created_at REAL NOT NULL,
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
+
+            CREATE TABLE IF NOT EXISTS reading_annotations (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                test_id TEXT NOT NULL,
+                passage_id TEXT NOT NULL,
+                quote_text TEXT NOT NULL,
+                note_text TEXT DEFAULT '',
+                color TEXT DEFAULT 'yellow',
+                created_at REAL NOT NULL,
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
             
             CREATE INDEX IF NOT EXISTS idx_users_device ON users(device_id);
             CREATE INDEX IF NOT EXISTS idx_conversations_user ON conversations(user_id);
@@ -1399,6 +1427,8 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM writing_attempts WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM listening_attempts WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM listening_play_locks WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM reading_attempts WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM reading_annotations WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM users WHERE id = ?", (user_id,))
         self._conn.commit()
         return True
@@ -1864,6 +1894,110 @@ class SqliteRepository(BaseRepository):
             rep["created_at"] = r["created_at"]
             out.append(rep)
         return out
+
+    # --- IELTS Reading Attempts & Annotations (v4 Phase 3.5) ---
+    async def save_reading_attempt(
+        self,
+        user_id: str,
+        test_id: str,
+        exam_type: str,
+        mode: str,
+        answers: Dict[str, str],
+        report: Dict[str, Any],
+    ) -> str:
+        import uuid
+        attempt_id = str(uuid.uuid4())
+        self._conn.execute(
+            """
+            INSERT INTO reading_attempts (
+                id, user_id, test_id, exam_type, mode, correct_count, total_questions, approx_band, answers_json, report_json, created_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (
+                attempt_id,
+                user_id,
+                test_id,
+                exam_type,
+                mode,
+                int(report.get("correct_count", 0)),
+                int(report.get("total_questions", 0)),
+                float(report.get("approximate_band", 0.0)),
+                json.dumps(answers),
+                json.dumps(report),
+                time.time(),
+            ),
+        )
+        self._conn.commit()
+        return attempt_id
+
+    async def list_reading_attempts(
+        self,
+        user_id: str,
+        test_id: Optional[str] = None,
+        limit: int = 20,
+    ) -> List[Dict[str, Any]]:
+        query = "SELECT * FROM reading_attempts WHERE user_id = ?"
+        params: list[Any] = [user_id]
+        if test_id:
+            query += " AND test_id = ?"
+            params.append(test_id)
+        query += " ORDER BY created_at DESC LIMIT ?"
+        params.append(limit)
+        rows = self._conn.execute(query, tuple(params)).fetchall()
+        out = []
+        for r in rows:
+            rep = json.loads(r["report_json"])
+            rep["id"] = r["id"]
+            rep["mode"] = r["mode"]
+            rep["created_at"] = r["created_at"]
+            out.append(rep)
+        return out
+
+    async def save_reading_annotation(
+        self,
+        user_id: str,
+        test_id: str,
+        passage_id: str,
+        quote_text: str,
+        note_text: str = "",
+        color: str = "yellow",
+    ) -> Dict[str, Any]:
+        import uuid
+        ann_id = str(uuid.uuid4())
+        now = time.time()
+        self._conn.execute(
+            """
+            INSERT INTO reading_annotations (id, user_id, test_id, passage_id, quote_text, note_text, color, created_at)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (ann_id, user_id, test_id, passage_id, quote_text, note_text, color, now),
+        )
+        self._conn.commit()
+        return {
+            "id": ann_id,
+            "user_id": user_id,
+            "test_id": test_id,
+            "passage_id": passage_id,
+            "quote_text": quote_text,
+            "note_text": note_text,
+            "color": color,
+            "created_at": now,
+        }
+
+    async def list_reading_annotations(self, user_id: str, test_id: str) -> List[Dict[str, Any]]:
+        rows = self._conn.execute(
+            "SELECT * FROM reading_annotations WHERE user_id = ? AND test_id = ? ORDER BY created_at DESC",
+            (user_id, test_id),
+        ).fetchall()
+        return [dict(r) for r in rows]
+
+    async def delete_reading_annotation(self, user_id: str, annotation_id: str) -> bool:
+        cur = self._conn.execute(
+            "DELETE FROM reading_annotations WHERE id = ? AND user_id = ?",
+            (annotation_id, user_id),
+        )
+        self._conn.commit()
+        return cur.rowcount > 0
 
     # --- Helpers ---
     @staticmethod

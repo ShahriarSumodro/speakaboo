@@ -1,0 +1,85 @@
+{
+  "id": "read_acad_4",
+  "exam_type": "ielts_academic",
+  "title": "IELTS Academic Reading Test 4 — Mycelium Foam, Glacier Lakes & Ink Sensors",
+  "bangla_title": "একাডেমিক রিডিং টেস্ট ৪ — মাইসেলিয়াম ফোম, হিমবাহ ও স্মার্ট কালি",
+  "duration_minutes": 60,
+  "passages": [
+    {
+      "id": "acad4_p1",
+      "passage_number": 1,
+      "title": "Passage 1: Fungal Mycelium Acoustic & Parcel Foams",
+      "paragraphs": [
+        "Paragraph A: Discarded jute stalks and rice husks normally smolder in winter fields around agro-mills. Biomaterials teams discovered that harmless fungal roots called mycelium bind chopped husks into buoyant insulation blocks over five warm days.",
+        "Paragraph B: Growers follow a clean thermal stop: (1) sterilize moist rice hulls with steam; (2) mix live spawn inside plastic trays; (3) incubate dark chambers at 26 Celsius for five days; (4) bake rigid foam at 85 Celsius for two hours so mushrooms never sprout indoors.",
+        "Paragraph C: Acoustic panels pressed from dried mycelium absorbed seventy-six percent of mid-band classroom speech echo while cushioning ceramic glassware safely during highway parcel drops."
+      ],
+      "questions": [
+        {"id": "q1", "number": 1, "type": "note_completion", "prompt": "Local farm leftovers fed to fungi: jute stalks and rice ________", "answer": "husks", "proving_sentence": "Discarded jute stalks and rice husks normally smolder in winter fields around agro-mills.", "explanation": "Rice husks."},
+        {"id": "q2", "number": 2, "type": "short_answer", "prompt": "What are the harmless fungal root threads called? (1 word)", "answer": "mycelium", "proving_sentence": "...harmless fungal roots called mycelium bind chopped husks...", "explanation": "Mycelium."},
+        {"id": "q3", "number": 3, "type": "flow_chart_completion", "prompt": "Step 1: Sterilize moist hulls using ________.", "answer": "steam", "proving_sentence": "(1) sterilize moist rice hulls with steam...", "explanation": "Steam."},
+        {"id": "q4", "number": 4, "type": "flow_chart_completion", "prompt": "Step 3: Incubate dark trays at ________ Celsius.", "answer": "26", "proving_sentence": "...(3) incubate dark chambers at 26 Celsius for five days...", "explanation": "26 Celsius."},
+        {"id": "q5", "number": 5, "type": "short_answer", "prompt": "How many days does chamber incubation require?", "answer": "5", "accepted_variants": ["5", "five"], "proving_sentence": "...for five days...", "explanation": "Five days."},
+        {"id": "q6", "number": 6, "type": "flow_chart_completion", "prompt": "Step 4: Heat-cure foam at ________ Celsius to halt sprouting.", "answer": "85", "proving_sentence": "...(4) bake rigid foam at 85 Celsius for two hours so mushrooms never sprout indoors.", "explanation": "85 Celsius."},
+        {"id": "q7", "number": 7, "type": "short_answer", "prompt": "How many hours is the final baking step?", "answer": "2", "accepted_variants": ["2", "two"], "proving_sentence": "...at 85 Celsius for two hours...", "explanation": "Two hours."},
+        {"id": "q8", "number": 8, "type": "table_completion", "prompt": "Classroom speech echo absorption rate: ________%", "answer": "76%", "accepted_variants": ["76", "76%", "seventy-six"], "proving_sentence": "...absorbed seventy-six percent of mid-band classroom speech echo...", "explanation": "76% echo absorbed."},
+        {"id": "q9", "number": 9, "type": "true_false_not_given", "prompt": "Oven baking ensures finished blocks keep growing fresh mushrooms on office walls.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "...bake rigid foam at 85 Celsius for two hours so mushrooms never sprout indoors.", "explanation": "Baking stops sprouting."},
+        {"id": "q10", "number": 10, "type": "multiple_choice", "prompt": "Besides acoustic absorption, what parcel test did mycelium pads pass?", "options": ["Acid immersion", "Cushioning ceramic glassware in drops", "Jet heat shields"], "answer": "Cushioning ceramic glassware in drops", "proving_sentence": "...while cushioning ceramic glassware safely during highway parcel drops.", "explanation": "Cushioned ceramic glassware."},
+        {"id": "q11", "number": 11, "type": "matching_headings", "prompt": "Best heading for Paragraph B:", "options": ["i. Controlled growth & heat sterilization steps", "ii. Jute market tariffs", "iii. Highway truck tolls"], "answer": "i. Controlled growth & heat sterilization steps", "proving_sentence": "Growers follow a clean thermal stop: (1) sterilize... (4) bake...", "explanation": "Outlines 4 fabrication steps."},
+        {"id": "q12", "number": 12, "type": "diagram_label_completion", "prompt": "Factory Diagram (Incubation tray label): Dark plastic ________", "answer": "trays", "proving_sentence": "(2) mix live spawn inside plastic trays...", "explanation": "Plastic trays."},
+        {"id": "q13", "number": 13, "type": "yes_no_not_given", "prompt": "Mycelium acoustic blocks cost more than gold bars.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NOT GIVEN", "proving_sentence": "Acoustic panels pressed from dried mycelium absorbed seventy-six percent...", "explanation": "Pricing is not mentioned."}
+      ]
+    },
+    {
+      "id": "acad4_p2",
+      "passage_number": 2,
+      "title": "Passage 2: Glacial Meltwater Alarms Across Himalayan Valleys",
+      "paragraphs": [
+        "Paragraph A: As high-altitude glaciers thin rapidly, loose piles of gravel known as moraines hold back swelling turquoise alpine lakes. When overhanging ice avalanches slam into a moraine lake, sudden overflow bursts sweep bridges and hydropower intakes downstream within minutes.",
+        "Paragraph B: Dr. Tashi Dorji coordinated satellite radar mapping paired with solar-linked pressure gauges anchored along twelve high-risk valley rims above 4,200 meters.",
+        "Paragraph C: Controlled siphon pipes installed across Lake Tsho gently lowered surface height by 3.5 meters before monsoon peak, buying village sirens forty-five extra warning minutes during heavy summer melt."
+      ],
+      "questions": [
+        {"id": "q14", "number": 14, "type": "note_completion", "prompt": "Loose gravel ridges damming glacial lakes: ________", "answer": "moraines", "accepted_variants": ["moraine", "moraines"], "proving_sentence": "...loose piles of gravel known as moraines hold back swelling turquoise alpine lakes.", "explanation": "Moraines."},
+        {"id": "q15", "number": 15, "type": "multiple_choice", "prompt": "What event often triggers sudden moraine lake spillover?", "options": ["Earthworms", "Overhanging ice avalanches hitting the lake", "River fishing"], "answer": "Overhanging ice avalanches hitting the lake", "proving_sentence": "When overhanging ice avalanches slam into a moraine lake, sudden overflow bursts sweep bridges...", "explanation": "Ice avalanches."},
+        {"id": "q16", "number": 16, "type": "short_answer", "prompt": "How many high-risk valley rims got solar pressure sensors?", "answer": "12", "accepted_variants": ["12", "twelve"], "proving_sentence": "...anchored along twelve high-risk valley rims above 4,200 meters.", "explanation": "Twelve valley rims."},
+        {"id": "q17", "number": 17, "type": "short_answer", "prompt": "Above what altitude in meters sit these monitored valley rims?", "answer": "4200", "accepted_variants": ["4,200", "4200"], "proving_sentence": "...above 4,200 meters.", "explanation": "4,200 meters."},
+        {"id": "q18", "number": 18, "type": "sentence_completion", "prompt": "Controlled ________ pipes safely drained water off Lake Tsho.", "answer": "siphon", "proving_sentence": "Controlled siphon pipes installed across Lake Tsho gently lowered surface height by 3.5 meters...", "explanation": "Siphon pipes."},
+        {"id": "q19", "number": 19, "type": "table_completion", "prompt": "Surface depth lowered at Lake Tsho: ________ meters", "answer": "3.5", "proving_sentence": "...lowered surface height by 3.5 meters before monsoon peak...", "explanation": "3.5 meters."},
+        {"id": "q20", "number": 20, "type": "short_answer", "prompt": "How many extra warning minutes did village sirens gain?", "answer": "45", "accepted_variants": ["45", "forty-five"], "proving_sentence": "...buying village sirens forty-five extra warning minutes...", "explanation": "Forty-five extra minutes."},
+        {"id": "q21", "number": 21, "type": "matching_features", "prompt": "Who led satellite radar + gauge integration?", "options": ["Dr. Tashi Dorji", "Luthiers", "Depot drivers"], "answer": "Dr. Tashi Dorji", "proving_sentence": "Dr. Tashi Dorji coordinated satellite radar mapping paired with solar-linked pressure gauges...", "explanation": "Dr. Tashi Dorji."},
+        {"id": "q22", "number": 22, "type": "matching_information", "prompt": "Which paragraph details siphon drainage lowering water height?", "options": ["Paragraph A", "Paragraph B", "Paragraph C"], "answer": "Paragraph C", "proving_sentence": "Controlled siphon pipes installed across Lake Tsho...", "explanation": "Paragraph C."},
+        {"id": "q23", "number": 23, "type": "true_false_not_given", "prompt": "Siphons raised Lake Tsho surface height before monsoon arrived.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "...gently lowered surface height by 3.5 meters before monsoon peak...", "explanation": "Siphons lowered water height."},
+        {"id": "q24", "number": 24, "type": "matching_sentence_endings", "prompt": "Unchecked moraine bursts threaten downstream...", "options": ["bridges and hydropower intakes", "desert glass domes", "bamboo guitar shops"], "answer": "bridges and hydropower intakes", "proving_sentence": "...sudden overflow bursts sweep bridges and hydropower intakes downstream within minutes.", "explanation": "Bridges and hydropower intakes."},
+        {"id": "q25", "number": 25, "type": "summary_completion", "prompt": "Dr. Dorji integrated orbital ________ mapping with solar-powered lake pressure alerts.", "answer": "radar", "proving_sentence": "...coordinated satellite radar mapping paired with solar-linked pressure gauges...", "explanation": "Satellite radar mapping."},
+        {"id": "q26", "number": 26, "type": "yes_no_not_given", "prompt": "Melting glaciers create fragile natural gravel dams.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "YES", "proving_sentence": "As high-altitude glaciers thin rapidly, loose piles of gravel known as moraines hold back swelling turquoise alpine lakes.", "explanation": "Loose gravel holds back swelling lakes."}
+      ]
+    },
+    {
+      "id": "acad4_p3",
+      "passage_number": 3,
+      "title": "Passage 3: Cabbage-Dye Ink Sensors for Food Freshness",
+      "paragraphs": [
+        "Paragraph A: Printed 'Best Before' stamps rely on conservative factory averages, prompting households to toss wholesome dairy and fish prematurely even when fridge shelves stayed cold.",
+        "Paragraph B: Chemists printed cheap QR-style freshness stickers using anthocyanin pigment extracted from red cabbage leaves. As chilled poultry or milk begins spoiling, tiny airborne amines shift cabin air slightly alkaline, turning cabbage dye smoothly from violet to teal-blue.",
+        "Paragraph C: Professor Maya Sen verified smartphone cameras read ink hue shifts within 0.2 pH accuracy inside sealed retail trays, cutting supermarket food waste by twenty-two percent across a sixteen-store regional audit."
+      ],
+      "questions": [
+        {"id": "q27", "number": 27, "type": "note_completion", "prompt": "Vegetable source of natural color-changing dye: red ________ leaves", "answer": "cabbage", "proving_sentence": "...anthocyanin pigment extracted from red cabbage leaves.", "explanation": "Red cabbage leaves."},
+        {"id": "q28", "number": 28, "type": "short_answer", "prompt": "Name the natural color molecule printed on freshness stickers. (1 word)", "answer": "anthocyanin", "proving_sentence": "...using anthocyanin pigment extracted from red cabbage leaves.", "explanation": "Anthocyanin."},
+        {"id": "q29", "number": 29, "type": "sentence_completion", "prompt": "Spoiling chilled protein releases airborne ________ shifting tray chemistry alkaline.", "answer": "amines", "proving_sentence": "...tiny airborne amines shift cabin air slightly alkaline...", "explanation": "Airborne amines."},
+        {"id": "q30", "number": 30, "type": "table_completion", "prompt": "Fresh sticker color before spoilage: ________", "answer": "violet", "proving_sentence": "...turning cabbage dye smoothly from violet to teal-blue.", "explanation": "Starts violet."},
+        {"id": "q31", "number": 31, "type": "table_completion", "prompt": "Spoiled sticker color: ________", "answer": "teal-blue", "accepted_variants": ["teal-blue", "teal blue", "blue"], "proving_sentence": "...from violet to teal-blue.", "explanation": "Turns teal-blue."},
+        {"id": "q32", "number": 32, "type": "short_answer", "prompt": "To what pH accuracy can standard phone cameras detect dye changes?", "answer": "0.2", "proving_sentence": "Professor Maya Sen verified smartphone cameras read ink hue shifts within 0.2 pH accuracy...", "explanation": "0.2 pH accuracy."},
+        {"id": "q33", "number": 33, "type": "short_answer", "prompt": "By what percent did stickers cut store food waste?", "answer": "22%", "accepted_variants": ["22", "22%", "twenty-two"], "proving_sentence": "...cutting supermarket food waste by twenty-two percent...", "explanation": "22% waste reduction."},
+        {"id": "q34", "number": 34, "type": "short_answer", "prompt": "Across how many supermarkets did the regional audit run?", "answer": "16", "accepted_variants": ["16", "sixteen"], "proving_sentence": "...across a sixteen-store regional audit.", "explanation": "Sixteen stores."},
+        {"id": "q35", "number": 35, "type": "yes_no_not_given", "prompt": "Printed fixed date stamps adjust automatically if a shopper's fridge runs extra cold.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NO", "proving_sentence": "Printed 'Best Before' stamps rely on conservative factory averages, prompting households to toss wholesome dairy and fish prematurely even when fridge shelves stayed cold.", "explanation": "Printed stamps use fixed averages."},
+        {"id": "q36", "number": 36, "type": "matching_features", "prompt": "Who validated camera color precision across sixteen stores?", "options": ["Professor Maya Sen", "Dr. Tashi Dorji", "Agro-mills"], "answer": "Professor Maya Sen", "proving_sentence": "Professor Maya Sen verified smartphone cameras read ink hue shifts...", "explanation": "Professor Maya Sen."},
+        {"id": "q37", "number": 37, "type": "matching_headings", "prompt": "Best heading for Paragraph B:", "options": ["i. How red cabbage pigment senses alkaline gases", "ii. Milk bottling factories", "iii. Smartphone screen cracks"], "answer": "i. How red cabbage pigment senses alkaline gases", "proving_sentence": "As chilled poultry or milk begins spoiling, tiny airborne amines shift cabin air slightly alkaline, turning cabbage dye smoothly...", "explanation": "Explains pigment sensing mechanism."},
+        {"id": "q38", "number": 38, "type": "multiple_choice", "prompt": "What device reads sticker hues cleanly without lab tools?", "options": ["Laser microscope", "Smartphone camera", "Wall thermometer"], "answer": "Smartphone camera", "proving_sentence": "...smartphone cameras read ink hue shifts within 0.2 pH accuracy...", "explanation": "Smartphone cameras."},
+        {"id": "q39", "number": 39, "type": "diagram_label_completion", "prompt": "Tray Packaging Label: Printed ________-style sticker inside lid", "answer": "QR", "proving_sentence": "Chemists printed cheap QR-style freshness stickers...", "explanation": "QR-style sticker."},
+        {"id": "q40", "number": 40, "type": "yes_no_not_given", "prompt": "All shoppers preferred purple cartons over green labels aesthetically.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NOT GIVEN", "proving_sentence": "Chemists printed cheap QR-style freshness stickers using anthocyanin pigment...", "explanation": "Aesthetic color preference isn't discussed."}
+      ]
+    }
+  ]
+}

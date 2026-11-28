@@ -1,0 +1,87 @@
+{
+  "id": "read_acad_2",
+  "exam_type": "ielts_academic",
+  "title": "IELTS Academic Reading Test 2 — Seaweed Plastics, Monsoon Ponds & Braille Tactiles",
+  "bangla_title": "একাডেমিক রিডিং টেস্ট ২ — শৈবাল প্যাকেজিং, পুকুর ও ব্রেইল ডিসপ্লে",
+  "duration_minutes": 60,
+  "passages": [
+    {
+      "id": "acad2_p1",
+      "passage_number": 1,
+      "title": "Passage 1: Carrageenan Seaweed Wrapping Films",
+      "paragraphs": [
+        "Paragraph A: Coastal aquaculture farms in Southeast Asia grow red Kappaphycus seaweed primarily for food thickeners. Recently, biopolymer engineers tested refined carrageenan extracts pressed into transparent packaging sheets to replace single-use condiment sachets.",
+        "Paragraph B: Unlike petroleum plastics that persist for centuries, dried seaweed sheets dissolve safely inside hot cooking water above seventy Celsius or decompose inside home compost bins within thirty-five days.",
+        "Paragraph C: Dr. Nipa Dutta observed that pure carrageenan turns brittle under dry winter storage unless blended with twelve percent coconut glycerin as a flexible plasticizer.",
+        "Paragraph D: Shelf trials showed seaweed films kept dry spice mixes crisp for six months, though oily pickles softened pouches quickly, restricting commercial launches to powdered seasonings for now."
+      ],
+      "questions": [
+        {"id": "q1", "number": 1, "type": "short_answer", "prompt": "What species of red seaweed was grown on coastal farms?", "answer": "Kappaphycus", "proving_sentence": "Coastal aquaculture farms in Southeast Asia grow red Kappaphycus seaweed primarily for food thickeners.", "explanation": "Kappaphycus seaweed."},
+        {"id": "q2", "number": 2, "type": "true_false_not_given", "prompt": "Dried seaweed sheets require toxic industrial incinerators to decompose.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "...or decompose inside home compost bins within thirty-five days.", "explanation": "Decompose in home compost bins."},
+        {"id": "q3", "number": 3, "type": "short_answer", "prompt": "Above what Celsius temperature do seaweed sheets dissolve in cooking water?", "answer": "70", "accepted_variants": ["70", "seventy", "70c"], "proving_sentence": "...dissolve safely inside hot cooking water above seventy Celsius...", "explanation": "Above 70 Celsius."},
+        {"id": "q4", "number": 4, "type": "table_completion", "prompt": "Home compost breakdown window: ________ days", "answer": "35", "accepted_variants": ["35", "thirty-five"], "proving_sentence": "...within thirty-five days.", "explanation": "35 days."},
+        {"id": "q5", "number": 5, "type": "sentence_completion", "prompt": "Pure carrageenan grows brittle in dry air without ________ percent coconut glycerin.", "answer": "12", "accepted_variants": ["12", "twelve"], "proving_sentence": "...unless blended with twelve percent coconut glycerin as a flexible plasticizer.", "explanation": "Twelve percent."},
+        {"id": "q6", "number": 6, "type": "note_completion", "prompt": "Natural plasticizer used by Dr. Dutta: coconut ________", "answer": "glycerin", "proving_sentence": "...blended with twelve percent coconut glycerin as a flexible plasticizer.", "explanation": "Coconut glycerin."},
+        {"id": "q7", "number": 7, "type": "short_answer", "prompt": "How many months did dry spice mixes remain crisp in seaweed pouches?", "answer": "6", "accepted_variants": ["6", "six"], "proving_sentence": "Shelf trials showed seaweed films kept dry spice mixes crisp for six months...", "explanation": "Six months."},
+        {"id": "q8", "number": 8, "type": "multiple_choice", "prompt": "Why were oily pickles excluded from launch packaging?", "options": ["Seaweed films turned soft quickly", "Spices stained labels", "Glass jars broke"], "answer": "Seaweed films turned soft quickly", "proving_sentence": "...though oily pickles softened pouches quickly, restricting commercial launches to powdered seasonings for now.", "explanation": "Oily pickles softened pouches quickly."},
+        {"id": "q9", "number": 9, "type": "matching_information", "prompt": "Which paragraph discusses brittleness in dry winters?", "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"], "answer": "Paragraph C", "proving_sentence": "Dr. Nipa Dutta observed that pure carrageenan turns brittle under dry winter storage...", "explanation": "Paragraph C covers brittleness."},
+        {"id": "q10", "number": 10, "type": "true_false_not_given", "prompt": "Powdered seasonings remain the current initial commercial market for seaweed sachets.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "TRUE", "proving_sentence": "...restricting commercial launches to powdered seasonings for now.", "explanation": "Restricted to powdered seasonings."},
+        {"id": "q11", "number": 11, "type": "yes_no_not_given", "prompt": "Seaweed farmers already earn double their previous wages from polymer sales.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NOT GIVEN", "proving_sentence": "Coastal aquaculture farms in Southeast Asia grow red Kappaphycus seaweed primarily for food thickeners.", "explanation": "Farmer wage increases are not mentioned."},
+        {"id": "q12", "number": 12, "type": "summary_completion", "prompt": "Biopolymer engineers pressed transparent carrageenan sheets to replace single-use condiment ________.", "answer": "sachets", "proving_sentence": "...pressed into transparent packaging sheets to replace single-use condiment sachets.", "explanation": "Condiment sachets."},
+        {"id": "q13", "number": 13, "type": "matching_features", "prompt": "Who discovered adding coconut glycerin solved winter brittleness?", "options": ["Coastal farmers", "Dr. Nipa Dutta", "Supermarket clerks"], "answer": "Dr. Nipa Dutta", "proving_sentence": "Dr. Nipa Dutta observed that pure carrageenan turns brittle under dry winter storage unless blended with twelve percent coconut glycerin...", "explanation": "Dr. Nipa Dutta."}
+      ]
+    },
+    {
+      "id": "acad2_p2",
+      "passage_number": 2,
+      "title": "Passage 2: Managed Aquifer Recharge Beneath Delta Towns",
+      "paragraphs": [
+        "Paragraph A: Heavy municipal pumping during dry months pulls shallow groundwater tables steadily downward beneath brick-built towns, drawing salty or iron-rich water sideways into tube wells.",
+        "Paragraph B: Hydrogeologists piloted Managed Aquifer Recharge (MAR) wells at fourteen village schoolyards: (1) harvest clean roof rain in monsoon; (2) pass runoff through coarse sand filters; (3) inject water into sandy shallow aquifers ten meters down; (4) recover stored freshwater during spring drought.",
+        "Paragraph C: Within three monsoons, salt concentration around injected lenses fell below 400 milligrams per liter, allowing safe dry-season pumping without expensive reverse-osmosis membranes."
+      ],
+      "questions": [
+        {"id": "q14", "number": 14, "type": "short_answer", "prompt": "How many schoolyards piloted Managed Aquifer Recharge wells?", "answer": "14", "accepted_variants": ["14", "fourteen"], "proving_sentence": "Hydrogeologists piloted Managed Aquifer Recharge (MAR) wells at fourteen village schoolyards...", "explanation": "Fourteen schoolyards."},
+        {"id": "q15", "number": 15, "type": "flow_chart_completion", "prompt": "Step 1: Collect clean ________ rain during monsoon.", "answer": "roof", "proving_sentence": "(1) harvest clean roof rain in monsoon...", "explanation": "Roof rain."},
+        {"id": "q16", "number": 16, "type": "flow_chart_completion", "prompt": "Step 2: Run water through coarse ________ filters.", "answer": "sand", "proving_sentence": "(2) pass runoff through coarse sand filters...", "explanation": "Sand filters."},
+        {"id": "q17", "number": 17, "type": "flow_chart_completion", "prompt": "Step 3: Inject filtered water into aquifers ________ meters underground.", "answer": "10", "accepted_variants": ["10", "ten"], "proving_sentence": "(3) inject water into sandy shallow aquifers ten meters down...", "explanation": "Ten meters deep."},
+        {"id": "q18", "number": 18, "type": "flow_chart_completion", "prompt": "Step 4: Pump stored water back during ________ drought.", "answer": "spring", "proving_sentence": "(4) recover stored freshwater during spring drought.", "explanation": "Spring drought."},
+        {"id": "q19", "number": 19, "type": "short_answer", "prompt": "After how many monsoons did salt drop below 400 mg/L?", "answer": "3", "accepted_variants": ["3", "three"], "proving_sentence": "Within three monsoons, salt concentration around injected lenses fell below 400 milligrams per liter...", "explanation": "Three monsoons."},
+        {"id": "q20", "number": 20, "type": "diagram_label_completion", "prompt": "MAR Cross-Section Label (Subsurface gravel zone): Sandy shallow ________", "answer": "aquifers", "accepted_variants": ["aquifer", "aquifers"], "proving_sentence": "...inject water into sandy shallow aquifers ten meters down...", "explanation": "Sandy shallow aquifers."},
+        {"id": "q21", "number": 21, "type": "note_completion", "prompt": "Post-recharge salt limit achieved: under ________ milligrams per liter", "answer": "400", "proving_sentence": "...fell below 400 milligrams per liter...", "explanation": "Below 400 mg/L."},
+        {"id": "q22", "number": 22, "type": "matching_sentence_endings", "prompt": "Dry-season over-pumping harms tube wells because it pulls...", "options": ["salty or iron-rich water sideways", "surface sand up cleanly", "rainwater downward"], "answer": "salty or iron-rich water sideways", "proving_sentence": "...drawing salty or iron-rich water sideways into tube wells.", "explanation": "Pulls salty/iron-rich water sideways."},
+        {"id": "q23", "number": 23, "type": "sentence_completion", "prompt": "MAR communities pumped clean water without costly reverse-osmosis ________.", "answer": "membranes", "proving_sentence": "...without expensive reverse-osmosis membranes.", "explanation": "Reverse-osmosis membranes."},
+        {"id": "q24", "number": 24, "type": "matching_headings", "prompt": "Best heading for Paragraph B:", "options": ["i. Four steps of underground rainwater banking", "ii. Pump motor warranties", "iii. Monsoon wind erosion"], "answer": "i. Four steps of underground rainwater banking", "proving_sentence": "Hydrogeologists piloted Managed Aquifer Recharge (MAR) wells at fourteen village schoolyards: (1) harvest... (4) recover...", "explanation": "Outlines 4-step recharge cycle."},
+        {"id": "q25", "number": 25, "type": "true_false_not_given", "prompt": "MAR injection wells feed industrial wastewater straight beneath schools.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "(1) harvest clean roof rain in monsoon...", "explanation": "Uses clean filtered roof rain."},
+        {"id": "q26", "number": 26, "type": "multiple_choice", "prompt": "Which layer filters suspended dirt before injection?", "options": ["Coarse sand", "Charcoal cloth", "Limestone gravel"], "answer": "Coarse sand", "proving_sentence": "(2) pass runoff through coarse sand filters...", "explanation": "Coarse sand filters."}
+      ]
+    },
+    {
+      "id": "acad2_p3",
+      "passage_number": 3,
+      "title": "Passage 3: Piezoelectric Tactile Pins for Dynamic Braille Tablets",
+      "paragraphs": [
+        "Paragraph A: Mechanical single-line refreshable Braille bars use expensive crystal actuators that keep full-page tactile readers priced above five thousand dollars, limiting classroom math diagrams for blind students.",
+        "Paragraph B: Engineers at an assistive technology lab replaced bulky piezo stalks with miniature microfluidic wax chambers warmed by micro-heaters. When tiny pockets of paraffin melt at forty-two Celsius, expanding wax pushes smooth tactile pins upward through silicon membranes.",
+        "Paragraph C: Professor Omar Faruq warns that early heat prototypes refreshed slower than piezo bars — taking nearly three seconds per screen redraw — though localized air cooling vents have since trimmed redraw latency down to 0.9 seconds.",
+        "Paragraph D: Blind geometry learners testing the prototype completed plotted bar-chart tasks thirty-four percent faster than classmates listening exclusively to linear screen-reader audio descriptions."
+      ],
+      "questions": [
+        {"id": "q27", "number": 27, "type": "short_answer", "prompt": "Above what dollar price do full-page crystal Braille readers typically cost?", "answer": "5000", "accepted_variants": ["5000", "5,000", "five thousand"], "proving_sentence": "...keep full-page tactile readers priced above five thousand dollars...", "explanation": "Above $5,000."},
+        {"id": "q28", "number": 28, "type": "note_completion", "prompt": "Replacing piezo actuators: microfluidic ________ chambers", "answer": "wax", "proving_sentence": "...replaced bulky piezo stalks with miniature microfluidic wax chambers warmed by micro-heaters.", "explanation": "Microfluidic wax chambers."},
+        {"id": "q29", "number": 29, "type": "diagram_label_completion", "prompt": "Pin Actuator Diagram (Expanding medium inside chamber): ________", "answer": "paraffin", "proving_sentence": "When tiny pockets of paraffin melt at forty-two Celsius, expanding wax pushes smooth tactile pins upward...", "explanation": "Paraffin melts and expands."},
+        {"id": "q30", "number": 30, "type": "short_answer", "prompt": "At what Celsius degree does the paraffin chamber melt?", "answer": "42", "accepted_variants": ["42", "forty-two"], "proving_sentence": "...melt at forty-two Celsius...", "explanation": "Forty-two Celsius."},
+        {"id": "q31", "number": 31, "type": "sentence_completion", "prompt": "Expanding wax presses pins upwards through flexible ________ membranes.", "answer": "silicon", "proving_sentence": "...pushes smooth tactile pins upward through silicon membranes.", "explanation": "Silicon membranes."},
+        {"id": "q32", "number": 32, "type": "table_completion", "prompt": "Early prototype screen refresh time: ________ seconds", "answer": "3", "accepted_variants": ["3", "three"], "proving_sentence": "...taking nearly three seconds per screen redraw...", "explanation": "Three seconds."},
+        {"id": "q33", "number": 33, "type": "table_completion", "prompt": "Screen refresh time after air cooling vents: ________ seconds", "answer": "0.9", "proving_sentence": "...trimmed redraw latency down to 0.9 seconds.", "explanation": "0.9 seconds."},
+        {"id": "q34", "number": 34, "type": "short_answer", "prompt": "By what percent faster did geometry learners finish bar-chart tasks?", "answer": "34%", "accepted_variants": ["34", "34%", "thirty-four"], "proving_sentence": "...completed plotted bar-chart tasks thirty-four percent faster...", "explanation": "34% faster."},
+        {"id": "q35", "number": 35, "type": "yes_no_not_given", "prompt": "Professor Omar Faruq claimed heat actuators always refreshed instantaneously from prototype one.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NO", "proving_sentence": "Professor Omar Faruq warns that early heat prototypes refreshed slower than piezo bars...", "explanation": "Faruq noted early prototypes were slower."},
+        {"id": "q36", "number": 36, "type": "yes_no_not_given", "prompt": "Dynamic full-page tablets helped blind students interpret plotted charts faster than audio-only tools.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "YES", "proving_sentence": "...completed plotted bar-chart tasks thirty-four percent faster than classmates listening exclusively to linear screen-reader audio descriptions.", "explanation": "34% faster vs audio-only."},
+        {"id": "q37", "number": 37, "type": "multiple_choice", "prompt": "What cooling addition reduced latency below one second?", "options": ["Liquid helium tubes", "Localized air cooling vents", "Ice packs"], "answer": "Localized air cooling vents", "proving_sentence": "...localized air cooling vents have since trimmed redraw latency down to 0.9 seconds.", "explanation": "Air cooling vents."},
+        {"id": "q38", "number": 38, "type": "matching_information", "prompt": "Which paragraph reports speed results from blind classroom learners?", "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"], "answer": "Paragraph D", "proving_sentence": "Blind geometry learners testing the prototype completed plotted bar-chart tasks thirty-four percent faster...", "explanation": "Paragraph D."},
+        {"id": "q39", "number": 39, "type": "matching_features", "prompt": "Who highlighted early redraw latency versus piezo bars?", "options": ["Blind students", "Professor Omar Faruq", "Aquaculture growers"], "answer": "Professor Omar Faruq", "proving_sentence": "Professor Omar Faruq warns that early heat prototypes refreshed slower than piezo bars...", "explanation": "Professor Omar Faruq."},
+        {"id": "q40", "number": 40, "type": "summary_completion", "prompt": "High crystal actuator costs had restricted classroom math ________ for blind learners.", "answer": "diagrams", "proving_sentence": "...limiting classroom math diagrams for blind students.", "explanation": "Classroom math diagrams."}
+      ]
+    }
+  ]
+}

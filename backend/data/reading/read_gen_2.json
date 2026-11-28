@@ -1,0 +1,85 @@
+{
+  "id": "read_gen_2",
+  "exam_type": "ielts_general",
+  "title": "IELTS General Reading Test 2 — Transit Passes, Office Fire Drills & Apiary Micro-Farms",
+  "bangla_title": "জেনারেল রিডিং টেস্ট ২ — ট্রানজিট পাস, নিরাপত্তা ও মৌমাছি পালন",
+  "duration_minutes": 60,
+  "passages": [
+    {
+      "id": "gen2_p1",
+      "passage_number": 1,
+      "title": "Section 1: Metro Commuter Smart Card Guide",
+      "paragraphs": [
+        "Paragraph A: Registered students and senior commuters qualify for a thirty percent fare concession using teal Smart Travel Cards issued at Station Kiosk Three.",
+        "Paragraph B: Cards require a refundable security deposit of 200 Taka plus a minimum opening top-up of 300 Taka. Balance tops up instantly at green ticket machines or authorized retail stalls displaying yellow transit flags.",
+        "Paragraph C: If your card stops scanning cleanly at gate readers, never bend the corner microchip; hand it to any Station Master desk within fourteen days for free magnetic re-issuance."
+      ],
+      "questions": [
+        {"id": "q1", "number": 1, "type": "short_answer", "prompt": "What percentage fare concession do registered students receive?", "answer": "30%", "accepted_variants": ["30", "30%", "thirty", "thirty percent"], "proving_sentence": "...qualify for a thirty percent fare concession using teal Smart Travel Cards...", "explanation": "30% fare concession."},
+        {"id": "q2", "number": 2, "type": "note_completion", "prompt": "Color of discounted Smart Travel Card: ________", "answer": "teal", "proving_sentence": "...using teal Smart Travel Cards issued at Station Kiosk Three.", "explanation": "Teal color card."},
+        {"id": "q3", "number": 3, "type": "form_completion", "prompt": "Card pickup counter: Station Kiosk ________", "answer": "Three", "accepted_variants": ["three", "3"], "proving_sentence": "...issued at Station Kiosk Three.", "explanation": "Station Kiosk Three."},
+        {"id": "q4", "number": 4, "type": "table_completion", "prompt": "Refundable deposit fee: ________ Taka", "answer": "200", "proving_sentence": "Cards require a refundable security deposit of 200 Taka...", "explanation": "200 Taka deposit."},
+        {"id": "q5", "number": 5, "type": "table_completion", "prompt": "Minimum first top-up: ________ Taka", "answer": "300", "proving_sentence": "...plus a minimum opening top-up of 300 Taka.", "explanation": "300 Taka opening top-up."},
+        {"id": "q6", "number": 6, "type": "multiple_choice", "prompt": "How can commuters spot authorized external top-up shops?", "options": ["Yellow transit flags", "Blue banners", "Red Neon"], "answer": "Yellow transit flags", "proving_sentence": "...or authorized retail stalls displaying yellow transit flags.", "explanation": "Yellow transit flags."},
+        {"id": "q7", "number": 7, "type": "true_false_not_given", "prompt": "Tourists should bend failing smart card corners to reset chips.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "...never bend the corner microchip...", "explanation": "Never bend microchip."},
+        {"id": "q8", "number": 8, "type": "short_answer", "prompt": "Within how many days is free re-issuance offered for faulty cards?", "answer": "14", "accepted_variants": ["14", "fourteen"], "proving_sentence": "...hand it to any Station Master desk within fourteen days for free magnetic re-issuance.", "explanation": "Fourteen days."},
+        {"id": "q9", "number": 9, "type": "true_false_not_given", "prompt": "Weekend night buses double all fares for teal cardholders.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "NOT GIVEN", "proving_sentence": "Balance tops up instantly at green ticket machines...", "explanation": "Weekend bus rates aren't mentioned."},
+        {"id": "q10", "number": 10, "type": "sentence_completion", "prompt": "Broken cards are exchanged at no cost at any Station ________ desk.", "answer": "Master", "proving_sentence": "...hand it to any Station Master desk...", "explanation": "Station Master desk."},
+        {"id": "q11", "number": 11, "type": "matching_information", "prompt": "Which paragraph lists deposit and minimum load amounts?", "options": ["Paragraph A", "Paragraph B", "Paragraph C"], "answer": "Paragraph B", "proving_sentence": "Cards require a refundable security deposit of 200 Taka plus a minimum opening top-up of 300 Taka.", "explanation": "Paragraph B."},
+        {"id": "q12", "number": 12, "type": "diagram_label_completion", "prompt": "Machine Guide Label: ________ ticket top-up kiosk", "answer": "green", "proving_sentence": "Balance tops up instantly at green ticket machines...", "explanation": "Green ticket machines."},
+        {"id": "q13", "number": 13, "type": "matching_headings", "prompt": "Best heading for Paragraph C:", "options": ["i. Replacing faulty smart cards safely", "ii. Train timetables", "iii. Cafe prices"], "answer": "i. Replacing faulty smart cards safely", "proving_sentence": "If your card stops scanning cleanly at gate readers, never bend the corner microchip...", "explanation": "Faulty card handling."}
+      ]
+    },
+    {
+      "id": "gen2_p2",
+      "passage_number": 2,
+      "title": "Section 2: High-Rise Office Fire Marshall Routine",
+      "paragraphs": [
+        "Paragraph A: Every commercial tenant floor appoints two trained Floor Marshalls wearing bright neon lime vests during monthly unannounced alarm tests.",
+        "Paragraph B: Evacuation protocol runs in four exact phases: (1) silence desk printers and grab mobile ID pass; (2) check restroom stalls before exiting; (3) guide colleagues steadily down West Stairwell B rather than elevators; (4) complete headcount sign-off beneath Courtyard Banyan Flagpole.",
+        "Paragraph C: Elevator banks lock down automatically on ground level within fifteen seconds of heat detector activation so emergency crews keep clear shaft entry."
+      ],
+      "questions": [
+        {"id": "q14", "number": 14, "type": "short_answer", "prompt": "How many trained Floor Marshalls represent each office floor?", "answer": "2", "accepted_variants": ["2", "two"], "proving_sentence": "Every commercial tenant floor appoints two trained Floor Marshalls...", "explanation": "Two Floor Marshalls."},
+        {"id": "q15", "number": 15, "type": "note_completion", "prompt": "Marshall garment during drills: bright neon ________ vests", "answer": "lime", "proving_sentence": "...wearing bright neon lime vests during monthly unannounced alarm tests.", "explanation": "Neon lime vests."},
+        {"id": "q16", "number": 16, "type": "flow_chart_completion", "prompt": "Drill Step 1: Turn off desk ________ and carry ID pass.", "answer": "printers", "proving_sentence": "(1) silence desk printers and grab mobile ID pass...", "explanation": "Desk printers."},
+        {"id": "q17", "number": 17, "type": "flow_chart_completion", "prompt": "Drill Step 2: Check ________ stalls before leaving.", "answer": "restroom", "proving_sentence": "(2) check restroom stalls before exiting...", "explanation": "Restroom stalls."},
+        {"id": "q18", "number": 18, "type": "flow_chart_completion", "prompt": "Drill Step 3: Walk calmly down ________ Stairwell B.", "answer": "West", "proving_sentence": "(3) guide colleagues steadily down West Stairwell B rather than elevators...", "explanation": "West Stairwell B."},
+        {"id": "q19", "number": 19, "type": "flow_chart_completion", "prompt": "Drill Step 4: Sign floor attendance beneath Courtyard Banyan ________.", "answer": "Flagpole", "proving_sentence": "(4) complete headcount sign-off beneath Courtyard Banyan Flagpole.", "explanation": "Courtyard Banyan Flagpole."},
+        {"id": "q20", "number": 20, "type": "short_answer", "prompt": "Within how many seconds of heat detection do elevators lock at ground level?", "answer": "15", "accepted_variants": ["15", "fifteen"], "proving_sentence": "Elevator banks lock down automatically on ground level within fifteen seconds of heat detector activation...", "explanation": "Fifteen seconds."},
+        {"id": "q21", "number": 21, "type": "multiple_choice", "prompt": "Why do elevators park on ground level automatically?", "options": ["Save electricity", "Leave shafts clear for emergency responders", "Avoid lobby noise"], "answer": "Leave shafts clear for emergency responders", "proving_sentence": "...so emergency crews keep clear shaft entry.", "explanation": "Keeps shaft clear for emergency crews."},
+        {"id": "q22", "number": 22, "type": "true_false_not_given", "prompt": "Office alarm tests are always posted on bulletin boards two weeks ahead.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "...during monthly unannounced alarm tests.", "explanation": "Drills are unannounced."},
+        {"id": "q23", "number": 23, "type": "matching_sentence_endings", "prompt": "Colleagues descending during drills must avoid...", "options": ["using passenger elevators", "bringing mobile ID passes", "wearing walking shoes"], "answer": "using passenger elevators", "proving_sentence": "...steadily down West Stairwell B rather than elevators...", "explanation": "Use stairs rather than elevators."},
+        {"id": "q24", "number": 24, "type": "matching_features", "prompt": "Match Location — Ground-level safety sign-off:", "options": ["Courtyard Banyan Flagpole", "Station Kiosk Three", "Green Ticket Machine"], "answer": "Courtyard Banyan Flagpole", "proving_sentence": "(4) complete headcount sign-off beneath Courtyard Banyan Flagpole.", "explanation": "Courtyard Banyan Flagpole."},
+        {"id": "q25", "number": 25, "type": "matching_headings", "prompt": "Best heading for Paragraph B:", "options": ["i. Exact 4-step evacuation sequence", "ii. Elevator repair invoices", "iii. Cafeteria menu"], "answer": "i. Exact 4-step evacuation sequence", "proving_sentence": "Evacuation protocol runs in four exact phases: (1) silence... (4) complete...", "explanation": "Four evacuation phases."},
+        {"id": "q26", "number": 26, "type": "summary_completion", "prompt": "Each month tenant offices run unannounced ________ checks led by trained Floor Marshalls.", "answer": "alarm", "proving_sentence": "...during monthly unannounced alarm tests.", "explanation": "Alarm tests."}
+      ]
+    },
+    {
+      "id": "gen2_p3",
+      "passage_number": 3,
+      "title": "Section 3: Rooftop Native Stingless Bee Keeping",
+      "paragraphs": [
+        "Paragraph A: Unlike European honeybees that defend crowded hives aggressively near neighborhood laundry lines, Southeast Asian stingless kelulut bees (Trigona) measure barely four millimeters long and cannot sting children or pets.",
+        "Paragraph B: Urban gardener Nusrat Zahan placed wooden box hives atop six sunny concrete balconies facing fragrant papaya and lemon flowers. Kelulut colonies forage within a tidy three-hundred-meter radius, storing medicinal tangy honey inside tiny dark propolis pots.",
+        "Paragraph C: Chemist Dr. Farhad Chowdhury tested rooftop kelulut honey samples and confirmed antioxidant polyphenol counts nearly double lowland orchard honey, earning backyard keepers up to 2,200 Taka per half-kilogram glass jar."
+      ],
+      "questions": [
+        {"id": "q27", "number": 27, "type": "short_answer", "prompt": "How many millimeters long are native kelulut bees?", "answer": "4", "accepted_variants": ["4", "four"], "proving_sentence": "...measure barely four millimeters long and cannot sting children or pets.", "explanation": "Four millimeters."},
+        {"id": "q28", "number": 28, "type": "true_false_not_given", "prompt": "Kelulut bees sting aggressively when neighbors hang balcony laundry.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "proving_sentence": "...and cannot sting children or pets.", "explanation": "Stingless bees cannot sting."},
+        {"id": "q29", "number": 29, "type": "short_answer", "prompt": "Atop how many balconies did Nusrat Zahan install hives?", "answer": "6", "accepted_variants": ["6", "six"], "proving_sentence": "Urban gardener Nusrat Zahan placed wooden box hives atop six sunny concrete balconies...", "explanation": "Six balconies."},
+        {"id": "q30", "number": 30, "type": "note_completion", "prompt": "Maximum foraging radius from hives: ________ meters", "answer": "300", "accepted_variants": ["300", "three-hundred", "three hundred"], "proving_sentence": "Kelulut colonies forage within a tidy three-hundred-meter radius...", "explanation": "300 meters."},
+        {"id": "q31", "number": 31, "type": "diagram_label_completion", "prompt": "Inside Hive Diagram: Honey stored inside tiny dark ________ pots", "answer": "propolis", "proving_sentence": "...storing medicinal tangy honey inside tiny dark propolis pots.", "explanation": "Propolis pots."},
+        {"id": "q32", "number": 32, "type": "sentence_completion", "prompt": "Lab testing measured high antioxidant ________ counts in urban roof honey.", "answer": "polyphenol", "proving_sentence": "...confirmed antioxidant polyphenol counts nearly double lowland orchard honey...", "explanation": "Polyphenol."},
+        {"id": "q33", "number": 33, "type": "table_completion", "prompt": "Market price per 500g glass jar: ________ Taka", "answer": "2200", "accepted_variants": ["2,200", "2200"], "proving_sentence": "...earning backyard keepers up to 2,200 Taka per half-kilogram glass jar.", "explanation": "2,200 Taka."},
+        {"id": "q34", "number": 34, "type": "matching_features", "prompt": "Who measured antioxidant polyphenol levels in honey?", "options": ["Nusrat Zahan", "Dr. Farhad Chowdhury", "Security Officer Karim"], "answer": "Dr. Farhad Chowdhury", "proving_sentence": "Chemist Dr. Farhad Chowdhury tested rooftop kelulut honey samples and confirmed antioxidant polyphenol counts...", "explanation": "Dr. Farhad Chowdhury."},
+        {"id": "q35", "number": 35, "type": "multiple_choice", "prompt": "Which balcony flowers did Nusrat's bees visit nearby?", "options": ["Pine needles", "Papaya and lemon flowers", "Wheat grass"], "answer": "Papaya and lemon flowers", "proving_sentence": "...facing fragrant papaya and lemon flowers.", "explanation": "Papaya and lemon flowers."},
+        {"id": "q36", "number": 36, "type": "yes_no_not_given", "prompt": "Dr. Chowdhury found kelulut honey weaker in antioxidants than lowland orchard honey.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NO", "proving_sentence": "...confirmed antioxidant polyphenol counts nearly double lowland orchard honey...", "explanation": "Nearly double lowland honey."},
+        {"id": "q37", "number": 37, "type": "yes_no_not_given", "prompt": "Export wholesalers already ship kelulut jars to London supermarkets.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "NOT GIVEN", "proving_sentence": "...earning backyard keepers up to 2,200 Taka per half-kilogram glass jar.", "explanation": "London export isn't discussed."},
+        {"id": "q38", "number": 38, "type": "matching_information", "prompt": "Which paragraph compares European honeybees against Trigona?", "options": ["Paragraph A", "Paragraph B", "Paragraph C"], "answer": "Paragraph A", "proving_sentence": "Unlike European honeybees that defend crowded hives aggressively...", "explanation": "Paragraph A."},
+        {"id": "q39", "number": 39, "type": "summary_completion", "prompt": "Keepers house native kelulut colonies inside sunny wooden box ________.", "answer": "hives", "proving_sentence": "...placed wooden box hives atop six sunny concrete balconies...", "explanation": "Box hives."},
+        {"id": "q40", "number": 40, "type": "yes_no_not_given", "prompt": "Stingless bees fit urban flats well partly because they stay gentle and nearby.", "options": ["YES", "NO", "NOT GIVEN"], "answer": "YES", "proving_sentence": "...cannot sting children or pets... forage within a tidy three-hundred-meter radius...", "explanation": "Gentle and compact foraging range."}
+      ]
+    }
+  ]
+}

@@ -107,3 +107,12 @@
 - **Proof:** `check_docs.py` PASSED; `199/199` pytest pass; `dart analyze` No issues found; `66/66` Flutter tests pass.
 - **Scores:** P3-04 completeness `9.5/10`.
 - **Next:** Execute **P3-05** (IELTS Reading Academic & General 40 Qs, 60 min, all official question types, highlights/notes, proving-sentence explanations).
+
+## Round 12 — 2026-11-29 (P3-05: IELTS Reading 4 Academic + 4 General 40-Question Tests, Highlights & Notes)
+- **Actions:**
+  - Authored 8 complete original 40-question IELTS Reading tests (`backend/data/reading/read_acad_{1..4}.json` + `read_gen_{1..4}.json`, 320 questions across 24 unique passages/sections) covering all 14 official IELTS Reading question types (`true_false_not_given`, `yes_no_not_given`, `matching_headings`, `matching_information`, `matching_features`, `matching_sentence_endings`, `multiple_choice`, `summary_completion`, `note_completion`, `table_completion`, `flow_chart_completion`, `sentence_completion`, `diagram_label_completion`, `short_answer`) with verbatim `proving_sentence` links.
+  - Built `backend/engine/ielts_reading.py` & `backend/routes/reading_ielts.py` with separate Academic vs. General raw score conversions, passage highlight/note storage (`reading_annotations`), attempt history, and privacy deletion in `sqlite_repo.py`.
+  - Wired Flutter `ielts_reading_models.dart`, `ApiService` endpoints, `IeltsReadingScreen` (60m timer, highlights & notes dialog, proving sentences), and `ielts_reading_test.dart`.
+- **Proof:** `check_docs.py` PASSED; `201/201` pytest pass; `dart analyze` No issues found; `67/67` Flutter tests pass.
+- **Scores:** P3-05 completeness `9.5/10`.
+- **Next:** Execute **P3-06** (Book lessons/worked examples, error-linked Grammar path, 5-word Vocabulary Loop + reuse + SRS, Pronunciation Ladder).
