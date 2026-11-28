@@ -11,9 +11,7 @@ from fastapi import APIRouter, HTTPException, Response
 from pydantic import BaseModel
 
 from backend.engine.characters import list_characters, load_character
-from backend.config import load_settings
-from backend.providers.groq_tts import GroqTtsProvider
-from backend.providers.mock import MockTtsProvider
+from backend.providers.registry import get_ai_switchboard
 
 logger = logging.getLogger("speakaboo.routes.characters")
 
@@ -106,21 +104,8 @@ async def get_character_preview_audio(character_id: str):
     if character_id in _preview_cache:
         return Response(content=_preview_cache[character_id], media_type="audio/wav")
 
-    settings = load_settings()
-    is_test_mode = os.environ.get("TEST_MODE", "").lower() in ("true", "1", "yes") or settings.server.test_mode or settings.tts.provider == "mock"
-    if is_test_mode:
-        tts = MockTtsProvider()
-    elif settings.tts.provider == "groq" and settings.tts.api_key:
-        tts = GroqTtsProvider(
-            api_key=settings.tts.api_key,
-            model=settings.tts.model,
-            default_voice=c.voice_id or settings.tts.voice,
-        )
-    else:
-        logger.error(f"TTS provider '{settings.tts.provider}' not configured with valid API key for preview")
-        raise HTTPException(status_code=500, detail="TTS provider not configured")
-
     try:
+        tts = get_ai_switchboard().voice
         res = await tts.synthesize(text=c.greeting, voice_id=c.voice_id)
         if res.audio:
             _preview_cache[character_id] = res.audio

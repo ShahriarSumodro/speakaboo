@@ -23,10 +23,7 @@ from backend.engine.correction import TurnResponse, categorize_error
 
 _categorize_error = categorize_error
 from backend.providers.base import ProviderError, RateLimitError
-from backend.providers.mock import MockSttProvider, MockLlmProvider, MockTtsProvider
-from backend.providers.groq_stt import GroqSttProvider
-from backend.providers.groq_llm import GroqLlmProvider
-from backend.providers.groq_tts import GroqTtsProvider
+from backend.providers.registry import get_ai_switchboard
 from backend.repositories import get_repository
 from backend.models.learning import SafetyFlag
 from backend.models.user import MistakeLog
@@ -43,32 +40,18 @@ _engine: Optional[ConversationEngine] = None
 
 
 def get_engine() -> ConversationEngine:
-    """Get or create the conversation engine with configured providers."""
+    """Get or create the conversation engine wired through the AI Plug Room switchboard."""
     global _engine
     if _engine is None:
         settings = load_settings()
-        is_test = os.environ.get("TEST_MODE", "").lower() in ("true", "1", "yes") or settings.server.test_mode or settings.stt.provider == "mock"
-        if is_test:
-            _engine = ConversationEngine(
-                stt=MockSttProvider(),
-                llm=MockLlmProvider(),
-                tts=MockTtsProvider(),
-            )
-        else:
-            _engine = ConversationEngine(
-                stt=GroqSttProvider(api_key=settings.stt.api_key, model=settings.stt.model),
-                llm=GroqLlmProvider(
-                    api_key=settings.llm.api_key,
-                    model=settings.llm.model,
-                    fallback_models=list(settings.llm.fallback_models),
-                ),
-                tts=GroqTtsProvider(
-                    api_key=settings.tts.api_key,
-                    model=settings.tts.model,
-                    default_voice=settings.tts.voice,
-                ),
-                llm_max_tokens=settings.llm.max_tokens,
-            )
+        board = get_ai_switchboard()
+        _engine = ConversationEngine(
+            stt=board.ears,
+            llm=board.brain,
+            tts=board.voice,
+            pronunciation=board.pronunciation,
+            llm_max_tokens=settings.llm.max_tokens,
+        )
     return _engine
 
 
@@ -173,6 +156,14 @@ async def _check_entitlements_and_caps(state, character):
             detail=f"Daily limit of {daily_cap} minutes reached. Come back tomorrow or upgrade for more practice time!",
         )
 
+    # 3. Check Daily AI Cost Limit
+    daily_cost = await repo.get_user_daily_cost_usd(state.user_id)
+    if daily_cost >= settings.cost.daily_user_cost_limit_usd:
+        raise HTTPException(
+            status_code=429,
+            detail="Your daily AI practice budget has been reached for today. Please resume tomorrow.",
+        )
+
 
 async def _record_turn_metrics(state, result):
     """Record metrics, gamification XP, and vocabulary into repository."""
@@ -190,6 +181,19 @@ async def _record_turn_metrics(state, result):
             minutes = max(0.01, result.stt_seconds / 60.0)
             await repo.increment_usage(state.user_id, minutes)
             await repo.record_activity(state.user_id, xp_earned=10 + int(minutes * 20))
+
+            # Log AI cost per user & feature
+            settings = load_settings()
+            board = get_ai_switchboard()
+            await repo.log_ai_cost(
+                user_id=state.user_id,
+                feature="speaking_turn",
+                slot="brain+ears+voice",
+                provider=f"{board.brain.name}/{board.ears.name}/{board.voice.name}",
+                model=settings.llm.model,
+                units=float(result.llm_tokens_in + result.llm_tokens_out),
+                cost_usd=float(result.cost_usd),
+            )
 
             missions = MissionsEngine(repo)
             await missions.track_speaking_time(state.user_id, minutes)

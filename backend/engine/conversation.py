@@ -14,7 +14,7 @@ from dataclasses import dataclass, field
 from typing import Optional, AsyncGenerator
 
 from backend.providers.base import (
-    SttProvider, LlmProvider, TtsProvider,
+    SttProvider, LlmProvider, TtsProvider, PronunciationProvider, PronunciationResult,
     Message, ProviderError, RateLimitError, SafetyError,
 )
 from backend.engine.characters import Character, build_system_prompt
@@ -64,6 +64,8 @@ class TurnResult:
     stt_error: Optional[str] = None
     llm_error: Optional[str] = None
     audio_unavailable: bool = False
+    pronunciation_scored: bool = False
+    pronunciation_note: str = "Pronunciation not scored — speaking estimate excludes pronunciation."
 
 
 @dataclass
@@ -96,12 +98,14 @@ class ConversationEngine:
         stt: SttProvider,
         llm: LlmProvider,
         tts: TtsProvider,
+        pronunciation: Optional[PronunciationProvider] = None,
         tts_cache: Optional[dict] = None,
         llm_max_tokens: int = 512,
     ):
         self._stt = stt
         self._llm = llm
         self._tts = tts
+        self._pronunciation = pronunciation
         self._tts_cache = tts_cache if tts_cache is not None else {}
         self._llm_max_tokens = llm_max_tokens
         self._conversations: dict[str, ConversationState] = {}
@@ -870,6 +874,13 @@ class ConversationEngine:
         char_name = state.character_id.replace("_", " ").title()
         tomorrow_hook = f"Tomorrow, {char_name} has a special riddle prepared just for you!"
 
+        pron_scored = bool(self._pronunciation and self._pronunciation.is_connected)
+        pron_note = (
+            "Pronunciation scored by connected assessment provider."
+            if pron_scored
+            else "Pronunciation not scored — speaking estimate excludes pronunciation."
+        )
+
         return {
             "conversation_id": conversation_id,
             "turn_count": state.turn_count,
@@ -878,6 +889,8 @@ class ConversationEngine:
             "talk_time_ratio": talk_time_ratio,
             "wpm": wpm,
             "average_turn_length_words": avg_turn_length,
+            "pronunciation_scored": pron_scored,
+            "pronunciation_note": pron_note,
             "clarity_indicator": {
                 "score": clarity_score,
                 "label": "Approximate Clarity",

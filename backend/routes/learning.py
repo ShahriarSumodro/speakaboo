@@ -349,7 +349,7 @@ async def evaluate_shadowing_audio(
     repo: BaseRepository = Depends(get_repository),
 ):
     """Transcribe learner audio with real STT and evaluate against the shadowing script."""
-    from backend.routes.conversation import get_engine
+    from backend.providers.registry import get_ai_switchboard
     from backend.engine.safety import check_content_safety
 
     script = shadowing_engine.get_script(script_id)
@@ -360,16 +360,16 @@ async def evaluate_shadowing_audio(
     if not audio_bytes:
         raise HTTPException(status_code=400, detail="Empty audio file")
 
-    engine = get_engine()
+    board = get_ai_switchboard()
     try:
-        stt_res = await engine._stt.transcribe(audio_bytes, language="en", format=audio_format)
+        stt_res = await board.ears.transcribe(audio_bytes, language="en", format=audio_format)
         transcript = stt_res.text.strip()
         real_duration = stt_res.duration_seconds if stt_res.duration_seconds > 0 else duration_seconds
     except Exception as e:
         raise HTTPException(status_code=502, detail=f"Speech recognition failed: {e}")
 
     # Safety check: reject unsafe speech with 0 score and gentle prompt
-    blocked = check_content_safety(transcript, is_user_message=True, age_band="kid")
+    blocked = check_content_safety(transcript, is_user_message=True, age_band="adult")
     if blocked:
         return ShadowingEvaluateResponse(
             script_id=script_id,

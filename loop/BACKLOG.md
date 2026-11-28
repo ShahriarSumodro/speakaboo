@@ -4,8 +4,8 @@
 |---|---|---|---|
 | P1-01 | Baseline check (tests, live `/health`, `GAP.md`, `PLAN.md`, `before-v4` tag, `speakaboo-v4` branch) | done | `178` pytest pass, `dart analyze` clean, `60` flutter tests pass, `/health` 200 OK, tag & branch created |
 | P2-01 | Retire child/parent features & remove `rule_farmer` (Dwight) placeholder; establish 3 original characters | done | `177` pytest pass, `dart analyze` clean, `59` flutter tests pass, `check_docs.py` pass; `examiner_tariq`, `professor_anika`, `dhaka_detective` active |
-| P2-02 | AI plug room (`brain`, `ears`, `voice`, `pronunciation` switchboard, zero provider leaks, cost logging, rate-limit handling, swap test) | doing | |
-| P2-03 | DB migrations, offline-safe progress, dropped-connection resume, 16+ privacy/delete-my-data, backups, error reporting | todo | |
+| P2-02 | AI plug room (`brain`, `ears`, `voice`, `pronunciation` switchboard, zero provider leaks, cost logging, rate-limit handling, swap test) | done | `183` pytest pass, `test_ai_plug_room.py` + `test_ai_plug_room_provider_isolation` pass, `test_echo` swap proven, zero `groq` outside `providers/` & `config.py` |
+| P2-03 | DB migrations, offline-safe progress, dropped-connection resume, 16+ privacy/delete-my-data, backups, error reporting | doing | |
 | P2-04 | Data-driven Content System + Content Studio web UI (owner login, `draft`/`ai_checked`/`teacher_checked`) | todo | |
 | P2-05 | Sticker Pop design tokens, fonts (`Bricolage Grotesque`, `DM Sans`, `Hind Siliguri`), and shared component library + gallery | todo | |
 | P2-06 | Sticker Pop Home screen (Light + Dark) + screenshots/recording for owner approval | todo | |

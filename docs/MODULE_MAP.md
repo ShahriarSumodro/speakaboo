@@ -5,7 +5,7 @@
 | Conversation & Turn Pipeline | `backend/engine/conversation.py`, `backend/routes/conversation.py` | `app/lib/providers/conversation_provider.dart`, `app/lib/screens/talk_screen.dart` |
 | Grammar Correction | `backend/engine/correction.py` | `app/lib/widgets/correction_chip.dart`, `correction_detail_sheet.dart` |
 | Safety & Moderation | `backend/engine/safety.py` | — |
-| AI Providers (STT/LLM/TTS) | `backend/providers/base.py`, `groq_stt.py`, `groq_llm.py`, `groq_tts.py`, `mock.py` | — |
+| AI Plug Room (Brain/Ears/Voice/Pronunciation) | `backend/providers/base.py`, `registry.py`, `resilience.py`, `unconnected_pronunciation.py`, `second_test_adapter.py`, `groq_stt.py`, `groq_llm.py`, `groq_tts.py`, `mock.py` | — |
 | Characters & Prompts | `backend/engine/characters.py`, `backend/routes/characters.py`, `backend/characters/*.json` | `app/lib/screens/characters_screen.dart`, `character_detail_screen.dart`, `app/lib/models/character.dart` |
 | Auth, Profile & PIN | `backend/engine/auth_token.py`, `backend/routes/auth.py` | `app/lib/providers/auth_provider.dart`, `app/lib/services/auth_storage.dart`, `app/lib/screens/profile_screen.dart` |
 | Usage Caps & Entitlements | `backend/routes/usage.py`, `backend/routes/conversation.py` | `app/lib/models/usage_info.dart`, `app/lib/widgets/daily_cap_sheet.dart` |

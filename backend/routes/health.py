@@ -48,6 +48,14 @@ async def health_check(repo: BaseRepository = Depends(get_repository)):
             "stt": {"provider": settings.stt.provider, "model": settings.stt.model},
             "llm": {"provider": settings.llm.provider, "model": settings.llm.model},
             "tts": {"provider": settings.tts.provider, "model": settings.tts.model, "voice": settings.tts.voice},
+            "ears": {"provider": settings.stt.provider, "model": settings.stt.model},
+            "brain": {"provider": settings.llm.provider, "model": settings.llm.model},
+            "voice": {"provider": settings.tts.provider, "model": settings.tts.model, "voice": settings.tts.voice},
+            "pronunciation": {
+                "provider": settings.pronunciation.provider,
+                "connected": settings.pronunciation.provider not in ("none", "", "unconnected"),
+                "note": "Pronunciation not scored until a provider is connected." if settings.pronunciation.provider in ("none", "", "unconnected") else "Connected",
+            },
         },
         "safety_enabled": settings.safety.enabled,
     }

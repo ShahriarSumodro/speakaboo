@@ -2,9 +2,9 @@
 CLI Chat - Test conversation with a Speakaboo character.
 
 Usage:
-  python -m backend.cli_chat                  # Text-only chat with mock providers
-  python -m backend.cli_chat --audio FILE     # Process a single audio file
-  python -m backend.cli_chat --provider groq  # Use real Groq providers (needs API key)
+  python -m backend.cli_chat                      # Text-only chat with mock providers
+  python -m backend.cli_chat --audio FILE         # Process a single audio file
+  python -m backend.cli_chat --provider settings  # Use configured .env providers
 
 This is the GATE 1 verification tool.
 """
@@ -20,29 +20,27 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from backend.config import load_settings
-from backend.providers.mock import MockSttProvider, MockLlmProvider, MockTtsProvider
+from backend.providers.registry import build_switchboard
 from backend.engine.conversation import ConversationEngine
 from backend.engine.characters import load_character, list_characters
 
 
 def create_engine(provider_type: str = "mock"):
-    """Create a conversation engine with the specified provider type."""
-    settings = load_settings()
-
-    if provider_type == "groq":
-        from backend.providers.groq_stt import GroqSttProvider
-        from backend.providers.groq_llm import GroqLlmProvider
-        from backend.providers.groq_tts import GroqTtsProvider
-
-        stt = GroqSttProvider(api_key=settings.stt.api_key, model=settings.stt.model)
-        llm = GroqLlmProvider(api_key=settings.llm.api_key, model=settings.llm.model)
-        tts = GroqTtsProvider(api_key=settings.tts.api_key, model=settings.tts.model)
-    else:
-        stt = MockSttProvider()
-        llm = MockLlmProvider()
-        tts = MockTtsProvider()
-
-    return ConversationEngine(stt=stt, llm=llm, tts=tts)
+    """Create a conversation engine via the AI Plug Room switchboard."""
+    if provider_type == "mock":
+        os.environ["TEST_MODE"] = "true"
+    elif provider_type == "test_echo":
+        os.environ["TEST_MODE"] = "true"
+        os.environ["EARS_PROVIDER"] = "test_echo"
+        os.environ["BRAIN_PROVIDER"] = "test_echo"
+        os.environ["VOICE_PROVIDER"] = "test_echo"
+    board = build_switchboard(load_settings())
+    return ConversationEngine(
+        stt=board.ears,
+        llm=board.brain,
+        tts=board.voice,
+        pronunciation=board.pronunciation,
+    )
 
 
 async def text_chat(engine: ConversationEngine, character_id: str):
@@ -152,7 +150,7 @@ async def audio_chat(engine: ConversationEngine, character_id: str, audio_path: 
 def main():
     parser = argparse.ArgumentParser(description="Speakaboo CLI Chat")
     parser.add_argument("--character", "-c", default="examiner_tariq", help="Character ID")
-    parser.add_argument("--provider", "-p", default="mock", choices=["mock", "groq"], help="Provider type")
+    parser.add_argument("--provider", "-p", default="mock", choices=["mock", "settings", "test_echo"], help="Provider mode")
     parser.add_argument("--audio", "-a", help="Path to audio file for single-turn mode")
     parser.add_argument("--list-characters", action="store_true", help="List available characters")
     args = parser.parse_args()

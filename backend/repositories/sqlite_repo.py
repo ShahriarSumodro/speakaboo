@@ -190,6 +190,24 @@ class BaseRepository(ABC):
         user_id: Optional[str] = None,
     ) -> List[Dict[str, Any]]: ...
 
+    # --- AI Cost Tracking & Daily Limits ---
+    @abstractmethod
+    async def log_ai_cost(
+        self,
+        user_id: str,
+        feature: str,
+        slot: str,
+        provider: str,
+        model: str,
+        units: float,
+        cost_usd: float,
+        date: Optional[str] = None,
+    ) -> str: ...
+    @abstractmethod
+    async def get_user_daily_cost_usd(self, user_id: str, date: Optional[str] = None) -> float: ...
+    @abstractmethod
+    async def get_cost_summary(self, user_id: Optional[str] = None, date: Optional[str] = None) -> Dict[str, Any]: ...
+
 
 # Default Daily Missions pool
 DEFAULT_MISSIONS = [
@@ -422,6 +440,21 @@ class SqliteRepository(BaseRepository):
                 timestamp REAL NOT NULL,
                 FOREIGN KEY (user_id) REFERENCES users(id)
             );
+
+            -- v4 Phase 2: AI Plug Room Cost & Rate Tracking
+            CREATE TABLE IF NOT EXISTS ai_cost_logs (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                feature TEXT NOT NULL,
+                slot TEXT NOT NULL,
+                provider TEXT NOT NULL,
+                model TEXT DEFAULT '',
+                units REAL DEFAULT 0.0,
+                cost_usd REAL DEFAULT 0.0,
+                date TEXT NOT NULL,
+                created_at REAL NOT NULL,
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
             
             CREATE INDEX IF NOT EXISTS idx_users_device ON users(device_id);
             CREATE INDEX IF NOT EXISTS idx_conversations_user ON conversations(user_id);
@@ -438,6 +471,8 @@ class SqliteRepository(BaseRepository):
             CREATE INDEX IF NOT EXISTS idx_events_name ON analytics_events(event_name);
             CREATE INDEX IF NOT EXISTS idx_events_user ON analytics_events(user_id);
             CREATE INDEX IF NOT EXISTS idx_events_exp ON analytics_events(experiment_id, variant);
+            CREATE INDEX IF NOT EXISTS idx_cost_user_date ON ai_cost_logs(user_id, date);
+            CREATE INDEX IF NOT EXISTS idx_cost_feature ON ai_cost_logs(feature, date);
         """)
 
         # Migrations for existing user_progress table
@@ -464,7 +499,7 @@ class SqliteRepository(BaseRepository):
             """INSERT OR IGNORE INTO user_profiles (
                 user_id, display_name, age_band, goal, level,
                 daily_goal_minutes, reminder_time, theme, parent_pin_hash, language, updated_at
-            ) VALUES (?, ?, 'kid', 'confidence', 'beginner', 10, '20:00', 'system', '', 'en', ?)""",
+            ) VALUES (?, ?, 'adult', 'ielts_academic', 'intermediate', 15, '20:00', 'system', '', 'en', ?)""",
             (user.id, user.display_name or "Learner", user.created_at),
         )
         self._conn.commit()
@@ -1230,6 +1265,7 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM payments WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM experiment_assignments WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM analytics_events WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM ai_cost_logs WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM users WHERE id = ?", (user_id,))
         self._conn.commit()
         return True
@@ -1322,6 +1358,57 @@ class SqliteRepository(BaseRepository):
                 "timestamp": r["timestamp"],
             })
         return result
+
+    # --- AI Cost Tracking & Daily Limits ---
+    async def log_ai_cost(
+        self,
+        user_id: str,
+        feature: str,
+        slot: str,
+        provider: str,
+        model: str,
+        units: float,
+        cost_usd: float,
+        date: Optional[str] = None,
+    ) -> str:
+        import uuid
+        log_id = str(uuid.uuid4())
+        today = date or dhaka_today()
+        self._conn.execute(
+            """
+            INSERT INTO ai_cost_logs (id, user_id, feature, slot, provider, model, units, cost_usd, date, created_at)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (log_id, user_id, feature, slot, provider, model, float(units), float(cost_usd), today, time.time()),
+        )
+        self._conn.commit()
+        return log_id
+
+    async def get_user_daily_cost_usd(self, user_id: str, date: Optional[str] = None) -> float:
+        today = date or dhaka_today()
+        row = self._conn.execute(
+            "SELECT COALESCE(SUM(cost_usd), 0.0) AS total FROM ai_cost_logs WHERE user_id = ? AND date = ?",
+            (user_id, today),
+        ).fetchone()
+        return float(row["total"]) if row else 0.0
+
+    async def get_cost_summary(self, user_id: Optional[str] = None, date: Optional[str] = None) -> Dict[str, Any]:
+        today = date or dhaka_today()
+        if user_id:
+            rows = self._conn.execute(
+                """SELECT feature, slot, SUM(units) AS units, SUM(cost_usd) AS cost_usd, COUNT(*) AS calls
+                   FROM ai_cost_logs WHERE user_id = ? AND date = ? GROUP BY feature, slot""",
+                (user_id, today),
+            ).fetchall()
+        else:
+            rows = self._conn.execute(
+                """SELECT feature, slot, SUM(units) AS units, SUM(cost_usd) AS cost_usd, COUNT(*) AS calls
+                   FROM ai_cost_logs WHERE date = ? GROUP BY feature, slot""",
+                (today,),
+            ).fetchall()
+        breakdown = [dict(r) for r in rows]
+        total = round(sum(float(r["cost_usd"] or 0.0) for r in breakdown), 6)
+        return {"date": today, "total_cost_usd": total, "by_feature": breakdown}
 
     # --- Helpers ---
     @staticmethod

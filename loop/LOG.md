@@ -23,3 +23,14 @@
 - **Proof:** Backend pytest `177/177` pass; `check_docs.py` pass; `dart analyze` clean; Flutter test `59/59` pass; zero leftover `rule_farmer`/`Reggie`/`parent_dashboard` refs in product code.
 - **Scores:** P2-01 completeness `9.5/10` (all requirements verified).
 - **Next:** Execute **P2-02** (AI Plug Room).
+
+## Round 3 — 2026-11-28 (P2-02: AI Plug Room)
+- **Actions:**
+  - Built 4-slot AI Plug Room in `backend/providers/`: `base.py` (`brain`, `ears`, `voice`, `pronunciation`), `registry.py` (single switchboard), `unconnected_pronunciation.py` (honest "Pronunciation not scored" socket), `second_test_adapter.py` (`test_echo` adapter), `resilience.py` (bounded concurrency queue, rate-limit retry with friendly errors, `VoiceAudioCache` memory+disk).
+  - Removed all direct `Groq*` / `Mock*` imports from `routes/conversation.py`, `routes/characters.py`, `routes/learning.py`, and `cli_chat.py`. Added `test_ai_plug_room_provider_isolation` guardrail.
+  - Added `ai_cost_logs` table, `log_ai_cost`, `get_user_daily_cost_usd`, `get_cost_summary`, and daily user cost limit enforcement (`429` budget message).
+  - Updated `/health` and `/api/usage/{user_id}/daily` and `/api/conversation/summary` with pronunciation socket status and cost info.
+  - Discovered real Groq Orpheus TTS requires org admin terms acceptance in Groq Console; added **Q7** to `loop/QUESTIONS.md`.
+- **Proof:** `183/183` backend pytest pass (including `test_ai_plug_room.py` swap proof, cache, retry, cost limits, and isolation test); `check_docs.py` pass; zero `groq` matches outside `providers/` and `config.py`.
+- **Scores:** P2-02 completeness `9.5/10` (all plug room requirements proven).
+- **Next:** Execute **P2-03** (DB migrations, offline-safe progress, dropped-connection resume, backups, error reporting).

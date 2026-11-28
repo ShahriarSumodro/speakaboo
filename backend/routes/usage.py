@@ -25,6 +25,8 @@ class UsageResponse(BaseModel):
     turns_count: int
     daily_limit_minutes: int
     remaining_minutes: float
+    daily_cost_usd: float = 0.0
+    daily_cost_limit_usd: float = 0.25
 
 
 @router.get("/{user_id}/daily", response_model=UsageResponse)
@@ -56,6 +58,7 @@ async def get_daily_usage(
     minutes = usage.minutes_spoken if usage else 0.0
     turns = usage.turns_count if usage else 0
     remaining = max(0.0, float(daily_limit) - minutes)
+    daily_cost = await repo.get_user_daily_cost_usd(user_id, today)
 
     return UsageResponse(
         user_id=user_id,
@@ -64,4 +67,6 @@ async def get_daily_usage(
         turns_count=turns,
         daily_limit_minutes=daily_limit,
         remaining_minutes=round(remaining, 2),
+        daily_cost_usd=round(daily_cost, 6),
+        daily_cost_limit_usd=settings.cost.daily_user_cost_limit_usd,
     )

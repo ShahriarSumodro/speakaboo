@@ -58,3 +58,13 @@
   2. **Coach** (reusing **Professor Anika** — teaches and corrects)
   3. **Practice friend** (reusing **Detective Kabir** — relaxed missions)
 - **Suggested answer:** Create a new original Bangladeshi/international **Examiner** character — e.g., **Dr. Tariq Rahman** (calm, polite, neutral IELTS-style mock examiner) — while keeping **Professor Anika** (Coach) and **Detective Kabir** (Practice Friend), plus a friendly mascot for onboarding. Let me know if you prefer a different name or look!
+
+---
+
+### Q7. Accept Groq Voice (Orpheus) Model Terms for Live Character Audio
+- **What is happening:** Groq speech-to-text and AI chat work right now, but Groq's voice model (`canopylabs/orpheus-v1-english`) returned an error saying the account owner must accept its terms first. Until accepted, character voice playback falls back to the phone's built-in robotic voice.
+- **Suggested answer:** Accept the model terms once in your Groq Console (no cost to accept terms).
+- **How to do it:**
+  1. Sign in to [Groq Console](https://console.groq.com/playground?model=canopylabs%2Forpheus-v1-english).
+  2. Click **Accept Terms** on the `canopylabs/orpheus-v1-english` banner.
+  3. Tell me when done so I can verify live voice playback.

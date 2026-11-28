@@ -59,3 +59,18 @@ def test_docs_and_route_parity():
     sys.path.insert(0, str(REPO_ROOT / "scripts"))
     import check_docs
     assert check_docs.main() == 0
+
+
+def test_ai_plug_room_provider_isolation():
+    """Provider vendor names ('groq') must appear ONLY in providers/ adapters and config.py."""
+    violations = []
+    targets = [REPO_ROOT / "backend" / layer for layer in ("engine", "models", "repositories", "routes")]
+    py_files = [p for t in targets for p in t.rglob("*.py")] + [REPO_ROOT / "backend" / "cli_chat.py", REPO_ROOT / "backend" / "main.py"]
+    for py_file in py_files:
+        if "__pycache__" in py_file.parts or not py_file.exists():
+            continue
+        text = py_file.read_text(encoding="utf-8")
+        for idx, line in enumerate(text.splitlines(), 1):
+            if "groq" in line.lower():
+                violations.append(f"{py_file.relative_to(REPO_ROOT)}:{idx}: {line.strip()}")
+    assert not violations, f"Provider vendor leak outside adapters/settings: {violations}"

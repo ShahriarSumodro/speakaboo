@@ -1,7 +1,13 @@
 """
-Provider interfaces for Speakaboo AI services.
+Provider interfaces for Speakaboo AI Plug Room.
 
-All AI providers implement these interfaces so they can be swapped via config.
+Four clean slots, one interface per job:
+- brain (LlmProvider): chat, marking, explanations
+- ears (SttProvider): speech-to-text
+- voice (TtsProvider): text-to-speech
+- pronunciation (PronunciationProvider): phoneme / prosody scoring
+
+No provider company name appears outside backend/providers/ adapters and backend/config.py.
 """
 
 from abc import ABC, abstractmethod
@@ -13,7 +19,7 @@ from typing import Optional
 
 @dataclass
 class TranscriptResult:
-    """Result from speech-to-text transcription."""
+    """Result from speech-to-text transcription (ears)."""
     text: str
     language: str = "en"
     duration_seconds: float = 0.0
@@ -29,7 +35,7 @@ class Message:
 
 @dataclass
 class LlmResult:
-    """Result from LLM chat completion."""
+    """Result from LLM chat completion (brain)."""
     content: str
     tokens_in: int = 0
     tokens_out: int = 0
@@ -38,47 +44,46 @@ class LlmResult:
 
 @dataclass
 class TtsResult:
-    """Result from text-to-speech synthesis."""
+    """Result from text-to-speech synthesis (voice)."""
     audio: bytes
-    format: str = "wav"  # audio format
+    format: str = "wav"
     duration_seconds: float = 0.0
     characters_billed: int = 0
+
+
+@dataclass
+class PronunciationResult:
+    """Result from pronunciation scoring (pronunciation)."""
+    scored: bool = False
+    overall_score: Optional[float] = None
+    phoneme_accuracy: Optional[float] = None
+    fluency_score: Optional[float] = None
+    prosody_score: Optional[float] = None
+    note: str = "Pronunciation not scored — speaking estimate excludes pronunciation."
+    word_scores: list[dict] = field(default_factory=list)
 
 
 # --- Provider Interfaces ---
 
 class SttProvider(ABC):
-    """Speech-to-Text provider interface."""
+    """Speech-to-Text provider interface (ears)."""
 
     @abstractmethod
     async def transcribe(
         self, audio: bytes, language: str = "en", format: str = "wav"
     ) -> TranscriptResult:
-        """Transcribe audio bytes to text.
-        
-        Args:
-            audio: Raw audio bytes
-            language: Expected language code
-            format: Audio format (wav, mp3, ogg, etc.)
-            
-        Returns:
-            TranscriptResult with transcription text and metadata
-            
-        Raises:
-            ProviderError: On API failure
-            RateLimitError: On 429 rate limiting
-        """
+        """Transcribe audio bytes to text."""
         ...
 
     @property
     @abstractmethod
     def name(self) -> str:
-        """Provider name for logging."""
+        """Provider adapter name for logging."""
         ...
 
 
 class LlmProvider(ABC):
-    """Large Language Model provider interface."""
+    """Large Language Model provider interface (brain)."""
 
     @abstractmethod
     async def chat(
@@ -88,58 +93,63 @@ class LlmProvider(ABC):
         temperature: float = 0.7,
         json_mode: bool = False,
     ) -> LlmResult:
-        """Generate a chat completion.
-        
-        Args:
-            messages: Chat history
-            max_tokens: Maximum response tokens
-            temperature: Sampling temperature
-            json_mode: If True, force JSON output
-            
-        Returns:
-            LlmResult with response content and usage stats
-            
-        Raises:
-            ProviderError: On API failure
-            RateLimitError: On 429 rate limiting
-        """
+        """Generate a chat completion."""
         ...
 
     @property
     @abstractmethod
     def name(self) -> str:
-        """Provider name for logging."""
+        """Provider adapter name for logging."""
         ...
 
 
 class TtsProvider(ABC):
-    """Text-to-Speech provider interface."""
+    """Text-to-Speech provider interface (voice)."""
 
     @abstractmethod
     async def synthesize(
         self, text: str, voice_id: str, speed: float = 1.0
     ) -> TtsResult:
-        """Convert text to speech audio.
-        
-        Args:
-            text: Text to synthesize (should be ≤200 characters)
-            voice_id: Voice identifier
-            speed: Playback speed multiplier
-            
-        Returns:
-            TtsResult with audio bytes and metadata
-            
-        Raises:
-            ProviderError: On API failure
-            RateLimitError: On 429 rate limiting
-        """
+        """Convert text to speech audio."""
         ...
 
     @property
     @abstractmethod
     def name(self) -> str:
-        """Provider name for logging."""
+        """Provider adapter name for logging."""
         ...
+
+
+class PronunciationProvider(ABC):
+    """Pronunciation scoring provider interface (pronunciation)."""
+
+    @abstractmethod
+    async def score(
+        self,
+        audio: bytes,
+        reference_text: str = "",
+        language: str = "en",
+        format: str = "wav",
+    ) -> PronunciationResult:
+        """Score pronunciation quality from audio."""
+        ...
+
+    @property
+    def is_connected(self) -> bool:
+        """Whether a real pronunciation scoring provider is connected."""
+        return True
+
+    @property
+    @abstractmethod
+    def name(self) -> str:
+        """Provider adapter name for logging."""
+        ...
+
+
+# Clean v4 slot aliases
+EarsProvider = SttProvider
+BrainProvider = LlmProvider
+VoiceProvider = TtsProvider
 
 
 # --- Errors ---
@@ -154,7 +164,12 @@ class ProviderError(Exception):
 
 class RateLimitError(ProviderError):
     """429 rate limit exceeded."""
-    def __init__(self, message: str = "Rate limit exceeded", provider: str = "", retry_after: float = 0):
+    def __init__(
+        self,
+        message: str = "Our AI is busy right now. Please wait a few seconds and try again.",
+        provider: str = "",
+        retry_after: float = 0,
+    ):
         self.retry_after = retry_after
         super().__init__(message, provider=provider, status_code=429)
 
