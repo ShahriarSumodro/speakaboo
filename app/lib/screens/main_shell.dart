@@ -1,11 +1,11 @@
-/// Main application shell with playful bottom navigation bar.
+/// Main application shell with Sticker Pop bottom navigation bar.
 ///
 /// 5 tabs (max 5): Home | Talk | Characters | Missions | Profile
 /// All tap targets >= 48px.
 library;
 
 import 'package:flutter/material.dart';
-import '../widgets/playful/playful.dart';
+import '../widgets/sticker/sticker.dart';
 import 'characters_screen.dart';
 import 'home_screen.dart';
 import 'missions_screen.dart';
@@ -42,31 +42,31 @@ class _MainShellState extends State<MainShell> {
         index: _currentIndex,
         children: screens,
       ),
-      bottomNavigationBar: PlayfulBottomNav(
+      bottomNavigationBar: StickerBottomNav(
         currentIndex: _currentIndex,
         onTap: _selectTab,
         items: const [
-          PlayfulNavItem(
+          StickerNavItem(
             icon: Icons.home_outlined,
             activeIcon: Icons.home_rounded,
             label: 'Home',
           ),
-          PlayfulNavItem(
+          StickerNavItem(
             icon: Icons.chat_bubble_outline_rounded,
             activeIcon: Icons.chat_bubble_rounded,
             label: 'Talk',
           ),
-          PlayfulNavItem(
+          StickerNavItem(
             icon: Icons.people_outline_rounded,
             activeIcon: Icons.people_rounded,
             label: 'Characters',
           ),
-          PlayfulNavItem(
+          StickerNavItem(
             icon: Icons.flag_outlined,
             activeIcon: Icons.flag_rounded,
             label: 'Missions',
           ),
-          PlayfulNavItem(
+          StickerNavItem(
             icon: Icons.person_outline_rounded,
             activeIcon: Icons.person_rounded,
             label: 'Profile',

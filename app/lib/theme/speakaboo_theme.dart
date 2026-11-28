@@ -8,7 +8,6 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 /// Theme-aware design tokens accessible via `context.colors` or `SpeakabooTheme.of(context)`.
 class SpeakabooColors extends ThemeExtension<SpeakabooColors> {
@@ -403,6 +402,10 @@ class SpeakabooTheme {
             : SpeakabooColors.light);
   }
 
+  static const String displayFontFamily = 'BricolageGrotesque';
+  static const String bodyFontFamily = 'DMSans';
+  static const String banglaFontFamily = 'HindSiliguri';
+
   /// Display headline style using Bricolage Grotesque ExtraBold + Hind Siliguri fallback.
   static TextStyle displayStyle({
     required Color color,
@@ -410,15 +413,13 @@ class SpeakabooTheme {
     FontWeight weight = FontWeight.w800,
     double height = 1.05,
   }) {
-    final base = GoogleFonts.bricolageGrotesque(
+    return TextStyle(
+      fontFamily: displayFontFamily,
+      fontFamilyFallback: const [banglaFontFamily],
       fontSize: size,
       fontWeight: weight,
       color: color,
       height: height,
-    );
-    final banglaFamily = GoogleFonts.hindSiliguri().fontFamily;
-    return base.copyWith(
-      fontFamilyFallback: [if (banglaFamily != null) banglaFamily],
     );
   }
 
@@ -429,76 +430,27 @@ class SpeakabooTheme {
     FontWeight weight = FontWeight.w500,
     double height = 1.5,
   }) {
-    final base = GoogleFonts.dmSans(
+    return TextStyle(
+      fontFamily: bodyFontFamily,
+      fontFamilyFallback: const [banglaFontFamily],
       fontSize: size,
       fontWeight: weight,
       color: color,
       height: height,
     );
-    final banglaFamily = GoogleFonts.hindSiliguri().fontFamily;
-    return base.copyWith(
-      fontFamilyFallback: [if (banglaFamily != null) banglaFamily],
-    );
   }
 
   static TextTheme _buildTextTheme(Color primaryColor, Color secondaryColor) {
-    final banglaFamily = GoogleFonts.hindSiliguri().fontFamily;
-    final fallback = [if (banglaFamily != null) banglaFamily];
-    final bodyTheme = GoogleFonts.dmSansTextTheme();
-
-    return bodyTheme.copyWith(
-      displayLarge: GoogleFonts.bricolageGrotesque(
-        fontSize: heroSize,
-        fontWeight: FontWeight.w800,
-        color: primaryColor,
-        height: 1.05,
-      ).copyWith(fontFamilyFallback: fallback),
-      displaySmall: GoogleFonts.bricolageGrotesque(
-        fontSize: titleSize,
-        fontWeight: FontWeight.w800,
-        color: primaryColor,
-        height: 1.05,
-      ).copyWith(fontFamilyFallback: fallback),
-      headlineMedium: GoogleFonts.bricolageGrotesque(
-        fontSize: titleSize,
-        fontWeight: FontWeight.w800,
-        color: primaryColor,
-        height: 1.05,
-      ).copyWith(fontFamilyFallback: fallback),
-      titleMedium: GoogleFonts.bricolageGrotesque(
-        fontSize: sectionSize,
-        fontWeight: FontWeight.w800,
-        color: primaryColor,
-        height: 1.15,
-      ).copyWith(fontFamilyFallback: fallback),
-      bodyLarge: GoogleFonts.dmSans(
-        fontSize: baseFontSize,
-        fontWeight: FontWeight.w500,
-        color: primaryColor,
-        height: 1.5,
-      ).copyWith(fontFamilyFallback: fallback),
-      bodyMedium: GoogleFonts.dmSans(
-        fontSize: baseFontSize,
-        fontWeight: FontWeight.w500,
-        color: primaryColor,
-        height: 1.5,
-      ).copyWith(fontFamilyFallback: fallback),
-      bodySmall: GoogleFonts.dmSans(
-        fontSize: labelSize,
-        fontWeight: FontWeight.w500,
-        color: secondaryColor,
-        height: 1.4,
-      ).copyWith(fontFamilyFallback: fallback),
-      labelLarge: GoogleFonts.dmSans(
-        fontSize: baseFontSize,
-        fontWeight: FontWeight.w700,
-        color: primaryColor,
-      ).copyWith(fontFamilyFallback: fallback),
-      labelSmall: GoogleFonts.dmSans(
-        fontSize: labelSize,
-        fontWeight: FontWeight.w700,
-        color: secondaryColor,
-      ).copyWith(fontFamilyFallback: fallback),
+    return TextTheme(
+      displayLarge: displayStyle(color: primaryColor, size: heroSize, height: 1.05),
+      displaySmall: displayStyle(color: primaryColor, size: titleSize, height: 1.05),
+      headlineMedium: displayStyle(color: primaryColor, size: titleSize, height: 1.05),
+      titleMedium: displayStyle(color: primaryColor, size: sectionSize, height: 1.15),
+      bodyLarge: bodyStyle(color: primaryColor, size: baseFontSize, weight: FontWeight.w500, height: 1.5),
+      bodyMedium: bodyStyle(color: primaryColor, size: baseFontSize, weight: FontWeight.w500, height: 1.5),
+      bodySmall: bodyStyle(color: secondaryColor, size: labelSize, weight: FontWeight.w500, height: 1.4),
+      labelLarge: bodyStyle(color: primaryColor, size: baseFontSize, weight: FontWeight.w700),
+      labelSmall: bodyStyle(color: secondaryColor, size: labelSize, weight: FontWeight.w700),
     );
   }
 

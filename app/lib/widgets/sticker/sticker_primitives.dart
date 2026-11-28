@@ -392,26 +392,31 @@ class _HighlightHeadlineState extends State<HighlightHeadline>
               WidgetSpan(
                 alignment: PlaceholderAlignment.baseline,
                 baseline: TextBaseline.alphabetic,
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      widget.highlighted,
-                      style: style.copyWith(color: c.orange),
-                    ),
-                    const SizedBox(height: 2),
-                    FractionallySizedBox(
-                      widthFactor: progress.clamp(0.05, 1.0),
-                      child: Container(
-                        height: 5,
-                        decoration: BoxDecoration(
-                          color: c.orange,
-                          borderRadius: BorderRadius.circular(99),
+                child: IntrinsicWidth(
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Text(
+                        widget.highlighted,
+                        style: style.copyWith(color: c.orange),
+                      ),
+                      const SizedBox(height: 2),
+                      Align(
+                        alignment: Alignment.centerLeft,
+                        child: FractionallySizedBox(
+                          widthFactor: progress.clamp(0.05, 1.0),
+                          child: Container(
+                            height: 5,
+                            decoration: BoxDecoration(
+                              color: c.orange,
+                              borderRadius: BorderRadius.circular(99),
+                            ),
+                          ),
                         ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
               ),
               if (widget.suffix.isNotEmpty) TextSpan(text: widget.suffix),

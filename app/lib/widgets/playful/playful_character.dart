@@ -20,12 +20,14 @@ class PlayfulCharacter extends StatefulWidget {
   final String characterId;
   final CharacterMood mood;
   final double size;
+  final Color? backdropColor;
 
   const PlayfulCharacter({
     super.key,
     this.characterId = 'examiner_tariq',
     this.mood = CharacterMood.idle,
     this.size = 160,
+    this.backdropColor,
   });
 
   @override
@@ -101,9 +103,10 @@ class _PlayfulCharacterState extends State<PlayfulCharacter>
               shape: BoxShape.circle,
               color: isListening
                   ? c.coral.withValues(alpha: 0.22)
-                  : isEncouraging
-                      ? c.pastelYellow
-                      : _backdropColor(c),
+                  : widget.backdropColor ??
+                      (isEncouraging
+                          ? c.pastelYellow
+                          : _backdropColor(c)),
               border: Border.all(
                 color: isListening ? c.coral : c.borderSubtle,
                 width: isListening ? 3 : 1.5,

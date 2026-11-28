@@ -47,9 +47,12 @@ class _DebugGalleryScreenState extends State<DebugGalleryScreen> {
         ],
       ),
       body: DotBackground(
-        child: ListView(
+        child: SingleChildScrollView(
+          key: const ValueKey('gallery_scroll'),
           padding: const EdgeInsets.all(SpeakabooTheme.screenPadding),
-          children: [
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
             StickerHeader(
               title: 'Design System',
               pillText: 'Sticker Pop v4',
@@ -258,6 +261,7 @@ class _DebugGalleryScreenState extends State<DebugGalleryScreen> {
             ),
             const SizedBox(height: SpeakabooTheme.spacingXl),
           ],
+          ),
         ),
       ),
       bottomNavigationBar: StickerBottomNav(

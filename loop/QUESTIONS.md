@@ -68,3 +68,15 @@
   1. Sign in to [Groq Console](https://console.groq.com/playground?model=canopylabs%2Forpheus-v1-english).
   2. Click **Accept Terms** on the `canopylabs/orpheus-v1-english` banner.
   3. Tell me when done so I can verify live voice playback.
+
+
+---
+
+### Q8. Home Screen Sticker Pop Design Approval (Light & Dark) — Before Styling Remaining Screens
+- **What is ready for review:** I built the new **Sticker Pop Home screen** (`home_v4_light.png`, `home_v4_dark.png`, and scrolled lower section `home_v4_light_lower.png` in `F:\Speakaboo\design\after\`).
+- **Why I am asking before styling the other screens:** Section 9 asks me to get your thumbs-up on the Home look in Light and Dark mode first before applying Sticker Pop to all other screens.
+- **Suggested answer:** Open the three screenshots below and tell me *"Approved"* (or tell me any colors, button sizes, spacing, or wording you want adjusted). While you check them, I will keep building the IELTS Phase 3 engines and content.
+- **Screenshots to check:**
+  1. `F:\Speakaboo\design\after\home_v4_light.png`
+  2. `F:\Speakaboo\design\after\home_v4_dark.png`
+  3. `F:\Speakaboo\design\after\home_v4_light_lower.png`

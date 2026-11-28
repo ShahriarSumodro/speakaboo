@@ -99,6 +99,7 @@ class _CharacterStageState extends State<CharacterStage>
                 characterId: widget.characterId,
                 mood: widget.mood,
                 size: widget.characterSize,
+                backdropColor: c.yellow,
               ),
             ),
           ),
@@ -124,6 +125,7 @@ class StatSticker extends StatelessWidget {
   final String suffix;
   final IconData icon;
   final Color? backgroundColor;
+  final Color? textColor;
   final double tiltDegrees;
 
   const StatSticker({
@@ -133,6 +135,7 @@ class StatSticker extends StatelessWidget {
     this.suffix = '',
     required this.icon,
     this.backgroundColor,
+    this.textColor,
     this.tiltDegrees = -2.0,
   });
 
@@ -141,7 +144,7 @@ class StatSticker extends StatelessWidget {
     final c = context.colors;
     final reduceMotion = MediaQuery.disableAnimationsOf(context);
     final bg = backgroundColor ?? c.yellow;
-    final fg = c.onAccent;
+    final fg = textColor ?? (bg.computeLuminance() < 0.35 ? c.textPrimary : c.onAccent);
     final clampedTilt = tiltDegrees.clamp(-4.0, 3.0);
 
     return Transform.rotate(

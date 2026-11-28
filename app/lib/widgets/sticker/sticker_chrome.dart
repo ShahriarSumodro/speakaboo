@@ -353,6 +353,7 @@ class StickerProgressBar extends StatelessWidget {
           const SizedBox(height: 6),
         ],
         Container(
+          width: double.infinity,
           height: 16,
           decoration: BoxDecoration(
             color: c.surface,
@@ -368,12 +369,15 @@ class StickerProgressBar extends StatelessWidget {
               return FractionallySizedBox(
                 alignment: Alignment.centerLeft,
                 widthFactor: val.clamp(0.0, 1.0),
-                child: Container(
-                  decoration: BoxDecoration(
-                    color: c.yellow,
-                    border: val > 0.04
-                        ? Border(right: BorderSide(color: c.outline, width: SpeakabooTheme.outlineWidth))
-                        : null,
+                child: SizedBox(
+                  height: double.infinity,
+                  child: Container(
+                    decoration: BoxDecoration(
+                      color: c.yellow,
+                      border: val > 0.04
+                          ? Border(right: BorderSide(color: c.outline, width: SpeakabooTheme.outlineWidth))
+                          : null,
+                    ),
                   ),
                 ),
               );

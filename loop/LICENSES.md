@@ -5,9 +5,9 @@
 ## Fonts (`google_fonts`, SIL Open Font License 1.1 — Commercial Use Allowed)
 | Font | Purpose | License | Verified |
 |---|---|---|---|
-| **Bricolage Grotesque** (ExtraBold / Bold) | Sticker Pop display headlines | SIL OFL 1.1 | Checked 2026-11-28 |
-| **DM Sans** | English body, UI, exam readability | SIL OFL 1.1 | Checked 2026-11-28 |
-| **Hind Siliguri** | Bangla UI & help fallback | SIL OFL 1.1 | Checked 2026-11-28 |
+| **Bricolage Grotesque** (Variable ExtraBold / Bold, bundled in `app/assets/fonts/BricolageGrotesque.ttf`) | Sticker Pop display headlines | SIL OFL 1.1 | Checked 2026-11-28 |
+| **DM Sans** (Variable, bundled in `app/assets/fonts/DMSans.ttf`) | English body, UI, exam readability | SIL OFL 1.1 | Checked 2026-11-28 |
+| **Hind Siliguri** (Regular/Bold, bundled in `app/assets/fonts/HindSiliguri-*.ttf`) | Bangla UI & help fallback | SIL OFL 1.1 | Checked 2026-11-28 |
 
 ## Flutter Packages (`app/pubspec.yaml`)
 | Package | Purpose | License |

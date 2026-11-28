@@ -62,3 +62,13 @@
 - **Proof:** Zero hardcoded `Color(0x` outside `lib/theme/`; `check_docs.py` PASSED; `dart analyze lib test` clean; `flutter test --no-pub` `59/59 passed`.
 - **Scores:** P2-05 completeness `9.5/10`.
 - **Next:** Execute **P2-06** (Sticker Pop Home Screen Light + Dark + Design Approval Gate screenshots).
+
+## Round 7 — 2026-11-28 (P2-06: Sticker Pop Home Screen Light & Dark + Design Gate Screenshots)
+- **Actions:**
+  - Bundled SIL OFL 1.1 `BricolageGrotesque`, `DMSans`, and `HindSiliguri` `.ttf` fonts in `app/assets/fonts/` and declared them in `app/pubspec.yaml` & `speakaboo_theme.dart` so typography renders reliably offline and in headless widget captures.
+  - Rebuilt `HomeScreen` (`DotBackground`, `StickerHeader`, `PillLabel` track/Bangla badges, `HighlightHeadline`, stacked primary/secondary `PopButton`s, lime `CharacterStage` with sunny character halo and real `StatSticker`s, `TopicTicker`, Today's Focus `StickerProgressBar`, 2x2 live practice modes grid, and `Study Partners` strip with `StickerLoadingState` / `StickerEmptyState`) and switched `MainShell` bottom bar to `StickerBottomNav`.
+  - Generated Light, Dark, and scrolled-lower screenshots (`design/after/home_v4_light.png`, `home_v4_dark.png`, `home_v4_light_lower.png`), visually inspected them, and caught & fixed 3 visual bugs (Dark `StatSticker` text contrast, `HighlightHeadline` `IntrinsicWidth` underline width, and `StickerProgressBar` full-width track at 0%).
+  - Added **Q8** in `loop/QUESTIONS.md` asking the owner to review and approve the Home screenshots before applying Sticker Pop to all remaining screens (`P4-03`), while continuing unblocked Phase 3 engine & content tasks.
+- **Proof:** `check_docs.py` PASSED; `dart analyze lib test` No issues found; `flutter test --no-pub` `60/60 passed`; screenshots visually verified.
+- **Scores:** P2-06 completeness `9.5/10` (pending Q8 owner approval & phone recording when USB device connected).
+- **Next:** Execute **P3-01** (Start: 16+ onboarding, try-before-signup, 4-skill diagnostic returning band range, adaptive "Today" study plan).
