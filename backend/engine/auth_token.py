@@ -127,6 +127,20 @@ async def get_current_user_id(authorization: Optional[str] = Header(None)) -> st
         raise HTTPException(status_code=401, detail=reason)
 
 
+async def get_optional_user_id(authorization: Optional[str] = Header(None)) -> Optional[str]:
+    """Extract authenticated user ID if valid Bearer token is present, otherwise None (for try-before-signup)."""
+    if not authorization:
+        return None
+    scheme, _, token = authorization.partition(" ")
+    if scheme.lower() != "bearer" or not token:
+        return None
+    try:
+        payload = verify_device_token(token.strip())
+        return payload.get("sub")
+    except ValueError:
+        return None
+
+
 def verify_user_access(current_user: str, target_user: str) -> None:
     """Verify that current authenticated user is authorized to access target user's data."""
     # In test mode with test-user, allow access to target

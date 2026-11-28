@@ -11,6 +11,7 @@ import '../models/character.dart';
 import '../models/learning_models.dart';
 import '../models/usage_info.dart';
 import '../models/payment_models.dart';
+import '../models/diagnostic_models.dart';
 import 'auth_storage.dart';
 
 /// Result of a conversation turn from the backend.
@@ -256,7 +257,7 @@ class ApiService {
     if (response.statusCode != 200) {
       throw ApiException('Device authentication failed', response.statusCode);
     }
-    final data = jsonDecode(response.body) as Map<String, dynamic>;
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
     final token = (data['auth_token'] ?? data['token']) as String?;
     if (token != null && token.isNotEmpty) {
       setAuthToken(token);
@@ -1138,6 +1139,123 @@ class ApiService {
     if (response.statusCode != 200) {
       throw ApiException('Failed to clear checkpoint', response.statusCode);
     }
+  }
+
+  /// Fetch data-driven exam tracks (IELTS Academic, IELTS General, etc.) for onboarding.
+  Future<List<ExamTrack>> getDiagnosticTracks() async {
+    final response = await _client.get(
+      Uri.parse('$baseUrl/api/diagnostic/tracks'),
+      headers: _headers(),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to fetch exam tracks', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    final tracks = data['tracks'] as List<dynamic>? ?? [];
+    return tracks.map((t) => ExamTrack.fromJson(t as Map<String, dynamic>)).toList();
+  }
+
+  /// Fetch 4-skill diagnostic items (try-before-signup supported).
+  Future<DiagnosticPackage> getDiagnosticItems({String examType = 'ielts_academic'}) async {
+    final response = await _client.get(
+      Uri.parse('$baseUrl/api/diagnostic/items?exam_type=$examType'),
+      headers: _headers(),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to fetch diagnostic items', response.statusCode);
+    }
+    return DiagnosticPackage.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  /// Evaluate 4-skill diagnostic (works both for guests before sign-up and signed-in learners).
+  Future<DiagnosticEvaluation> evaluateDiagnostic({
+    String? userId,
+    String examType = 'ielts_academic',
+    double targetBand = 8.0,
+    String examDate = '',
+    int dailyMinutes = 30,
+    bool banglaHelpEnabled = true,
+    Map<String, String> readingAnswers = const {},
+    Map<String, String> listeningAnswers = const {},
+    String writingText = '',
+    String speakingTranscript = '',
+    double speakingDurationSeconds = 25.0,
+  }) async {
+    final response = await _client.post(
+      Uri.parse('$baseUrl/api/diagnostic/evaluate'),
+      headers: _headers(),
+      body: jsonEncode({
+        'user_id': userId,
+        'exam_type': examType,
+        'target_band': targetBand,
+        'exam_date': examDate,
+        'daily_minutes': dailyMinutes,
+        'bangla_help_enabled': banglaHelpEnabled,
+        'reading_answers': readingAnswers,
+        'listening_answers': listeningAnswers,
+        'writing_text': writingText,
+        'speaking_transcript': speakingTranscript,
+        'speaking_duration_seconds': speakingDurationSeconds,
+      }),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to evaluate diagnostic', response.statusCode);
+    }
+    return DiagnosticEvaluation.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  /// Preview adaptive study plan without requiring account registration.
+  Future<StudyPlanResponse> previewStudyPlan({
+    String examType = 'ielts_academic',
+    double targetBand = 8.0,
+    String examDate = '',
+    int dailyMinutes = 30,
+    bool banglaHelpEnabled = true,
+  }) async {
+    final uri = Uri.parse('$baseUrl/api/study-plan/preview').replace(queryParameters: {
+      'exam_type': examType,
+      'target_band': targetBand.toString(),
+      'exam_date': examDate,
+      'daily_minutes': dailyMinutes.toString(),
+      'bangla_help_enabled': banglaHelpEnabled.toString(),
+    });
+    final response = await _client.get(uri, headers: _headers());
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to preview study plan', response.statusCode);
+    }
+    return StudyPlanResponse.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  /// Fetch today's adaptive study plan for authenticated learner.
+  Future<StudyPlanResponse> getTodayStudyPlan(String userId) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.get(
+        Uri.parse('$baseUrl/api/study-plan/today/$userId'),
+        headers: _headers(),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to fetch Today study plan', response.statusCode);
+    }
+    return StudyPlanResponse.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  /// Mark a Today study plan task completed and get updated plan.
+  Future<StudyPlanResponse> completeStudyTask({
+    required String userId,
+    required String taskId,
+  }) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.post(
+        Uri.parse('$baseUrl/api/study-plan/today/$userId/complete'),
+        headers: _headers(),
+        body: jsonEncode({'task_id': taskId}),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to complete study task', response.statusCode);
+    }
+    return StudyPlanResponse.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
   }
 
   void dispose() {

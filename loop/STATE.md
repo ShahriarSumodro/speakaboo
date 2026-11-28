@@ -1,17 +1,13 @@
 # Speakaboo Loop State
 
-- **Current Phase:** Phase 3 — Features (Build in Section 5 Order; waiting on Q8 Home design approval before Sticker Pop restyle of remaining screens in P4-03)
-- **Current Task:** P3-01 — Start: 16+ onboarding, try-before-signup, 4-skill diagnostic (band range), adaptive "Today" study plan
-- **Next Exact Action:** Design and implement backend `/api/diagnostic/*` & `/api/study-plan/*` (exam track academic/general, target band, exam date, daily minutes, Bangla toggle, try-before-signup guest session, 4-skill diagnostic returning an honest IELTS band range e.g. `5.5 - 6.0` + weak points, and adaptive "Today" plan generator using `Asia/Dhaka` timezone), plus update `app/lib/screens/onboarding_screen.dart` & `ApiService` + tests.
+- **Current Phase:** Phase 3 — Features (Section 5 Order)
+- **Current Task:** P3-02 — IELTS Speaking (Parts 1, 2 [1m prep + 2m talk], 3; Learn vs. Mock; 4-criteria honest report; Band 8 rewrite; compare attempts; mic check; real situations)
+- **Next Exact Action:** Build `backend/engine/ielts_speaking.py` and `backend/routes/speaking_ielts.py` (data-driven Part 1/2/3 original cue-card & follow-up prompt sets, Learn mode `"Stuck?"` hints vs. Mock mode strict examiner behavior, honest 4-criteria IELTS evaluator quoting the user's own transcript, top 1–3 fixes, Band 8 sample rewrite, attempt history & diff comparison in SQLite, `pronunciation_scored=False` honesty, plus real-situation practice & mic/noise SNR check), wire Flutter models & `ApiService` routes + tests, and verify with pytest + `check_docs.py` + `dart analyze` + `flutter test`.
 - **Last Verified Baseline:**
-  - Backend pytest: `188 passed` (2026-11-28)
+  - Backend pytest: `194 passed` (2026-11-28)
   - `check_docs.py`: `PASSED`
   - Flutter analyze: `No issues found!`
-  - Flutter test: `60/60 passed` (`flutter test --no-pub`)
-  - Home Light & Dark screenshots captured and visually verified (`design/after/home_v4_light.png`, `home_v4_dark.png`, `home_v4_light_lower.png`).
+  - Flutter test: `63/63 passed` (`flutter test --no-pub`)
 - **Open Blockers for Owner (non-blocking for Phase 3 logic/content):**
   - **Q8:** Approve Sticker Pop Home Light & Dark screenshots before styling remaining screens in P4-03
-  - **Q1:** `design/reference/reference.jpg` missing
-  - **Q2:** Android phone not connected via USB (`adb devices` empty)
-  - **Q7:** Accept Groq Orpheus TTS terms in Groq Console (`canopylabs/orpheus-v1-english`)
-  - **Q3–Q5:** Pronunciation provider choice/key, 30+ examiner-marked calibration answers, pass price confirmation
+  - **Q1–Q7:** Reference image, USB phone, pronunciation provider choice, calibration answers, pass price approval, Groq Orpheus TTS terms acceptance

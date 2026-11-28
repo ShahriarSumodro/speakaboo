@@ -9,8 +9,8 @@
 | P2-04 | Data-driven Content System + Content Studio web UI (owner login, `draft`/`ai_checked`/`teacher_checked`) | done | `188` pytest pass (`test_content_studio.py` + `check_docs.py` pass); `/studio` UI + `/api/content/items` honest status badges |
 | P2-05 | Sticker Pop design tokens, fonts (`Bricolage Grotesque`, `DM Sans`, `Hind Siliguri`), and shared component library + gallery | done | Zero `Color(0x` outside `lib/theme/`; `check_docs.py` pass; `dart analyze` clean; `59/59` flutter tests pass (`playful_components_test.dart` + `widget_test.dart` Light & Dark tokens/WCAG) |
 | P2-06 | Sticker Pop Home screen (Light + Dark) + screenshots/recording for owner approval | done | `check_docs.py` pass; `dart analyze` clean; `60/60` flutter tests pass (`home_sticker_pop_test.dart` renders & visually verifies `home_v4_light.png`, `home_v4_dark.png`, `home_v4_light_lower.png`); Q8 logged for owner approval before P4-03 restyle |
-| P3-01 | Start: 16+ onboarding, try-before-signup, 4-skill diagnostic (band range), adaptive "Today" study plan | doing | |
-| P3-02 | Speaking: Parts 1/2/3, Learn vs. Mock, 4-criteria report (honest pronunciation note), band 8 rewrite, compare attempts, mic check, real situations | todo | |
+| P3-01 | Start: 16+ onboarding, try-before-signup, 4-skill diagnostic (band range), adaptive "Today" study plan | done | `194` pytest pass (`test_diagnostic_and_study_plan.py`), `check_docs.py` pass, `dart analyze` clean, `63/63` flutter tests pass (`diagnostic_study_plan_test.dart` + `widget_test.dart`) |
+| P3-02 | Speaking: Parts 1/2/3, Learn vs. Mock, 4-criteria report (honest pronunciation note), band 8 rewrite, compare attempts, mic check, real situations | doing | |
 | P3-03 | Writing: Academic T1, General T1, Task 2, timer, word count, draft saving, 2x T2 weighting, line-by-line fixes, rewrite & compare | todo | |
 | P3-04 | Listening: 4 parts, 40 Qs, plays once in mock, all official Q-types, synthesized multi-voice audio, transcripts & explanations | todo | |
 | P3-05 | Reading: Academic & General, 40 Qs, 60 min, all official Q-types, highlighting, notes, proving-sentence explanations | todo | |

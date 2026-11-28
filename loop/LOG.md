@@ -72,3 +72,13 @@
 - **Proof:** `check_docs.py` PASSED; `dart analyze lib test` No issues found; `flutter test --no-pub` `60/60 passed`; screenshots visually verified.
 - **Scores:** P2-06 completeness `9.5/10` (pending Q8 owner approval & phone recording when USB device connected).
 - **Next:** Execute **P3-01** (Start: 16+ onboarding, try-before-signup, 4-skill diagnostic returning band range, adaptive "Today" study plan).
+
+## Round 8 — 2026-11-28 (P3-01: Start — 16+ Onboarding, Try-Before-Signup, 4-Skill Diagnostic & Adaptive Study Plan)
+- **Actions:**
+  - Created `backend/engine/ielts_band.py` with official half-band rounding (`.25`->`.5`, `.75`->whole), weighted Writing calculation (`(T1 + 2*T2)/3`), range formatting, and approximate 40-question Listening / Academic Reading / General Reading conversion tables.
+  - Created `backend/engine/diagnostic.py` with data-driven `EXAM_TRACKS` (`ielts_academic`, `ielts_general`, extensible for PTE/TOEFL/Cambridge), 100% original 4-skill diagnostic prompts, gibberish/too-short refusal logic, and explicit `pronunciation_scored: False` honesty.
+  - Created `backend/engine/study_plan.py` generating `Asia/Dhaka` countdown phases and weak-skill + mistake-linked "Today" study tasks within daily minute budgets and switchable Bangla hints.
+  - Added `diagnostic_results` & `study_plan_progress` tables + privacy deletion in `sqlite_repo.py`, `get_optional_user_id` in `auth_token.py`, routes in `backend/routes/diagnostic.py`, and Flutter `diagnostic_models.dart` + `ApiService` + updated `OnboardingScreen`.
+- **Proof:** `194/194` pytest pass; `check_docs.py` PASSED; `dart analyze` No issues found; `63/63` Flutter tests pass.
+- **Scores:** P3-01 completeness `9.5/10`.
+- **Next:** Execute **P3-02** (Full IELTS Speaking Parts 1/2/3, Learn vs. Mock, 4-criteria report, compare attempts, mic check, real situations).

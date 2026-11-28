@@ -474,6 +474,25 @@ class SqliteRepository(BaseRepository):
                 PRIMARY KEY (user_id, session_key),
                 FOREIGN KEY (user_id) REFERENCES users(id)
             );
+
+            -- v4 Phase 3: Four-Skill Diagnostic Snapshots & Study Plan Progress
+            CREATE TABLE IF NOT EXISTS diagnostic_results (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                exam_type TEXT NOT NULL,
+                result_json TEXT NOT NULL,
+                created_at REAL NOT NULL,
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
+
+            CREATE TABLE IF NOT EXISTS study_plan_progress (
+                user_id TEXT NOT NULL,
+                date TEXT NOT NULL,
+                task_id TEXT NOT NULL,
+                completed_at REAL NOT NULL,
+                PRIMARY KEY (user_id, date, task_id),
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
             
             CREATE INDEX IF NOT EXISTS idx_users_device ON users(device_id);
             CREATE INDEX IF NOT EXISTS idx_conversations_user ON conversations(user_id);
@@ -1316,6 +1335,8 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM analytics_events WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM ai_cost_logs WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM session_checkpoints WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM diagnostic_results WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM study_plan_progress WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM users WHERE id = ?", (user_id,))
         self._conn.commit()
         return True
@@ -1507,6 +1528,65 @@ class SqliteRepository(BaseRepository):
         )
         self._conn.commit()
         return cur.rowcount > 0
+
+    # --- Diagnostic Results & Study Plan Progress (v4 Phase 3) ---
+    async def save_diagnostic_result(
+        self,
+        user_id: str,
+        exam_type: str,
+        result_data: Dict[str, Any],
+    ) -> str:
+        import uuid
+        diag_id = str(uuid.uuid4())
+        self._conn.execute(
+            """
+            INSERT INTO diagnostic_results (id, user_id, exam_type, result_json, created_at)
+            VALUES (?, ?, ?, ?, ?)
+            """,
+            (diag_id, user_id, exam_type, json.dumps(result_data), time.time()),
+        )
+        self._conn.commit()
+        return diag_id
+
+    async def get_latest_diagnostic(self, user_id: str) -> Optional[Dict[str, Any]]:
+        row = self._conn.execute(
+            "SELECT exam_type, result_json, created_at FROM diagnostic_results WHERE user_id = ? ORDER BY created_at DESC LIMIT 1",
+            (user_id,),
+        ).fetchone()
+        if not row:
+            return None
+        data = json.loads(row["result_json"])
+        data["exam_type"] = row["exam_type"]
+        data["created_at"] = row["created_at"]
+        return data
+
+    async def mark_study_task_completed(
+        self,
+        user_id: str,
+        task_id: str,
+        date_str: Optional[str] = None,
+    ) -> None:
+        target_date = date_str or dhaka_today()
+        self._conn.execute(
+            """
+            INSERT OR REPLACE INTO study_plan_progress (user_id, date, task_id, completed_at)
+            VALUES (?, ?, ?, ?)
+            """,
+            (user_id, target_date, task_id, time.time()),
+        )
+        self._conn.commit()
+
+    async def get_completed_study_tasks(
+        self,
+        user_id: str,
+        date_str: Optional[str] = None,
+    ) -> set[str]:
+        target_date = date_str or dhaka_today()
+        rows = self._conn.execute(
+            "SELECT task_id FROM study_plan_progress WHERE user_id = ? AND date = ?",
+            (user_id, target_date),
+        ).fetchall()
+        return {r["task_id"] for r in rows}
 
     # --- Helpers ---
     @staticmethod

@@ -10,6 +10,7 @@
 | Auth, Profile & PIN | `backend/engine/auth_token.py`, `backend/routes/auth.py` | `app/lib/providers/auth_provider.dart`, `app/lib/services/auth_storage.dart`, `app/lib/screens/profile_screen.dart` |
 | Usage Caps & Entitlements | `backend/routes/usage.py`, `backend/routes/conversation.py` | `app/lib/models/usage_info.dart`, `app/lib/widgets/daily_cap_sheet.dart` |
 | Gamification, Streaks, Missions | `backend/engine/gamification.py`, `missions.py`, `level.py`, `placement.py` | `app/lib/screens/missions_screen.dart`, `onboarding_screen.dart` |
+| IELTS Band, 4-Skill Diagnostic & Study Plan | `backend/engine/ielts_band.py`, `diagnostic.py`, `study_plan.py`, `backend/routes/diagnostic.py` | `app/lib/models/diagnostic_models.dart`, `app/lib/screens/onboarding_screen.dart` |
 | Vocabulary & Leitner SRS | `backend/engine/vocabulary.py` | `app/lib/screens/vocabulary_screen.dart`, `app/lib/models/learning_models.dart` |
 | Shadowing, Scenarios, Topics | `backend/engine/shadowing.py`, `scenarios.py`, `topics.py`, `backend/routes/learning.py` | `app/lib/screens/shadowing_screen.dart`, `scenarios_screen.dart`, `topics_screen.dart` |
 | Payments & Billing | `backend/providers/payment.py`, `backend/routes/payment.py` | `app/lib/services/billing/billing_provider.dart`, `app/lib/widgets/unlock_sheet.dart` |
