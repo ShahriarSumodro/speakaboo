@@ -1,0 +1,101 @@
+{
+  "id": "listen_set_4",
+  "title": "IELTS Listening Test 4 — Heritage Crafts & Deep Ocean Science",
+  "bangla_title": "আইইএলটিএস লিসেনিং টেস্ট ৪ — ঐতিহ্যবাহী কারুশিল্প ও গভীর সমুদ্র বিজ্ঞান",
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "Part 1: City Heritage Museum Volunteer Intake",
+      "context": "An applicant registers as a weekend gallery guide at a municipal museum.",
+      "segments": [
+        {"speaker": "Manager", "voice_slot": "autumn", "line": "Hello, City Heritage Museum Volunteer Office. How can I help?"},
+        {"speaker": "Applicant", "voice_slot": "austin", "line": "Hi, I would love to apply for weekend gallery guiding. My name is Nabil Ahmed."},
+        {"speaker": "Manager", "voice_slot": "autumn", "line": "Wonderful, Nabil. Which shift works better: Saturday morning from 10:00 AM to 1:30 PM, or Sunday afternoon?"},
+        {"speaker": "Applicant", "voice_slot": "austin", "line": "Saturday morning suits me well. I speak English and Bangla fluently, plus basic Hindi."},
+        {"speaker": "Manager", "voice_slot": "autumn", "line": "Ideal! Before guiding guests, all volunteers attend a three-hour safety briefing in Annex Room 12 and pick up their cotton lanyard. Bring a refillable water bottle too — plastic cups were phased out last spring."}
+      ],
+      "questions": [
+        {"id": "q1", "number": 1, "type": "form_completion", "prompt": "Applicant surname: Nabil ________", "answer": "Ahmed", "proving_line": "My name is Nabil Ahmed.", "explanation": "Surname Ahmed."},
+        {"id": "q2", "number": 2, "type": "form_completion", "prompt": "Role requested: ________ gallery guide", "answer": "weekend", "proving_line": "Hi, I would love to apply for weekend gallery guiding.", "explanation": "Weekend gallery guide."},
+        {"id": "q3", "number": 3, "type": "table_completion", "prompt": "Chosen shift day: ________ morning", "answer": "Saturday", "proving_line": "Saturday morning suits me well.", "explanation": "Saturday morning."},
+        {"id": "q4", "number": 4, "type": "short_answer", "prompt": "What time does the Saturday shift start?", "answer": "10:00 AM", "accepted_variants": ["10:00", "10 am", "10:00 am"], "proving_line": "...Saturday morning from 10:00 AM to 1:30 PM...", "explanation": "10:00 AM."},
+        {"id": "q5", "number": 5, "type": "short_answer", "prompt": "What time does the Saturday shift finish?", "answer": "1:30 PM", "accepted_variants": ["1:30", "1:30 pm"], "proving_line": "...from 10:00 AM to 1:30 PM...", "explanation": "1:30 PM."},
+        {"id": "q6", "number": 6, "type": "note_completion", "prompt": "Additional language besides English & Bangla: basic ________", "answer": "Hindi", "proving_line": "I speak English and Bangla fluently, plus basic Hindi.", "explanation": "Basic Hindi."},
+        {"id": "q7", "number": 7, "type": "short_answer", "prompt": "How many hours does the safety briefing last?", "answer": "3", "accepted_variants": ["3", "three"], "proving_line": "...attend a three-hour safety briefing in Annex Room 12...", "explanation": "Three hours."},
+        {"id": "q8", "number": 8, "type": "form_completion", "prompt": "Briefing location: Annex Room ________", "answer": "12", "proving_line": "...in Annex Room 12...", "explanation": "Annex Room 12."},
+        {"id": "q9", "number": 9, "type": "note_completion", "prompt": "Provided staff item: ________ lanyard", "answer": "cotton", "proving_line": "...and pick up their cotton lanyard.", "explanation": "Cotton lanyard."},
+        {"id": "q10", "number": 10, "type": "sentence_completion", "prompt": "Volunteers bring a refillable ________ bottle because plastic cups were removed.", "answer": "water", "proving_line": "Bring a refillable water bottle too — plastic cups were phased out last spring.", "explanation": "Water bottle."}
+      ]
+    },
+    {
+      "part_number": 2,
+      "title": "Part 2: Heritage Loom & Textile Gallery Map",
+      "context": "A curator explains exhibits across a restored riverside mill.",
+      "segments": [
+        {"speaker": "Curator", "voice_slot": "troy", "line": "Let us orient ourselves inside the Riverside Textile Gallery."},
+        {"speaker": "Curator", "voice_slot": "troy", "line": "On the ground floor north wall sits the Handloom Frame Display showing wooden shuttles."},
+        {"speaker": "Curator", "voice_slot": "troy", "line": "Beside the west brick pillar you will find the Indigo Dye Vats exhibit."},
+        {"speaker": "Curator", "voice_slot": "troy", "line": "Up the spiral iron stairs is the Climate-Controlled Muslin Case kept at strictly forty-five percent humidity."},
+        {"speaker": "Curator", "voice_slot": "troy", "line": "South beside the courtyard fountain lies our Silk Weaving Demonstration Corner where artisans work live every afternoon."}
+      ],
+      "questions": [
+        {"id": "q11", "number": 11, "type": "map_diagram_labelling", "prompt": "Ground floor north wall: ________ Display", "answer": "Handloom Frame", "proving_line": "On the ground floor north wall sits the Handloom Frame Display showing wooden shuttles.", "explanation": "Handloom Frame Display."},
+        {"id": "q12", "number": 12, "type": "map_diagram_labelling", "prompt": "West brick pillar: Indigo ________ Vats", "answer": "Dye", "proving_line": "...you will find the Indigo Dye Vats exhibit.", "explanation": "Indigo Dye Vats."},
+        {"id": "q13", "number": 13, "type": "map_diagram_labelling", "prompt": "Upstairs: Climate-Controlled ________ Case", "answer": "Muslin", "proving_line": "Up the spiral iron stairs is the Climate-Controlled Muslin Case...", "explanation": "Muslin Case."},
+        {"id": "q14", "number": 14, "type": "map_diagram_labelling", "prompt": "South by courtyard fountain: Silk ________ Demonstration Corner", "answer": "Weaving", "proving_line": "South beside the courtyard fountain lies our Silk Weaving Demonstration Corner...", "explanation": "Silk Weaving Corner."},
+        {"id": "q15", "number": 15, "type": "short_answer", "prompt": "What percentage humidity is maintained in the Muslin Case?", "answer": "45%", "accepted_variants": ["45", "45%", "forty-five"], "proving_line": "...kept at strictly forty-five percent humidity.", "explanation": "45% humidity."},
+        {"id": "q16", "number": 16, "type": "multiple_choice", "prompt": "Which material are the ground-floor shuttles crafted from?", "options": ["Brass", "Wood", "Bone"], "answer": "Wood", "proving_line": "...Handloom Frame Display showing wooden shuttles.", "explanation": "Wooden shuttles."},
+        {"id": "q17", "number": 17, "type": "sentence_completion", "prompt": "Visitors climb spiral ________ stairs to see the muslin collection.", "answer": "iron", "proving_line": "Up the spiral iron stairs...", "explanation": "Spiral iron stairs."},
+        {"id": "q18", "number": 18, "type": "short_answer", "prompt": "When do artisans demonstrate silk weaving live?", "answer": "every afternoon", "accepted_variants": ["afternoon", "every afternoon"], "proving_line": "...where artisans work live every afternoon.", "explanation": "Every afternoon."},
+        {"id": "q19", "number": 19, "type": "note_completion", "prompt": "Pillar landmark near dye vats: west ________ pillar", "answer": "brick", "proving_line": "Beside the west brick pillar you will find the Indigo Dye Vats exhibit.", "explanation": "West brick pillar."},
+        {"id": "q20", "number": 20, "type": "note_completion", "prompt": "Outdoor landmark south of gallery: courtyard ________", "answer": "fountain", "proving_line": "South beside the courtyard fountain...", "explanation": "Courtyard fountain."}
+      ]
+    },
+    {
+      "part_number": 3,
+      "title": "Part 3: Classroom Acoustics Measurement Study",
+      "context": "Two architecture undergraduates discuss reverberation tests with their advisor.",
+      "segments": [
+        {"speaker": "Lina", "voice_slot": "autumn", "line": "Dr. Kabir, we tested speech clarity across six lecture halls with empty versus occupied seating."},
+        {"speaker": "Advisor", "voice_slot": "troy", "line": "What reverberation time did Hall 2 measure when empty?"},
+        {"speaker": "Tarek", "voice_slot": "austin", "line": "An uncomfortable 1.8 seconds — hard terrazzo floors bounced consonants endlessly! Hanging felt wall baffles dropped echo to 0.7 seconds."},
+        {"speaker": "Lina", "voice_slot": "autumn", "line": "Wait, let's check our matching table: Cork panels excelled at high speech frequencies, perforated plywood handled mid-tones cleanly, and heavy stage curtains cut low projector rumble."}
+      ],
+      "questions": [
+        {"id": "q21", "number": 21, "type": "short_answer", "prompt": "How many lecture halls did the team evaluate?", "answer": "6", "accepted_variants": ["6", "six"], "proving_line": "...tested speech clarity across six lecture halls...", "explanation": "Six lecture halls."},
+        {"id": "q22", "number": 22, "type": "table_completion", "prompt": "Empty Hall 2 reverberation time: ________ seconds", "answer": "1.8", "proving_line": "An uncomfortable 1.8 seconds...", "explanation": "1.8 seconds."},
+        {"id": "q23", "number": 23, "type": "note_completion", "prompt": "Hard surface worsening echoes: ________ floors", "answer": "terrazzo", "proving_line": "...hard terrazzo floors bounced consonants endlessly!", "explanation": "Terrazzo floors."},
+        {"id": "q24", "number": 24, "type": "short_answer", "prompt": "What wall treatment reduced Hall 2 echoes? (3 words)", "answer": "felt wall baffles", "accepted_variants": ["felt wall baffles", "felt baffles"], "proving_line": "Hanging felt wall baffles dropped echo to 0.7 seconds.", "explanation": "Felt wall baffles."},
+        {"id": "q25", "number": 25, "type": "table_completion", "prompt": "Hall 2 reverberation time after baffles: ________ seconds", "answer": "0.7", "proving_line": "...dropped echo to 0.7 seconds.", "explanation": "0.7 seconds."},
+        {"id": "q26", "number": 26, "type": "matching", "prompt": "Match Acoustic Material — Cork panels:", "options": ["High speech frequencies", "Mid-tones", "Low projector rumble"], "answer": "High speech frequencies", "proving_line": "Cork panels excelled at high speech frequencies...", "explanation": "High speech frequencies."},
+        {"id": "q27", "number": 27, "type": "matching", "prompt": "Match Acoustic Material — Perforated plywood:", "options": ["High speech frequencies", "Mid-tones", "Low projector rumble"], "answer": "Mid-tones", "proving_line": "...perforated plywood handled mid-tones cleanly...", "explanation": "Mid-tones."},
+        {"id": "q28", "number": 28, "type": "matching", "prompt": "Match Acoustic Material — Heavy stage curtains:", "options": ["High speech frequencies", "Mid-tones", "Low projector rumble"], "answer": "Low projector rumble", "proving_line": "...and heavy stage curtains cut low projector rumble.", "explanation": "Low projector rumble."},
+        {"id": "q29", "number": 29, "type": "multiple_choice", "prompt": "Which seating state echoed worst?", "options": ["Half-full hall", "Empty hall", "Packed hall"], "answer": "Empty hall", "proving_line": "What reverberation time did Hall 2 measure when empty? An uncomfortable 1.8 seconds...", "explanation": "Empty hall echoed worst."},
+        {"id": "q30", "number": 30, "type": "sentence_completion", "prompt": "Hard floor reflections obscured clear ________.", "answer": "consonants", "proving_line": "...hard terrazzo floors bounced consonants endlessly!", "explanation": "Obscured consonants."}
+      ]
+    },
+    {
+      "part_number": 4,
+      "title": "Part 4: Deep-Ocean Hydrothermal Vent Ecosystems",
+      "context": "A marine biologist explains chemosynthetic life kilometers below sunlit waters.",
+      "segments": [
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Before 1977, textbooks taught that virtually every ecosystem on Earth depended ultimately on sunlight and photosynthesis."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Submersible dives near Pacific tectonic ridges overturned that view by revealing thriving colonies clustered around superheated mineral chimneys at 2,500 meters depth."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Instead of sunlight, symbiotic bacteria inside giant tube worms oxidize hydrogen sulfide dissolved in vent plumes to synthesize organic sugars — a reaction called chemosynthesis."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Because mineral plumes rich in iron sulfide cool upon hitting freezing 2 Celsius seawater, tiny scaly-foot snails weave natural iron armor into their shells to survive crushing pressure and predation."}
+      ],
+      "questions": [
+        {"id": "q31", "number": 31, "type": "short_answer", "prompt": "Prior to which year did textbooks assume all life relied on sunlight?", "answer": "1977", "proving_line": "Before 1977, textbooks taught that virtually every ecosystem on Earth depended ultimately on sunlight...", "explanation": "Before 1977."},
+        {"id": "q32", "number": 32, "type": "summary_completion", "prompt": "Biological colonies flourish around superheated mineral ________ along ridges.", "answer": "chimneys", "proving_line": "...thriving colonies clustered around superheated mineral chimneys at 2,500 meters depth.", "explanation": "Mineral chimneys."},
+        {"id": "q33", "number": 33, "type": "short_answer", "prompt": "At what depth in meters were these colonies photographed?", "answer": "2500", "accepted_variants": ["2,500", "2500"], "proving_line": "...at 2,500 meters depth.", "explanation": "2,500 meters."},
+        {"id": "q34", "number": 34, "type": "note_completion", "prompt": "Energy process replacing sunlight: ________.", "answer": "chemosynthesis", "proving_line": "...a reaction called chemosynthesis.", "explanation": "Chemosynthesis."},
+        {"id": "q35", "number": 35, "type": "sentence_completion", "prompt": "Symbiotic bacteria live inside giant ________ worms.", "answer": "tube", "proving_line": "...symbiotic bacteria inside giant tube worms...", "explanation": "Tube worms."},
+        {"id": "q36", "number": 36, "type": "note_completion", "prompt": "Chemical oxidized by vent bacteria: hydrogen ________", "answer": "sulfide", "accepted_variants": ["sulfide", "sulphide"], "proving_line": "...oxidize hydrogen sulfide dissolved in vent plumes...", "explanation": "Hydrogen sulfide."},
+        {"id": "q37", "number": 37, "type": "summary_completion", "prompt": "Bacteria convert chemical energy into organic ________.", "answer": "sugars", "proving_line": "...to synthesize organic sugars...", "explanation": "Organic sugars."},
+        {"id": "q38", "number": 38, "type": "short_answer", "prompt": "What Celsius temperature is the surrounding deep seawater?", "answer": "2", "accepted_variants": ["2", "2c", "two"], "proving_line": "...upon hitting freezing 2 Celsius seawater...", "explanation": "2 Celsius."},
+        {"id": "q39", "number": 39, "type": "note_completion", "prompt": "Scaly-foot snails strengthen shells using natural ________ armor.", "answer": "iron", "proving_line": "...tiny scaly-foot snails weave natural iron armor into their shells...", "explanation": "Iron armor."},
+        {"id": "q40", "number": 40, "type": "multiple_choice", "prompt": "What major discovery reshaped biology after 1977?", "options": ["Deep kelp forests need moonlight", "Ecosystems can run cleanly on chemical energy without sun", "Vents freeze seawater solid"], "answer": "Ecosystems can run cleanly on chemical energy without sun", "proving_line": "Instead of sunlight, symbiotic bacteria inside giant tube worms oxidize hydrogen sulfide... a reaction called chemosynthesis.", "explanation": "Proved chemosynthetic food webs thrive without sunlight."}
+      ]
+    }
+  ]
+}

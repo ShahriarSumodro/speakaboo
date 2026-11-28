@@ -526,6 +526,31 @@ class SqliteRepository(BaseRepository):
                 created_at REAL NOT NULL,
                 FOREIGN KEY (user_id) REFERENCES users(id)
             );
+
+            -- v4 Phase 3.4: IELTS Listening Attempts & Mock Plays-Once Locks
+            CREATE TABLE IF NOT EXISTS listening_attempts (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                test_id TEXT NOT NULL,
+                mode TEXT NOT NULL,
+                correct_count INTEGER NOT NULL,
+                total_questions INTEGER NOT NULL,
+                approx_band REAL NOT NULL,
+                answers_json TEXT NOT NULL,
+                report_json TEXT NOT NULL,
+                created_at REAL NOT NULL,
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
+
+            CREATE TABLE IF NOT EXISTS listening_play_locks (
+                user_id TEXT NOT NULL,
+                test_id TEXT NOT NULL,
+                part_number INTEGER NOT NULL,
+                play_count INTEGER DEFAULT 0,
+                updated_at REAL NOT NULL,
+                PRIMARY KEY (user_id, test_id, part_number),
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
             
             CREATE INDEX IF NOT EXISTS idx_users_device ON users(device_id);
             CREATE INDEX IF NOT EXISTS idx_conversations_user ON conversations(user_id);
@@ -1372,6 +1397,8 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM study_plan_progress WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM speaking_attempts WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM writing_attempts WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM listening_attempts WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM listening_play_locks WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM users WHERE id = ?", (user_id,))
         self._conn.commit()
         return True
@@ -1690,6 +1717,92 @@ class SqliteRepository(BaseRepository):
             rep["mode"] = r["mode"]
             rep["prompt"] = r["prompt"]
             rep["transcript"] = r["transcript"]
+            rep["created_at"] = r["created_at"]
+            out.append(rep)
+        return out
+
+    # --- IELTS Listening Plays-Once & Attempts (v4 Phase 3.4) ---
+    async def get_listening_play_count(
+        self,
+        user_id: str,
+        test_id: str,
+        part_number: int,
+    ) -> int:
+        row = self._conn.execute(
+            "SELECT play_count FROM listening_play_locks WHERE user_id = ? AND test_id = ? AND part_number = ?",
+            (user_id, test_id, part_number),
+        ).fetchone()
+        return int(row["play_count"]) if row else 0
+
+    async def increment_listening_play_count(
+        self,
+        user_id: str,
+        test_id: str,
+        part_number: int,
+    ) -> int:
+        current = await self.get_listening_play_count(user_id, test_id, part_number)
+        new_count = current + 1
+        self._conn.execute(
+            """
+            INSERT OR REPLACE INTO listening_play_locks (user_id, test_id, part_number, play_count, updated_at)
+            VALUES (?, ?, ?, ?, ?)
+            """,
+            (user_id, test_id, part_number, new_count, time.time()),
+        )
+        self._conn.commit()
+        return new_count
+
+    async def save_listening_attempt(
+        self,
+        user_id: str,
+        test_id: str,
+        mode: str,
+        answers: Dict[str, str],
+        report: Dict[str, Any],
+    ) -> str:
+        import uuid
+        attempt_id = str(uuid.uuid4())
+        self._conn.execute(
+            """
+            INSERT INTO listening_attempts (
+                id, user_id, test_id, mode, correct_count, total_questions, approx_band, answers_json, report_json, created_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (
+                attempt_id,
+                user_id,
+                test_id,
+                mode,
+                int(report.get("correct_count", 0)),
+                int(report.get("total_questions", 0)),
+                float(report.get("approximate_band", 0.0)),
+                json.dumps(answers),
+                json.dumps(report),
+                time.time(),
+            ),
+        )
+        self._conn.commit()
+        return attempt_id
+
+    async def list_listening_attempts(
+        self,
+        user_id: str,
+        test_id: Optional[str] = None,
+        limit: int = 20,
+    ) -> List[Dict[str, Any]]:
+        query = "SELECT * FROM listening_attempts WHERE user_id = ?"
+        params: list[Any] = [user_id]
+        if test_id:
+            query += " AND test_id = ?"
+            params.append(test_id)
+        query += " ORDER BY created_at DESC LIMIT ?"
+        params.append(limit)
+        rows = self._conn.execute(query, tuple(params)).fetchall()
+        out = []
+        for r in rows:
+            rep = json.loads(r["report_json"])
+            rep["id"] = r["id"]
+            rep["mode"] = r["mode"]
             rep["created_at"] = r["created_at"]
             out.append(rep)
         return out

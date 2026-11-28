@@ -1,0 +1,106 @@
+{
+  "id": "listen_set_3",
+  "title": "IELTS Listening Test 3 — River Transit & Salt-Tolerant Farming",
+  "bangla_title": "আইইএলটিএস লিসেনিং টেস্ট ৩ — নৌপথ ও লবণাক্ততা সহনশীল কৃষি",
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "Part 1: Shared Apartment Utility Setup",
+      "context": "A tenant calls a building office to activate internet and water meters in a flat.",
+      "segments": [
+        {"speaker": "Clerk", "voice_slot": "autumn", "line": "Good morning, Greenview Building Office. May I help you?"},
+        {"speaker": "Tenant", "voice_slot": "austin", "line": "Hi, I moved into Oak Court Block D yesterday and need to set up water and fiber broadband."},
+        {"speaker": "Clerk", "voice_slot": "autumn", "line": "Certainly. May I take your surname and flat number?"},
+        {"speaker": "Tenant", "voice_slot": "austin", "line": "My name is Karim Chowdhury, flat 7C."},
+        {"speaker": "Clerk", "voice_slot": "autumn", "line": "Thank you, Mr. Chowdhury. Our basic fiber plan runs at 50 megabits for 950 Taka per month."},
+        {"speaker": "Tenant", "voice_slot": "austin", "line": "50 megabits sounds fine. When can the technician install the router?"},
+        {"speaker": "Clerk", "voice_slot": "autumn", "line": "Our morning slot on Friday between 9:30 AM and 11:00 AM is open. Please leave a 500 Taka refundable router deposit at Guard Gate Two."}
+      ],
+      "questions": [
+        {"id": "q1", "number": 1, "type": "form_completion", "prompt": "Building block: Oak Court Block ________", "answer": "D", "proving_line": "Hi, I moved into Oak Court Block D yesterday...", "explanation": "Tenant lives in Block D."},
+        {"id": "q2", "number": 2, "type": "form_completion", "prompt": "Tenant surname: Karim ________", "answer": "Chowdhury", "proving_line": "My name is Karim Chowdhury, flat 7C.", "explanation": "Surname is Chowdhury."},
+        {"id": "q3", "number": 3, "type": "form_completion", "prompt": "Flat number: ________", "answer": "7C", "proving_line": "My name is Karim Chowdhury, flat 7C.", "explanation": "Flat 7C."},
+        {"id": "q4", "number": 4, "type": "table_completion", "prompt": "Internet speed: ________ megabits", "answer": "50", "proving_line": "Our basic fiber plan runs at 50 megabits for 950 Taka per month.", "explanation": "50 megabits speed."},
+        {"id": "q5", "number": 5, "type": "table_completion", "prompt": "Monthly cost: ________ Taka", "answer": "950", "proving_line": "Our basic fiber plan runs at 50 megabits for 950 Taka per month.", "explanation": "950 Taka monthly."},
+        {"id": "q6", "number": 6, "type": "note_completion", "prompt": "Installation day: ________ morning", "answer": "Friday", "proving_line": "Our morning slot on Friday between 9:30 AM and 11:00 AM is open.", "explanation": "Friday morning slot."},
+        {"id": "q7", "number": 7, "type": "short_answer", "prompt": "When does the installation window begin?", "answer": "9:30 AM", "accepted_variants": ["9:30", "9:30 am"], "proving_line": "...between 9:30 AM and 11:00 AM is open.", "explanation": "Starts 9:30 AM."},
+        {"id": "q8", "number": 8, "type": "short_answer", "prompt": "When does the installation window end?", "answer": "11:00 AM", "accepted_variants": ["11:00", "11:00 am", "11"], "proving_line": "...between 9:30 AM and 11:00 AM is open.", "explanation": "Ends 11:00 AM."},
+        {"id": "q9", "number": 9, "type": "form_completion", "prompt": "Refundable router deposit: ________ Taka", "answer": "500", "proving_line": "Please leave a 500 Taka refundable router deposit at Guard Gate Two.", "explanation": "500 Taka deposit."},
+        {"id": "q10", "number": 10, "type": "note_completion", "prompt": "Deposit drop-off location: Guard Gate ________", "answer": "Two", "accepted_variants": ["two", "2"], "proving_line": "...at Guard Gate Two.", "explanation": "Guard Gate Two."}
+      ]
+    },
+    {
+      "part_number": 2,
+      "title": "Part 2: Modernized Riverfront Ferry Pier Walkthrough",
+      "context": "A port official describes a renovated passenger ferry terminal.",
+      "segments": [
+        {"speaker": "Official", "voice_slot": "troy", "line": "Welcome aboard our guided walk of North Pier Terminal."},
+        {"speaker": "Official", "voice_slot": "troy", "line": "Directly east of the Automated Ticket Gate is the Covered Ramp leading to Berth 1."},
+        {"speaker": "Official", "voice_slot": "troy", "line": "Along the north promenade stands the Cold Water Refill Terrace."},
+        {"speaker": "Official", "voice_slot": "troy", "line": "Southwest near the bus bay sits the Tactile Luggage Locker Room."},
+        {"speaker": "Official", "voice_slot": "troy", "line": "At the far west end overlooking the river rests the Solar Boat Charging Dock."},
+        {"speaker": "Official", "voice_slot": "troy", "line": "Remember: yellow express boats leave every twenty minutes, green commuter boats depart every twelve minutes, and night cargo barges run after 11:00 PM."}
+      ],
+      "questions": [
+        {"id": "q11", "number": 11, "type": "map_diagram_labelling", "prompt": "East of Ticket Gate: ________ Ramp", "answer": "Covered", "proving_line": "Directly east of the Automated Ticket Gate is the Covered Ramp leading to Berth 1.", "explanation": "Covered Ramp leads to Berth 1."},
+        {"id": "q12", "number": 12, "type": "map_diagram_labelling", "prompt": "North promenade: Cold Water ________ Terrace", "answer": "Refill", "proving_line": "Along the north promenade stands the Cold Water Refill Terrace.", "explanation": "Cold Water Refill Terrace."},
+        {"id": "q13", "number": 13, "type": "map_diagram_labelling", "prompt": "Southwest near bus bay: Tactile Luggage ________ Room", "answer": "Locker", "proving_line": "Southwest near the bus bay sits the Tactile Luggage Locker Room.", "explanation": "Tactile Luggage Locker Room."},
+        {"id": "q14", "number": 14, "type": "map_diagram_labelling", "prompt": "Far west end: Solar Boat ________ Dock", "answer": "Charging", "proving_line": "At the far west end overlooking the river rests the Solar Boat Charging Dock.", "explanation": "Solar Boat Charging Dock."},
+        {"id": "q15", "number": 15, "type": "short_answer", "prompt": "Which numbered berth does the Covered Ramp reach?", "answer": "1", "accepted_variants": ["1", "berth 1", "one"], "proving_line": "...Covered Ramp leading to Berth 1.", "explanation": "Leads to Berth 1."},
+        {"id": "q16", "number": 16, "type": "matching", "prompt": "Match Boat Color — Yellow express boats:", "options": ["Every 20 minutes", "Every 12 minutes", "After 11:00 PM"], "answer": "Every 20 minutes", "proving_line": "...yellow express boats leave every twenty minutes...", "explanation": "Yellow boats every 20 min."},
+        {"id": "q17", "number": 17, "type": "matching", "prompt": "Match Boat Color — Green commuter boats:", "options": ["Every 20 minutes", "Every 12 minutes", "After 11:00 PM"], "answer": "Every 12 minutes", "proving_line": "...green commuter boats depart every twelve minutes...", "explanation": "Green boats every 12 min."},
+        {"id": "q18", "number": 18, "type": "matching", "prompt": "Match Schedule — Night cargo barges:", "options": ["Every 20 minutes", "Every 12 minutes", "After 11:00 PM"], "answer": "After 11:00 PM", "proving_line": "...and night cargo barges run after 11:00 PM.", "explanation": "Cargo barges run after 11:00 PM."},
+        {"id": "q19", "number": 19, "type": "multiple_choice", "prompt": "What sits directly beside the Luggage Locker Room?", "options": ["Bus bay", "Museum hall", "Fuel depot"], "answer": "Bus bay", "proving_line": "Southwest near the bus bay sits the Tactile Luggage Locker Room.", "explanation": "Near the bus bay."},
+        {"id": "q20", "number": 20, "type": "sentence_completion", "prompt": "Commuter boats leave every ________ minutes.", "answer": "12", "accepted_variants": ["12", "twelve"], "proving_line": "...green commuter boats depart every twelve minutes...", "explanation": "Every twelve minutes."}
+      ]
+    },
+    {
+      "part_number": 3,
+      "title": "Part 3: Local Oral History Archive Project",
+      "context": "Two humanities students discuss interview ethics and recording logistics with a supervisor.",
+      "segments": [
+        {"speaker": "StudentA", "voice_slot": "autumn", "line": "Dr. Sen, we interviewed twelve retired boatbuilders for our oral history project."},
+        {"speaker": "Supervisor", "voice_slot": "troy", "line": "How did your four-step archiving workflow go?"},
+        {"speaker": "StudentB", "voice_slot": "austin", "line": "Step 1 collects signed consent forms; Step 2 records uncompressed WAV audio; Step 3 tags dialect terms; Step 4 uploads transcripts to the public catalog."},
+        {"speaker": "StudentA", "voice_slot": "autumn", "line": "At first, ceiling fan hum ruined two recordings until we placed wool blankets behind the table to absorb echoes."},
+        {"speaker": "Supervisor", "voice_slot": "troy", "line": "Good fix! For your appendix, highlight how the craftsmen remembered bamboo sails vanishing after 1978 when small diesel engines arrived."}
+      ],
+      "questions": [
+        {"id": "q21", "number": 21, "type": "short_answer", "prompt": "How many retired boatbuilders were interviewed?", "answer": "12", "accepted_variants": ["12", "twelve"], "proving_line": "...we interviewed twelve retired boatbuilders...", "explanation": "Twelve boatbuilders."},
+        {"id": "q22", "number": 22, "type": "flow_chart_completion", "prompt": "Step 1: Collect signed ________ forms.", "answer": "consent", "proving_line": "Step 1 collects signed consent forms...", "explanation": "Signed consent forms."},
+        {"id": "q23", "number": 23, "type": "flow_chart_completion", "prompt": "Step 2: Record uncompressed ________ audio.", "answer": "WAV", "accepted_variants": ["wav"], "proving_line": "...Step 2 records uncompressed WAV audio...", "explanation": "Uncompressed WAV."},
+        {"id": "q24", "number": 24, "type": "flow_chart_completion", "prompt": "Step 3: Tag regional ________ terms.", "answer": "dialect", "proving_line": "...Step 3 tags dialect terms...", "explanation": "Dialect terms."},
+        {"id": "q25", "number": 25, "type": "flow_chart_completion", "prompt": "Step 4: Upload transcripts to the public ________.", "answer": "catalog", "accepted_variants": ["catalog", "catalogue"], "proving_line": "...Step 4 uploads transcripts to the public catalog.", "explanation": "Public catalog."},
+        {"id": "q26", "number": 26, "type": "multiple_choice", "prompt": "What initially spoiled two interviews?", "options": ["Traffic sirens", "Ceiling fan hum", "Dead batteries"], "answer": "Ceiling fan hum", "proving_line": "At first, ceiling fan hum ruined two recordings...", "explanation": "Ceiling fan hum."},
+        {"id": "q27", "number": 27, "type": "short_answer", "prompt": "What household item damped room echo? (2 words)", "answer": "wool blankets", "proving_line": "...until we placed wool blankets behind the table to absorb echoes.", "explanation": "Wool blankets absorbed echoes."},
+        {"id": "q28", "number": 28, "type": "note_completion", "prompt": "Material used in historic boat sails: ________", "answer": "bamboo", "proving_line": "...how the craftsmen remembered bamboo sails vanishing...", "explanation": "Bamboo sails."},
+        {"id": "q29", "number": 29, "type": "short_answer", "prompt": "After which year did traditional sails largely disappear?", "answer": "1978", "proving_line": "...vanishing after 1978 when small diesel engines arrived.", "explanation": "After 1978."},
+        {"id": "q30", "number": 30, "type": "sentence_completion", "prompt": "Small ________ engines replaced traditional river sails.", "answer": "diesel", "proving_line": "...when small diesel engines arrived.", "explanation": "Small diesel engines."}
+      ]
+    },
+    {
+      "part_number": 4,
+      "title": "Part 4: Salt-Tolerant Rice Cultivation Lecture",
+      "context": "An agronomist explains coping with rising soil salinity along tropical river deltas.",
+      "segments": [
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "During dry winter months, seawater pushes far inland along shrinking delta tributaries, raising topsoil salinity across coastal farms."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Ordinary high-yield rice varieties wilt quickly once soil electrical conductivity exceeds four decisiemens per meter."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Fortunately, plant breeders crossed resilient wild delta landraces with modern short-stem cultivars to balance yield and salt tolerance."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Three adaptations matter most: exporting excess sodium ions into older outer leaves, building deeper tap roots, and maturing in just one hundred five days before peak April salinity hits."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Paired with raised perimeter embankments and stored monsoon pond water, pilot cooperatives boosted dry-season harvests by thirty-eight percent."}
+      ],
+      "questions": [
+        {"id": "q31", "number": 31, "type": "summary_completion", "prompt": "In dry winter months, inland seawater raises ________ salinity on farms.", "answer": "topsoil", "proving_line": "...raising topsoil salinity across coastal farms.", "explanation": "Raises topsoil salinity."},
+        {"id": "q32", "number": 32, "type": "short_answer", "prompt": "Above how many decisiemens per meter do standard rice varieties wilt?", "answer": "4", "accepted_variants": ["4", "four"], "proving_line": "...exceeds four decisiemens per meter.", "explanation": "Exceeds four."},
+        {"id": "q33", "number": 33, "type": "sentence_completion", "prompt": "Breeders crossed wild landraces with modern ________-stem cultivars.", "answer": "short", "proving_line": "... breeders crossed resilient wild delta landraces with modern short-stem cultivars...", "explanation": "Short-stem cultivars."},
+        {"id": "q34", "number": 34, "type": "note_completion", "prompt": "Adaptation 1: Plant stores excess sodium in older ________ leaves.", "answer": "outer", "proving_line": "...exporting excess sodium ions into older outer leaves...", "explanation": "Older outer leaves."},
+        {"id": "q35", "number": 35, "type": "note_completion", "prompt": "Adaptation 2: Plants grow deeper ________ roots.", "answer": "tap", "proving_line": "...building deeper tap roots...", "explanation": "Deeper tap roots."},
+        {"id": "q36", "number": 36, "type": "short_answer", "prompt": "How many days does the resilient cultivar take to mature?", "answer": "105", "accepted_variants": ["105", "one hundred five", "105 days"], "proving_line": "...maturing in just one hundred five days...", "explanation": "105 days."},
+        {"id": "q37", "number": 37, "type": "sentence_completion", "prompt": "Early harvest beats peak salinity in the month of ________.", "answer": "April", "proving_line": "...before peak April salinity hits.", "explanation": "Peak April salinity."},
+        {"id": "q38", "number": 38, "type": "note_completion", "prompt": "Physical farm defense: raised perimeter ________.", "answer": "embankments", "proving_line": "Paired with raised perimeter embankments and stored monsoon pond water...", "explanation": "Raised embankments."},
+        {"id": "q39", "number": 39, "type": "note_completion", "prompt": "Fresh irrigation source kept from wet season: stored monsoon ________ water.", "answer": "pond", "proving_line": "...and stored monsoon pond water...", "explanation": "Monsoon pond water."},
+        {"id": "q40", "number": 40, "type": "short_answer", "prompt": "By what percent did pilot cooperatives lift dry-season harvests?", "answer": "38%", "accepted_variants": ["38", "38%", "thirty-eight"], "proving_line": "...pilot cooperatives boosted dry-season harvests by thirty-eight percent.", "explanation": "38% harvest gain."}
+      ]
+    }
+  ]
+}

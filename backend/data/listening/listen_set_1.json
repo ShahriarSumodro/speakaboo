@@ -1,0 +1,121 @@
+{
+  "id": "listen_set_1",
+  "title": "IELTS Listening Test 1 — Urban Spaces & Coastal Science",
+  "bangla_title": "আইইএলটিএস লিসেনিং টেস্ট ১ — শহর ও উপকূলীয় বিজ্ঞান",
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "Part 1: Harbor Cycle Club Registration",
+      "context": "A new resident phones a coordinator to join a weekend cycling club.",
+      "segments": [
+        {"speaker": "Coordinator", "voice_slot": "autumn", "line": "Good morning, Harbor Cycle Club reception. My name is Maya speaking."},
+        {"speaker": "Caller", "voice_slot": "austin", "line": "Hi Maya, I just moved near the port and want to register for Saturday group rides. My full name is Tariq Hossain."},
+        {"speaker": "Coordinator", "voice_slot": "autumn", "line": "Welcome, Tariq! Could you confirm your flat street address? Look up our post code zone first."},
+        {"speaker": "Caller", "voice_slot": "austin", "line": "Sure, it is 48 Crescent Lane, flat 3B."},
+        {"speaker": "Coordinator", "voice_slot": "autumn", "line": "Got it, 48 Crescent Lane. Which ride speed group suits your pace right now? Beginners ride 15 kilometers, Intermediate 28 kilometers, and Coastal Endurance 45 kilometers."},
+        {"speaker": "Caller", "voice_slot": "austin", "line": "Let me start with the Intermediate distance of 28 kilometers before moving up."},
+        {"speaker": "Coordinator", "voice_slot": "autumn", "line": "Smart choice. Please bring a working front white light and meet behind the Ferry Pavilion by 6:45 AM sharp."},
+        {"speaker": "Caller", "voice_slot": "austin", "line": "What is the annual membership fee, and can I pay by card?"},
+        {"speaker": "Coordinator", "voice_slot": "autumn", "line": "Membership costs 1,200 Taka for twelve months. That covers emergency roadside repair plus quarterly brake tune-ups, and card or mobile transfer is fine. Do you have any medical allergy we should note?"},
+        {"speaker": "Caller", "voice_slot": "austin", "line": "Only mild dust sensitivity; I carry my own inhaler. Oh, and my emergency contact phone ends in 9421."},
+        {"speaker": "Coordinator", "voice_slot": "autumn", "line": "Perfect, I also added Tuesday evening tire-patching workshops to your welcome email. You are all booked for Saturday."}
+      ],
+      "questions": [
+        {"id": "q1", "number": 1, "type": "form_completion", "prompt": "Applicant surname: Tariq ________", "answer": "Hossain", "proving_line": "My full name is Tariq Hossain.", "explanation": "Caller states his full name is Tariq Hossain."},
+        {"id": "q2", "number": 2, "type": "form_completion", "prompt": "Street address: 48 ________ Lane", "answer": "Crescent", "proving_line": "Sure, it is 48 Crescent Lane, flat 3B.", "explanation": "Street name stated is Crescent Lane."},
+        {"id": "q3", "number": 3, "type": "form_completion", "prompt": "Flat number: ________", "answer": "3B", "proving_line": "Sure, it is 48 Crescent Lane, flat 3B.", "explanation": "Caller specifies flat 3B."},
+        {"id": "q4", "number": 4, "type": "table_completion", "prompt": "Chosen speed group distance: ________ kilometers", "answer": "28", "proving_line": "Let me start with the Intermediate distance of 28 kilometers before moving up.", "explanation": "Intermediate group is 28 kilometers."},
+        {"id": "q5", "number": 5, "type": "note_completion", "prompt": "Required safety item to bring: a working front ________ light", "answer": "white", "proving_line": "Please bring a working front white light and meet behind the Ferry Pavilion by 6:45 AM sharp.", "explanation": "A working front white light is required."},
+        {"id": "q6", "number": 6, "type": "note_completion", "prompt": "Saturday meeting point: behind the ________ Pavilion", "answer": "Ferry", "proving_line": "Please bring a working front white light and meet behind the Ferry Pavilion by 6:45 AM sharp.", "explanation": "Meeting point is behind the Ferry Pavilion."},
+        {"id": "q7", "number": 7, "type": "short_answer", "prompt": "Write a time: What time do Saturday rides assemble?", "answer": "6:45 AM", "accepted_variants": ["6:45", "6.45 am", "6:45 am"], "proving_line": "...meet behind the Ferry Pavilion by 6:45 AM sharp.", "explanation": "Riders meet at 6:45 AM."},
+        {"id": "q8", "number": 8, "type": "table_completion", "prompt": "Annual fee: ________ Taka", "answer": "1200", "accepted_variants": ["1,200", "1200"], "proving_line": "Membership costs 1,200 Taka for twelve months.", "explanation": "Fee is 1,200 Taka."},
+        {"id": "q9", "number": 9, "type": "short_answer", "prompt": "Write ONE WORD ONLY: Which quarterly bike service is included in membership?", "answer": "brake", "accepted_variants": ["brake", "brakes"], "proving_line": "That covers emergency roadside repair plus quarterly brake tune-ups, and card or mobile transfer is fine.", "explanation": "Quarterly brake tune-ups are included."},
+        {"id": "q10", "number": 10, "type": "form_completion", "prompt": "Extra weekday session listed in welcome email: Tuesday ________-patching workshop", "answer": "tire", "accepted_variants": ["tire", "tyre"], "proving_line": "Perfect, I also added Tuesday evening tire-patching workshops to your welcome email.", "explanation": "Workshop focuses on tire-patching."}
+      ]
+    },
+    {
+      "part_number": 2,
+      "title": "Part 2: Riverside Book Pavilion Orientation",
+      "context": "A staff volunteer gives a floor-plan briefing to new members at a community library.",
+      "segments": [
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Welcome everyone to Riverside Book Pavilion. Let us check the map on your leaflet so you know each zone."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Right inside the Main Glass Entrance, turn immediately left toward the River Window to find the Daily Newspapers Desk."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Directly opposite the Main Entrance across the central rug stands our Quiet Reading Rotunda."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Walk east past the timber staircase and you will see Zone C: Audio & Braille Booths equipped with tactile headphones."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Behind those booths on the northeast corner sits the Local Archives Vault, which keeps historical ferry logbooks."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Now remember our four house rules. First, our borrowing allowance lets adult members check out up to eight printed books for three weeks."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Second, phone calls are permitted only in the Balcony Alcove upstairs."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Third, Thursday evening book clubs feature author talks, whereas Sunday mornings run Teen Debate Circles."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Finally, volunteer desk shifts last four hours, and anyone helping twice a month earns free printing credits."}
+      ],
+      "questions": [
+        {"id": "q11", "number": 11, "type": "map_diagram_labelling", "prompt": "Map Label (Left of entrance beside River Window): ________ Desk", "answer": "Daily Newspapers", "accepted_variants": ["daily newspapers", "newspapers", "newspaper"], "proving_line": "Right inside the Main Glass Entrance, turn immediately left toward the River Window to find the Daily Newspapers Desk.", "explanation": "Immediately left sits the Daily Newspapers Desk."},
+        {"id": "q12", "number": 12, "type": "map_diagram_labelling", "prompt": "Map Label (Opposite entrance across central rug): ________ Rotunda", "answer": "Quiet Reading", "accepted_variants": ["quiet reading"], "proving_line": "Directly opposite the Main Entrance across the central rug stands our Quiet Reading Rotunda.", "explanation": "Quiet Reading Rotunda stands opposite the entrance."},
+        {"id": "q13", "number": 13, "type": "map_diagram_labelling", "prompt": "Map Label (East past timber staircase — Zone C): ________ Booths", "answer": "Audio & Braille", "accepted_variants": ["audio & braille", "audio and braille", "braille"], "proving_line": "Walk east past the timber staircase and you will see Zone C: Audio & Braille Booths equipped with tactile headphones.", "explanation": "Zone C houses Audio & Braille Booths."},
+        {"id": "q14", "number": 14, "type": "map_diagram_labelling", "prompt": "Map Label (Northeast corner): ________ Vault", "answer": "Local Archives", "accepted_variants": ["local archives", "archives"], "proving_line": "Behind those booths on the northeast corner sits the Local Archives Vault, which keeps historical ferry logbooks.", "explanation": "Local Archives Vault is in the northeast corner."},
+        {"id": "q15", "number": 15, "type": "multiple_choice", "prompt": "What historic items are kept inside the Local Archives Vault?", "options": ["Old cinema posters", "Historical ferry logbooks", "City tax maps"], "answer": "Historical ferry logbooks", "proving_line": "...Local Archives Vault, which keeps historical ferry logbooks.", "explanation": "The vault preserves historical ferry logbooks."},
+        {"id": "q16", "number": 16, "type": "short_answer", "prompt": "How many printed books may adult members borrow at once?", "answer": "8", "accepted_variants": ["8", "eight"], "proving_line": "First, our borrowing allowance lets adult members check out up to eight printed books for three weeks.", "explanation": "Borrowing limit is eight printed books."},
+        {"id": "q17", "number": 17, "type": "sentence_completion", "prompt": "Members may take phone calls only in the ________ upstairs.", "answer": "Balcony Alcove", "accepted_variants": ["balcony alcove", "balcony"], "proving_line": "Second, phone calls are permitted only in the Balcony Alcove upstairs.", "explanation": "Phone calls are restricted to the Balcony Alcove."},
+        {"id": "q18", "number": 18, "type": "matching", "prompt": "Match Day to Program — Thursday evenings:", "options": ["Author talks", "Teen Debate Circles", "Silent study"], "answer": "Author talks", "proving_line": "Third, Thursday evening book clubs feature author talks, whereas Sunday mornings run Teen Debate Circles.", "explanation": "Thursday evenings feature author talks."},
+        {"id": "q19", "number": 19, "type": "matching", "prompt": "Match Day to Program — Sunday mornings:", "options": ["Author talks", "Teen Debate Circles", "Repair cafe"], "answer": "Teen Debate Circles", "proving_line": "...whereas Sunday mornings run Teen Debate Circles.", "explanation": "Sunday mornings host Teen Debate Circles."},
+        {"id": "q20", "number": 20, "type": "multiple_choice", "prompt": "What reward do twice-monthly volunteers receive?", "options": ["Free café vouchers", "Free printing credits", "Extra borrowing weeks"], "answer": "Free printing credits", "proving_line": "...anyone helping twice a month earns free printing credits.", "explanation": "Twice-monthly volunteers earn free printing credits."}
+      ]
+    },
+    {
+      "part_number": 3,
+      "title": "Part 3: Campus Soil Sensors Research Discussion",
+      "context": "Two engineering students (Nadia and Sami) review their field sensor prototype with a tutor.",
+      "segments": [
+        {"speaker": "Nadia", "voice_slot": "autumn", "line": "Dr. Alam, Sami and I finished calibrating the low-cost moisture probes for our campus garden trial."},
+        {"speaker": "Tutor", "voice_slot": "troy", "line": "Great progress! Which step in the data collection workflow caused the trickiest error last week?"},
+        {"speaker": "Sami", "voice_slot": "austin", "line": "Step two: rainwater leaked into the battery casing until we sealed the joint with silicone tape."},
+        {"speaker": "Nadia", "voice_slot": "autumn", "line": "Right, let us walk through our clean four-step flow chart: First, probes log soil moisture every thirty minutes; next, the solar logger compresses daily readings; third, Bluetooth syncs logs to our tablet; and fourth, an alert flags dry roots."},
+        {"speaker": "Tutor", "voice_slot": "troy", "line": "Comparing the three probe coatings you tested — bare copper, stainless steel, and graphite — which gave the steadiest signal?"},
+        {"speaker": "Nadia", "voice_slot": "autumn", "line": "Stainless steel showed zero drift over fourteen days, whereas bare copper corroded rapidly and graphite readings dropped slightly after heavy fertilizer."},
+        {"speaker": "Sami", "voice_slot": "austin", "line": "Even so, I expected the solar battery to fail on cloudy days, yet it held charge for six straight overcast mornings."},
+        {"speaker": "Tutor", "voice_slot": "troy", "line": "Good observation. Before submitting your poster, make sure your summary labels chart axes in volumetric percentage rather than raw voltage."}
+      ],
+      "questions": [
+        {"id": "q21", "number": 21, "type": "multiple_choice", "prompt": "Why did the prototype suffer an error in week one?", "options": ["Weak Bluetooth range", "Rainwater entered the battery casing", "Loose soil cables"], "answer": "Rainwater entered the battery casing", "proving_line": "Step two: rainwater leaked into the battery casing until we sealed the joint with silicone tape.", "explanation": "Rainwater leaked into the battery casing."},
+        {"id": "q22", "number": 22, "type": "short_answer", "prompt": "What material fixed the casing leak? (2 words)", "answer": "silicone tape", "accepted_variants": ["silicone tape", "silicone"], "proving_line": "...until we sealed the joint with silicone tape.", "explanation": "Silicone tape sealed the joint."},
+        {"id": "q23", "number": 23, "type": "flow_chart_completion", "prompt": "Flow-Chart Step 1: Probes log soil moisture every ________ minutes.", "answer": "30", "accepted_variants": ["30", "thirty"], "proving_line": "First, probes log soil moisture every thirty minutes...", "explanation": "Readings happen every thirty minutes."},
+        {"id": "q24", "number": 24, "type": "flow_chart_completion", "prompt": "Flow-Chart Step 2: Solar logger compresses ________ readings.", "answer": "daily", "proving_line": "...next, the solar logger compresses daily readings...", "explanation": "Daily readings are compressed."},
+        {"id": "q25", "number": 25, "type": "flow_chart_completion", "prompt": "Flow-Chart Step 3: ________ syncs logs to tablet.", "answer": "Bluetooth", "accepted_variants": ["bluetooth"], "proving_line": "...third, Bluetooth syncs logs to our tablet...", "explanation": "Bluetooth syncs logs."},
+        {"id": "q26", "number": 26, "type": "matching", "prompt": "Match Coating to Result — Bare copper:", "options": ["Zero drift for 14 days", "Corroded rapidly", "Dropped after fertilizer"], "answer": "Corroded rapidly", "proving_line": "Stainless steel showed zero drift over fourteen days, whereas bare copper corroded rapidly...", "explanation": "Bare copper corroded rapidly."},
+        {"id": "q27", "number": 27, "type": "matching", "prompt": "Match Coating to Result — Stainless steel:", "options": ["Zero drift for 14 days", "Corroded rapidly", "Dropped after fertilizer"], "answer": "Zero drift for 14 days", "proving_line": "Stainless steel showed zero drift over fourteen days...", "explanation": "Stainless steel had zero drift."},
+        {"id": "q28", "number": 28, "type": "matching", "prompt": "Match Coating to Result — Graphite:", "options": ["Zero drift for 14 days", "Corroded rapidly", "Dropped after fertilizer"], "answer": "Dropped after fertilizer", "proving_line": "...and graphite readings dropped slightly after heavy fertilizer.", "explanation": "Graphite dropped slightly after fertilizer."},
+        {"id": "q29", "number": 29, "type": "multiple_choice", "prompt": "What surprised Sami about the solar battery?", "options": ["It stayed charged across six overcast days", "It heated up too fast", "It cost twice as much"], "answer": "It stayed charged across six overcast days", "proving_line": "...yet it held charge for six straight overcast mornings.", "explanation": "It held charge across six cloudy mornings."},
+        {"id": "q30", "number": 30, "type": "sentence_completion", "prompt": "The tutor advises labeling chart axes in ________ rather than raw voltage.", "answer": "volumetric percentage", "accepted_variants": ["volumetric percentage", "percentage"], "proving_line": "...make sure your summary labels chart axes in volumetric percentage rather than raw voltage.", "explanation": "Volumetric percentage is advised."}
+      ]
+    },
+    {
+      "part_number": 4,
+      "title": "Part 4: Urban Sponge Streets Lecture",
+      "context": "A civil engineering lecturer explains flood-resilient street design in coastal cities.",
+      "segments": [
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Today we examine how rapidly growing delta cities manage monsoon downpours using so-called sponge streets."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Historically, engineers relied on impervious concrete channels designed to push storm water quickly into nearby rivers."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Unfortunately, sealed pavement increases peak runoff speed, which overwhelms low-lying neighborhood drains during extreme tides."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Modern sponge streets reverse this logic through three layered zones."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "On the surface, interlocking permeable pavers let rainfall slip through narrow sand joints instead of pooling on tarmac."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Beneath the joints sits a crushed granite sub-base capable of storing up to thirty-five percent of its volume in water temporarily."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Along the curb, recessed bioswale planters capture oil residue and filter heavy metals through deep-rooted sedge grasses."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "A five-year pilot along Khulna's Market Avenue reduced street ponding duration by sixty percent while lowering afternoon air temperature by two degrees."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Critics rightly warn that vacuum sweepers must clear surface silt every six months; otherwise clogged joints stop absorbing storms."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Even accounting for sweeping costs, municipalities save money overall because fewer road surfaces crack under standing floodwater."}
+      ],
+      "questions": [
+        {"id": "q31", "number": 31, "type": "summary_completion", "prompt": "Traditional concrete channels aimed to move rainwater rapidly into nearby ________.", "answer": "rivers", "proving_line": "Historically, engineers relied on impervious concrete channels designed to push storm water quickly into nearby rivers.", "explanation": "Channels pushed water into nearby rivers."},
+        {"id": "q32", "number": 32, "type": "note_completion", "prompt": "Problem with sealed roads: faster peak ________ overwhelms drains.", "answer": "runoff", "proving_line": "Unfortunately, sealed pavement increases peak runoff speed, which overwhelms low-lying neighborhood drains during extreme tides.", "explanation": "Faster peak runoff overwhelms drains."},
+        {"id": "q33", "number": 33, "type": "note_completion", "prompt": "Surface layer uses permeable pavers with narrow ________ joints.", "answer": "sand", "proving_line": "On the surface, interlocking permeable pavers let rainfall slip through narrow sand joints instead of pooling on tarmac.", "explanation": "Joints are filled with narrow sand."},
+        {"id": "q34", "number": 34, "type": "sentence_completion", "prompt": "Crushed ________ sub-base holds temporary floodwater below the road.", "answer": "granite", "proving_line": "Beneath the joints sits a crushed granite sub-base capable of storing up to thirty-five percent of its volume in water temporarily.", "explanation": "Sub-base is crushed granite."},
+        {"id": "q35", "number": 35, "type": "short_answer", "prompt": "What percentage of its volume can the sub-base store?", "answer": "35%", "accepted_variants": ["35", "35%", "thirty-five", "thirty-five percent"], "proving_line": "...capable of storing up to thirty-five percent of its volume in water temporarily.", "explanation": "Stores up to 35% of its volume."},
+        {"id": "q36", "number": 36, "type": "summary_completion", "prompt": "Curb bioswale planters use deep-rooted ________ grasses to trap heavy metals.", "answer": "sedge", "proving_line": "Along the curb, recessed bioswale planters capture oil residue and filter heavy metals through deep-rooted sedge grasses.", "explanation": "Sedge grasses filter pollutants."},
+        {"id": "q37", "number": 37, "type": "short_answer", "prompt": "By how many percent did Market Avenue reduce street ponding duration?", "answer": "60%", "accepted_variants": ["60", "60%", "sixty", "sixty percent"], "proving_line": "A five-year pilot along Khulna's Market Avenue reduced street ponding duration by sixty percent...", "explanation": "Ponding duration fell by 60%."},
+        {"id": "q38", "number": 38, "type": "note_completion", "prompt": "Additional cooling effect: afternoon air fell by ________ degrees.", "answer": "2", "accepted_variants": ["2", "two"], "proving_line": "...while lowering afternoon air temperature by two degrees.", "explanation": "Air temperature dropped 2 degrees."},
+        {"id": "q39", "number": 39, "type": "sentence_completion", "prompt": "To prevent clogging, vacuum sweepers must clear silt every ________ months.", "answer": "6", "accepted_variants": ["6", "six"], "proving_line": "Critics rightly warn that vacuum sweepers must clear surface silt every six months...", "explanation": "Vacuum sweeping needed every 6 months."},
+        {"id": "q40", "number": 40, "type": "multiple_choice", "prompt": "Why do cities save money despite maintenance sweeping?", "options": ["Electricity costs fall", "Fewer road surfaces crack under floodwater", "Less street lighting is required"], "answer": "Fewer road surfaces crack under floodwater", "proving_line": "...municipalities save money overall because fewer road surfaces crack under standing floodwater.", "explanation": "Reduced cracking from standing floodwater saves repair money."}
+      ]
+    }
+  ]
+}

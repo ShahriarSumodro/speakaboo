@@ -98,3 +98,12 @@
 - **Proof:** `197/197` pytest pass; `check_docs.py` PASSED; `dart analyze` No issues found; `65/65` Flutter tests pass.
 - **Scores:** P3-03 completeness `9.5/10`.
 - **Next:** Execute **P3-04** (IELTS Listening: 4 parts, 40 questions, plays once in Mock mode, all official question types, transcripts & explanations).
+
+## Round 11 — 2026-11-29 (P3-04: IELTS Listening 4x40 Sets, Mock Plays-Once, Multi-Voice Audio & Transcripts)
+- **Actions:**
+  - Authored 4 complete original 4-part, 40-question IELTS Listening tests (`backend/data/listening/listen_set_{1..4}.json`, 160 questions total) covering all 10 official IELTS Listening question types (`multiple_choice`, `matching`, `map_diagram_labelling`, `form_completion`, `note_completion`, `table_completion`, `flow_chart_completion`, `summary_completion`, `sentence_completion`, `short_answer`), every question linked verbatim to a `proving_line` in its dialogue/monologue script.
+  - Built `backend/engine/ielts_listening.py` and `backend/routes/listening_ielts.py` enforcing Mock plays-once locks in SQLite (`listening_play_locks`), multi-voice TTS synthesis (`<= 200` chars via AI Plug Room), post-test approximate band grading & transcript reveal.
+  - Wired Flutter `ielts_listening_models.dart`, `ApiService` endpoints, `IeltsListeningScreen`, and `ielts_listening_test.dart`.
+- **Proof:** `check_docs.py` PASSED; `199/199` pytest pass; `dart analyze` No issues found; `66/66` Flutter tests pass.
+- **Scores:** P3-04 completeness `9.5/10`.
+- **Next:** Execute **P3-05** (IELTS Reading Academic & General 40 Qs, 60 min, all official question types, highlights/notes, proving-sentence explanations).

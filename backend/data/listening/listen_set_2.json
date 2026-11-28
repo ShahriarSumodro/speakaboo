@@ -1,0 +1,111 @@
+{
+  "id": "listen_set_2",
+  "title": "IELTS Listening Test 2 — Community Clinics & Solar Microgrids",
+  "bangla_title": "আইইএলটিএস লিসেনিং টেস্ট ২ — ক্লিনিক ও সোলার মাইক্রোগ্রিড",
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "Part 1: Evening Photography Course Enrolment",
+      "context": "A learner calls an adult education center to reserve a weekend camera workshop.",
+      "segments": [
+        {"speaker": "Admin", "voice_slot": "autumn", "line": "Good afternoon, Crescent Arts Studio. How may I assist you?"},
+        {"speaker": "Caller", "voice_slot": "austin", "line": "Hello, I want to book your Practical Street Photography workshop next month. My name is Farhana Rahman."},
+        {"speaker": "Admin", "voice_slot": "autumn", "line": "Sure, Farhana! Sessions run on Wednesday evenings from 6:30 PM to 8:30 PM in Studio Four."},
+        {"speaker": "Caller", "voice_slot": "austin", "line": "Great! Do beginners need a full mirrorless camera, or can we learn exposure settings on a manual phone mode?"},
+        {"speaker": "Admin", "voice_slot": "autumn", "line": "You may bring either a camera or a smartphone, though we also lend compact tripods during night-walk exercises."},
+        {"speaker": "Caller", "voice_slot": "austin", "line": "That helps! How much does the six-week course cost in total?"},
+        {"speaker": "Admin", "voice_slot": "autumn", "line": "The full tuition is 4,500 Taka, and students showing an ID card receive a fifteen percent discount. Just remember registration closes on October 18."},
+        {"speaker": "Caller", "voice_slot": "austin", "line": "And where is the outdoor portfolio walk held in week five?"},
+        {"speaker": "Admin", "voice_slot": "autumn", "line": "We meet beside the Old Railway Clocktower for golden-hour portraits, then review printed proofs together indoors."}
+      ],
+      "questions": [
+        {"id": "q1", "number": 1, "type": "form_completion", "prompt": "Student name: Farhana ________", "answer": "Rahman", "proving_line": "My name is Farhana Rahman.", "explanation": "Caller gives her surname Rahman."},
+        {"id": "q2", "number": 2, "type": "table_completion", "prompt": "Class day: ________ evenings", "answer": "Wednesday", "proving_line": "Sessions run on Wednesday evenings from 6:30 PM to 8:30 PM in Studio Four.", "explanation": "Classes run on Wednesday evenings."},
+        {"id": "q3", "number": 3, "type": "form_completion", "prompt": "Start time: ________ PM", "answer": "6:30", "accepted_variants": ["6:30", "6.30"], "proving_line": "Sessions run on Wednesday evenings from 6:30 PM to 8:30 PM in Studio Four.", "explanation": "Starts at 6:30 PM."},
+        {"id": "q4", "number": 4, "type": "form_completion", "prompt": "Room: Studio ________", "answer": "Four", "accepted_variants": ["four", "4"], "proving_line": "...in Studio Four.", "explanation": "Held in Studio Four."},
+        {"id": "q5", "number": 5, "type": "note_completion", "prompt": "Borrowed gear available free during night walks: compact ________", "answer": "tripods", "accepted_variants": ["tripod", "tripods"], "proving_line": "...we also lend compact tripods during night-walk exercises.", "explanation": "Compact tripods are lent."},
+        {"id": "q6", "number": 6, "type": "short_answer", "prompt": "How many weeks long is the course?", "answer": "6", "accepted_variants": ["6", "six"], "proving_line": "How much does the six-week course cost in total?", "explanation": "Six weeks long."},
+        {"id": "q7", "number": 7, "type": "table_completion", "prompt": "Standard tuition fee: ________ Taka", "answer": "4500", "accepted_variants": ["4,500", "4500"], "proving_line": "The full tuition is 4,500 Taka...", "explanation": "4,500 Taka tuition."},
+        {"id": "q8", "number": 8, "type": "short_answer", "prompt": "What percentage student discount is offered?", "answer": "15%", "accepted_variants": ["15", "15%", "fifteen", "fifteen percent"], "proving_line": "...students showing an ID card receive a fifteen percent discount.", "explanation": "15% discount."},
+        {"id": "q9", "number": 9, "type": "form_completion", "prompt": "Registration deadline: October ________", "answer": "18", "accepted_variants": ["18", "18th"], "proving_line": "Just remember registration closes on October 18.", "explanation": "October 18 deadline."},
+        {"id": "q10", "number": 10, "type": "note_completion", "prompt": "Week 5 meeting point: Old Railway ________", "answer": "Clocktower", "proving_line": "We meet beside the Old Railway Clocktower for golden-hour portraits...", "explanation": "Old Railway Clocktower."}
+      ]
+    },
+    {
+      "part_number": 2,
+      "title": "Part 2: Botanical Conservatory Tour Guide",
+      "context": "A horticulturist explains the layout and rules of a newly restored glasshouse.",
+      "segments": [
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Welcome inside the Emerald Conservatory! Please hold onto your entrance map while we orient ourselves."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "To the west of the Timber Ticket Lobby lies the Mangrove Mist Tunnel with suspended misting nozzles."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "North of the central koi pond stands our Spice & Cinnamon Wing, donated by local growers."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Behind the Spice Wing on the upper gallery sits the Seed Bank Archive behind tempered glass."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "And toward the east gate is the Rooftop Rain Tank feeding gravity irrigation."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Notice our three seasonal events: January features Orchid Pollinators, April highlights Edible Herbs, and November showcases Monsoon Ferns."},
+        {"speaker": "Guide", "voice_slot": "troy", "line": "Remember: flash photography damages delicate leaf pigments, so please switch flash off before taking photos."}
+      ],
+      "questions": [
+        {"id": "q11", "number": 11, "type": "map_diagram_labelling", "prompt": "Map Label (West of Lobby): ________ Tunnel", "answer": "Mangrove Mist", "proving_line": "To the west of the Timber Ticket Lobby lies the Mangrove Mist Tunnel...", "explanation": "Mangrove Mist Tunnel lies west."},
+        {"id": "q12", "number": 12, "type": "map_diagram_labelling", "prompt": "Map Label (North of koi pond): ________ Wing", "answer": "Spice & Cinnamon", "accepted_variants": ["spice & cinnamon", "spice and cinnamon"], "proving_line": "North of the central koi pond stands our Spice & Cinnamon Wing...", "explanation": "Spice & Cinnamon Wing is north."},
+        {"id": "q13", "number": 13, "type": "map_diagram_labelling", "prompt": "Map Label (Upper gallery): ________ Archive", "answer": "Seed Bank", "proving_line": "Behind the Spice Wing on the upper gallery sits the Seed Bank Archive behind tempered glass.", "explanation": "Seed Bank Archive on upper gallery."},
+        {"id": "q14", "number": 14, "type": "map_diagram_labelling", "prompt": "Map Label (East gate): ________ Tank", "answer": "Rooftop Rain", "proving_line": "And toward the east gate is the Rooftop Rain Tank feeding gravity irrigation.", "explanation": "Rooftop Rain Tank toward east gate."},
+        {"id": "q15", "number": 15, "type": "matching", "prompt": "Match Season — January:", "options": ["Orchid Pollinators", "Edible Herbs", "Monsoon Ferns"], "answer": "Orchid Pollinators", "proving_line": "January features Orchid Pollinators...", "explanation": "January: Orchid Pollinators."},
+        {"id": "q16", "number": 16, "type": "matching", "prompt": "Match Season — April:", "options": ["Orchid Pollinators", "Edible Herbs", "Monsoon Ferns"], "answer": "Edible Herbs", "proving_line": "...April highlights Edible Herbs...", "explanation": "April: Edible Herbs."},
+        {"id": "q17", "number": 17, "type": "matching", "prompt": "Match Season — November:", "options": ["Orchid Pollinators", "Edible Herbs", "Monsoon Ferns"], "answer": "Monsoon Ferns", "proving_line": "...and November showcases Monsoon Ferns.", "explanation": "November: Monsoon Ferns."},
+        {"id": "q18", "number": 18, "type": "multiple_choice", "prompt": "How does the Rooftop Rain Tank supply water?", "options": ["Diesel pumps", "Gravity irrigation", "Manual buckets"], "answer": "Gravity irrigation", "proving_line": "...feeding gravity irrigation.", "explanation": "Uses gravity irrigation."},
+        {"id": "q19", "number": 19, "type": "short_answer", "prompt": "What material encloses the Seed Bank Archive? (2 words)", "answer": "tempered glass", "proving_line": "...sits the Seed Bank Archive behind tempered glass.", "explanation": "Enclosed behind tempered glass."},
+        {"id": "q20", "number": 20, "type": "sentence_completion", "prompt": "Visitors must disable camera ________ to protect delicate leaf pigments.", "answer": "flash", "proving_line": "Remember: flash photography damages delicate leaf pigments, so please switch flash off before taking photos.", "explanation": "Switch camera flash off."}
+      ]
+    },
+    {
+      "part_number": 3,
+      "title": "Part 3: Rural Microgrid Peer Review",
+      "context": "Two electrical engineering seniors compare village solar microgrid data with a mentor.",
+      "segments": [
+        {"speaker": "Rafi", "voice_slot": "austin", "line": "Professor Karim, our island microgrid simulation tracks how solar panels power ice-making machines for fishing boats."},
+        {"speaker": "Prof", "voice_slot": "autumn", "line": "Good topic! Look at your battery bank choice first: lead-acid versus lithium iron phosphate."},
+        {"speaker": "Mina", "voice_slot": "autumn", "line": "Lead-acid batteries cost less initially, yet heat above 35 Celsius cuts their lifespan sharply. Lithium iron phosphate costs forty percent more upfront but lasts nearly three times longer."},
+        {"speaker": "Rafi", "voice_slot": "austin", "line": "Look at our four-stage control loop: Stage 1 measures morning irradiance; Stage 2 fills thermal ice tanks; Stage 3 shifts surplus wattage to water pumps; Stage 4 limits evening clinic backup reserves."},
+        {"speaker": "Prof", "voice_slot": "autumn", "line": "Which household meter issue skewed last month's log?"},
+        {"speaker": "Mina", "voice_slot": "autumn", "line": "Two faulty relays misread refrigerator start surges until we swapped in optical sensors. Before writing chapter four, remember to benchmark peak evening clinic demand separately."}
+      ],
+      "questions": [
+        {"id": "q21", "number": 21, "type": "multiple_choice", "prompt": "What business activity relies directly on the island solar grid?", "options": ["Brick kilns", "Ice-making for fishing boats", "Textile looms"], "answer": "Ice-making for fishing boats", "proving_line": "...how solar panels power ice-making machines for fishing boats.", "explanation": "Powers ice-making for fishing boats."},
+        {"id": "q22", "number": 22, "type": "short_answer", "prompt": "Above what Celsius temperature do lead-acid batteries lose lifespan quickly?", "answer": "35", "accepted_variants": ["35", "35c", "35 celsius"], "proving_line": "...heat above 35 Celsius cuts their lifespan sharply.", "explanation": "Above 35 Celsius."},
+        {"id": "q23", "number": 23, "type": "sentence_completion", "prompt": "Lithium iron phosphate costs ________ percent more initially.", "answer": "40", "accepted_variants": ["40", "forty", "40%"], "proving_line": "Lithium iron phosphate costs forty percent more upfront...", "explanation": "Forty percent more."},
+        {"id": "q24", "number": 24, "type": "flow_chart_completion", "prompt": "Stage 1 measures morning ________.", "answer": "irradiance", "proving_line": "Stage 1 measures morning irradiance...", "explanation": "Measures irradiance."},
+        {"id": "q25", "number": 25, "type": "flow_chart_completion", "prompt": "Stage 2 fills ________ ice tanks.", "answer": "thermal", "proving_line": "Stage 2 fills thermal ice tanks...", "explanation": "Fills thermal ice tanks."},
+        {"id": "q26", "number": 26, "type": "flow_chart_completion", "prompt": "Stage 3 shifts surplus wattage to ________.", "answer": "water pumps", "accepted_variants": ["water pumps", "pumps"], "proving_line": "Stage 3 shifts surplus wattage to water pumps...", "explanation": "Powers water pumps."},
+        {"id": "q27", "number": 27, "type": "flow_chart_completion", "prompt": "Stage 4 protects evening ________ backup reserves.", "answer": "clinic", "proving_line": "Stage 4 limits evening clinic backup reserves.", "explanation": "Protects clinic reserves."},
+        {"id": "q28", "number": 28, "type": "multiple_choice", "prompt": "What caused last month's logging error?", "options": ["Two faulty relays misread start surges", "Broken roof brackets", "Cloud cover"], "answer": "Two faulty relays misread start surges", "proving_line": "Two faulty relays misread refrigerator start surges until we swapped in optical sensors.", "explanation": "Faulty relays misread start surges."},
+        {"id": "q29", "number": 29, "type": "short_answer", "prompt": "Which new sensor fixed the surge log? (2 words)", "answer": "optical sensors", "proving_line": "...until we swapped in optical sensors.", "explanation": "Optical sensors fixed it."},
+        {"id": "q30", "number": 30, "type": "note_completion", "prompt": "Action item for chapter four: benchmark peak evening ________ demand separately.", "answer": "clinic", "proving_line": "...remember to benchmark peak evening clinic demand separately.", "explanation": "Benchmark clinic demand separately."}
+      ]
+    },
+    {
+      "part_number": 4,
+      "title": "Part 4: Urban Bird Migration Corridors",
+      "context": "An ornithologist lectures on helping migratory birds survive high-rise glass cities.",
+      "segments": [
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Every autumn, millions of night-migrating songbirds cross densely lit metropolitan skylines along ancient flyways."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Bright commercial floodlights disorient birds using star cues, drawing flocks repeatedly into glass office towers."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Fortunately, two low-cost design shifts cut window strikes by over eighty percent in multi-city studies."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "First, ceramic dot patterns spaced five centimeters apart signal a solid barrier visible even in bright sunlight."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Second, voluntary 'Lights Out' pledges turn off decorative facade beacons between midnight and 5:00 AM during migration peaks."},
+        {"speaker": "Lecturer", "voice_slot": "troy", "line": "Rooftop native shrubs, especially winterberry bushes, offer tired migrants crucial protein-rich insects and cover before dawn."}
+      ],
+      "questions": [
+        {"id": "q31", "number": 31, "type": "summary_completion", "prompt": "Night-migrating songbirds rely naturally on ________ cues to navigate.", "answer": "star", "accepted_variants": ["star", "stars"], "proving_line": "Bright commercial floodlights disorient birds using star cues...", "explanation": "Birds navigate using star cues."},
+        {"id": "q32", "number": 32, "type": "note_completion", "prompt": "Main city hazard: bright commercial ________ attract birds toward glass towers.", "answer": "floodlights", "accepted_variants": ["floodlights", "floodlight"], "proving_line": "Bright commercial floodlights disorient birds using star cues, drawing flocks repeatedly into glass office towers.", "explanation": "Commercial floodlights disorient flocks."},
+        {"id": "q33", "number": 33, "type": "short_answer", "prompt": "By over what percent do low-cost design shifts cut strikes?", "answer": "80%", "accepted_variants": ["80", "80%", "eighty", "eighty percent"], "proving_line": "...cut window strikes by over eighty percent in multi-city studies.", "explanation": "Over eighty percent reduction."},
+        {"id": "q34", "number": 34, "type": "sentence_completion", "prompt": "Architectural glass uses ________ dot patterns to mark windows cleanly.", "answer": "ceramic", "proving_line": "First, ceramic dot patterns spaced five centimeters apart signal a solid barrier...", "explanation": "Ceramic dot patterns."},
+        {"id": "q35", "number": 35, "type": "short_answer", "prompt": "How many centimeters apart are the window dots spaced?", "answer": "5", "accepted_variants": ["5", "five"], "proving_line": "...spaced five centimeters apart...", "explanation": "Five centimeters apart."},
+        {"id": "q36", "number": 36, "type": "note_completion", "prompt": "Name of lighting campaign: Lights ________", "answer": "Out", "accepted_variants": ["out"], "proving_line": "Second, voluntary 'Lights Out' pledges...", "explanation": "Campaign is called 'Lights Out'."},
+        {"id": "q37", "number": 37, "type": "table_completion", "prompt": "Decorative lights stay off from midnight until ________ AM.", "answer": "5:00", "accepted_variants": ["5:00", "5", "5 am"], "proving_line": "...between midnight and 5:00 AM during migration peaks.", "explanation": "Midnight to 5:00 AM."},
+        {"id": "q38", "number": 38, "type": "sentence_completion", "prompt": "Rooftop planters highlight native ________ bushes for shelter.", "answer": "winterberry", "proving_line": "Rooftop native shrubs, especially winterberry bushes...", "explanation": "Winterberry bushes."},
+        {"id": "q39", "number": 39, "type": "short_answer", "prompt": "What nutrient do rooftop insects supply to tired birds? (1 word)", "answer": "protein", "proving_line": "...offer tired migrants crucial protein-rich insects and cover before dawn.", "explanation": "Protein-rich insects."},
+        {"id": "q40", "number": 40, "type": "multiple_choice", "prompt": "Why does turning off facade lighting help most?", "options": ["Lowers summer heat", "Stops disorienting star navigation", "Prevents roof leaks"], "answer": "Stops disorienting star navigation", "proving_line": "Bright commercial floodlights disorient birds using star cues...", "explanation": "Floodlights disorient star-guided flight."}
+      ]
+    }
+  ]
+}

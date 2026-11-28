@@ -14,6 +14,7 @@ import '../models/payment_models.dart';
 import '../models/diagnostic_models.dart';
 import '../models/ielts_speaking_models.dart';
 import '../models/ielts_writing_models.dart';
+import '../models/ielts_listening_models.dart';
 import 'auth_storage.dart';
 
 /// Result of a conversation turn from the backend.
@@ -1455,6 +1456,98 @@ class ApiService {
     );
     if (response.statusCode != 200) {
       throw ApiException('Failed to load writing attempts', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return (data['attempts'] as List<dynamic>? ?? []).cast<Map<String, dynamic>>();
+  }
+
+  /// List 40-question IELTS Listening tests.
+  Future<List<ListeningSummary>> getListeningTests() async {
+    final response = await _client.get(
+      Uri.parse('$baseUrl/api/ielts-listening/tests'),
+      headers: _headers(),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to fetch listening tests', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return (data['tests'] as List<dynamic>? ?? [])
+        .map((e) => ListeningSummary.fromJson(e as Map<String, dynamic>))
+        .toList();
+  }
+
+  /// Fetch a 4-part, 40-question Listening paper in 'learn' or 'mock' mode.
+  Future<ListeningTestPaper> getListeningTest(String testId, {String mode = 'learn'}) async {
+    final response = await _client.get(
+      Uri.parse('$baseUrl/api/ielts-listening/tests/$testId?mode=$mode'),
+      headers: _headers(),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to fetch listening test', response.statusCode);
+    }
+    return ListeningTestPaper.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  /// Fetch multi-voice part audio (enforces plays-once in Mock mode).
+  Future<Map<String, dynamic>> getListeningPartAudio({
+    String? userId,
+    required String testId,
+    required int partNumber,
+    String mode = 'learn',
+  }) async {
+    final response = await _client.post(
+      Uri.parse('$baseUrl/api/ielts-listening/part-audio'),
+      headers: _headers(),
+      body: jsonEncode({
+        'user_id': userId,
+        'test_id': testId,
+        'part_number': partNumber,
+        'mode': mode,
+      }),
+    );
+    if (response.statusCode == 409) {
+      throw ApiException('Plays once only in Mock mode.', 409);
+    }
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to load part audio', response.statusCode);
+    }
+    return jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+  }
+
+  /// Grade Listening answers and return approximate band, transcripts, and explanations.
+  Future<ListeningGradeReport> gradeListeningTest({
+    String? userId,
+    required String testId,
+    required String mode,
+    required Map<String, String> answers,
+  }) async {
+    final response = await _client.post(
+      Uri.parse('$baseUrl/api/ielts-listening/grade'),
+      headers: _headers(),
+      body: jsonEncode({
+        'user_id': userId,
+        'test_id': testId,
+        'mode': mode,
+        'answers': answers,
+      }),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to grade listening test', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return ListeningGradeReport.fromJson((data['report'] as Map<String, dynamic>? ?? {}));
+  }
+
+  /// Fetch past Listening attempts.
+  Future<List<Map<String, dynamic>>> getListeningAttempts(String userId) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.get(
+        Uri.parse('$baseUrl/api/ielts-listening/attempts/$userId'),
+        headers: _headers(),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to load listening attempts', response.statusCode);
     }
     final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
     return (data['attempts'] as List<dynamic>? ?? []).cast<Map<String, dynamic>>();
