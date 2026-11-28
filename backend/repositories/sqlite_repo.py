@@ -511,6 +511,21 @@ class SqliteRepository(BaseRepository):
                 created_at REAL NOT NULL,
                 FOREIGN KEY (user_id) REFERENCES users(id)
             );
+
+            -- v4 Phase 3.3: IELTS Writing Attempts (Rewrite & Compare)
+            CREATE TABLE IF NOT EXISTS writing_attempts (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                task_id TEXT NOT NULL,
+                task_number INTEGER NOT NULL,
+                essay_text TEXT NOT NULL,
+                word_count INTEGER DEFAULT 0,
+                band_low REAL,
+                band_high REAL,
+                report_json TEXT NOT NULL,
+                created_at REAL NOT NULL,
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
             
             CREATE INDEX IF NOT EXISTS idx_users_device ON users(device_id);
             CREATE INDEX IF NOT EXISTS idx_conversations_user ON conversations(user_id);
@@ -1356,6 +1371,7 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM diagnostic_results WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM study_plan_progress WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM speaking_attempts WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM writing_attempts WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM users WHERE id = ?", (user_id,))
         self._conn.commit()
         return True
@@ -1674,6 +1690,64 @@ class SqliteRepository(BaseRepository):
             rep["mode"] = r["mode"]
             rep["prompt"] = r["prompt"]
             rep["transcript"] = r["transcript"]
+            rep["created_at"] = r["created_at"]
+            out.append(rep)
+        return out
+
+    # --- IELTS Writing Attempts (v4 Phase 3.3) ---
+    async def save_writing_attempt(
+        self,
+        user_id: str,
+        task_id: str,
+        task_number: int,
+        essay_text: str,
+        report: Dict[str, Any],
+    ) -> str:
+        import uuid
+        attempt_id = str(uuid.uuid4())
+        self._conn.execute(
+            """
+            INSERT INTO writing_attempts (
+                id, user_id, task_id, task_number, essay_text, word_count, band_low, band_high, report_json, created_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (
+                attempt_id,
+                user_id,
+                task_id,
+                task_number,
+                essay_text,
+                int(report.get("word_count", 0)),
+                report.get("band_low"),
+                report.get("band_high"),
+                json.dumps(report),
+                time.time(),
+            ),
+        )
+        self._conn.commit()
+        return attempt_id
+
+    async def list_writing_attempts(
+        self,
+        user_id: str,
+        task_id: Optional[str] = None,
+        limit: int = 20,
+    ) -> List[Dict[str, Any]]:
+        query = "SELECT * FROM writing_attempts WHERE user_id = ?"
+        params: list[Any] = [user_id]
+        if task_id:
+            query += " AND task_id = ?"
+            params.append(task_id)
+        query += " ORDER BY created_at DESC LIMIT ?"
+        params.append(limit)
+        rows = self._conn.execute(query, tuple(params)).fetchall()
+        out = []
+        for r in rows:
+            rep = json.loads(r["report_json"])
+            rep["id"] = r["id"]
+            rep["task_id"] = r["task_id"]
+            rep["task_number"] = r["task_number"]
+            rep["essay_text"] = r["essay_text"]
             rep["created_at"] = r["created_at"]
             out.append(rep)
         return out

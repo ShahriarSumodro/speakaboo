@@ -13,6 +13,7 @@ import '../models/usage_info.dart';
 import '../models/payment_models.dart';
 import '../models/diagnostic_models.dart';
 import '../models/ielts_speaking_models.dart';
+import '../models/ielts_writing_models.dart';
 import 'auth_storage.dart';
 
 /// Result of a conversation turn from the backend.
@@ -1383,6 +1384,80 @@ class ApiService {
       throw ApiException('Mic check failed', response.statusCode);
     }
     return jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+  }
+
+  /// Fetch IELTS Writing tasks (Academic chart/process/map, General letters, Task 2 essays).
+  Future<List<WritingTaskItem>> getWritingTasks({String? examType}) async {
+    final uri = examType == null
+        ? Uri.parse('$baseUrl/api/ielts-writing/tasks')
+        : Uri.parse('$baseUrl/api/ielts-writing/tasks?exam_type=$examType');
+    final response = await _client.get(uri, headers: _headers());
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to load writing tasks', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return (data['tasks'] as List<dynamic>? ?? [])
+        .map((e) => WritingTaskItem.fromJson(e as Map<String, dynamic>))
+        .toList();
+  }
+
+  /// Evaluate Task 1 or Task 2 writing with 4 criteria, line-by-line fixes, Band 8 sample & rewrite diff.
+  Future<WritingEvalResponse> evaluateWriting({
+    String? userId,
+    required String taskId,
+    required String essayText,
+  }) async {
+    final response = await _client.post(
+      Uri.parse('$baseUrl/api/ielts-writing/evaluate'),
+      headers: _headers(),
+      body: jsonEncode({
+        'user_id': userId,
+        'task_id': taskId,
+        'essay_text': essayText,
+      }),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to evaluate writing', response.statusCode);
+    }
+    return WritingEvalResponse.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  /// Evaluate paired Task 1 + Task 2 with exact 2x Task 2 weighting.
+  Future<Map<String, dynamic>> evaluateCombinedWriting({
+    required String task1Id,
+    required String task1Text,
+    required String task2Id,
+    required String task2Text,
+  }) async {
+    final response = await _client.post(
+      Uri.parse('$baseUrl/api/ielts-writing/evaluate-combined'),
+      headers: _headers(),
+      body: jsonEncode({
+        'task1_id': task1Id,
+        'task1_text': task1Text,
+        'task2_id': task2Id,
+        'task2_text': task2Text,
+      }),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to evaluate combined writing', response.statusCode);
+    }
+    return jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+  }
+
+  /// Fetch past Writing attempts for rewrite comparison.
+  Future<List<Map<String, dynamic>>> getWritingAttempts(String userId) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.get(
+        Uri.parse('$baseUrl/api/ielts-writing/attempts/$userId'),
+        headers: _headers(),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to load writing attempts', response.statusCode);
+    }
+    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return (data['attempts'] as List<dynamic>? ?? []).cast<Map<String, dynamic>>();
   }
 
   void dispose() {

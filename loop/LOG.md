@@ -90,3 +90,11 @@
 - **Proof:** `196/196` pytest pass; `check_docs.py` PASSED; `dart analyze` No issues found; `64/64` Flutter tests pass.
 - **Scores:** P3-02 completeness `9.5/10`.
 - **Next:** Execute **P3-03** (IELTS Writing: Academic T1 charts/process/map, General T1 letters, Task 2 essays, timers, word limits, draft checkpoints, 2x weighting, line-by-line fixes, Band 8 rewrite & compare).
+
+## Round 10 — 2026-11-29 (P3-03: IELTS Writing Academic/General T1, Task 2, Timers, Drafts & 2x Weighting)
+- **Actions:**
+  - Built `backend/engine/ielts_writing.py` covering Academic Task 1 (chart table, 6-step process, 2005-vs-2025 town map), General Task 1 (formal/informal letters), and Task 2 essays with 150/250 word targets, honest under-length/copied-prompt/gibberish refusal, 4-criteria evaluation, line-by-line sentence fixes, Band 8 sample essays, rewrite attempt comparison, and exact 2x Task 2 combined scoring (`(T1 + 2*T2)/3`).
+  - Added `writing_attempts` table + `delete_user_data` purge in `sqlite_repo.py`, API routes in `backend/routes/writing_ielts.py`, Flutter models (`ielts_writing_models.dart`), `ApiService` methods, and `IeltsWritingScreen` with countdown timer, live word counter, `OfflineSyncService` draft checkpointing, and `DataTable`/process/map views.
+- **Proof:** `197/197` pytest pass; `check_docs.py` PASSED; `dart analyze` No issues found; `65/65` Flutter tests pass.
+- **Scores:** P3-03 completeness `9.5/10`.
+- **Next:** Execute **P3-04** (IELTS Listening: 4 parts, 40 questions, plays once in Mock mode, all official question types, transcripts & explanations).
