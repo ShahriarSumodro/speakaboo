@@ -208,6 +208,14 @@ class BaseRepository(ABC):
     @abstractmethod
     async def get_cost_summary(self, user_id: Optional[str] = None, date: Optional[str] = None) -> Dict[str, Any]: ...
 
+    # --- Session Checkpoints (Dropped-Connection Resume) ---
+    @abstractmethod
+    async def save_checkpoint(self, user_id: str, session_kind: str, session_key: str, payload: Dict[str, Any]) -> Dict[str, Any]: ...
+    @abstractmethod
+    async def get_checkpoint(self, user_id: str, session_key: str) -> Optional[Dict[str, Any]]: ...
+    @abstractmethod
+    async def delete_checkpoint(self, user_id: str, session_key: str) -> bool: ...
+
 
 # Default Daily Missions pool
 DEFAULT_MISSIONS = [
@@ -455,6 +463,17 @@ class SqliteRepository(BaseRepository):
                 created_at REAL NOT NULL,
                 FOREIGN KEY (user_id) REFERENCES users(id)
             );
+
+            -- v4 Phase 2: Session Checkpoints (Offline / Dropped-Connection Resume)
+            CREATE TABLE IF NOT EXISTS session_checkpoints (
+                user_id TEXT NOT NULL,
+                session_key TEXT NOT NULL,
+                session_kind TEXT NOT NULL,
+                payload_json TEXT NOT NULL,
+                updated_at REAL NOT NULL,
+                PRIMARY KEY (user_id, session_key),
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
             
             CREATE INDEX IF NOT EXISTS idx_users_device ON users(device_id);
             CREATE INDEX IF NOT EXISTS idx_conversations_user ON conversations(user_id);
@@ -479,6 +498,19 @@ class SqliteRepository(BaseRepository):
         for col, col_type in [("previous_streak", "INTEGER DEFAULT 0"), ("streak_repaired", "INTEGER DEFAULT 0")]:
             try:
                 self._conn.execute(f"ALTER TABLE user_progress ADD COLUMN {col} {col_type}")
+            except sqlite3.OperationalError:
+                pass
+
+        # Additive v4 migrations for user_profiles (preserve all existing user data)
+        for col, col_type in [
+            ("exam_type", "TEXT DEFAULT 'ielts_academic'"),
+            ("target_band", "REAL DEFAULT 7.5"),
+            ("exam_date", "TEXT DEFAULT ''"),
+            ("bangla_help_enabled", "INTEGER DEFAULT 1"),
+            ("onboarding_completed", "INTEGER DEFAULT 0"),
+        ]:
+            try:
+                self._conn.execute(f"ALTER TABLE user_profiles ADD COLUMN {col} {col_type}")
             except sqlite3.OperationalError:
                 pass
 
@@ -526,6 +558,7 @@ class SqliteRepository(BaseRepository):
         row = self._conn.execute("SELECT * FROM user_profiles WHERE user_id = ?", (user_id,)).fetchone()
         if not row:
             return None
+        keys = row.keys()
         return UserProfile(
             user_id=row["user_id"],
             display_name=row["display_name"],
@@ -537,6 +570,11 @@ class SqliteRepository(BaseRepository):
             theme=row["theme"],
             parent_pin_hash=row["parent_pin_hash"] or "",
             language=row["language"] or "en",
+            exam_type=(row["exam_type"] if "exam_type" in keys and row["exam_type"] else "ielts_academic"),
+            target_band=(float(row["target_band"]) if "target_band" in keys and row["target_band"] is not None else 7.5),
+            exam_date=(row["exam_date"] if "exam_date" in keys and row["exam_date"] else ""),
+            bangla_help_enabled=(bool(row["bangla_help_enabled"]) if "bangla_help_enabled" in keys and row["bangla_help_enabled"] is not None else True),
+            onboarding_completed=(bool(row["onboarding_completed"]) if "onboarding_completed" in keys and row["onboarding_completed"] is not None else False),
             updated_at=row["updated_at"],
         )
 
@@ -545,8 +583,9 @@ class SqliteRepository(BaseRepository):
         self._conn.execute(
             """INSERT INTO user_profiles (
                 user_id, display_name, age_band, goal, level,
-                daily_goal_minutes, reminder_time, theme, parent_pin_hash, language, updated_at
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                daily_goal_minutes, reminder_time, theme, parent_pin_hash, language,
+                exam_type, target_band, exam_date, bangla_help_enabled, onboarding_completed, updated_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             ON CONFLICT(user_id) DO UPDATE SET
                 display_name=excluded.display_name,
                 age_band=excluded.age_band,
@@ -557,6 +596,11 @@ class SqliteRepository(BaseRepository):
                 theme=excluded.theme,
                 parent_pin_hash=excluded.parent_pin_hash,
                 language=excluded.language,
+                exam_type=excluded.exam_type,
+                target_band=excluded.target_band,
+                exam_date=excluded.exam_date,
+                bangla_help_enabled=excluded.bangla_help_enabled,
+                onboarding_completed=excluded.onboarding_completed,
                 updated_at=excluded.updated_at
             """,
             (
@@ -570,6 +614,11 @@ class SqliteRepository(BaseRepository):
                 profile.theme,
                 profile.parent_pin_hash,
                 profile.language,
+                profile.exam_type,
+                float(profile.target_band),
+                profile.exam_date,
+                1 if profile.bangla_help_enabled else 0,
+                1 if profile.onboarding_completed else 0,
                 profile.updated_at,
             ),
         )
@@ -1266,6 +1315,7 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM experiment_assignments WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM analytics_events WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM ai_cost_logs WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM session_checkpoints WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM users WHERE id = ?", (user_id,))
         self._conn.commit()
         return True
@@ -1409,6 +1459,54 @@ class SqliteRepository(BaseRepository):
         breakdown = [dict(r) for r in rows]
         total = round(sum(float(r["cost_usd"] or 0.0) for r in breakdown), 6)
         return {"date": today, "total_cost_usd": total, "by_feature": breakdown}
+
+    # --- Session Checkpoints ---
+    async def save_checkpoint(
+        self, user_id: str, session_kind: str, session_key: str, payload: Dict[str, Any]
+    ) -> Dict[str, Any]:
+        now = time.time()
+        self._conn.execute(
+            """
+            INSERT INTO session_checkpoints (user_id, session_key, session_kind, payload_json, updated_at)
+            VALUES (?, ?, ?, ?, ?)
+            ON CONFLICT(user_id, session_key) DO UPDATE SET
+                session_kind = excluded.session_kind,
+                payload_json = excluded.payload_json,
+                updated_at = excluded.updated_at
+            """,
+            (user_id, session_key, session_kind, json.dumps(payload), now),
+        )
+        self._conn.commit()
+        return {
+            "user_id": user_id,
+            "session_key": session_key,
+            "session_kind": session_kind,
+            "payload": payload,
+            "updated_at": now,
+        }
+
+    async def get_checkpoint(self, user_id: str, session_key: str) -> Optional[Dict[str, Any]]:
+        row = self._conn.execute(
+            "SELECT * FROM session_checkpoints WHERE user_id = ? AND session_key = ?",
+            (user_id, session_key),
+        ).fetchone()
+        if not row:
+            return None
+        return {
+            "user_id": row["user_id"],
+            "session_key": row["session_key"],
+            "session_kind": row["session_kind"],
+            "payload": json.loads(row["payload_json"] or "{}"),
+            "updated_at": row["updated_at"],
+        }
+
+    async def delete_checkpoint(self, user_id: str, session_key: str) -> bool:
+        cur = self._conn.execute(
+            "DELETE FROM session_checkpoints WHERE user_id = ? AND session_key = ?",
+            (user_id, session_key),
+        )
+        self._conn.commit()
+        return cur.rowcount > 0
 
     # --- Helpers ---
     @staticmethod

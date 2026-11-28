@@ -34,3 +34,13 @@
 - **Proof:** `183/183` backend pytest pass (including `test_ai_plug_room.py` swap proof, cache, retry, cost limits, and isolation test); `check_docs.py` pass; zero `groq` matches outside `providers/` and `config.py`.
 - **Scores:** P2-02 completeness `9.5/10` (all plug room requirements proven).
 - **Next:** Execute **P2-03** (DB migrations, offline-safe progress, dropped-connection resume, backups, error reporting).
+
+## Round 4 — 2026-11-28 (P2-03: Reliability, Migrations, Backups, Error Reporting)
+- **Actions:**
+  - Added additive `user_profiles` migrations (`exam_type`, `target_band`, `exam_date`, `bangla_help_enabled`, `onboarding_completed`) preserving existing user rows without data loss.
+  - Added `session_checkpoints` table + `/api/reliability/checkpoint/{user_id}` endpoints + `/api/reliability/error-report`, integrated into `DELETE /api/privacy/user/{user_id}`.
+  - Added `backend/engine/backup.py` (`sqlite3.Connection.backup()`, `PRAGMA integrity_check`, pruning).
+  - Added Flutter `OfflineSyncService` (`saveAndSyncCheckpoint`, `loadCheckpoint`, `flushPending`) + updated `UserProfile` & `ApiService`.
+- **Proof:** `186/186` backend pytest pass; `check_docs.py` pass; `dart analyze` clean; `offline_sync_test.dart` + full Flutter test run passing.
+- **Scores:** P2-03 completeness `9.5/10`.
+- **Next:** Execute **P2-04** (Data-driven Content System + Content Studio web UI).

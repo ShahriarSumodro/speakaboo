@@ -62,3 +62,9 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 - `GET /api/privacy/policy` — Privacy policy markdown
 - `GET /api/privacy/export/{user_id}` — Full JSON data export (`raw_audio_stored: false`)
 - `DELETE /api/privacy/user/{user_id}` — Irreversible full user purge
+
+## Reliability & Checkpoints (`/api/reliability`)
+- `POST /api/reliability/error-report` — Client error reporting
+- `PUT /api/reliability/checkpoint/{user_id}` — Save draft/session checkpoint
+- `GET /api/reliability/checkpoint/{user_id}/{session_key}` — Load checkpoint for dropped-connection resume
+- `DELETE /api/reliability/checkpoint/{user_id}/{session_key}` — Clear checkpoint

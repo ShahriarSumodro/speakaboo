@@ -33,6 +33,11 @@ class ProfileResponse(BaseModel):
     theme: str
     has_parent_pin: bool
     language: str
+    exam_type: str = "ielts_academic"
+    target_band: float = 7.5
+    exam_date: str = ""
+    bangla_help_enabled: bool = True
+    onboarding_completed: bool = False
 
 
 class DeviceAuthResponse(BaseModel):
@@ -54,6 +59,31 @@ class UpdateProfileRequest(BaseModel):
     reminder_time: Optional[str] = None
     theme: Optional[str] = None
     language: Optional[str] = None
+    exam_type: Optional[str] = None
+    target_band: Optional[float] = None
+    exam_date: Optional[str] = None
+    bangla_help_enabled: Optional[bool] = None
+    onboarding_completed: Optional[bool] = None
+
+
+def _profile_response(profile: UserProfile) -> ProfileResponse:
+    return ProfileResponse(
+        user_id=profile.user_id,
+        display_name=profile.display_name,
+        age_band=profile.age_band.value if isinstance(profile.age_band, AgeBand) else profile.age_band,
+        goal=profile.goal,
+        level=profile.level,
+        daily_goal_minutes=profile.daily_goal_minutes,
+        reminder_time=profile.reminder_time,
+        theme=profile.theme,
+        has_parent_pin=bool(profile.parent_pin_hash),
+        language=profile.language,
+        exam_type=profile.exam_type,
+        target_band=profile.target_band,
+        exam_date=profile.exam_date,
+        bangla_help_enabled=profile.bangla_help_enabled,
+        onboarding_completed=profile.onboarding_completed,
+    )
 
 
 @router.post("/device", response_model=DeviceAuthResponse)
@@ -90,18 +120,7 @@ async def device_auth(request: DeviceAuthRequest):
     # Generate signed token
     token = create_device_token(user_id=user.id, device_id=device_id)
 
-    profile_resp = ProfileResponse(
-        user_id=user.id,
-        display_name=profile.display_name,
-        age_band=profile.age_band.value if isinstance(profile.age_band, AgeBand) else profile.age_band,
-        goal=profile.goal,
-        level=profile.level,
-        daily_goal_minutes=profile.daily_goal_minutes,
-        reminder_time=profile.reminder_time,
-        theme=profile.theme,
-        has_parent_pin=bool(profile.parent_pin_hash),
-        language=profile.language,
-    )
+    profile_resp = _profile_response(profile)
 
     return DeviceAuthResponse(
         user_id=user.id,
@@ -126,18 +145,7 @@ async def get_profile(current_user_id: str = Depends(get_current_user_id)):
         profile = UserProfile(user_id=current_user_id, display_name=user.display_name or "Learner")
         profile = await repo.save_profile(profile)
 
-    return ProfileResponse(
-        user_id=profile.user_id,
-        display_name=profile.display_name,
-        age_band=profile.age_band.value if isinstance(profile.age_band, AgeBand) else profile.age_band,
-        goal=profile.goal,
-        level=profile.level,
-        daily_goal_minutes=profile.daily_goal_minutes,
-        reminder_time=profile.reminder_time,
-        theme=profile.theme,
-        has_parent_pin=bool(profile.parent_pin_hash),
-        language=profile.language,
-    )
+    return _profile_response(profile)
 
 
 @router.put("/profile", response_model=ProfileResponse)
@@ -177,18 +185,17 @@ async def update_profile(
         profile.theme = request.theme.strip()
     if request.language is not None:
         profile.language = request.language.strip()
+    if request.exam_type is not None:
+        profile.exam_type = request.exam_type.strip()
+    if request.target_band is not None:
+        profile.target_band = max(4.0, min(9.0, round(float(request.target_band) * 2) / 2))
+    if request.exam_date is not None:
+        profile.exam_date = request.exam_date.strip()
+    if request.bangla_help_enabled is not None:
+        profile.bangla_help_enabled = bool(request.bangla_help_enabled)
+    if request.onboarding_completed is not None:
+        profile.onboarding_completed = bool(request.onboarding_completed)
 
     profile = await repo.save_profile(profile)
 
-    return ProfileResponse(
-        user_id=profile.user_id,
-        display_name=profile.display_name,
-        age_band=profile.age_band.value if isinstance(profile.age_band, AgeBand) else profile.age_band,
-        goal=profile.goal,
-        level=profile.level,
-        daily_goal_minutes=profile.daily_goal_minutes,
-        reminder_time=profile.reminder_time,
-        theme=profile.theme,
-        has_parent_pin=bool(profile.parent_pin_hash),
-        language=profile.language,
-    )
+    return _profile_response(profile)

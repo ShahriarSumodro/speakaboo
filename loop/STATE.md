@@ -1,14 +1,13 @@
 # Speakaboo Loop State
 
 - **Current Phase:** Phase 2 — Foundation
-- **Current Task:** P2-03 — DB migrations, offline-safe progress, dropped-connection resume, 16+ privacy/delete-my-data, backups, error reporting
-- **Next Exact Action:** Add additive SQLite migrations for IELTS learner fields + offline-safe pending sync queue/resume + backups (`backend/engine/backup.py`), wire Flutter offline-safe progress & draft/session resume after dropped connections + error reporting, verify with tests, and commit on `speakaboo-v4`.
+- **Current Task:** P2-04 — Data-driven Content System + Content Studio web UI (owner login, `draft`/`ai_checked`/`teacher_checked`)
+- **Next Exact Action:** Design & implement `backend/engine/content_store.py` (strict JSON schema for lessons, questions, answers, explanations, audio scripts, characters, missions, mock sets with `review_status`: `draft`/`ai_checked`/`teacher_checked` + Content Loop validator), `backend/routes/studio.py` (Content API + owner-authenticated Content Studio web page `/studio`), verify with tests, and commit on `speakaboo-v4`.
 - **Last Verified Baseline:**
-  - Backend pytest: `183 passed` (2026-11-28)
+  - Backend pytest: `186 passed` (2026-11-28)
   - `check_docs.py`: `PASSED`
-  - Provider isolation grep: `0` leaks outside `providers/` & `config.py`
   - Flutter analyze: `No issues found!`
-  - Flutter test: `59/59 passed`
+  - Flutter test: verifying P2-03 (`offline_sync_test.dart` + full suite)
 - **Open Blockers for Owner (non-blocking for Phase 2 backend/foundation work):**
   - `design/reference/reference.jpg` missing (using Section 9 written spec meanwhile)
   - Android phone not connected via USB (`adb devices` empty)

@@ -1055,6 +1055,91 @@ class ApiService {
     return jsonDecode(response.body) as Map<String, dynamic>;
   }
 
+  // ================= RELIABILITY & ERROR REPORTING =================
+
+  /// Report a non-fatal or fatal client error for server diagnostics.
+  Future<void> reportError({
+    required String errorType,
+    required String message,
+    String stackTrace = '',
+    String context = '',
+  }) async {
+    try {
+      await _sendWithAuthRetry(
+        () => _client.post(
+          Uri.parse('$baseUrl/api/reliability/error-report'),
+          headers: _headers(),
+          body: jsonEncode({
+            'error_type': errorType,
+            'message': message,
+            'stack_trace': stackTrace,
+            'context': context,
+          }),
+        ),
+      );
+    } catch (e) {
+      debugPrint('[ApiService] reportError failed: $e');
+    }
+  }
+
+  /// Persist session checkpoint for dropped-connection resume.
+  Future<Map<String, dynamic>> saveCheckpoint({
+    required String userId,
+    required String sessionKind,
+    required String sessionKey,
+    required Map<String, dynamic> payload,
+  }) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.put(
+        Uri.parse('$baseUrl/api/reliability/checkpoint/$userId'),
+        headers: _headers(),
+        body: jsonEncode({
+          'session_kind': sessionKind,
+          'session_key': sessionKey,
+          'payload': payload,
+        }),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to save checkpoint', response.statusCode);
+    }
+    return jsonDecode(response.body) as Map<String, dynamic>;
+  }
+
+  /// Load session checkpoint if available.
+  Future<Map<String, dynamic>?> loadCheckpoint({
+    required String userId,
+    required String sessionKey,
+  }) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.get(
+        Uri.parse('$baseUrl/api/reliability/checkpoint/$userId/$sessionKey'),
+        headers: _headers(),
+      ),
+    );
+    if (response.statusCode == 404) return null;
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to load checkpoint', response.statusCode);
+    }
+    return jsonDecode(response.body) as Map<String, dynamic>;
+  }
+
+  /// Clear session checkpoint.
+  Future<void> clearCheckpoint({
+    required String userId,
+    required String sessionKey,
+  }) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.delete(
+        Uri.parse('$baseUrl/api/reliability/checkpoint/$userId/$sessionKey'),
+        headers: _headers(),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to clear checkpoint', response.statusCode);
+    }
+  }
+
   void dispose() {
     _client.close();
   }

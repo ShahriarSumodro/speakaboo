@@ -18,9 +18,9 @@ class Plan(str, Enum):
 
 
 class AgeBand(str, Enum):
-    KID = "kid"
-    TEEN = "teen"
-    ADULT = "adult"
+    KID = "kid"      # Legacy stored values only; UI serves 16+ (teen/adult)
+    TEEN = "teen"    # 16-18 students
+    ADULT = "adult"  # 18+ learners
 
 
 @dataclass
@@ -37,14 +37,19 @@ class User:
 class UserProfile:
     user_id: str
     display_name: str = "Learner"
-    age_band: AgeBand = AgeBand.KID
-    goal: str = "confidence"  # confidence, school, ielts, job
-    level: str = "beginner"   # beginner, intermediate, advanced
-    daily_goal_minutes: int = 10
-    reminder_time: str = "20:00"  # 8 PM local time
-    theme: str = "system"     # system, light, dark
-    parent_pin_hash: str = ""
+    age_band: AgeBand = AgeBand.ADULT
+    goal: str = "ielts_academic"
+    level: str = "intermediate"
+    daily_goal_minutes: int = 15
+    reminder_time: str = "20:00"
+    theme: str = "system"
+    parent_pin_hash: str = ""  # Legacy column retained for non-destructive migration
     language: str = "en"
+    exam_type: str = "ielts_academic"  # Data-driven: ielts_academic, ielts_general, fluency, etc.
+    target_band: float = 7.5
+    exam_date: str = ""
+    bangla_help_enabled: bool = True
+    onboarding_completed: bool = False
     updated_at: float = field(default_factory=time.time)
 
 
@@ -90,12 +95,12 @@ class Entitlement:
     expires_at: Optional[float] = None
 
 
-@dataclass 
+@dataclass
 class MistakeLog:
-    """Tracks recurring mistake categories per user (Phase 8 preparation)."""
+    """Tracks recurring mistake categories per user."""
     id: str = field(default_factory=lambda: str(uuid.uuid4()))
     user_id: str = ""
-    category: str = ""  # grammar, word_choice, pronunciation, etc.
+    category: str = ""
     original: str = ""
     better: str = ""
     count: int = 1

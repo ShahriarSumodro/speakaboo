@@ -4,13 +4,18 @@ library;
 class UserProfile {
   final String userId;
   final String displayName;
-  final String ageBand; // 'kid', 'teen', 'adult'
+  final String ageBand; // 'teen' (16-18), 'adult' (18+)
   final String goal;
   final String level; // 'beginner', 'intermediate', 'advanced'
   final int dailyGoalMinutes;
   final String reminderTime; // 'HH:MM'
   final String theme; // 'system', 'light', 'dark'
   final bool hasParentPin;
+  final String examType; // 'ielts_academic', 'ielts_general', 'fluency', etc.
+  final double targetBand;
+  final String examDate; // YYYY-MM-DD or ''
+  final bool banglaHelpEnabled;
+  final bool onboardingCompleted;
   final String createdAt;
   final String updatedAt;
 
@@ -24,6 +29,11 @@ class UserProfile {
     required this.reminderTime,
     required this.theme,
     required this.hasParentPin,
+    this.examType = 'ielts_academic',
+    this.targetBand = 7.5,
+    this.examDate = '',
+    this.banglaHelpEnabled = true,
+    this.onboardingCompleted = false,
     required this.createdAt,
     required this.updatedAt,
   });
@@ -33,12 +43,17 @@ class UserProfile {
       userId: json['user_id'] ?? '',
       displayName: json['display_name'] ?? 'Learner',
       ageBand: json['age_band'] ?? 'adult',
-      goal: json['goal'] ?? 'Daily Speaking Practice',
-      level: json['level'] ?? 'beginner',
-      dailyGoalMinutes: json['daily_goal_minutes'] ?? 10,
+      goal: json['goal'] ?? 'ielts_academic',
+      level: json['level'] ?? 'intermediate',
+      dailyGoalMinutes: json['daily_goal_minutes'] ?? 15,
       reminderTime: json['reminder_time'] ?? '20:00',
       theme: json['theme'] ?? 'system',
       hasParentPin: json['has_parent_pin'] ?? false,
+      examType: json['exam_type'] ?? 'ielts_academic',
+      targetBand: (json['target_band'] is num) ? (json['target_band'] as num).toDouble() : 7.5,
+      examDate: json['exam_date'] ?? '',
+      banglaHelpEnabled: json['bangla_help_enabled'] ?? true,
+      onboardingCompleted: json['onboarding_completed'] ?? false,
       createdAt: json['created_at'] ?? '',
       updatedAt: json['updated_at'] ?? '',
     );
@@ -55,6 +70,11 @@ class UserProfile {
       'reminder_time': reminderTime,
       'theme': theme,
       'has_parent_pin': hasParentPin,
+      'exam_type': examType,
+      'target_band': targetBand,
+      'exam_date': examDate,
+      'bangla_help_enabled': banglaHelpEnabled,
+      'onboarding_completed': onboardingCompleted,
       'created_at': createdAt,
       'updated_at': updatedAt,
     };
@@ -69,6 +89,11 @@ class UserProfile {
     String? reminderTime,
     String? theme,
     bool? hasParentPin,
+    String? examType,
+    double? targetBand,
+    String? examDate,
+    bool? banglaHelpEnabled,
+    bool? onboardingCompleted,
   }) {
     return UserProfile(
       userId: userId,
@@ -80,6 +105,11 @@ class UserProfile {
       reminderTime: reminderTime ?? this.reminderTime,
       theme: theme ?? this.theme,
       hasParentPin: hasParentPin ?? this.hasParentPin,
+      examType: examType ?? this.examType,
+      targetBand: targetBand ?? this.targetBand,
+      examDate: examDate ?? this.examDate,
+      banglaHelpEnabled: banglaHelpEnabled ?? this.banglaHelpEnabled,
+      onboardingCompleted: onboardingCompleted ?? this.onboardingCompleted,
       createdAt: createdAt,
       updatedAt: updatedAt,
     );
