@@ -16,6 +16,7 @@ import '../models/ielts_speaking_models.dart';
 import '../models/ielts_writing_models.dart';
 import '../models/ielts_listening_models.dart';
 import '../models/ielts_reading_models.dart';
+import '../models/ielts_book_models.dart';
 import 'auth_storage.dart';
 
 /// Result of a conversation turn from the backend.
@@ -1673,6 +1674,71 @@ class ApiService {
     if (response.statusCode != 200) {
       throw ApiException('Failed to delete highlight', response.statusCode);
     }
+  }
+
+  /// Fetch Book lessons, 5-word Vocabulary Loops, and 6-step Pronunciation Ladder.
+  Future<BookCatalogResponse> getBookCatalog({
+    String? skill,
+    bool banglaHelpEnabled = true,
+  }) async {
+    final query = <String, String>{
+      'bangla_help_enabled': banglaHelpEnabled.toString(),
+      if (skill != null && skill.isNotEmpty) 'skill': skill,
+    };
+    final uri = Uri.parse('$baseUrl/api/book/catalog').replace(queryParameters: query);
+    final response = await _sendWithAuthRetry(
+      () => _client.get(uri, headers: _headers()),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to load IELTS Book catalog', response.statusCode);
+    }
+    return BookCatalogResponse.fromJson(
+      jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>,
+    );
+  }
+
+  /// Fetch Grammar Path personalized from the learner's real logged mistake patterns.
+  Future<GrammarPathResponse> getPersonalizedGrammarPath(
+    String userId, {
+    bool banglaHelpEnabled = true,
+  }) async {
+    final uri = Uri.parse('$baseUrl/api/book/grammar/$userId').replace(
+      queryParameters: {'bangla_help_enabled': banglaHelpEnabled.toString()},
+    );
+    final response = await _sendWithAuthRetry(
+      () => _client.get(uri, headers: _headers()),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to load grammar path', response.statusCode);
+    }
+    return GrammarPathResponse.fromJson(
+      jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>,
+    );
+  }
+
+  /// Check active reuse of target vocabulary in contextual sentences and enroll into SRS.
+  Future<VocabReuseResult> submitVocabLoopReuse({
+    String? userId,
+    required String loopId,
+    required String responseText,
+  }) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.post(
+        Uri.parse('$baseUrl/api/book/vocab-loop/reuse'),
+        headers: _headers(),
+        body: jsonEncode({
+          if (userId != null && userId.isNotEmpty) 'user_id': userId,
+          'loop_id': loopId,
+          'response_text': responseText,
+        }),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException('Failed to verify vocabulary reuse', response.statusCode);
+    }
+    return VocabReuseResult.fromJson(
+      jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>,
+    );
   }
 
   void dispose() {

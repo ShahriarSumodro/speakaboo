@@ -15,6 +15,7 @@
 | IELTS Writing (Academic T1, General Letter, Task 2) | `backend/engine/ielts_writing.py`, `backend/routes/writing_ielts.py` | `app/lib/models/ielts_writing_models.dart`, `app/lib/screens/ielts_writing_screen.dart` |
 | IELTS Listening (4 Parts, 40 Qs, Mock Lock) | `backend/engine/ielts_listening.py`, `backend/routes/listening_ielts.py`, `backend/data/listening/listen_set_1.json` | `app/lib/models/ielts_listening_models.dart`, `app/lib/screens/ielts_listening_screen.dart` |
 | IELTS Reading (4+4 x 40 Qs, Highlights/Notes) | `backend/engine/ielts_reading.py`, `backend/routes/reading_ielts.py`, `backend/data/reading/read_acad_1.json` | `app/lib/models/ielts_reading_models.dart`, `app/lib/screens/ielts_reading_screen.dart` |
+| IELTS Book (7-Stage Lessons, Grammar Path, 5-Word Vocab Loop, Pronunciation Ladder) | `backend/engine/ielts_book.py`, `backend/routes/book_ielts.py` | `app/lib/models/ielts_book_models.dart`, `app/lib/screens/ielts_book_screen.dart` |
 | Vocabulary & Leitner SRS | `backend/engine/vocabulary.py` | `app/lib/screens/vocabulary_screen.dart`, `app/lib/models/learning_models.dart` |
 | Shadowing, Scenarios, Topics | `backend/engine/shadowing.py`, `scenarios.py`, `topics.py`, `backend/routes/learning.py` | `app/lib/screens/shadowing_screen.dart`, `scenarios_screen.dart`, `topics_screen.dart` |
 | Payments & Billing | `backend/providers/payment.py`, `backend/routes/payment.py` | `app/lib/services/billing/billing_provider.dart`, `app/lib/widgets/unlock_sheet.dart` |
