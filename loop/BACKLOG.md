@@ -1,0 +1,23 @@
+# Speakaboo v4 — Backlog
+
+| ID | Task | Status | Proof / Notes |
+|---|---|---|---|
+| P1-01 | Baseline check (tests, live `/health`, `GAP.md`, `PLAN.md`, `before-v4` tag, `speakaboo-v4` branch) | done | `178` pytest pass, `dart analyze` clean, `60` flutter tests pass, `/health` 200 OK, tag & branch created |
+| P2-01 | Retire child/parent features & remove `rule_farmer` (Dwight) placeholder; establish 3 original characters | todo | |
+| P2-02 | AI plug room (`brain`, `ears`, `voice`, `pronunciation` switchboard, zero provider leaks, cost logging, rate-limit handling, swap test) | todo | |
+| P2-03 | DB migrations, offline-safe progress, dropped-connection resume, 16+ privacy/delete-my-data, backups, error reporting | todo | |
+| P2-04 | Data-driven Content System + Content Studio web UI (owner login, `draft`/`ai_checked`/`teacher_checked`) | todo | |
+| P2-05 | Sticker Pop design tokens, fonts (`Bricolage Grotesque`, `DM Sans`, `Hind Siliguri`), and shared component library + gallery | todo | |
+| P2-06 | Sticker Pop Home screen (Light + Dark) + screenshots/recording for owner approval | todo | |
+| P3-01 | Start: 16+ onboarding, try-before-signup, 4-skill diagnostic (band range), adaptive "Today" study plan | todo | |
+| P3-02 | Speaking: Parts 1/2/3, Learn vs. Mock, 4-criteria report (honest pronunciation note), band 8 rewrite, compare attempts, mic check, real situations | todo | |
+| P3-03 | Writing: Academic T1, General T1, Task 2, timer, word count, draft saving, 2x T2 weighting, line-by-line fixes, rewrite & compare | todo | |
+| P3-04 | Listening: 4 parts, 40 Qs, plays once in mock, all official Q-types, synthesized multi-voice audio, transcripts & explanations | todo | |
+| P3-05 | Reading: Academic & General, 40 Qs, 60 min, all official Q-types, highlighting, notes, proving-sentence explanations | todo | |
+| P3-06 | Book part: lessons/worked examples for all skill Q-types, error-linked Grammar path, 5-word Vocab Loop w/ Bangla & reuse, Pronunciation ladder | todo | |
+| P3-07 | Exams & Progress: question bank, bookmarks, "my mistakes", 4 Academic + 4 General full mocks, band conversion/rounding, progress charts | todo | |
+| P3-08 | Characters: data-driven Examiner/Coach/Practice Friend + onboarding mascot, memory, 4th-character zero-code test, physical device hook | todo | |
+| P3-09 | Habit & Money: light streak/XP/repair, free daily allowance, 30/60/90-day passes, Play Billing compliance, sandbox mode, About/disclaimer | todo | |
+| P4-01 | Content Loop audit across all lessons & 4+4 mock sets | todo | |
+| P4-02 | Scoring Honesty Loop (`eval/` suite: 3x consistency <=0.5 band, weak < middle < strong, nonsense/short rejection) | todo | |
+| P4-03 | Apply approved Sticker Pop design to all remaining screens, large-font & Bangla check, real-phone Light/Dark verification, `FINAL_REPORT.md` | todo | |
