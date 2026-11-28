@@ -1,9 +1,8 @@
 """
-Privacy Policy, Parental Consent, and Data Deletion routes for Speakaboo.
+Privacy Policy and Data Deletion routes for Speakaboo.
 
-Adheres strictly to Hard Rule 6 (Kid Safety) and Child Privacy regulations:
 - Raw audio is NEVER stored.
-- No personal identifying information (school, phone, address) is collected.
+- No personal identifying information (school, phone, address) is required.
 - Immediate, complete data deletion on request.
 """
 
@@ -29,36 +28,26 @@ PRIVACY_POLICY_TEXT = """
 
 Last updated: November 2026
 
-At Speakaboo, the safety and privacy of young learners is our highest commitment.
+At Speakaboo, the privacy and security of every learner (16+ IELTS and fluency students) is our highest commitment.
 
 ## 1. No Voice Audio Storage
-We respect the voice privacy of children and students. Spoken audio transmitted to Speakaboo is processed in real-time memory strictly for transcription and speech scoring. We do NOT save, store, or sell raw audio recordings of your child.
+Spoken audio transmitted to Speakaboo is processed in real-time memory strictly for transcription and speech scoring. We do NOT save, store, or sell raw audio recordings.
 
-## 2. No Personal Data Collection
-Speakaboo operates on anonymous, device-based accounts by default. Our companions and our systems will NEVER ask a child for:
+## 2. Minimal Data Collection
+Speakaboo operates on anonymous, device-based accounts by default. We do not ask for:
 - Home address or location
-- School name or grade
-- Phone number or parent's phone number
+- School or workplace details
+- Phone number or personal contacts
 - Social media profiles or photos
 
-## 3. Child Safety Filters
-Every word spoken by learners and characters passes through our strict safety filter. Any inappropriate, harmful, violent, or sensitive topic is immediately redirected with friendly, age-appropriate guidance.
+## 3. Content Safety Filters
+Spoken and written inputs pass through safety moderation filters to keep study sessions focused and respectful.
 
-## 4. Full Data Deletion & Parental Rights
-Parents and guardians have the absolute right to view learner activity and request immediate, irreversible deletion of all learner progress, vocabulary, and stats at any time through the Parent Dashboard or via DELETE /api/privacy/user/{user_id}.
+## 4. Full Data Deletion & Portability
+You have the right to export your learning data or request immediate, irreversible deletion of all progress, vocabulary, and stats at any time through Settings or via DELETE /api/privacy/user/{user_id}.
 
 ## 5. Contact
-For privacy inquiries or parental support: privacy@speakaboo.app
-"""
-
-PARENTAL_CONSENT_TEXT = """
-# Speakaboo Parental Consent Agreement
-
-By allowing your child to practice spoken English with Speakaboo, you acknowledge and agree that:
-1. Speakaboo uses artificial intelligence companions strictly for spoken English practice and constructive grammar feedback.
-2. Voice inputs are processed live in-memory for speech-to-text transcription and immediately discarded.
-3. You have access to the Parent Dashboard to monitor practice minutes, streaks, vocabulary learned, and safety moderation summaries.
-4. You may request complete deletion of your child's learning records at any time.
+For privacy inquiries or support: privacy@speakaboo.app
 """
 
 
@@ -67,17 +56,8 @@ async def get_privacy_policy() -> Dict[str, str]:
     """Retrieve full Speakaboo privacy policy."""
     return {
         "title": "Speakaboo Privacy Policy",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-28",
         "content_markdown": PRIVACY_POLICY_TEXT.strip(),
-    }
-
-
-@router.get("/parental-consent")
-async def get_parental_consent() -> Dict[str, str]:
-    """Retrieve parental consent agreement text."""
-    return {
-        "title": "Speakaboo Parental Consent Agreement",
-        "content_markdown": PARENTAL_CONSENT_TEXT.strip(),
     }
 
 

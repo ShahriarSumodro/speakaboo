@@ -1,7 +1,8 @@
 """
 Character system for Speakaboo.
 
-Characters are loaded from JSON data files. No code changes needed to add new characters.
+Characters are loaded from JSON data files. Adding a new character requires only
+a JSON data file and optional art — zero code changes.
 """
 
 import json
@@ -13,6 +14,7 @@ from typing import Optional
 logger = logging.getLogger("speakaboo.engine.characters")
 
 CHARACTERS_DIR = Path(__file__).parent.parent / "characters"
+DEFAULT_AI_DISCLAIMER = "AI character — can make mistakes. Practice estimate only."
 
 
 @dataclass
@@ -26,6 +28,14 @@ class Character:
     voice_id: str
     difficulty_tones: dict[str, str]
     greeting: str
+    role: str = "coach"  # "examiner", "coach", "practice_friend", or custom
+    teaching_style: str = ""
+    rules: list[str] = field(default_factory=list)
+    missions: list[str] = field(default_factory=list)
+    bangla_greeting: str = ""
+    face_states: list[str] = field(
+        default_factory=lambda: ["idle", "listening", "thinking", "speaking", "celebrating", "encouraging"]
+    )
     tagline: str = ""
     personality_traits: list[str] = field(default_factory=list)
     sample_lines: list[str] = field(default_factory=list)
@@ -34,12 +44,13 @@ class Character:
     locked: bool = False
     price_bdt: int = 0
     feedback_style: str = ""
+    ai_disclaimer: str = DEFAULT_AI_DISCLAIMER
     tags: list[str] = field(default_factory=list)
 
 
 def load_character(character_id: str) -> Character:
     """Load a single character from its JSON file.
-    
+
     Raises:
         FileNotFoundError: If the character file doesn't exist
         ValueError: If the JSON is invalid
@@ -62,7 +73,16 @@ def load_character(character_id: str) -> Character:
         speaking_style=data.get("speaking_style", ""),
         voice_id=data.get("voice_id", ""),
         difficulty_tones=data.get("difficulty_tones", {}),
-        greeting=data.get("greeting", "Hello! Let's practice English!"),
+        greeting=data.get("greeting", "Hello! Let us practice English!"),
+        role=data.get("role", "coach"),
+        teaching_style=data.get("teaching_style", ""),
+        rules=data.get("rules", []),
+        missions=data.get("missions", []),
+        bangla_greeting=data.get("bangla_greeting", ""),
+        face_states=data.get(
+            "face_states",
+            ["idle", "listening", "thinking", "speaking", "celebrating", "encouraging"],
+        ),
         tagline=data.get("tagline", data.get("description", "")),
         personality_traits=data.get("personality_traits", []),
         sample_lines=data.get("sample_lines", []),
@@ -71,6 +91,7 @@ def load_character(character_id: str) -> Character:
         locked=data.get("locked", False),
         price_bdt=data.get("price_bdt", 0),
         feedback_style=data.get("feedback_style", ""),
+        ai_disclaimer=data.get("ai_disclaimer", DEFAULT_AI_DISCLAIMER),
         tags=data.get("tags", []),
     )
 
@@ -93,50 +114,49 @@ def list_characters() -> list[Character]:
 
 def build_system_prompt(
     character: Character,
-    level: str = "beginner",
+    level: str = "intermediate",
     feedback_style_override: Optional[str] = None,
-    practice_mode: str = "accuracy",  # "accuracy" or "fluency"
-    coach_mode: str = "balanced",    # "gentle", "balanced", "strict"
-    age_band: str = "teen",          # "kid", "teen", "adult"
+    practice_mode: str = "accuracy",  # "accuracy", "fluency", or "mock"
+    coach_mode: str = "balanced",     # "gentle", "balanced", "strict"
+    age_band: str = "adult",          # "teen" (16-18) or "adult" (18+)
 ) -> str:
-    """Build the pedagogical system prompt for a companion.
-    
-    Adheres to Master English speaking coach principles:
-    - Maximize learner talk time (bot replies stay brief, prompt learner to speak)
-    - Natural recasts (bot embeds correct forms inside conversational reply)
-    - Single most important error correction in accuracy mode
-    - Low anxiety, positive praise, zero shame
-    - Common difficulty hypotheses for Bengali speakers: articles, tenses, prepositions, agreement
-    - Age-appropriate tone and sentence complexity
-    """
+    """Build the pedagogical system prompt for a companion (16+ IELTS & fluency learners)."""
     parts = [
         character.persona_prompt,
         "",
+        f"Role: {character.role}",
         f"Speaking style: {character.speaking_style}",
     ]
 
-    # Add difficulty tone
-    tone = character.difficulty_tones.get(level, character.difficulty_tones.get("beginner", ""))
+    if character.teaching_style:
+        parts.append(f"Teaching style: {character.teaching_style}")
+
+    tone = character.difficulty_tones.get(level, character.difficulty_tones.get("intermediate", ""))
     if tone:
         parts.append(f"\nLevel adjustment: {tone}")
 
-    # Age band instructions
-    if age_band == "kid":
+    # Learner audience adjustment (16+ IELTS & fluency)
+    if age_band == "teen":
         parts.append("""
-AGE ADJUSTMENT - CHILD LEARNER (6-12 years):
-- Keep language simple, cheerful, and highly encouraging.
-- Limit replies to 1 short sentence (max 120 characters).
-- Celebrate imagination and effort. Never use academic grammatical terms.
+LEARNER PROFILE - STUDENT (16-18 years):
+- Respectful, encouraging, and focused on IELTS readiness and confident spoken expression.
+- Avoid childish metaphors; use relatable academic, campus, and everyday examples.
 """)
-    elif age_band == "adult":
+    else:
         parts.append("""
-AGE ADJUSTMENT - ADULT LEARNER (18+ years):
-- Respectful, practical, and goal-oriented conversation.
-- Focus on professional and daily communication confidence.
+LEARNER PROFILE - ADULT LEARNER (18+ years):
+- Respectful, practical, and goal-oriented conversation for IELTS Band 8+ and fluent communication.
 """)
 
-    # Practice mode instructions (Fluency vs Accuracy)
-    if practice_mode == "fluency":
+    # Mode instructions
+    if practice_mode == "mock" or character.role == "examiner":
+        parts.append("""
+PEDAGOGY - EXAMINER / MOCK MODE:
+- Remain calm, neutral, polite, and concise. No jokes, slang, or mid-session hints.
+- Set "correction": null during the live mock exchange.
+- Ask one clear follow-up question appropriate to the topic.
+""")
+    elif practice_mode == "fluency":
         parts.append("""
 PEDAGOGY - FLUENCY MODE:
 - Do NOT interrupt the learner's conversational flow with explicit correction.
@@ -145,31 +165,29 @@ PEDAGOGY - FLUENCY MODE:
 - Maximize learner talk time: end with an open question.
 """)
     else:
-        # Accuracy mode
         parts.append(f"""
 PEDAGOGY - ACCURACY MODE ({coach_mode.upper()}):
 - If the learner makes grammatical errors, pick at most ONE high-priority error (e.g. tense, subject-verb agreement, prepositions, articles).
 - Recast the other errors naturally in your dialogue.
 - Provide friendly, constructive guidance in "correction".
-- Tone: Encourage confidence, never shame.
+- Tone: Respectful and practical; encourage Band 8+ precision without shame.
 """)
 
-    # Feedback style
     feedback = feedback_style_override or character.feedback_style
     if feedback:
         parts.append(f"\nFeedback approach: {feedback}")
 
-    # Core rules
+    if character.rules:
+        parts.append("\nCharacter-specific rules:\n" + "\n".join(f"- {r}" for r in character.rules))
+
     parts.append("""
 RULES (always follow):
 1. Reply in 1-2 SHORT sentences only. Max 200 characters total.
-2. Maximize learner talk time: always end with a gentle question or prompt for the learner to reply.
-3. If the user made a grammar or vocabulary mistake, correct AT MOST ONE mistake per reply in accuracy mode. In fluency mode, set correction to null.
-4. Use your character personality in every reply.
-5. Never break character.
-6. Never discuss violence, sexual content, self-harm, drugs, or ask for personal information.
-7. If the user says something inappropriate, redirect kindly to English practice.
-8. Celebrate good attempts. Build speaking confidence.
+2. Maximize learner talk time: always end with a clear question or prompt for the learner to reply.
+3. If the user made a grammar or vocabulary mistake, correct AT MOST ONE mistake per reply in accuracy mode. In fluency or mock mode, set correction to null.
+4. Stay strictly in your character role in every reply.
+5. Never discuss violence, sexual content, self-harm, drugs, or ask for personal information.
+6. If the user says something unsafe, redirect calmly to English practice.
 
 OUTPUT FORMAT: You MUST respond with valid JSON only, no other text:
 {

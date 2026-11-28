@@ -31,12 +31,12 @@ class TestVocabularyEngine:
 
     @pytest.mark.asyncio
     async def test_add_word_and_deduplicate(self, engine):
-        item1 = await engine.add_word("u1", "Harvest", context_sentence="Reggie reaps the harvest.")
-        assert item1.word_or_phrase == "harvest"
+        item1 = await engine.add_word("u1", "Coherence", context_sentence="Professor Anika praised her coherence.")
+        assert item1.word_or_phrase == "coherence"
         assert item1.box == 1
 
         # Adding same word returns existing
-        item2 = await engine.add_word("u1", "HARVEST")
+        item2 = await engine.add_word("u1", "COHERENCE")
         assert item1.id == item2.id
 
     @pytest.mark.asyncio

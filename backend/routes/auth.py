@@ -12,7 +12,7 @@ from pydantic import BaseModel, Field
 from backend.models.user import User, UserProfile, AgeBand, Plan
 from backend.repositories import get_repository
 from backend.engine.auth_token import (
-    create_device_token, get_current_user_id, hash_pin, verify_pin,
+    create_device_token, get_current_user_id,
 )
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
@@ -54,14 +54,6 @@ class UpdateProfileRequest(BaseModel):
     reminder_time: Optional[str] = None
     theme: Optional[str] = None
     language: Optional[str] = None
-
-
-class SetParentPinRequest(BaseModel):
-    pin: str = Field(..., min_length=4, max_length=6)
-
-
-class VerifyParentPinRequest(BaseModel):
-    pin: str = Field(..., min_length=4, max_length=6)
 
 
 @router.post("/device", response_model=DeviceAuthResponse)
@@ -168,10 +160,10 @@ async def update_profile(
             await repo.update_user(user)
 
     if request.age_band is not None:
-        try:
-            profile.age_band = AgeBand(request.age_band.lower())
-        except ValueError:
-            raise HTTPException(status_code=400, detail=f"Invalid age_band: {request.age_band}. Must be kid, teen, or adult")
+        normalized_band = request.age_band.lower()
+        if normalized_band not in ("teen", "adult"):
+            raise HTTPException(status_code=400, detail=f"Invalid age_band: {request.age_band}. Speakaboo serves learners 16+ (teen or adult).")
+        profile.age_band = AgeBand(normalized_band)
 
     if request.goal is not None:
         profile.goal = request.goal.strip()
@@ -200,40 +192,3 @@ async def update_profile(
         has_parent_pin=bool(profile.parent_pin_hash),
         language=profile.language,
     )
-
-
-@router.post("/set-parent-pin")
-async def set_parent_pin(
-    request: SetParentPinRequest,
-    current_user_id: str = Depends(get_current_user_id),
-):
-    """Set or update the 4-digit parent gate PIN."""
-    if not request.pin.isdigit():
-        raise HTTPException(status_code=400, detail="PIN must contain numbers only")
-
-    repo = await get_repository()
-    profile = await repo.get_profile(current_user_id)
-    if not profile:
-        profile = UserProfile(user_id=current_user_id)
-
-    profile.parent_pin_hash = hash_pin(request.pin)
-    await repo.save_profile(profile)
-
-    return {"status": "ok", "message": "Parent PIN set successfully"}
-
-
-@router.post("/verify-parent-pin")
-async def verify_parent_pin_route(
-    request: VerifyParentPinRequest,
-    current_user_id: str = Depends(get_current_user_id),
-):
-    """Verify parent PIN against stored hash."""
-    repo = await get_repository()
-    profile = await repo.get_profile(current_user_id)
-    if not profile or not profile.parent_pin_hash:
-        raise HTTPException(status_code=400, detail="No parent PIN set for this account")
-
-    if not verify_pin(request.pin, profile.parent_pin_hash):
-        raise HTTPException(status_code=403, detail="Incorrect parent PIN")
-
-    return {"status": "ok", "verified": True}

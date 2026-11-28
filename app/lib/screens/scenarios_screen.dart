@@ -101,7 +101,7 @@ class _ScenariosScreenState extends State<ScenariosScreen> {
 
     conv.startConversation(
       userId: auth.userId,
-      characterId: conv.currentCharacterId ?? 'rule_farmer',
+      characterId: conv.currentCharacterId ?? 'examiner_tariq',
       scenarioId: scenario.id,
     );
 

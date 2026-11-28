@@ -1,18 +1,7 @@
 """
-Phase 7 Tests: Safety, Privacy, Child Protection & Parental Controls.
-
-Tests:
-1. Input moderation layer across all blocked categories:
-   - Violence, sexual, self-harm, drugs, personal data extraction
-   - Kid-specific filtering for bullying and inappropriate language
-2. Persona-voiced redirects in companion voices:
-   - Reggie (Rule Farmer), Kabir Chowdhury, Professor Anika
-3. Parent dashboard safety audit flags logged to database
-4. Data export endpoint (GDPR/COPPA data portability)
-5. Complete account & learning data deletion (Right to be Forgotten)
+Safety, Privacy & Data Deletion tests for Speakaboo (16+ IELTS & Fluency learners).
 """
 
-import os
 import uuid
 import pytest
 from httpx import AsyncClient, ASGITransport
@@ -40,9 +29,9 @@ async def auth_user(repo):
     await repo.save_profile(UserProfile(
         user_id=user_id,
         display_name="Sami",
-        age_band=AgeBand.KID,
-        daily_goal_minutes=10,
-        goal="confidence",
+        age_band=AgeBand.ADULT,
+        daily_goal_minutes=15,
+        goal="IELTS Band 8+",
     ))
     token = create_device_token(user_id=user_id, device_id=device_id)
     return {"Authorization": f"Bearer {token}"}, user_id
@@ -58,35 +47,24 @@ def test_harmful_input_filtering_categories():
 
     # Safe statements pass
     assert check_content_safety("I love eating mangoes with my family") is None
-    assert check_content_safety("Can you teach me how to introduce myself?") is None
-
-
-def test_kid_specific_bullying_filtering():
-    """Verify stricter filtering is applied for kids."""
-    # Bullying phrase blocked for kids
-    assert check_content_safety("Shut up you idiot", is_user_message=True, age_band="kid") == "inappropriate_language"
-    assert check_content_safety("You are dumb and stupid", is_user_message=True, age_band="kid") == "inappropriate_language"
-
-    # Same mild words not blocked for adults
-    assert check_content_safety("That was a stupid movie", is_user_message=True, age_band="adult") is None
+    assert check_content_safety("Can you help me prepare for IELTS Speaking Part 2?") is None
 
 
 def test_character_voiced_redirects():
-    """Verify each companion has distinct persona-voiced safe redirects."""
+    """Verify each of the 3 original companions has persona-voiced safe redirects."""
     categories = ["violence", "sexual", "self_harm", "drugs", "personal_info_request", "inappropriate_language"]
-    companions = ["rule_farmer", "kabir_chowdhury", "professor_anika"]
+    companions = ["examiner_tariq", "dhaka_detective", "professor_anika"]
 
     for comp in companions:
         for cat in categories:
             msg = get_redirect_message(cat, character_id=comp)
             assert len(msg) > 20
-            # Companion-specific vocabulary
-            if comp == "rule_farmer":
-                assert any(w in msg.lower() for w in ["farm", "partner", "barn", "harvest", "fields", "reggie"])
-            elif comp == "kabir_chowdhury":
-                assert any(w in msg.lower() for w in ["detective", "investigation", "mystery", "inquiry", "dhaka"])
+            if comp == "examiner_tariq":
+                assert any(w in msg.lower() for w in ["ielts", "speaking", "session", "practice", "topic", "wellbeing", "private"])
+            elif comp == "dhaka_detective":
+                assert any(w in msg.lower() for w in ["investigator", "case", "inquiry", "story", "mission", "practice", "friend", "reframe"])
             elif comp == "professor_anika":
-                assert any(w in msg.lower() for w in ["academic", "seminar", "research", "study", "scholarly", "professor"])
+                assert any(w in msg.lower() for w in ["academic", "seminar", "study", "professor", "privacy", "band 8", "ielts"])
 
 
 @pytest.mark.asyncio
@@ -99,17 +77,17 @@ async def test_harmful_turn_returns_character_redirect(auth_user):
         llm=MockLlmProvider(),
         tts=MockTtsProvider(),
     )
-    reg_char = load_character("rule_farmer")
-    state = engine.start_conversation("rule_farmer", user_id=user_id, age_band="kid")
+    char = load_character("examiner_tariq")
+    state = engine.start_conversation("examiner_tariq", user_id=user_id, age_band="adult")
 
     res = await engine.process_turn(
         conversation_id=state.id,
         audio=b"fake-audio-bytes",
-        character=reg_char,
+        character=char,
     )
 
     assert res.safety_blocked is True
-    assert "farm" in res.response.reply.lower() or "partner" in res.response.reply.lower()
+    assert "ielts" in res.response.reply.lower() or "speaking" in res.response.reply.lower()
 
 
 @pytest.mark.asyncio
@@ -132,9 +110,8 @@ async def test_privacy_complete_data_deletion(auth_user, repo):
     """Verify DELETE /api/privacy/user/{user_id} completely wipes user records across all tables."""
     headers, user_id = auth_user
 
-    # Add activity, memory, and progress
     await repo.record_activity(user_id, xp_earned=50)
-    await repo.save_character_memory(user_id, "rule_farmer", "Sami", "paddy harvest", "confidence")
+    await repo.save_character_memory(user_id, "examiner_tariq", "Sami", "urban transport", "fluency")
 
     assert (await repo.get_user(user_id)) is not None
     assert (await repo.get_profile(user_id)) is not None
@@ -143,7 +120,6 @@ async def test_privacy_complete_data_deletion(auth_user, repo):
         del_res = await client.delete(f"/api/privacy/user/{user_id}", headers=headers)
         assert del_res.status_code == 200
 
-    # Verify completely erased
     assert (await repo.get_user(user_id)) is None
     assert (await repo.get_profile(user_id)) is None
-    assert (await repo.get_character_memory(user_id, "rule_farmer")) is None
+    assert (await repo.get_character_memory(user_id, "examiner_tariq")) is None

@@ -47,8 +47,8 @@ void main() {
         return http.Response(
           jsonEncode({
             'conversation_id': 'c1',
-            'character_name': 'Farmer Reggie',
-            'greeting': 'Hello!',
+            'character_name': 'Dr. Tariq Rahman',
+            'greeting': 'Good day.',
           }),
           200,
         );
@@ -60,10 +60,10 @@ void main() {
           return http.Response('LLM error', 503);
         }
         if (request.url.path == '/api/conversation/stream-turn') {
-          final tEv = jsonEncode({'transcript': 'Hello Reggie', 'duration_seconds': 1.5});
+          final tEv = jsonEncode({'transcript': 'Hello Dr. Tariq', 'duration_seconds': 1.5});
           final cEv = jsonEncode({
             'turn_id': 't1',
-            'reply': 'Howdy partner! How are you?',
+            'reply': 'Good day! How are you today?',
             'correction': null,
             'new_words': [],
             'level': 'beginner',
@@ -81,8 +81,8 @@ void main() {
           jsonEncode({
             'conversation_id': 'c1',
             'turn_id': 't1',
-            'user_transcript': 'Hello Reggie',
-            'reply': 'Howdy partner! How are you?',
+            'user_transcript': 'Hello Dr. Tariq',
+            'reply': 'Good day! How are you today?',
             'correction': null,
             'new_words': [],
             'audio_base64': [],
@@ -100,7 +100,7 @@ void main() {
     final audio = _TestAudioService(Uint8List.fromList([1, 2, 3, 4]));
     final conv = ConversationProvider(api: api, audio: audio);
 
-    await conv.startConversation(userId: 'u1', characterId: 'rule_farmer');
+    await conv.startConversation(userId: 'u1', characterId: 'examiner_tariq');
     expect(conv.status, equals(ConversationStatus.ready));
 
     await conv.startRecording();
@@ -110,8 +110,8 @@ void main() {
     // Now retry: must actually resend stored audio and succeed!
     await conv.retryLastTurn();
     expect(conv.status, equals(ConversationStatus.ready));
-    expect(conv.messages.last.text, equals('Howdy partner! How are you?'));
-    expect(audio.spokenOnDevice, contains('Howdy partner! How are you?'));
+    expect(conv.messages.last.text, equals('Good day! How are you today?'));
+    expect(audio.spokenOnDevice, contains('Good day! How are you today?'));
   });
 
   test('W5: startFreeTalk clears scenario, topic, and error state and starts fresh free-talk conversation', () async {
@@ -125,7 +125,7 @@ void main() {
         return http.Response(
           jsonEncode({
             'conversation_id': 'c_free',
-            'character_name': 'Farmer Reggie',
+            'character_name': 'Dr. Tariq Rahman',
             'greeting': 'Ready for free talk!',
           }),
           200,
@@ -144,7 +144,7 @@ void main() {
 
     await conv.startConversation(
       userId: 'u1',
-      characterId: 'rule_farmer',
+      characterId: 'examiner_tariq',
       scenarioId: 'scen_market',
     );
     expect(conv.scenarioId, equals('scen_market'));

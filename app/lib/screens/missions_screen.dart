@@ -558,7 +558,7 @@ class _MissionsScreenState extends State<MissionsScreen> {
             width: double.infinity,
             child: OutlinedButton.icon(
               icon: const Icon(Icons.mic, size: 16),
-              label: Text('Practice Saying "${wotd.word}" with Reggie!'),
+              label: Text('Practise Saying "${wotd.word}" Aloud'),
               onPressed: () {
                 ScaffoldMessenger.of(context).showSnackBar(
                   SnackBar(

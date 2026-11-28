@@ -17,22 +17,7 @@ class _DevicePairingScreenState extends State<DevicePairingScreen> {
   bool _relayMic = true;
   bool _relaySpeaker = true;
 
-  final List<Map<String, dynamic>> _devices = [
-    {
-      'id': 'ble:spk-toy-001',
-      'name': 'Speakaboo Toy (Puff)',
-      'rssi': -58,
-      'battery': 94,
-      'firmware': 'v1.0.2',
-    },
-    {
-      'id': 'ble:spk-toy-002',
-      'name': 'Speakaboo Toy (Reggie)',
-      'rssi': -76,
-      'battery': 68,
-      'firmware': 'v1.0.1',
-    },
-  ];
+  final List<Map<String, dynamic>> _devices = const [];
 
   void _toggleScan() {
     setState(() {
@@ -145,7 +130,24 @@ class _DevicePairingScreenState extends State<DevicePairingScreen> {
             ),
             const SizedBox(height: SpeakabooTheme.spacingSm),
 
-            // Discovered Devices
+            // Discovered Devices (or empty state when no hardware companion is connected)
+            if (_devices.isEmpty)
+              Container(
+                padding: const EdgeInsets.all(SpeakabooTheme.spacingMd),
+                decoration: BoxDecoration(
+                  color: colors.surface,
+                  borderRadius: BorderRadius.circular(SpeakabooTheme.radiusMd),
+                ),
+                child: Text(
+                  _isScanning
+                      ? 'Scanning for Speakaboo hardware companions...'
+                      : 'No physical companion device detected. Speakaboo works standalone on your phone; this connection point is reserved for future hardware pairing.',
+                  style: TextStyle(
+                    fontSize: SpeakabooTheme.captionSize,
+                    color: colors.textSecondary,
+                  ),
+                ),
+              ),
             ..._devices.map((device) {
               final isConnected = _connectedDeviceId == device['id'];
               return Container(

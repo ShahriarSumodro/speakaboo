@@ -30,20 +30,14 @@ async def repo():
     os.unlink(path)
 
 
-def test_privacy_policy_and_parental_consent_endpoints(client):
+def test_privacy_policy_endpoint(client):
     # Policy
     res1 = client.get("/api/privacy/policy")
     assert res1.status_code == 200
     data1 = res1.json()
     assert "Privacy Policy" in data1["title"]
     assert "No Voice Audio Storage" in data1["content_markdown"]
-
-    # Parental consent
-    res2 = client.get("/api/privacy/parental-consent")
-    assert res2.status_code == 200
-    data2 = res2.json()
-    assert "Parental Consent" in data2["title"]
-    assert "Parent Dashboard" in data2["content_markdown"]
+    assert "16+" in data1["content_markdown"]
 
 
 @pytest.mark.asyncio

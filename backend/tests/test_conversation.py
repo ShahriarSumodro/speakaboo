@@ -32,27 +32,27 @@ def engine(mock_stt, mock_llm, mock_tts):
 
 @pytest.fixture
 def character():
-    return load_character("rule_farmer")
+    return load_character("examiner_tariq")
 
 
 class TestConversationEngine:
 
     @pytest.mark.asyncio
     async def test_start_conversation(self, engine):
-        state = engine.start_conversation("rule_farmer", "user-1")
+        state = engine.start_conversation("examiner_tariq", "user-1")
         assert state.id
-        assert state.character_id == "rule_farmer"
+        assert state.character_id == "examiner_tariq"
         assert state.user_id == "user-1"
 
     @pytest.mark.asyncio
     async def test_start_returns_same_state(self, engine):
-        state1 = engine.start_conversation("rule_farmer", "user-1", "conv-1")
-        state2 = engine.start_conversation("rule_farmer", "user-1", "conv-1")
+        state1 = engine.start_conversation("examiner_tariq", "user-1", "conv-1")
+        state2 = engine.start_conversation("examiner_tariq", "user-1", "conv-1")
         assert state1.id == state2.id
 
     @pytest.mark.asyncio
     async def test_process_turn_success(self, engine, character):
-        state = engine.start_conversation("rule_farmer", "user-1")
+        state = engine.start_conversation("examiner_tariq", "user-1")
         result = await engine.process_turn(
             conversation_id=state.id,
             audio=b"\x00" * 1000,
@@ -65,7 +65,7 @@ class TestConversationEngine:
 
     @pytest.mark.asyncio
     async def test_process_turn_empty_audio(self, engine, character, mock_stt):
-        state = engine.start_conversation("rule_farmer", "user-1")
+        state = engine.start_conversation("examiner_tariq", "user-1")
         # Empty transcription
         mock_stt.set_next_response("")
         result = await engine.process_turn(
@@ -87,7 +87,7 @@ class TestConversationEngine:
 
     @pytest.mark.asyncio
     async def test_multiple_turns_build_history(self, engine, character):
-        state = engine.start_conversation("rule_farmer", "user-1")
+        state = engine.start_conversation("examiner_tariq", "user-1")
         
         # Turn 1
         await engine.process_turn(state.id, b"\x00" * 1000, character)
@@ -101,7 +101,7 @@ class TestConversationEngine:
 
     @pytest.mark.asyncio
     async def test_tts_cache_works(self, engine, character, mock_llm):
-        state = engine.start_conversation("rule_farmer", "user-1")
+        state = engine.start_conversation("examiner_tariq", "user-1")
         
         # Same response should hit cache on second turn
         fixed_response = json.dumps({
@@ -149,7 +149,7 @@ class TestStreamTurnErrorHandling:
                 raise RuntimeError("STT connection timeout")
 
         engine = ConversationEngine(stt=FailingStt(), llm=mock_llm, tts=mock_tts)
-        state = engine.start_conversation("rule_farmer", "user-1")
+        state = engine.start_conversation("examiner_tariq", "user-1")
         events = [e async for e in engine.stream_turn(state.id, b"\x00" * 100, character)]
         event_types = [e["event"] for e in events]
         assert "error" in event_types or "turn_complete" in event_types
@@ -161,7 +161,7 @@ class TestStreamTurnErrorHandling:
                 raise RuntimeError("LLM rate limit")
 
         engine = ConversationEngine(stt=mock_stt, llm=FailingLlm(), tts=mock_tts)
-        state = engine.start_conversation("rule_farmer", "user-1")
+        state = engine.start_conversation("examiner_tariq", "user-1")
         events = [e async for e in engine.stream_turn(state.id, b"\x00" * 100, character)]
         event_types = [e["event"] for e in events]
         assert "error" in event_types or "turn_complete" in event_types
@@ -173,7 +173,7 @@ class TestStreamTurnErrorHandling:
                 raise RuntimeError("400 model_terms_required")
 
         engine = ConversationEngine(stt=mock_stt, llm=mock_llm, tts=FailingTts())
-        state = engine.start_conversation("rule_farmer", "user-1")
+        state = engine.start_conversation("examiner_tariq", "user-1")
         res = await engine.process_turn(state.id, b"\x00" * 100, character)
         assert res.audio_chunks == []
         assert res.audio_unavailable is True

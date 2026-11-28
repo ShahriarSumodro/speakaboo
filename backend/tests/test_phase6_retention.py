@@ -107,29 +107,29 @@ async def test_character_memory_and_personalized_greeting(repo, auth_headers):
     # Save character memory
     await repo.save_character_memory(
         user_id=user_id,
-        character_id="rule_farmer",
+        character_id="examiner_tariq",
         learner_name="Tanvir",
-        last_topic="harvesting paddy in Comilla",
+        last_topic="urban transport in Dhaka",
         goal="ielts_prep",
     )
 
-    mem = await repo.get_character_memory(user_id, "rule_farmer")
+    mem = await repo.get_character_memory(user_id, "examiner_tariq")
     assert mem is not None
     assert mem["learner_name"] == "Tanvir"
-    assert "harvesting paddy" in mem["last_topic"]
+    assert "urban transport" in mem["last_topic"]
 
     # Start conversation with this character
     async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
         res = await client.post(
             "/api/conversation/start",
             headers=headers,
-            json={"character_id": "rule_farmer", "user_id": user_id},
+            json={"character_id": "examiner_tariq", "user_id": user_id},
         )
         assert res.status_code == 200
         data = res.json()
         assert "conversation_id" in data
         assert "Tanvir" in data["greeting"]
-        assert "harvesting paddy" in data["greeting"]
+        assert "urban transport" in data["greeting"]
 
 
 @pytest.mark.asyncio

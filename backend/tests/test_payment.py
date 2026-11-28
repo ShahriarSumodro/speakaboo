@@ -131,7 +131,7 @@ async def test_daily_cap_enforcement(repo, client):
     # Start conversation
     s_res = client.post(
         "/api/conversation/start",
-        json={"user_id": "u-capped", "character_id": "rule_farmer"},
+        json={"user_id": "u-capped", "character_id": "examiner_tariq"},
     )
     conv_id = s_res.json()["conversation_id"]
 

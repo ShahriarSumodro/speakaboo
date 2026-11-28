@@ -21,7 +21,7 @@ class PlayfulEmptyState extends StatelessWidget {
     required this.message,
     this.actionLabel,
     this.onAction,
-    this.characterId = 'rule_farmer',
+    this.characterId = 'examiner_tariq',
   });
 
   @override

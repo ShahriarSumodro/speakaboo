@@ -83,7 +83,7 @@ class _TopicsScreenState extends State<TopicsScreen> {
 
     conv.startConversation(
       userId: auth.userId,
-      characterId: conv.currentCharacterId ?? 'rule_farmer',
+      characterId: conv.currentCharacterId ?? 'examiner_tariq',
       topicId: topic.id,
     );
 

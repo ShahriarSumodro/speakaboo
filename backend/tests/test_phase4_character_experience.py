@@ -57,7 +57,7 @@ async def test_locked_character_allows_2_minute_trial_and_caps():
 
 @pytest.mark.asyncio
 async def test_character_voice_preview_endpoint():
-    res = client.get("/api/characters/rule_farmer/preview-audio")
+    res = client.get("/api/characters/examiner_tariq/preview-audio")
     assert res.status_code == 200
     assert len(res.content) > 0
 
@@ -70,5 +70,5 @@ async def test_character_detail_metadata():
     assert data["name"] == "Detective Kabir"
     assert data["locked"] is True
     assert data["price_bdt"] == 350
-    assert "Sharp-witted" in data["personality_traits"]
+    assert "Observant" in data["personality_traits"]
     assert len(data["sample_lines"]) > 0

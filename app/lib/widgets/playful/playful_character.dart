@@ -23,7 +23,7 @@ class PlayfulCharacter extends StatefulWidget {
 
   const PlayfulCharacter({
     super.key,
-    this.characterId = 'rule_farmer',
+    this.characterId = 'examiner_tariq',
     this.mood = CharacterMood.idle,
     this.size = 160,
   });
@@ -53,9 +53,9 @@ class _PlayfulCharacterState extends State<PlayfulCharacter>
 
   Color _backdropColor(SpeakabooColors c) {
     switch (widget.characterId) {
-      case 'rule_detective':
+      case 'dhaka_detective':
         return c.pastelSky;
-      case 'rule_professor':
+      case 'professor_anika':
         return c.pastelLavender;
       default:
         return c.pastelMint;

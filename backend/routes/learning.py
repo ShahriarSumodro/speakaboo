@@ -558,7 +558,7 @@ WORD_OF_THE_DAY_POOL = [
         "pronunciation": "/ɪnˌθjuː.ziˈæs.tɪk/",
         "definition": "Showing intense and eager enjoyment, interest, or approval.",
         "bengali_meaning": "উৎসাহী ও উদ্দীপ্ত",
-        "example": "Reggie is enthusiastic about hearing about your farm adventures!",
+        "example": "Professor Anika is enthusiastic about helping you aim for Band 8!",
         "level": "beginner",
     },
 ]

@@ -202,7 +202,7 @@ class _DebugGalleryScreenState extends State<DebugGalleryScreen> {
             child: Column(
               children: [
                 PlayfulCharacter(
-                  characterId: 'rule_farmer',
+                  characterId: 'examiner_tariq',
                   mood: _mood,
                   size: 140,
                 ),
@@ -272,7 +272,7 @@ class _DebugGalleryScreenState extends State<DebugGalleryScreen> {
           _SectionTitle('Empty, Loading & Error States'),
           PlayfulEmptyState(
             title: 'Being stocked!',
-            message: 'Start a quick chat with Farmer Reggie to collect your first words.',
+            message: 'Start a quick session with Dr. Tariq Rahman to collect your first words.',
             actionLabel: 'Start Speaking',
             onAction: () {},
           ),

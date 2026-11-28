@@ -15,7 +15,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from backend.config import load_settings, validate_providers
-from backend.routes import health, auth, characters, conversation, usage, learning, parent, payment, privacy, debug
+from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug
 from backend.engine.telemetry import telemetry
 
 # Ring buffer of last 30 HTTP requests for /api/debug/last_requests
@@ -182,7 +182,6 @@ app.include_router(characters.router)
 app.include_router(conversation.router)
 app.include_router(usage.router)
 app.include_router(learning.router)
-app.include_router(parent.router)
 app.include_router(payment.router)
 app.include_router(privacy.router)
 app.include_router(debug.router)

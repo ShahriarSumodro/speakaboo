@@ -57,7 +57,7 @@ class _CharactersScreenState extends State<CharactersScreen> {
   @override
   Widget build(BuildContext context) {
     final conv = context.watch<ConversationProvider>();
-    final currentId = conv.currentCharacterId ?? (conv.conversationId != null ? 'rule_farmer' : '');
+    final currentId = conv.currentCharacterId ?? (conv.conversationId != null ? 'examiner_tariq' : '');
     final colors = context.colors;
 
     return Scaffold(

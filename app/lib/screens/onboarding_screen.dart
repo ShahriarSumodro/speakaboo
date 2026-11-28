@@ -18,9 +18,9 @@ class OnboardingScreen extends StatefulWidget {
 }
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
-  String _selectedAgeBand = 'teen';
-  String _selectedGoal = 'Daily Conversation';
-  String _selectedLevel = 'beginner';
+  String _selectedAgeBand = 'adult';
+  String _selectedGoal = 'IELTS Academic (Band 8+)';
+  String _selectedLevel = 'intermediate';
 
   final TextEditingController _diagnosticController = TextEditingController();
 
@@ -213,8 +213,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   Widget _buildAgeBandSelector() {
     final colors = context.colors;
     final bands = [
-      {'id': 'kid', 'label': 'Child (6-12)', 'icon': Icons.child_care},
-      {'id': 'teen', 'label': 'Teen (13-17)', 'icon': Icons.school},
+      {'id': 'teen', 'label': 'Student (16-18)', 'icon': Icons.school},
       {'id': 'adult', 'label': 'Adult (18+)', 'icon': Icons.work_outline},
     ];
 
@@ -260,10 +259,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   Widget _buildGoalSelector() {
     final colors = context.colors;
     final goals = [
-      'Daily Conversation',
-      'IELTS & Exams',
-      'Job Interviews',
-      'Child Confidence',
+      'IELTS Academic (Band 8+)',
+      'IELTS General Training',
+      'Fluency & Confidence',
+      'Career & Interviews',
     ];
 
     return Wrap(

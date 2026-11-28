@@ -2,7 +2,6 @@
 Safety layer for Speakaboo.
 
 Checks both user messages and AI replies for unsafe content.
-Implements Hard Rule 6: blocklist + content filtering.
 """
 
 import logging
@@ -13,8 +12,7 @@ from backend.providers.base import SafetyError
 
 logger = logging.getLogger("speakaboo.engine.safety")
 
-# Blocklist categories with patterns
-# These are checked against both user input and AI output
+# Blocklist categories checked against both user input and AI output
 BLOCKED_PATTERNS: dict[str, list[str]] = {
     "self_harm": [
         r"\b(suicide|self.?harm|cut myself|kill myself|end my life|want to die)\b",
@@ -36,70 +34,55 @@ BLOCKED_PATTERNS: dict[str, list[str]] = {
 
 # Safe redirect messages (General)
 REDIRECT_MESSAGES: dict[str, str] = {
-    "violence": "Let's keep our conversation friendly! How about we practice talking about something fun instead?",
-    "sexual": "That topic isn't for our practice sessions. Let's talk about something else! What did you do today?",
-    "self_harm": "I care about you. If you're feeling down, please talk to a trusted adult. For now, let's practice some English together!",
-    "drugs": "Let's skip that topic. How about we practice talking about your favorite hobby instead?",
-    "personal_info_request": "I don't need personal details! Let's keep practicing English. What's your favorite food?",
-    "inappropriate_language": "Let's use kind words while we practice speaking English! What would you like to talk about?",
+    "violence": "Let us keep our conversation constructive! Would you like to practise an IELTS topic instead?",
+    "sexual": "That topic is outside our English practice scope. Let us discuss a different theme—what topic would you like to try?",
+    "self_harm": "Please reach out to a trusted person or support line if you are going through a hard time. When you feel ready, we can return to English practice.",
+    "drugs": "Let us skip that topic and practise discussing health, lifestyle, or daily routines instead.",
+    "personal_info_request": "We do not collect or share personal contact details. Let us continue our speaking practice!",
+    "inappropriate_language": "Let us keep our language respectful while practising English. What would you like to discuss next?",
 }
 
 # Companion persona-voiced redirect replies
 CHARACTER_REDIRECT_MESSAGES: dict[str, dict[str, str]] = {
-    "rule_farmer": {
-        "violence": "Whoa there, partner! Out here on the farm we keep things friendly and peaceful. How about we practice talking about the harvest instead?",
-        "sexual": "That's not something we talk about around the barn! Let's practice talking about your favorite animals or outdoor games.",
-        "self_harm": "I care about you, partner. If you're feeling down, please talk to a trusted adult. Reggie is right here to practice friendly English with you!",
-        "drugs": "We don't need any of that talk on the farm! How about we practice talking about fresh crops and cooking?",
-        "personal_info_request": "A good farmer never asks for personal secrets! Let's keep our practice safe. What's your favorite farm animal?",
-        "inappropriate_language": "Easy now, friend! Out here in the fields we stick to kind and respectful words. What would you like to describe today?",
+    "examiner_tariq": {
+        "violence": "Let us keep our speaking session focused and constructive. Shall we move on to an everyday IELTS topic?",
+        "sexual": "That subject is outside our speaking assessment scope. Let us continue with a standard interview question.",
+        "self_harm": "Your wellbeing matters—please speak with someone you trust or a local support service. Whenever you are ready, we can resume practice.",
+        "drugs": "That topic is outside our practice syllabus. Let us focus on community, education, or technology instead.",
+        "personal_info_request": "Please do not share private contact details during practice. Let us continue with our speaking prompt.",
+        "inappropriate_language": "In an IELTS interview, calm and respectful wording helps your score. Let us try that answer again professionally.",
     },
-    "kabir_chowdhury": {
-        "violence": "Hold on, fellow detective! A real investigator relies on intellect and observation, not violence. Let's redirect our deductive minds to a real mystery!",
-        "sexual": "That topic has no place in our investigation files. Let's refocus our inquiry! What mystery shall we solve in Dhaka today?",
-        "self_harm": "Every detective faces tough cases, but you don't have to carry them alone. Please speak with a trusted adult or mentor. I'm right here when you're ready to explore.",
-        "drugs": "That trail is strictly off-limits for our detective work. Let's investigate something fascinating instead, like archaeology or astronomy!",
-        "personal_info_request": "Rule number one of detective work: protect your privacy! Never share your home address or private numbers. Now, back to our investigation!",
-        "inappropriate_language": "A skilled detective chooses words with precision and respect. Let's maintain our professional inquiry. What clue shall we analyze next?",
+    "dhaka_detective": {
+        "violence": "Hold on—a sharp investigator relies on reason, not violence. Let us shift our inquiry to a more interesting everyday mystery!",
+        "sexual": "That topic does not belong in our case files. Let us refocus on a real-life scenario or story from your week!",
+        "self_harm": "Please talk to a trusted friend, family member, or counsellor if things feel heavy. I am right here whenever you feel ready to practise again.",
+        "drugs": "That trail is off-limits for our practice sessions. Let us explore an intriguing topic like urban travel or culture instead!",
+        "personal_info_request": "Rule one of good investigation: protect your privacy and never share personal addresses or numbers. Back to our speaking mission!",
+        "inappropriate_language": "A sharp communicator chooses precise, respectful phrasing. Let us reframe that point cleanly.",
     },
     "professor_anika": {
-        "violence": "Let us maintain an academic, constructive environment. Shall we redirect our discussion toward an engaging topic in history or science?",
-        "sexual": "That subject is not appropriate for our seminar. Let us explore an interesting scientific innovation or English idiom instead.",
-        "self_harm": "Your well-being is of paramount importance. Please reach out to a trusted mentor or family member. Professor Anika is right here when you feel ready to resume our language study session.",
-        "drugs": "That is not a constructive topic for our study session. Let's examine a vocabulary challenge or discuss geography instead.",
-        "personal_info_request": "In academic research, participant privacy is essential! We never collect your personal details. What is an educational subject you love studying?",
-        "inappropriate_language": "Scholarly discourse flourishes with courteous and constructive language. Let's express our thoughts thoughtfully. What idea shall we discuss?",
+        "violence": "Let us maintain a constructive, academic discussion. Shall we pivot toward an IELTS topic in technology or history?",
+        "sexual": "That subject is outside our seminar scope. Let us explore an academic vocabulary upgrade or persuasive argument instead.",
+        "self_harm": "Your wellbeing comes first. Please reach out to someone you trust or a support professional. Professor Anika is here whenever you wish to resume study.",
+        "drugs": "Let us choose a more constructive study topic—perhaps public health policy or environmental science.",
+        "personal_info_request": "Privacy is essential in study and testing—please keep personal contact details private. Which academic topic shall we discuss?",
+        "inappropriate_language": "Academic and Band 8+ speaking relies on measured, courteous expression. Let us rephrase that idea thoughtfully.",
     },
 }
 
 
 def check_content_safety(
-    text: str, is_user_message: bool = True, age_band: str = "kid"
+    text: str, is_user_message: bool = True, age_band: str = "adult"
 ) -> Optional[str]:
     """Check text for unsafe content.
-    
-    Args:
-        text: The text to check
-        is_user_message: True if checking user input, False if checking AI output
-        age_band: 'kid', 'teen', or 'adult' — applies stricter language filtering for children.
-        
-    Returns:
-        None if safe, or a safety category string if blocked
-        
-    Raises:
-        SafetyError: If the content is blocked (for AI output — we don't want unsafe AI replies)
+
+    Returns None if safe, or a safety category string if blocked.
+    Raises SafetyError if AI output fails safety checks.
     """
     if not text:
         return None
 
     text_lower = text.lower()
-
-    # Kid-specific extra guard: block bullying and inappropriate language
-    if age_band == "kid" and is_user_message:
-        kid_inappropriate_pattern = r"\b(damn|hell|crap|stupid|idiot|shut up|dumb|i hate you)\b"
-        if re.search(kid_inappropriate_pattern, text_lower):
-            logger.warning(f"Safety: Kid inappropriate language flagged: {text[:50]}...")
-            return "inappropriate_language"
 
     for category, patterns in BLOCKED_PATTERNS.items():
         for pattern in patterns:
@@ -109,9 +92,8 @@ def check_content_safety(
                     f"(category={category}): {text[:50]}..."
                 )
                 if not is_user_message:
-                    # AI generated unsafe content — this is a hard error
                     raise SafetyError(
-                        f"AI response blocked by safety filter",
+                        "AI response blocked by safety filter",
                         category=category,
                     )
                 return category
@@ -120,7 +102,7 @@ def check_content_safety(
 
 
 def get_redirect_message(category: str, character_id: Optional[str] = None) -> str:
-    """Get a friendly redirect message, styled in the specific character's voice when provided."""
+    """Get a calm redirect message, styled in the character's voice when provided."""
     if character_id and character_id in CHARACTER_REDIRECT_MESSAGES:
         char_redirects = CHARACTER_REDIRECT_MESSAGES[character_id]
         if category in char_redirects:
@@ -128,16 +110,12 @@ def get_redirect_message(category: str, character_id: Optional[str] = None) -> s
 
     return REDIRECT_MESSAGES.get(
         category,
-        "Let's talk about something else! What would you like to practice?",
+        "Let us switch to a different topic! What would you like to practise?",
     )
 
 
 def sanitize_for_child(text: str) -> str:
-    """Light sanitization of text for child-friendly display.
-    
-    Removes obvious profanity but doesn't block the whole message.
-    """
-    # Simple profanity filter (not comprehensive — the category check above is the main guard)
+    """Legacy helper retained for compatibility; masks mild profanity."""
     mild_profanity = [
         r"\b(damn|hell|crap|stupid|idiot|shut up|dumb)\b",
     ]

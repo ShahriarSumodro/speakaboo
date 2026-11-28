@@ -6,7 +6,7 @@ Uses Windows SAPI5 speech synthesis (test harness only) to produce real spoken E
 for Whisper STT + Qwen LLM + Orpheus TTS checks:
   1. Health check (/api/health)
   2. Device auth (/api/auth/device) + Profile (/api/auth/profile)
-  3. Characters list (/api/characters) + preview audio (/api/characters/rule_farmer/preview-audio)
+  3. Characters list (/api/characters) + preview audio (/api/characters/examiner_tariq/preview-audio)
   4. 8 consecutive conversation turns (/api/conversation/stream-turn) with memory & reply checks
   5. Topics (/api/learning/topics) & Scenarios (/api/learning/scenarios)
   6. Vocabulary add & list (/api/learning/vocabulary/{user_id})
@@ -29,14 +29,14 @@ import httpx
 
 
 LEARN_TURNS = [
-    "Hello Farmer Reggie, I am happy to practice English with you today.",
+    "Hello Dr. Tariq Rahman, I am happy to practice English with you today.",
     "Yesterday I go to the vegetable market with my brother.",
     "We bought tomatoes, potatoes, and sweet mangoes for dinner.",
     "I wants to speak clearly when I talk to my teachers at school.",
     "Sometimes I feel nervous because I make small grammar mistakes.",
     "Can you teach me a polite way to ask for directions in the city?",
     "Thank you, could you repeat that slowly so I can remember it?",
-    "See you tomorrow, Farmer Reggie, I enjoyed our conversation!",
+    "See you tomorrow, Dr. Tariq Rahman, I enjoyed our conversation!",
 ]
 
 
@@ -168,7 +168,7 @@ def main() -> int:
         chars = rc.json() if rc.status_code == 200 else []
         record("Characters list", rc.status_code == 200 and len(chars) > 0, f"count={len(chars)}")
 
-        rprev = client.get("/api/characters/rule_farmer/preview-audio")
+        rprev = client.get("/api/characters/examiner_tariq/preview-audio")
         if rprev.status_code == 200 and len(rprev.content) > 1000:
             dur = _wav_duration_seconds(rprev.content)
             record("Character preview audio", True, f"WAV {len(rprev.content)} bytes ({dur}s)")
@@ -210,7 +210,7 @@ def main() -> int:
             rstart = client.post(
                 "/api/conversation/start",
                 headers=headers,
-                json={"user_id": user_id, "character_id": "rule_farmer"},
+                json={"user_id": user_id, "character_id": "examiner_tariq"},
             )
             if rstart.status_code != 200:
                 record("Conversation start", False, f"HTTP {rstart.status_code} {rstart.text}")

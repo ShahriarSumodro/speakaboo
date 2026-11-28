@@ -49,8 +49,8 @@ def test_placement_evaluation_levels():
 
 
 def test_build_system_prompt_fluency_vs_accuracy():
-    """Test pedagogy prompt customization for fluency vs accuracy mode and age bands."""
-    char = load_character("rule_farmer")
+    """Test pedagogy prompt customization for fluency vs accuracy mode and 16+ learner profiles."""
+    char = load_character("professor_anika")
 
     # Fluency mode prompt
     prompt_fluency = build_system_prompt(char, level="beginner", practice_mode="fluency")
@@ -63,10 +63,9 @@ def test_build_system_prompt_fluency_vs_accuracy():
     assert "PEDAGOGY - ACCURACY MODE (STRICT)" in prompt_accuracy
     assert "pick at most ONE high-priority error" in prompt_accuracy
 
-    # Kid age band prompt
-    prompt_kid = build_system_prompt(char, level="beginner", age_band="kid")
-    assert "CHILD LEARNER" in prompt_kid
-    assert "Never use academic grammatical terms" in prompt_kid
+    # Student (16-18) age band prompt
+    prompt_student = build_system_prompt(char, level="beginner", age_band="teen")
+    assert "STUDENT (16-18" in prompt_student
 
     # Adult age band prompt
     prompt_adult = build_system_prompt(char, level="advanced", age_band="adult")
@@ -121,7 +120,7 @@ async def test_conversation_hint_and_summary_flow(client):
         "/api/conversation/start",
         json={
             "user_id": user_id,
-            "character_id": "rule_farmer",
+            "character_id": "professor_anika",
             "practice_mode": "fluency",
             "coach_mode": "gentle",
         },

@@ -44,7 +44,7 @@ class _TalkScreenState extends State<TalkScreen> {
     final auth = context.read<AuthProvider>();
     await _conversation.startConversation(
       userId: auth.userId,
-      characterId: _conversation.currentCharacterId ?? 'rule_farmer',
+      characterId: _conversation.currentCharacterId ?? 'examiner_tariq',
     );
   }
 
@@ -82,7 +82,7 @@ class _TalkScreenState extends State<TalkScreen> {
                         isTalking: conv.status == ConversationStatus.playing,
                         isListening: conv.status == ConversationStatus.recording,
                         isThinking: conv.status == ConversationStatus.processing,
-                        characterId: conv.currentCharacterId ?? 'rule_farmer',
+                        characterId: conv.currentCharacterId ?? 'examiner_tariq',
                         size: 184,
                       ),
                     ),

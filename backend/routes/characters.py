@@ -7,7 +7,6 @@ sample lines, pricing, and audio voice preview generation.
 
 import os
 import logging
-from typing import Optional
 from fastapi import APIRouter, HTTPException, Response
 from pydantic import BaseModel
 
@@ -27,17 +26,24 @@ _preview_cache: dict[str, bytes] = {}
 class CharacterResponse(BaseModel):
     id: str
     name: str
+    role: str = "coach"
     tagline: str
     description: str
     speaking_style: str
+    teaching_style: str = ""
+    rules: list[str] = []
+    missions: list[str] = []
     personality_traits: list[str]
     sample_lines: list[str]
     best_for: str
     vocabulary_focus: str = ""
     voice_id: str
     greeting: str
+    bangla_greeting: str = ""
+    face_states: list[str] = []
     locked: bool
     price_bdt: int
+    ai_disclaimer: str = "AI character — can make mistakes. Practice estimate only."
     tags: list[str]
     preview_audio_url: str
 
@@ -46,17 +52,24 @@ def _to_response(c) -> CharacterResponse:
     return CharacterResponse(
         id=c.id,
         name=c.name,
+        role=c.role,
         tagline=c.tagline or c.description,
         description=c.description,
         speaking_style=c.speaking_style,
+        teaching_style=c.teaching_style,
+        rules=c.rules,
+        missions=c.missions,
         personality_traits=c.personality_traits,
         sample_lines=c.sample_lines,
         best_for=c.best_for,
         vocabulary_focus=c.vocabulary_focus,
         voice_id=c.voice_id,
         greeting=c.greeting,
+        bangla_greeting=c.bangla_greeting,
+        face_states=c.face_states,
         locked=c.locked,
         price_bdt=c.price_bdt,
+        ai_disclaimer=c.ai_disclaimer,
         tags=c.tags,
         preview_audio_url=f"/api/characters/{c.id}/preview-audio",
     )
@@ -108,7 +121,6 @@ async def get_character_preview_audio(character_id: str):
         raise HTTPException(status_code=500, detail="TTS provider not configured")
 
     try:
-        # Synthesize character's initial greeting
         res = await tts.synthesize(text=c.greeting, voice_id=c.voice_id)
         if res.audio:
             _preview_cache[character_id] = res.audio

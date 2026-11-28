@@ -72,7 +72,7 @@ class TestPhase1SecurityAndProfiles:
         assert data2["is_new"] is False
         assert data2["user_id"] == data1["user_id"]
 
-    def test_profile_lifecycle_and_parent_pin(self, client):
+    def test_profile_lifecycle(self, client):
         import uuid
         auth_res = client.post("/api/auth/device", json={"device_id": f"prof-{uuid.uuid4()}"})
         token = auth_res.json()["token"]
@@ -104,19 +104,6 @@ class TestPhase1SecurityAndProfiles:
         assert u_data["daily_goal_minutes"] == 20
         assert u_data["theme"] == "dark"
 
-        # Set parent PIN
-        pin_res = client.post("/api/auth/set-parent-pin", headers=headers, json={"pin": "8899"})
-        assert pin_res.status_code == 200
-
-        # Verify parent PIN - correct
-        verify_res = client.post("/api/auth/verify-parent-pin", headers=headers, json={"pin": "8899"})
-        assert verify_res.status_code == 200
-        assert verify_res.json()["verified"] is True
-
-        # Verify parent PIN - incorrect
-        wrong_res = client.post("/api/auth/verify-parent-pin", headers=headers, json={"pin": "0000"})
-        assert wrong_res.status_code == 403
-
     def test_user_data_isolation_forbidden(self, client):
         # User A
         res_a = client.post("/api/auth/device", json={"device_id": "device-user-a"})
@@ -138,15 +125,15 @@ class TestPhase1SecurityAndProfiles:
         assert res.status_code == 200
         chars = res.json()
         assert len(chars) >= 3
-        farmer = next(c for c in chars if c["id"] == "rule_farmer")
-        assert farmer["voice_id"] == "austin"
-        assert farmer["tagline"]
-        assert len(farmer["personality_traits"]) > 0
-        assert len(farmer["sample_lines"]) > 0
-        assert farmer["preview_audio_url"] == "/api/characters/rule_farmer/preview-audio"
+        examiner = next(c for c in chars if c["id"] == "examiner_tariq")
+        assert examiner["voice_id"] == "austin"
+        assert examiner["tagline"]
+        assert len(examiner["personality_traits"]) > 0
+        assert len(examiner["sample_lines"]) > 0
+        assert examiner["preview_audio_url"] == "/api/characters/examiner_tariq/preview-audio"
 
         # Preview audio endpoint
-        audio_res = client.get("/api/characters/rule_farmer/preview-audio")
+        audio_res = client.get("/api/characters/examiner_tariq/preview-audio")
         assert audio_res.status_code == 200
         assert audio_res.headers["content-type"] == "audio/wav"
         assert len(audio_res.content) > 100
@@ -155,7 +142,7 @@ class TestPhase1SecurityAndProfiles:
         # Start conversation
         start_res = client.post(
             "/api/conversation/start",
-            json={"user_id": "stream-tester", "character_id": "rule_farmer"},
+            json={"user_id": "stream-tester", "character_id": "examiner_tariq"},
         )
         assert start_res.status_code == 200
         conv_id = start_res.json()["conversation_id"]

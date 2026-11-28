@@ -120,11 +120,11 @@ async def run_8_consecutive_turns(api_key: str):
     tts = GroqTtsProvider(api_key=api_key, model=settings.tts.model, default_voice="austin")
 
     engine = ConversationEngine(stt=stt, llm=llm, tts=tts)
-    character = load_character("rule_farmer")
+    character = load_character("examiner_tariq")
 
     state = engine.start_conversation(
         conversation_id="e2e-turns-session-1",
-        character_id="rule_farmer",
+        character_id="examiner_tariq",
         user_id="user_e2e_tester",
     )
     print(f"Initialized conversation cid={state.id} with character '{character.name}'")

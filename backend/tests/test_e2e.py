@@ -33,10 +33,10 @@ async def test_full_turn_e2e():
     }))
     
     engine = ConversationEngine(stt=stt, llm=llm, tts=tts)
-    character = load_character("rule_farmer")
+    character = load_character("examiner_tariq")
     
     # Start conversation
-    state = engine.start_conversation("rule_farmer", "test-user-1")
+    state = engine.start_conversation("examiner_tariq", "test-user-1")
     
     # Process turn
     result = await engine.process_turn(
@@ -67,8 +67,8 @@ async def test_safety_blocked_turn():
     tts = MockTtsProvider()
     
     engine = ConversationEngine(stt=stt, llm=llm, tts=tts)
-    character = load_character("rule_farmer")
-    state = engine.start_conversation("rule_farmer", "test-user-2")
+    character = load_character("examiner_tariq")
+    state = engine.start_conversation("examiner_tariq", "test-user-2")
     
     result = await engine.process_turn(
         conversation_id=state.id,
@@ -92,8 +92,8 @@ async def test_malformed_json_fallback():
     llm.set_next_response("This is not JSON")
     
     engine = ConversationEngine(stt=stt, llm=llm, tts=tts)
-    character = load_character("rule_farmer")
-    state = engine.start_conversation("rule_farmer", "test-user-3")
+    character = load_character("examiner_tariq")
+    state = engine.start_conversation("examiner_tariq", "test-user-3")
     
     result = await engine.process_turn(
         conversation_id=state.id,

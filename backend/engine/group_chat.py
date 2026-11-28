@@ -2,7 +2,7 @@
 Multi-character group chat engine for Speakaboo.
 
 Enables a cast of 2 or more characters to participate in a conversation with
-the learner (e.g. Farmer Reggie and Detective Kabir interacting together).
+the learner (e.g. Professor Anika and Detective Kabir interacting together).
 
 Per Hard Rule 4 & 5:
 - Max 2 sentences per character turn.

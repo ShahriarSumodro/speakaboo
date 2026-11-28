@@ -218,7 +218,7 @@ class _HomeScreenState extends State<HomeScreen>
                                     });
                                   },
                                   child: PlayfulCharacter(
-                                    characterId: conv.currentCharacterId ?? 'rule_farmer',
+                                    characterId: conv.currentCharacterId ?? 'examiner_tariq',
                                     mood: _heroMood,
                                     size: 98,
                                   ),
@@ -446,7 +446,7 @@ class _HomeScreenState extends State<HomeScreen>
                     else if (_characters.isEmpty)
                       PlayfulEmptyState(
                         title: 'Companions are on the way!',
-                        message: 'Connect to the backend or start talking with Farmer Reggie right away.',
+                        message: 'Connect to the backend or start speaking with Dr. Tariq Rahman right away.',
                         actionLabel: 'Start Speaking',
                         onAction: () => widget.onNavigateTab?.call(1),
                       )

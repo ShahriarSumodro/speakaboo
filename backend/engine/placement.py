@@ -69,8 +69,8 @@ def evaluate_placement(spoken_text: str, duration_seconds: float = 30.0) -> Plac
             summary="You are at the start of your English journey (CEFR A1).",
             strengths=["Courage to speak and take the first step!"],
             recommendations=[
-                "Practice saying short phrases with Reggie Rule Farmer.",
-                "Build daily speaking habits with 2-minute talks.",
+                "Practice clear Part 1 answers with Dr. Tariq Rahman.",
+                "Build daily speaking habits with 5-minute IELTS warm-ups.",
             ],
         )
 
@@ -122,7 +122,7 @@ def evaluate_placement(spoken_text: str, duration_seconds: float = 30.0) -> Plac
         summary = "Beginner (CEFR A1): You can communicate basic ideas with simple words."
         strengths.append("Willingness to speak and express foundational thoughts.")
         recommendations.append("Focus on expanding daily conversational nouns and verbs.")
-        recommendations.append("Practice short, clear answers with Reggie Rule Farmer.")
+        recommendations.append("Practice clear, complete answers with Professor Anika.")
     elif score < 2.6:
         level = "beginner"
         cefr = "A2"
@@ -138,7 +138,7 @@ def evaluate_placement(spoken_text: str, duration_seconds: float = 30.0) -> Plac
         strengths.append(f"Good conversational fluency ({wpm:.0f} WPM).")
         strengths.append("Expressive vocabulary with connecting words.")
         recommendations.append("Practice expressing complex opinions and reasoning.")
-        recommendations.append("Converse with Kabir Chowdhury on solving mystery cases.")
+        recommendations.append("Converse with Detective Kabir on everyday speaking missions.")
     else:
         level = "advanced"
         cefr = "B2"

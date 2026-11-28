@@ -11,7 +11,6 @@ import '../services/api_service.dart';
 import '../services/cache_service.dart';
 import '../widgets/playful/playful.dart';
 import '../widgets/share_progress_card.dart';
-import 'parent_dashboard_screen.dart';
 import 'scenarios_screen.dart';
 import 'settings_screen.dart';
 import 'shadowing_screen.dart';
@@ -168,11 +167,10 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
               const SizedBox(height: 12),
               DropdownButtonFormField<String>(
-                initialValue: ageBand,
-                decoration: const InputDecoration(labelText: 'Age Band'),
+                initialValue: (ageBand == 'teen' || ageBand == 'adult') ? ageBand : 'adult',
+                decoration: const InputDecoration(labelText: 'Age Group (16+)'),
                 items: const [
-                  DropdownMenuItem(value: 'kid', child: Text('Kid (6-12)')),
-                  DropdownMenuItem(value: 'teen', child: Text('Teen (13-17)')),
+                  DropdownMenuItem(value: 'teen', child: Text('Student (16-18)')),
                   DropdownMenuItem(value: 'adult', child: Text('Adult (18+)')),
                 ],
                 onChanged: (val) {
@@ -400,51 +398,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
                           ),
                           Text(
                             '$_vocabCount saved word(s) with Leitner spaced repetition.',
-                            style: TextStyle(
-                              fontSize: SpeakabooTheme.captionSize,
-                              color: colors.textSecondary,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                    Icon(Icons.chevron_right, color: colors.textSecondary),
-                  ],
-                ),
-              ),
-            ),
-            const SizedBox(height: SpeakabooTheme.spacingMd),
-
-            // Parent Dashboard Card
-            InkWell(
-              borderRadius: BorderRadius.circular(SpeakabooTheme.radiusMd),
-              onTap: () {
-                Navigator.push(context, MaterialPageRoute(builder: (_) => const ParentDashboardScreen()));
-              },
-              child: Container(
-                padding: const EdgeInsets.all(SpeakabooTheme.spacingMd),
-                decoration: BoxDecoration(
-                  color: colors.surface,
-                  borderRadius: BorderRadius.circular(SpeakabooTheme.radiusMd),
-                ),
-                child: Row(
-                  children: [
-                    Icon(Icons.family_restroom, color: colors.accent, size: 28),
-                    const SizedBox(width: SpeakabooTheme.spacingMd),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            'Parent Dashboard',
-                            style: TextStyle(
-                              fontSize: SpeakabooTheme.baseFontSize,
-                              fontWeight: FontWeight.bold,
-                              color: colors.textPrimary,
-                            ),
-                          ),
-                          Text(
-                            'Review weekly speaking minutes, words, and safety filter alerts.',
                             style: TextStyle(
                               fontSize: SpeakabooTheme.captionSize,
                               color: colors.textSecondary,

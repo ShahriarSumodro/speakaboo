@@ -51,9 +51,9 @@ void main() {
           return http.Response(
             jsonEncode([
               {
-                'id': 'rule_farmer',
-                'name': 'Farmer Reggie',
-                'tagline': 'Friendly village farmer',
+                'id': 'examiner_tariq',
+                'name': 'Dr. Tariq Rahman',
+                'tagline': 'Calm IELTS Speaking examiner',
                 'voice_id': 'austin',
                 'personality_prompt': 'Enthusiastic',
                 'speaking_style': 'Simple',
@@ -75,7 +75,7 @@ void main() {
       final api = ApiService(baseUrl: 'http://localhost:8000', client: mockClient);
       final characters = await api.getCharacters();
       expect(characters.length, equals(1));
-      expect(characters.first.name, equals('Farmer Reggie'));
+      expect(characters.first.name, equals('Dr. Tariq Rahman'));
       expect(characters.first.isFree, isTrue);
       expect(characters.first.personalityTraits, contains('Warm'));
     });

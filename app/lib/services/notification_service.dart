@@ -12,19 +12,19 @@ class NotificationService {
 
   static final List<Map<String, String>> _reminderTemplates = [
     {
-      'character': 'rule_farmer',
-      'title': 'Time for your 2-minute talk with Reggie! 🌾',
-      'body': 'Keep your speaking streak alive! Reggie is waiting at the farmhouse.',
+      'character': 'examiner_tariq',
+      'title': 'Ready for your daily IELTS Speaking check-in?',
+      'body': 'Dr. Tariq Rahman is ready for a calm timed Part 1–3 session.',
     },
     {
-      'character': 'kabir_chowdhury',
-      'title': 'Kabir found a new clue! 🔍',
-      'body': 'A mystery is unfolding in Old Dhaka. Speak for 2 minutes to crack the case!',
+      'character': 'dhaka_detective',
+      'title': 'Detective Kabir has a fluency mission!',
+      'body': 'Practise natural everyday English for 5 minutes to protect your streak.',
     },
     {
       'character': 'professor_anika',
-      'title': 'Word of the day is waiting 🎓',
-      'body': 'Professor Anika has prepared a fresh conversation topic for you today.',
+      'title': 'Today\'s Band 8+ vocabulary is waiting',
+      'body': 'Professor Anika has a fresh coaching prompt ready for you.',
     },
   ];
 

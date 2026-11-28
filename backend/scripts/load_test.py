@@ -72,7 +72,7 @@ async def run_load_test(total_turns: int = 50, concurrency: int = 10) -> Dict[st
     async def worker(idx: int) -> Dict[str, Any]:
         async with sem:
             user_id = f"load-user-{idx % concurrency}"
-            return await run_single_turn(engine, user_id, "rule_farmer", idx)
+            return await run_single_turn(engine, user_id, "examiner_tariq", idx)
 
     wall_start = time.perf_counter()
     tasks = [worker(i) for i in range(total_turns)]

@@ -158,7 +158,7 @@ class ConversationProvider extends ChangeNotifier {
     required String userId,
     String? characterId,
   }) async {
-    final charId = characterId ?? _currentCharacterId ?? 'rule_farmer';
+    final charId = characterId ?? _currentCharacterId ?? 'examiner_tariq';
     _conversationId = null;
     _scenarioId = null;
     _topicId = null;

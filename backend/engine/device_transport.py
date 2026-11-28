@@ -116,18 +116,11 @@ class BleDeviceStub(DeviceTransport):
         self._connected_device: Optional[DeviceInfo] = None
         self._simulated_devices = simulated_devices or [
             DeviceInfo(
-                device_id="ble:spk-toy-001",
-                name="Speakaboo Toy (Puff)",
+                device_id="ble:spk-hw-001",
+                name="Speakaboo Companion Hub (Unused Hook)",
                 rssi=-54,
                 battery_percentage=92,
                 firmware_version="1.0.2-ble",
-            ),
-            DeviceInfo(
-                device_id="ble:spk-toy-002",
-                name="Speakaboo Toy (Reggie)",
-                rssi=-78,
-                battery_percentage=65,
-                firmware_version="1.0.1-ble",
             ),
         ]
         self._incoming_audio_queue: asyncio.Queue = asyncio.Queue()

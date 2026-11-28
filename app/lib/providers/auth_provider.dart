@@ -157,29 +157,6 @@ class AuthProvider extends ChangeNotifier {
     }
   }
 
-  /// Set 4-digit parent PIN.
-  Future<bool> setParentPin(String pin) async {
-    try {
-      final success = await _api.setParentPin(pin);
-      if (success && _profile != null) {
-        _profile = _profile!.copyWith(hasParentPin: true);
-        notifyListeners();
-      }
-      return success;
-    } catch (_) {
-      return false;
-    }
-  }
-
-  /// Verify 4-digit parent PIN.
-  Future<bool> verifyParentPin(String pin) async {
-    try {
-      return await _api.verifyParentPin(pin);
-    } catch (_) {
-      return false;
-    }
-  }
-
   /// Purge all user data and reset session.
   Future<bool> deleteAccount() async {
     if (_userId == null) return false;

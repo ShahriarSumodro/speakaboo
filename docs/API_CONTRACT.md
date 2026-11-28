@@ -12,8 +12,6 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 - `POST /api/auth/device` — Register/login device, returns `user_id`, `token`, `auth_token`, `profile`
 - `GET /api/auth/profile` — Get authenticated user's profile
 - `PUT /api/auth/profile` — Update profile fields
-- `POST /api/auth/set-parent-pin` — Set 4-6 digit parent PIN
-- `POST /api/auth/verify-parent-pin` — Verify parent PIN
 
 ## Characters (`/api/characters`)
 - `GET /api/characters/` — List all characters
@@ -60,10 +58,7 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 - `GET /api/payment/entitlements/{user_id}` — Active entitlements
 - `GET /api/payment/restore/{user_id}` — Restore active entitlements
 
-## Parent & Privacy (`/api/parent`, `/api/privacy`)
-- `GET /api/parent/{user_id}/summary` — Weekly minutes, streak, XP, words, safety flag counts
-- `GET /api/parent/{user_id}/safety-flags` — Recent safety flag incidents
+## Privacy (`/api/privacy`)
 - `GET /api/privacy/policy` — Privacy policy markdown
-- `GET /api/privacy/parental-consent` — Parental consent markdown
 - `GET /api/privacy/export/{user_id}` — Full JSON data export (`raw_audio_stored: false`)
 - `DELETE /api/privacy/user/{user_id}` — Irreversible full user purge

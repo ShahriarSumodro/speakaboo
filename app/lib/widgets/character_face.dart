@@ -21,7 +21,7 @@ class CharacterFace extends StatefulWidget {
     this.isListening = false,
     this.isThinking = false,
     this.isCelebrating = false,
-    this.characterId = 'rule_farmer',
+    this.characterId = 'examiner_tariq',
     this.size = 200,
   });
 
@@ -380,29 +380,33 @@ class _FacePainter extends CustomPainter {
         glassPaint,
       );
     } else {
-      // Farmer Reggie straw hat
-      final hatPaint = Paint()..color = SpeakabooTheme.accent;
-      final hatPath = Path();
-      hatPath.moveTo(center.dx - radius * 0.7, center.dy - radius * 0.4);
-      hatPath.lineTo(center.dx + radius * 0.7, center.dy - radius * 0.4);
-      hatPath.lineTo(center.dx + radius * 0.5, center.dy - radius * 0.9);
-      hatPath.lineTo(center.dx - radius * 0.5, center.dy - radius * 0.9);
-      hatPath.close();
-      canvas.drawPath(hatPath, hatPaint);
-
-      final brimPaint = Paint()
-        ..color = SpeakabooTheme.accent
+      // Dr. Tariq Rahman (calm IELTS examiner badge & neat collar)
+      final tiePaint = Paint()
+        ..color = const Color(0xFF1E3A5F)
         ..style = PaintingStyle.fill;
-      canvas.drawRRect(
-        RRect.fromRectAndRadius(
-          Rect.fromCenter(
-            center: Offset(center.dx, center.dy - radius * 0.4),
-            width: radius * 1.6,
-            height: radius * 0.15,
-          ),
-          const Radius.circular(4),
-        ),
-        brimPaint,
+      final tiePath = Path()
+        ..moveTo(center.dx - radius * 0.14, center.dy + radius * 0.72)
+        ..lineTo(center.dx + radius * 0.14, center.dy + radius * 0.72)
+        ..lineTo(center.dx + radius * 0.08, center.dy + radius * 0.96)
+        ..lineTo(center.dx, center.dy + radius * 1.03)
+        ..lineTo(center.dx - radius * 0.08, center.dy + radius * 0.96)
+        ..close();
+      canvas.drawPath(tiePath, tiePaint);
+
+      final browPaint = Paint()
+        ..color = const Color(0xFF2B2140)
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 2.6
+        ..strokeCap = StrokeCap.round;
+      canvas.drawLine(
+        Offset(center.dx - radius * 0.36, center.dy - radius * 0.28),
+        Offset(center.dx - radius * 0.14, center.dy - radius * 0.30),
+        browPaint,
+      );
+      canvas.drawLine(
+        Offset(center.dx + radius * 0.14, center.dy - radius * 0.30),
+        Offset(center.dx + radius * 0.36, center.dy - radius * 0.28),
+        browPaint,
       );
     }
   }

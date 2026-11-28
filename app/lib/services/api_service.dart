@@ -9,7 +9,6 @@ import '../config/app_config.dart';
 import '../models/user_profile.dart';
 import '../models/character.dart';
 import '../models/learning_models.dart';
-import '../models/parent_summary.dart';
 import '../models/usage_info.dart';
 import '../models/payment_models.dart';
 import 'auth_storage.dart';
@@ -294,40 +293,6 @@ class ApiService {
       throw ApiException('Failed to update profile', response.statusCode);
     }
     return UserProfile.fromJson(jsonDecode(response.body));
-  }
-
-  /// Set 4-digit parent PIN.
-  Future<bool> setParentPin(String pin) async {
-    final response = await _sendWithAuthRetry(
-      () => _client.post(
-        Uri.parse('$baseUrl/api/auth/set-parent-pin'),
-        headers: _headers(),
-        body: jsonEncode({'pin': pin}),
-      ),
-    );
-
-    if (response.statusCode != 200) {
-      throw ApiException('Failed to set parent PIN', response.statusCode);
-    }
-    final data = jsonDecode(response.body);
-    return data['success'] == true;
-  }
-
-  /// Verify 4-digit parent PIN.
-  Future<bool> verifyParentPin(String pin) async {
-    final response = await _sendWithAuthRetry(
-      () => _client.post(
-        Uri.parse('$baseUrl/api/auth/verify-parent-pin'),
-        headers: _headers(),
-        body: jsonEncode({'pin': pin}),
-      ),
-    );
-
-    if (response.statusCode != 200) {
-      throw ApiException('Failed to verify parent PIN', response.statusCode);
-    }
-    final data = jsonDecode(response.body);
-    return data['valid'] == true;
   }
 
   // ================= CHARACTERS =================
@@ -933,36 +898,6 @@ class ApiService {
     return jsonDecode(response.body);
   }
 
-  // ================= PARENT & SAFETY =================
-
-  /// Get parent dashboard summary.
-  Future<ParentSummary> getParentSummary(String userId) async {
-    final response = await _sendWithAuthRetry(
-      () => _client.get(Uri.parse('$baseUrl/api/parent/$userId/summary'), headers: _headers()),
-    );
-
-    if (response.statusCode != 200) {
-      throw ApiException('Failed to load parent summary', response.statusCode);
-    }
-    return ParentSummary.fromJson(jsonDecode(response.body));
-  }
-
-  /// Get safety flags for parent review.
-  Future<List<SafetyFlag>> getSafetyFlags(String userId) async {
-    final response = await _sendWithAuthRetry(
-      () => _client.get(Uri.parse('$baseUrl/api/parent/$userId/safety-flags'), headers: _headers()),
-    );
-
-    if (response.statusCode != 200) {
-      throw ApiException('Failed to load safety flags', response.statusCode);
-    }
-    final data = jsonDecode(response.body);
-    final List<dynamic> list = data is List
-        ? data
-        : (data is Map ? (data['flags'] ?? data['safety_flags'] ?? []) as List<dynamic> : []);
-    return list.map((f) => SafetyFlag.fromJson(f as Map<String, dynamic>)).toList();
-  }
-
   // ================= USAGE =================
 
   /// Get daily usage stats and cap status.
@@ -987,18 +922,6 @@ class ApiService {
 
     if (response.statusCode != 200) {
       throw ApiException('Failed to load privacy policy', response.statusCode);
-    }
-    return jsonDecode(response.body);
-  }
-
-  /// Get parental consent agreement text.
-  Future<Map<String, dynamic>> getParentalConsent() async {
-    final response = await _client
-        .get(Uri.parse('$baseUrl/api/privacy/parental-consent'), headers: _headers())
-        .timeout(AppConfig.requestTimeout);
-
-    if (response.statusCode != 200) {
-      throw ApiException('Failed to load parental consent', response.statusCode);
     }
     return jsonDecode(response.body);
   }

@@ -38,7 +38,6 @@ import 'package:speakaboo/screens/shadowing_screen.dart';
 import 'package:speakaboo/screens/vocabulary_screen.dart';
 import 'package:speakaboo/screens/settings_screen.dart';
 import 'package:speakaboo/screens/diagnostics_screen.dart';
-import 'package:speakaboo/screens/parent_dashboard_screen.dart';
 
 class _FakeSpeakAudioService extends AudioService {
   final List<String> spoke;
@@ -124,8 +123,8 @@ void main() {
         return http.Response(
             jsonEncode({
               'conversation_id': 'test-conv-123',
-              'character_name': 'Farmer Reggie',
-              'greeting': 'Welcome to my farm!',
+              'character_name': 'Dr. Tariq Rahman',
+              'greeting': 'Good day. I am Dr. Tariq Rahman.',
               'is_trial': true,
               'trial_seconds_remaining': 105,
             }),
@@ -159,8 +158,8 @@ void main() {
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 100));
 
-    expect(find.text('Farmer Reggie'), findsOneWidget);
-    expect(find.text('Welcome to my farm!'), findsOneWidget);
+    expect(find.text('Dr. Tariq Rahman'), findsOneWidget);
+    expect(find.text('Good day. I am Dr. Tariq Rahman.'), findsOneWidget);
     expect(find.byType(CharacterFace), findsOneWidget);
     expect(find.byKey(const Key('trial_countdown_badge')), findsOneWidget);
     expect(find.text('1:45 trial'), findsOneWidget);
@@ -287,19 +286,19 @@ void main() {
         return http.Response(
           jsonEncode([
             {
-              'id': 'rule_farmer',
-              'name': 'Farmer Reggie',
-              'tagline': 'Rules & Farming Metaphors',
+              'id': 'examiner_tariq',
+              'name': 'Dr. Tariq Rahman',
+              'tagline': 'Calm IELTS Speaking examiner',
               'voice_id': 'austin',
-              'personality_prompt': 'Patient farmer',
-              'speaking_style': 'Warm',
-              'vocabulary_focus': 'Agriculture',
+              'personality_prompt': 'Neutral examiner',
+              'speaking_style': 'Calm',
+              'vocabulary_focus': 'Academic discourse',
               'is_free': true,
               'price_bdt': 0,
               'avatar_url': '',
-              'personality_traits': ['Patient', 'Warm'],
-              'sample_lines': ['Welcome to the farm!'],
-              'best_for': 'Beginners',
+              'personality_traits': ['Calm', 'Neutral'],
+              'sample_lines': ['Good day. Let us begin Part 1.'],
+              'best_for': 'IELTS Mocks',
             },
             {
               'id': 'dhaka_detective',
@@ -359,7 +358,7 @@ void main() {
     await tester.pump(const Duration(milliseconds: 100));
     await tester.pump(const Duration(milliseconds: 100));
 
-    expect(find.text('Farmer Reggie'), findsOneWidget);
+    expect(find.text('Dr. Tariq Rahman'), findsOneWidget);
     expect(find.text('Detective Kabir'), findsOneWidget);
     expect(find.text('Professor Anika'), findsOneWidget);
   });
@@ -507,7 +506,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Vocabulary Notebook'), findsOneWidget);
-    expect(find.text('Parent Dashboard'), findsOneWidget);
+    expect(find.text('Parent Dashboard'), findsNothing);
   });
 
   testWidgets('OnboardingScreen displays level options and start button',
@@ -531,8 +530,10 @@ void main() {
     );
 
     expect(find.textContaining('Welcome to'), findsOneWidget);
-    expect(find.text('Child (6-12)'), findsOneWidget);
-    expect(find.text('Daily Conversation'), findsOneWidget);
+    expect(find.text('Child (6-12)'), findsNothing);
+    expect(find.text('Student (16-18)'), findsOneWidget);
+    expect(find.text('Adult (18+)'), findsOneWidget);
+    expect(find.text('IELTS Academic (Band 8+)'), findsOneWidget);
     expect(find.textContaining('Beginner'), findsOneWidget);
     expect(find.textContaining('Intermediate'), findsOneWidget);
     expect(find.textContaining('Advanced'), findsOneWidget);
@@ -858,7 +859,7 @@ void main() {
     expect(correction.better, 'I go');
   });
 
-  testWidgets('DevicePairingScreen renders toy list and switches',
+  testWidgets('DevicePairingScreen renders empty state without mock devices and toggles switches',
       (WidgetTester tester) async {
     await tester.pumpWidget(
       const MaterialApp(home: DevicePairingScreen()),
@@ -866,7 +867,7 @@ void main() {
 
     expect(find.text('Companion Toy (BLE)'), findsOneWidget);
     expect(find.text('Nearby Companion Toys'), findsOneWidget);
-    expect(find.text('Speakaboo Toy (Puff)'), findsOneWidget);
+    expect(find.textContaining('No physical companion device detected'), findsOneWidget);
     expect(find.text('Relay Microphone Input'), findsOneWidget);
     expect(find.text('Relay Speaker Output'), findsOneWidget);
 
@@ -874,12 +875,6 @@ void main() {
     await tester.tap(find.text('Scan'));
     await tester.pump();
     expect(find.text('Stop'), findsOneWidget);
-
-    // Tap connect on first toy
-    await tester.tap(find.text('Connect').first);
-    await tester.pump();
-    expect(find.text('Connected to Toy'), findsOneWidget);
-    expect(find.text('Disconnect'), findsOneWidget);
   });
 
   test('AnalyticsService records events and errors', () {
@@ -1352,19 +1347,19 @@ void main() {
     final spoke = <String>[];
     final fakeAudio = _FakeSpeakAudioService(spoke);
     final character = Character(
-      id: 'rule_farmer',
-      name: 'Farmer Reggie',
-      tagline: 'Warm grammar helper',
+      id: 'examiner_tariq',
+      name: 'Dr. Tariq Rahman',
+      tagline: 'Calm IELTS examiner',
       voiceId: 'austin',
-      personalityPrompt: 'Kind farmer',
-      speakingStyle: 'Warm',
-      vocabularyFocus: 'Daily life',
+      personalityPrompt: 'Neutral examiner',
+      speakingStyle: 'Calm',
+      vocabularyFocus: 'Academic discourse',
       isFree: true,
       priceBdt: 0,
       avatarUrl: '',
-      personalityTraits: ['Patient'],
-      sampleLines: ['Welcome to the farm!'],
-      bestFor: 'Beginners',
+      personalityTraits: ['Calm'],
+      sampleLines: ['Good day. Let us begin.'],
+      bestFor: 'IELTS Mocks',
     );
     final mockClient = MockClient((request) async {
       if (request.url.path.contains('/preview-audio')) {
@@ -1498,68 +1493,6 @@ void main() {
     expect(find.byKey(const Key('experiment_variant_tile')), findsOneWidget);
     await tester.scrollUntilVisible(find.text('Delete My Data'), 200);
     expect(find.text('Delete My Data'), findsOneWidget);
-  });
-
-  testWidgets('ParentDashboardScreen sets PIN, unlocks, and copies WhatsApp report', (WidgetTester tester) async {
-    final mockClient = MockClient((request) async {
-      if (request.url.path.endsWith('/api/auth/set-parent-pin')) {
-        return http.Response(jsonEncode({'success': true}), 200);
-      }
-      if (request.url.path.contains('/api/parent/') && request.url.path.endsWith('/summary')) {
-        return http.Response(
-          jsonEncode({
-            'user_id': 'test_user',
-            'weekly_minutes': 14.5,
-            'total_words': 320,
-            'current_streak': 5,
-            'accuracy_trend': [0.75, 0.82],
-            'safety_flags_count': 0,
-            'topics_practiced': ['Daily Routine'],
-            'weekly_goal_met': true,
-            'tips': ['Praise effort rather than perfection.'],
-          }),
-          200,
-        );
-      }
-      if (request.url.path.contains('/api/parent/') && request.url.path.endsWith('/safety-flags')) {
-        return http.Response(jsonEncode([]), 200);
-      }
-      return http.Response('Not Found', 404);
-    });
-
-    final api = ApiService(baseUrl: 'http://localhost:8000', client: mockClient);
-    final auth = AuthProvider(api: api);
-    addTearDown(auth.dispose);
-
-    await tester.pumpWidget(
-      MultiProvider(
-        providers: [
-          Provider<ApiService>.value(value: api),
-          ChangeNotifierProvider<AuthProvider>.value(value: auth),
-        ],
-        child: const MaterialApp(home: ParentDashboardScreen()),
-      ),
-    );
-
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-
-    // Should prompt for PIN creation
-    expect(find.text('Set 4-Digit Parent PIN'), findsOneWidget);
-    await tester.enterText(find.byType(TextField), '4321');
-    await tester.tap(find.text('Save PIN'));
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-
-    // Dashboard unlocked
-    expect(find.text("This Week's Progress"), findsOneWidget);
-    expect(find.text('14.5 min'), findsOneWidget);
-    expect(find.text('Share Achievement on WhatsApp'), findsOneWidget);
-
-    // Tap share achievement
-    await tester.tap(find.byKey(const Key('whatsapp_parent_report_btn')));
-    await tester.pump();
-    expect(find.text('Weekly achievement report copied for WhatsApp!'), findsOneWidget);
   });
 
   testWidgets('DiagnosticsScreen runs checks and displays rows + Copy report', (WidgetTester tester) async {
