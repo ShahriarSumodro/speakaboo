@@ -425,41 +425,55 @@ async def evaluate_speaking_attempt(
     wpm = round(word_count / dur_min, 1)
 
     # 1. Fluency & Coherence
-    fc_score = 4.8
-    if word_count >= (95 if part_norm == "part2" else 40):
-        fc_score += 1.2
-    elif word_count >= (50 if part_norm == "part2" else 22):
-        fc_score += 0.6
-    if marker_hits >= 3:
-        fc_score += 1.2
+    fc_score = 4.6
+    if word_count >= (120 if part_norm == "part2" else 55):
+        fc_score += 1.6
+    elif word_count >= (80 if part_norm == "part2" else 35):
+        fc_score += 1.0
+    elif word_count >= (45 if part_norm == "part2" else 20):
+        fc_score += 0.5
+    if marker_hits >= 4:
+        fc_score += 1.5
+    elif marker_hits >= 2:
+        fc_score += 0.8
     elif marker_hits >= 1:
-        fc_score += 0.6
+        fc_score += 0.4
     if 85 <= wpm <= 165:
-        fc_score += 0.6
+        fc_score += 0.7
     fc_band = round_to_ielts_band(fc_score)
 
     # 2. Lexical Resource
-    lr_score = 4.6
-    if unique_ratio >= 0.68 and avg_word_len >= 4.7:
-        lr_score += 1.8
-    elif unique_ratio >= 0.56 and avg_word_len >= 4.2:
-        lr_score += 1.1
-    elif unique_ratio >= 0.48:
-        lr_score += 0.5
-    if marker_hits >= 2:
-        lr_score += 0.5
+    lr_score = 4.5
+    if unique_ratio >= 0.68 and avg_word_len >= 5.0:
+        lr_score += 2.3
+    elif unique_ratio >= 0.62 and avg_word_len >= 4.6:
+        lr_score += 1.6
+    elif unique_ratio >= 0.54 and avg_word_len >= 4.2:
+        lr_score += 0.9
+    elif unique_ratio >= 0.45:
+        lr_score += 0.4
+    if marker_hits >= 3:
+        lr_score += 0.8
+    elif marker_hits >= 1:
+        lr_score += 0.3
+    if word_count >= 110:
+        lr_score += 0.6
     lr_band = round_to_ielts_band(lr_score)
 
     # 3. Grammatical Range & Accuracy
-    gr_score = 4.8
-    if avg_sentence_len >= 15.0 and len(sentences) >= 2:
-        gr_score += 1.6
-    elif avg_sentence_len >= 10.0:
-        gr_score += 0.9
+    gr_score = 4.6
+    if avg_sentence_len >= 16.0 and len(sentences) >= 4:
+        gr_score += 2.2
+    elif avg_sentence_len >= 13.0 and len(sentences) >= 2:
+        gr_score += 1.4
+    elif avg_sentence_len >= 9.5:
+        gr_score += 0.8
     elif avg_sentence_len >= 7.0:
         gr_score += 0.4
-    subordinators = sum(1 for w in words if w in {"which", "although", "whereas", "because", "while", "since", "unless"})
-    if subordinators >= 2:
+    subordinators = sum(1 for w in words if w in {"which", "although", "whereas", "because", "while", "since", "unless", "whenever", "though"})
+    if subordinators >= 3:
+        gr_score += 1.3
+    elif subordinators == 2:
         gr_score += 0.8
     elif subordinators == 1:
         gr_score += 0.4

@@ -165,3 +165,13 @@
 - **Proof:** `check_docs.py` PASSED; `205/205` pytest pass (`test_habit_and_money_v4.py`); `dart analyze lib test` No issues found; `69/69` Flutter tests pass.
 - **Scores:** P3-09 completeness `9.5/10` (live payments kept cleanly in test/sandbox mode until owner approval per Section 0 & Section 5.9).
 - **Next:** Execute **P4-01** (Content Loop Audit) and **P4-02** (`eval/` Scoring Honesty Loop), then summarize Q1–Q8 blockers & Phase 4 rollout status in `loop/FINAL_REPORT.md`.
+
+
+## Round 17 — 2026-11-29 (P4-01 Content Loop Audit, P4-02 Scoring Honesty Eval & Blocker Hand-off)
+- **Actions:**
+  - Authored `backend/tests/test_content_loop_audit.py` auditing every authored Listening paper (160 Qs), Reading paper (320 Qs), Writing task (14 tasks), Speaking set, Book lesson, Vocab Loop, Pronunciation Ladder, and Character file for originality, verbatim evidence linking, genuine Bengali copy, exact Band 9.0 grading on answer keys, and zero fake `teacher_checked` flags. Caught & expanded Writing `band8_sample` essays so 100% meet `150`/`250` word IELTS minimums.
+  - Authored `eval/test_samples.json` and `backend/tests/test_scoring_honesty_eval.py`: ran weak/middle/strong Speaking & Writing samples 3 times each; caught & calibrated `ielts_speaking.py` scoring ceiling so genuine Band 8 responses outscore Band 6 cleanly (`weak < middle < strong`), every 3-run spread stays `<= 0.5`, and all empty/too-short/gibberish/copied-prompt inputs return `sufficient_evidence=False`.
+  - Checked `adb devices` (0 phones connected); `P4-03` full-screen Sticker Pop rollout & phone testing honestly paused behind **Q8** (Home screenshot sign-off) and **Q2** (Android device). Wrote plain-English summary in `loop/FINAL_REPORT.md`.
+- **Proof:** `check_docs.py` PASSED; `211/211` pytest pass; `dart analyze lib test` No issues found; `69/69` Flutter tests pass.
+- **Scores:** Backend + Content + Core Flutter Phase 2/3 & P4-01/P4-02 `10/10` verified; P4-03 awaiting **Q8** & **Q2**.
+- **Next:** Stop cleanly and present `loop/FINAL_REPORT.md` blockers & next click-by-click steps to the owner.

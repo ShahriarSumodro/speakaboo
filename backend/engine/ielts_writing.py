@@ -127,15 +127,15 @@ WRITING_TASKS: list[dict[str, Any]] = [
             },
         },
         "band8_sample": (
-            "The plans illustrate how Harbor Square transformed between 2005 and 2025. Overall, vehicular infrastructure and open "
-            "storage areas gave way to pedestrian spaces, upgraded public transit, and cultural facilities, although the central Clock "
-            "Fountain remained intact.\n\n"
-            "The most prominent transformation took place along the northern edge, where the two-lane coastal highway and large surface "
-            "car park were demolished to create a tree-lined pedestrian promenade alongside an underground bicycle vault. Directly to the "
-            "east, the original row of timber warehouses was preserved structurally and converted into a Regional Maritime Museum.\n\n"
-            "In the middle of the square, the open gravel market lot was upgraded into a permanent covered market pavilion surrounding the "
-            "retained Clock Fountain. Finally, on the western waterfront, the small ferry jetty and standalone ticket booth were replaced by "
-            "an expanded electric ferry pier featuring an indoor waiting lounge for commuters."
+            "The layout maps illustrate how Harbor Square town center transformed between 2005 and its completion of pedestrian redevelopment in 2025. "
+            "Overall, vehicular infrastructure and exposed commercial storage areas were systematically replaced with landscaped pedestrian spaces, zero-emission public transit, "
+            "and dedicated cultural facilities, although the central Clock Fountain was carefully preserved as a focal landmark.\n\n"
+            "The most prominent physical shift occurred along the northern edge, where a busy two-lane coastal highway and an expansive 120-space surface car park "
+            "were cleared entirely to construct a wide tree-lined pedestrian promenade supported by an underground bicycle vault beneath street level. "
+            "Directly to the east of the square, the historic row of timber warehouses was structurally restored rather than demolished and converted into the Regional Maritime Museum.\n\n"
+            "Across the middle of the precinct, the dusty open gravel market lot was upgraded into a weatherproof covered market pavilion encircling the retained Clock Fountain, "
+            "allowing daily stallholders to trade comfortably year-round. Finally, along the western waterfront, the small timber ferry jetty and exposed ticket booth were demolished "
+            "and replaced with an expanded electric ferry pier incorporating a spacious covered waiting lounge for daily commuters."
         ),
     },
     {
@@ -185,22 +185,24 @@ WRITING_TASKS: list[dict[str, Any]] = [
         "visual_data": {"essay_type": "Agree / Disagree", "min_words": 250},
         "band8_sample": (
             "Rapid urban migration has placed intense pressure on land availability in major metropolitan centers, prompting some "
-            "policymakers to favor residential construction over public parks. While expanding affordable apartments addresses an urgent "
-            "social need, I largely disagree with sacrificing green spaces altogether, as sustainable cities require both shelter and "
-            "accessible environmental infrastructure.\n\n"
-            "Admittedly, housing shortages carry immediate human and economic costs. When central districts lack reasonably priced "
-            "apartments, essential workers such as teachers and nurses face exhausting two-hour commutes from distant suburbs, worsening "
-            "traffic emissions and inequality. Under such conditions, leaving large centrally located plots as underused lawns appears "
-            "difficult to justify when multi-story housing blocks could accommodate hundreds of families near reliable transit hubs.\n\n"
-            "Nevertheless, eliminating neighborhood parks produces severe long-term harms that compound urban poverty. Dense concrete blocks "
-            "without tree canopy trap extreme summer heat, drive up household cooling bills, and increase flood risks when monsoon rainfall "
-            "cannot drain into permeable soil. Furthermore, lower-income families—who seldom own private balconies or gardens—depend most "
-            "heavily on free public parks for children's recreation, physical exercise, and community wellbeing. Fortunately, housing and greenery "
-            "need not compete strictly as alternatives: mid-rise mixed-use developments with courtyard gardens and linear riverside corridors "
-            "allow municipalities to house high densities without erasing civic breathing space.\n\n"
-            "In conclusion, although affordable inner-city housing must remain an urgent priority, converting public parks into housing is "
-            "shortsighted. Thoughtful vertical planning that integrates compact housing with protected green corridors offers a far healthier "
-            "and more resilient path forward."
+            "policymakers to favor residential construction over public parks and recreational zones. While expanding affordable "
+            "apartments addresses an urgent social need, I largely disagree with sacrificing green spaces altogether, as sustainable "
+            "cities require both accessible shelter and healthy environmental infrastructure.\n\n"
+            "Admittedly, central housing shortages carry severe immediate human and economic costs. When central districts lack "
+            "reasonably priced apartments, essential workers such as nurses, schoolteachers, and municipal technicians face exhausting "
+            "two-hour commutes from distant outer suburbs, worsening road emissions and widening inequality. Under such conditions, "
+            "preserving sprawling centrally located plots purely as underused ornamental lawns appears difficult to defend when "
+            "multi-story housing blocks could accommodate hundreds of working families directly beside reliable metro and bus corridors.\n\n"
+            "Nevertheless, eliminating neighborhood parks produces severe long-term harms that compound urban poverty rather than resolving it. "
+            "Dense concrete blocks stripped of mature tree canopy trap extreme midday summer heat, drive up household cooling bills, "
+            "and sharpen flash-flood risks when heavy monsoon rainfall cannot drain into permeable soil. Furthermore, lower-income "
+            "families living in compact flats—who seldom own private balconies or gardens—depend most heavily on free public parks "
+            "for physical exercise, children's safe recreation, and everyday community wellbeing. Fortunately, housing and urban greenery "
+            "need not compete strictly as mutually exclusive choices: well-designed mid-rise mixed-use blocks built around shared courtyard "
+            "trees and linear riverside corridors house high densities without erasing civic breathing space.\n\n"
+            "In conclusion, although affordable inner-city housing must remain an urgent priority, converting public parks into concrete "
+            "estates is profoundly shortsighted. Thoughtful vertical planning that integrates compact homes with protected green corridors "
+            "delivers healthier and more resilient cities overall."
         ),
     },
     {
@@ -218,20 +220,23 @@ WRITING_TASKS: list[dict[str, Any]] = [
         "bangla_hint": "১ম বডি প্যারাগ্রাফে মূল কারণ এবং ২য় বডি প্যারাগ্রাফে বাস্তবসম্মত সমাধান লিখুন (কমপক্ষে ২৫০ শব্দ)।",
         "visual_data": {"essay_type": "Cause & Solution", "min_words": 250},
         "band8_sample": (
-            "Chronic road congestion has become a defining frustration of modern urban life, costing workers valuable hours and elevating "
-            "everyday stress. This essay examines the primary structural drivers of traffic gridlock and outlines practical measures city "
-            "governments can adopt.\n\n"
-            "Two main factors lie behind worsening road delays. First, inadequate and unpredictable public transport forces middle-income "
-            "commuters to rely on private cars and ride-hailing vehicles that occupy disproportionate road space for a single passenger. "
-            "Second, poor urban zoning concentrates offices, schools, and major hospitals within identical commercial hubs, funneling nearly "
-            "all commuters along the same arterial roads between 8:00 AM and 10:00 AM.\n\n"
-            "Addressing congestion effectively requires coordinated action on both transit reliability and travel demand. Most importantly, "
-            "municipalities should expand dedicated bus rapid lanes and elevated rail links paired with shaded walkways so leaving a private car "
-            "at home feels faster and safer. At the same time, city authorities can encourage major employers and universities to stagger start "
-            "times by sixty minutes or offer two remote-work days per week for administrative staff, spreading peak demand naturally without costly "
-            "highway expansion.\n\n"
-            "In summary, traffic gridlock stems mainly from unreliable public transport and synchronized rush-hour travel. Investing in dependable "
-            "mass transit alongside staggered work schedules provides a realistic way to restore time and calm to daily city life."
+            "Chronic road congestion has become a defining daily frustration of modern metropolitan life, costing commuters valuable hours, "
+            "draining urban productivity, and elevating household stress. This essay examines the primary structural drivers behind worsening "
+            "traffic gridlock and outlines practical measures municipal authorities can adopt to restore smoother mobility.\n\n"
+            "Two interconnected factors lie behind persistent inner-city delays. First, inadequate, overcrowded, and unpredictable public "
+            "transport pushes middle-income office workers and students toward private cars, motorcycles, and ride-hailing vehicles that occupy "
+            "disproportionate asphalt space for each individual passenger. Second, rigid commercial zoning concentrates major universities, "
+            "hospitals, government ministries, and corporate towers inside identical central neighborhoods, funneling almost every household "
+            "along the same arterial highways simultaneously between 8:00 AM and 10:00 AM.\n\n"
+            "Addressing congestion sustainably requires coordinated reform across both transit capacity and peak-hour travel demand. Most "
+            "importantly, city governments should expand physically separated bus rapid transit lanes and reliable rail links connected cleanly "
+            "with shaded pedestrian walkways and bicycle parking, ensuring public transit feels noticeably faster and safer than driving solo. "
+            "At the same time, authorities can incentivize large employers and university campuses to stagger morning start times by sixty minutes "
+            "and normalize hybrid administrative schedules twice weekly, naturally flattening rush-hour surges without spending billions on "
+            "wider flyovers that soon fill up again.\n\n"
+            "In summary, urban gridlock stems mainly from unreliable public transport alternatives and synchronized morning rush hours. Investing "
+            "in dependable mass transit alongside staggered institutional schedules provides an affordable, lasting way to return calm, cleaner air, and usable "
+            "hours to working families."
         ),
     },
     {
@@ -257,11 +262,15 @@ WRITING_TASKS: list[dict[str, Any]] = [
             ],
         },
         "band8_sample": (
-            "The table shows shifts in primary commuting methods used by university students between 2014 and 2024. "
-            "Overall, public transit and cycling gained popularity substantially over the decade, whereas private car commuting dropped sharply.\n\n"
-            "City buses and rail consistently remained the dominant mode, rising from 34% in 2014 to nearly half of all students at 49% in 2024. "
-            "Cycling also experienced steady growth, expanding from 15% to 23% to overtake walking as the second most common option.\n\n"
-            "By contrast, driving private cars fell by more than half from 28% down to just 12%. Walking declined more moderately from 23% to 16%."
+            "The table compares the proportion of university students using four primary commuting methods daily in 2014 and a decade later in 2024. "
+            "Overall, sustainable public transit and cycling gained considerable popularity across campus populations over the ten-year period, whereas "
+            "driving private cars dropped precipitously alongside a gentler decline in walking.\n\n"
+            "City buses and commuter rail remained the single most widely chosen mode in both surveyed years, climbing steadily from roughly one-third "
+            "of students at 34% in 2014 to nearly half at 49% by 2024. Bicycle commuting recorded a similarly encouraging upward trend, expanding from "
+            "15% to 23% and successfully overtaking walking as the second most frequent campus travel option.\n\n"
+            "In stark contrast, private car usage fell by more than half over the decade, plummeting from 28% in 2014 down to just 12% in 2024—the "
+            "sharpest contraction of any category. Meanwhile, students traveling exclusively on foot declined more moderately from 23% to 16%, suggesting "
+            "that many students living further afield switched from private cars to faster bus, rail, or cycling routes."
         ),
     },
     {
@@ -283,11 +292,15 @@ WRITING_TASKS: list[dict[str, Any]] = [
         "visual_data": {"tone": "Semi-Formal", "bullets": 3},
         "band8_sample": (
             "Dear Ms. Choudhury,\n\n"
-            "I hope you are well. I am writing as a regular library member to ask whether Friday closing hours could be extended from 5:00 PM to 8:00 PM.\n\n"
-            "Many college candidates and daytime employees finish work after 5:30 PM and value having a quiet, bright room to revise away from busy street traffic. "
-            "Keeping the upper silent reading wing and reference shelf open would give dozens of regular visitors a dependable study space.\n\n"
-            "To keep staffing costs manageable, three fellow members and I would gladly volunteer on a rotating roster to monitor desk returns between 5:30 PM and 8:00 PM. "
-            "Please let me know if we can discuss a short one-month trial.\n\n"
+            "I hope this note finds you well. I am writing as a regular library cardholder to ask whether Friday closing hours at our neighborhood branch "
+            "could be extended slightly from 5:00 PM to 8:00 PM starting next month.\n\n"
+            "Under current scheduling, dozens of local college students and daytime office staff who finish work around 5:30 PM arrive just as doors lock, "
+            "leaving them without an affordable quiet venue to prepare for upcoming professional and university examinations away from noisy home apartments. "
+            "Extending access on Friday evenings would immediately support residents who rely on shared civic resources.\n\n"
+            "Keeping only the upstairs silent reading wing and the print reference section open would cover nearly all evening study needs, while the main "
+            "children's room and audio booth could remain closed to minimize supervision and lighting expenses.\n\n"
+            "To keep staffing budgets balanced, three dependable long-term members and I would gladly organize a rotating volunteer desk roster between "
+            "5:30 PM and 8:00 PM alongside security. Please let me know when we could meet briefly to discuss a one-month pilot.\n\n"
             "Yours sincerely,\nNadia Rahman"
         ),
     },
@@ -310,11 +323,13 @@ WRITING_TASKS: list[dict[str, Any]] = [
         "visual_data": {"tone": "Informal", "bullets": 3},
         "band8_sample": (
             "Hi Tariq,\n\n"
-            "It was awesome to hear that your design workshop brings you to town next Friday! Count me in for catching up properly after all these months.\n\n"
-            "Once your afternoon train pulls into Central Station, skip the main highway cabs since roadworks slow everything down around five. "
-            "Take the east footbridge straight onto Metro Line 2 and hop off at Lakeview Stop, which sits five minutes on foot from my apartment.\n\n"
-            "On Saturday evening after your workshop wraps up, why don't we grab riverside grilled fish at Old Pier Market and take a slow walk before heading back? "
-            "Text me your carriage number once you board.\n\n"
+            "It was awesome to hear that your architecture workshop brings you into town next Friday! Count me in for catching up properly after all these busy months, "
+            "and I have already cleared my whole Saturday evening so we are not rushed.\n\n"
+            "Once your afternoon express train pulls into Central Station around four o'clock, definitely skip the main highway cabs outside Exit B since road construction "
+            "backs up traffic near the flyover at rush hour. Instead, take the shaded east footbridge straight into Metro Line 2 and hop off after three stops at Lakeview Station, "
+            "which sits literally five minutes on foot from my apartment gate.\n\n"
+            "Once your Saturday workshop wraps up at five, why don't we take a slow walk along the lakeside footpath and grab freshly grilled river fish with flatbreads "
+            "at Old Pier Market? There is also a quiet rooftop tea stall nearby where we can talk for hours. Text me your coach number as soon as you board!\n\n"
             "Warmly,\nKamal"
         ),
     },
@@ -337,11 +352,14 @@ WRITING_TASKS: list[dict[str, Any]] = [
         "visual_data": {"tone": "Formal", "bullets": 3},
         "band8_sample": (
             "Dear Building Manager,\n\n"
-            "I am writing on behalf of Flat 4C to report repeated malfunctions in our ground-floor parcel locker terminal on 4, 11, and 18 October.\n\n"
-            "On each occasion, the keypad froze after courier scans, leaving textbooks and urgent documents locked inside for over forty-eight hours. "
-            "With several residents preparing for autumn licensing exams, reliable daytime parcel collection is essential rather than optional.\n\n"
-            "Could you arrange an engineer inspection before Thursday afternoon and temporarily place an attended logbook at the security desk until repairs are verified? "
-            "I look forward to your prompt confirmation.\n\n"
+            "I am writing on behalf of Flat 4C to formally report repeated hardware malfunctions affecting our ground-floor parcel locker terminal on "
+            "three separate occasions this month: 4 October, 11 October, and 18 October.\n\n"
+            "On every occasion, the digital touchscreen froze completely immediately after courier QR scans, trapping essential university textbooks, printed course notes, "
+            "and medical supplies inside Compartment 14 for more than forty-eight hours until the vendor reset power remotely. Because several apartment residents prepare "
+            "daily for upcoming professional licensing exams and cannot take unpaid weekday leave waiting downstairs for private deliveries, dependable self-service parcel pickup "
+            "is essential rather than optional.\n\n"
+            "Accordingly, please arrange a certified technician inspection before Thursday afternoon to replace the defective keypad controller, and temporarily place an "
+            "attended parcel logbook at the main security desk until normal operation is confirmed across a full week. I look forward to your prompt written reply.\n\n"
             "Yours faithfully,\nFarhana Karim"
         ),
     },
@@ -360,13 +378,21 @@ WRITING_TASKS: list[dict[str, Any]] = [
         "bangla_hint": "উভয় মতামত নিরপেক্ষভাবে আলোচনা করে শেষে আপনার স্পষ্ট মতামত দিন।",
         "visual_data": {"essay_type": "Discuss Both Views", "min_words": 250},
         "band8_sample": (
-            "Universities continually debate how far degree programs should balance theoretical scholarship against hands-on industry placements. "
-            "While rigorous conceptual grounding remains the hallmark of higher education, I believe assessed workplace internships enrich graduates significantly when integrated carefully.\n\n"
-            "Supporters of purely academic curricula argue that core theory builds adaptable thinkers. Workplace tools change every few years, whereas solid mastery of physics, economics, "
-            "or linguistics equips students to diagnose unfamiliar challenges long after graduation. Short internships also risk narrowing coursework around commercial trends.\n\n"
-            "Conversely, mandatory supervised placements reveal why theoretical models often break down under real budget, team, and ethical pressures. Nursing students, engineers, "
-            "and teachers who spend one structured semester alongside seasoned practitioners return to final-year seminars asking sharper analytical questions and transitioning smoothly into employment.\n\n"
-            "In conclusion, university degrees work best neither as trade workshops nor as detached ivory towers: pairing deep academic theory with one well-mentored placement offers the strongest preparation."
+            "Universities continually debate how far undergraduate programs should emphasize rigorous conceptual scholarship versus supervised industry placements. "
+            "While deep theoretical grounding remains the defining purpose of higher education, I believe credit-bearing practical placements strengthen graduate "
+            "readiness significantly when carefully integrated into degree structures.\n\n"
+            "Advocates of purely academic curricula maintain that enduring principles outlast transient workplace tools. Specific accounting platforms, clinical software, "
+            "and engineering tools evolve every five years, whereas thorough mastery of macroeconomic theory, organic chemistry, statistical reasoning, or historiography "
+            "equips graduates to analyze unfamiliar problems across entire decades. Furthermore, turning three-year university degrees into short-term job-training courses "
+            "risks crowding out library research, critical seminars, and foundational inquiry simply to satisfy immediate corporate tastes.\n\n"
+            "Conversely, mandatory supervised placements reveal why abstract models frequently bend under real budgetary limits, strict ethical standards, and diverse "
+            "human teams. Student nurses, civil engineering interns, and trainee teachers who spend one structured semester alongside experienced practitioners confront live "
+            "constraints that textbooks cannot simulate. Crucially, they return to final-year lectures asking sharper analytical questions, connecting abstract theory "
+            "directly with real diagnostic judgment, and entering employment without costly early disorientation.\n\n"
+            "In my assessment, viewing theory and practice as rivals creates a false dilemma. Two full years dedicated to theoretical foundations paired with one "
+            "well-mentored credit placement in the final year protects scholarly depth while bridging the gap into meaningful work.\n\n"
+            "In conclusion, university education thrives neither as narrow vocational apprenticeship nor as detached ivory-tower abstraction; uniting solid academic principles with "
+            "structured, credit-bearing real-world placement practice produces the most resourceful, ethical, and capable graduates across diverse modern professions."
         ),
     },
     {
@@ -384,12 +410,20 @@ WRITING_TASKS: list[dict[str, Any]] = [
         "bangla_hint": "সুবিধা ও অসুবিধা তুলনা করে কোনটি বেশি ভারী তা যুক্তিসহ লিখুন।",
         "visual_data": {"essay_type": "Advantages / Disadvantages", "min_words": 250},
         "band8_sample": (
-            "Digital lecture libraries have transformed access to higher learning, allowing students anywhere to replay complex explanations at their own pace. "
-            "Despite these undeniable conveniences, replacing physical classes entirely brings substantial drawbacks that outweigh complete elimination of in-person instruction.\n\n"
-            "Granted, recorded modules offer remarkable flexibility and cost savings. Rural learners and part-time workers can pause dense derivations, review subtitles, and avoid long commutes.\n\n"
-            "However, passive video watching rarely matches the intellectual energy of live seminar questioning. When lecturers test ideas on a whiteboard and catch puzzled expressions immediately, "
-            "misconceptions get corrected on the spot. Moreover, peer conversations right outside the classroom forge lasting collaborative networks.\n\n"
-            "Therefore, recorded explanations serve best as revision companions rather than wholesale substitutes for live classroom dialogue."
+            "High-definition video libraries and institutional streaming portals have expanded university learning well beyond campus walls, enabling students "
+            "anywhere to replay intricate explanations on demand. Despite clear logistical benefits, replacing physical lecture halls entirely introduces serious "
+            "pedagogical drawbacks that clearly outweigh the cost savings.\n\n"
+            "Granted, recorded modules provide genuine flexibility and wider geographical inclusion. Rural learners, caregivers, and part-time employees can pause dense "
+            "mathematical derivations, slow down rapid speech, activate bilingual transcripts, and revise right before exams without paying steep urban rent or losing hours "
+            "in traffic. Universities can also preserve masterclasses delivered by visiting scholars across consecutive cohorts cleanly.\n\n"
+            "However, passive screen viewing struggles to replicate the intellectual spontaneity and social accountability of live seminar rooms. In person, an experienced "
+            "lecturer notices confused faces immediately, rewrites an argument on the whiteboard from a second angle, and welcomes unexpected counter-questions that reshape "
+            "understanding for everyone present. Furthermore, sustained concentration drops steeply when studying alone on laptops crowded with distracting browser tabs, and "
+            "online learners forfeit the spontaneous hallway discussions after class where classmates test half-formed hypotheses and forge lasting research collaborations.\n\n"
+            "A far wiser institutional strategy preserves active campus seminars and live workshops while posting concise summary recordings purely for revision, accessibility, and unavoidable illness coverage. "
+            "This balanced blended design secures geographical flexibility for rural and working learners without sacrificing academic rigor or genuine intellectual challenge.\n\n"
+            "In conclusion, although recorded educational videos serve as invaluable personal study companions, eliminating physical lecture halls altogether diminishes critical questioning, "
+            "real-time mentorship, and shared scholarly community far more than digital convenience gains could ever justify."
         ),
     },
     {
@@ -407,12 +441,20 @@ WRITING_TASKS: list[dict[str, Any]] = [
         "bangla_hint": "নিরপেক্ষ যুক্তিসহ ভারসাম্যপূর্ণ অবস্থান নিন।",
         "visual_data": {"essay_type": "Agree / Disagree", "min_words": 250},
         "band8_sample": (
-            "Tight municipal budgets often spark tension between essential physical utilities and cultural preservation. Although reliable transport and electricity deserve top funding priority, "
-            "I disagree with eliminating support for local museums and public archives.\n\n"
-            "Clean energy, clinics, and transit directly unlock productivity and safety; no society should neglect basic infrastructure when clinics lack power.\n\n"
-            "Yet cultural archives occupy a remarkably modest budget fraction while protecting irreplaceable community memory, regional craft skills, and free educational visits for school cohorts. "
-            "Once historic records vanish through neglect, no future prosperity can reconstruct them.\n\n"
-            "Consequently, balanced public budgeting should prioritize vital infrastructure while reserving steady protective grants for civic museums."
+            "Rapidly developing cities frequently confront intense fiscal trade-offs between physical infrastructure and cultural preservation. While reliable power grids, "
+            "clean water mains, and paved transport corridors clearly merit top budgetary priority, I strongly disagree with diverting every public grant away from regional "
+            "museums and historic archives.\n\n"
+            "Unquestionably, foundational utilities unlock economic dignity and basic human safety. When rural clinics lack uninterrupted electricity or coastal districts lose "
+            "harvest income over flooded dirt roads, municipal budgets must prioritize engineering lifelines ahead of decorative grand monuments. Physical connectivity creates "
+            "the tax revenue base upon which every subsequent civic institution relies.\n\n"
+            "Nevertheless, small regional museums and public manuscript archives require a tiny fraction of national capital budgets yet safeguard irreplaceable identity. "
+            "Once humid summers, river erosion, or urban demolition destroy local textile looms, oral folklore recordings, architectural drawings, and vernacular newspapers, "
+            "no level of future industrial wealth can recreate lost historical evidence. Moreover, free neighborhood galleries give working-class schoolchildren hands-on encounters "
+            "with heritage and craftsmanship that textbook paragraphs alone never inspire, even supporting domestic educational tourism.\n\n"
+            "Balanced governance recognizes that modest dedicated preservation funds—often under one percent of regional infrastructure budgets—safeguard priceless community heritage, "
+            "craft traditions, and free educational access for curious youth without meaningfully slowing road construction, clinic electrification, or rural bridge engineering.\n\n"
+            "In conclusion, while essential highways, transit lines, and electricity grids must command dominant public investment, defunding local museums and public archives completely is a shortsighted "
+            "false economy that permanently erases historical identity and impoverishes future generations' shared understanding of who they are."
         ),
     },
     {
@@ -430,13 +472,19 @@ WRITING_TASKS: list[dict[str, Any]] = [
         "bangla_hint": "প্রয়োজনীয়তা এবং কীভাবে সহজ করা যায় — দুটি অংশই উদাহরণসহ লিখুন।",
         "visual_data": {"essay_type": "Two-Part Question", "min_words": 250},
         "band8_sample": (
-            "Mid-career learning has moved from optional hobby to economic necessity as workplace tools and communication standards evolve rapidly. "
-            "This essay explores why adult training matters today and how local councils alongside employers can lower barriers.\n\n"
-            "First, workplace automation shifts demand toward language fluency, data literacy, and supervisory coordination, leaving workers without ongoing training vulnerable to stagnation. "
-            "Equally, parents or employees supporting households cannot quit full-time jobs for two-year diplomas.\n\n"
-            "Practical support requires evening schedules and shared funding. Councils can open high school classrooms after 6:00 PM at subsidized fees, while employers should grant paid study leave "
-            "and recognize short modular certificates fairly.\n\n"
-            "Together, flexible schedules and shared tuition keep adult talent adaptable across changing careers."
+            "Mid-career skill renewal has shifted from an optional hobby to an economic safeguard as digital workflows and workplace language expectations evolve swiftly. "
+            "This essay discusses why continuous adult learning has grown urgent and suggests practical steps employers and municipal councils can take to remove cost and scheduling barriers.\n\n"
+            "Two major realities drive today's demand for adult training. First, rapid software adoption, cleaner energy maintenance standards, and international customer service "
+            "regularly render decades-old trade habits obsolete, leaving conscientious employees stranded if they cannot master practical English communication or modern diagnostic tools. "
+            "Second, adults supporting children or elderly relatives simply cannot resign from paid daytime jobs to enroll in costly two-year university diplomas; accessible evening "
+            "learning determines whether experienced workers grow into supervisory roles or fall behind.\n\n"
+            "Making retraining realistic depends on shared scheduling and smart use of existing buildings. Local councils can unlock public high school computer labs and libraries "
+            "between 6:00 PM and 9:30 PM at low subsidized fees, paying experienced teachers fairly without erecting pricey new campuses. Meanwhile, forward-looking employers can "
+            "co-fund verified evening certificates, grant two paid study hours every Friday afternoon for approved language or vocational modules, and weigh practical portfolio projects "
+            "alongside formal academic degrees during promotions.\n\n"
+            "In conclusion, targeted adult retraining protects family livelihoods during rapid economic shifts and strengthens practical organizational capability across entire service and manufacturing industries. "
+            "Opening familiar neighborhood classrooms and technical libraries after office hours alongside fair employer study leave and shared tuition credits turns continuous lifelong learning into a realistic, "
+            "stress-free, and achievable everyday habit."
         ),
     },
     {
@@ -454,12 +502,20 @@ WRITING_TASKS: list[dict[str, Any]] = [
         "bangla_hint": "ভালো ও মন্দ উভয় দিক বিচার করে স্পষ্ট সিদ্ধান্ত লিখুন।",
         "visual_data": {"essay_type": "Positive / Negative", "min_words": 250},
         "band8_sample": (
-            "Large supermarket chains have rapidly reshaped urban grocery shopping by offering air-conditioned aisles and standardized pricing. "
-            "While shoppers gain real convenience, I view the disappearance of small independent stores as a predominantly negative trend for neighborhood cohesion and small-scale livelihoods.\n\n"
-            "Admittedly, major chains keep fresh produce chilled cleanly and allow busy families to buy weekly essentials in a single evening trip.\n\n"
-            "Nevertheless, small family grocers circulate income directly inside the local street economy, carry regional farm harvests, and serve elderly residents living within short walking distance. "
-            "When high commercial rents push independent shopkeepers out, high streets grow quieter and less personal.\n\n"
-            "Therefore, urban planners should maintain affordable market stalls alongside modern retail rather than letting chains monopolize food access."
+            "Air-conditioned supermarket chains have rapidly reshaped urban food retail across growing towns, frequently displacing long-standing family corner shops. "
+            "Although consolidated stores bring genuine hygiene and time-saving conveniences, I consider the widespread disappearance of independent neighborhood grocers "
+            "a predominantly negative development for community resilience and local livelihoods.\n\n"
+            "Undeniably, large retail chains deliver clear practical advantages for rushed modern households. Standardized cold storage preserves dairy, fish, and leafy vegetables "
+            "far more reliably through humid summer heat, transparent barcode pricing reduces haggling stress, and wide aisles enable parents to pick up weekly groceries, "
+            "cleaning goods, and baby supplies under one roof after work.\n\n"
+            "Nevertheless, losing small corner shops carries profound social and economic drawbacks. Independent grocers typically buy produce directly from regional smallholders "
+            "and keep retail profits circulating among local families rather than siphoning revenue toward distant corporate headquarters. Equally important, elderly neighbors "
+            "and residents without private cars depend on friendly street-level grocers within a five-minute walk who know regulars by name and offer informal neighborhood watch. "
+            "Once speculative mall rents price independent shopkeepers out, residential high streets turn quiet, uniform, and impersonal, while monopoly chains often nudge staple "
+            "prices upward once nearby competition disappears.\n\n"
+            "A far healthier urban retail ecosystem preserves affordable small municipal market stalls alongside modern grocery supermarkets rather than letting homogeneous corporate chain uniformity erase lively community shopping streets.\n\n"
+            "In conclusion, while consolidated chain supermarkets streamline bulk weekly family shopping and cold-chain hygiene, the wholesale erosion of independent corner shops weakens social warmth, elderly mobility, "
+            "fair supplier pricing, and local economic resilience overall."
         ),
     },
     {
@@ -477,12 +533,19 @@ WRITING_TASKS: list[dict[str, Any]] = [
         "bangla_hint": "সপক্ষে ও বিপক্ষে যুক্তি দিয়ে আপনার মতামত পরিষ্কার করুন।",
         "visual_data": {"essay_type": "Agree / Disagree", "min_words": 250},
         "band8_sample": (
-            "Proposals to involve school leavers in civic service regularly spark debate between social responsibility and financial fairness. "
-            "Although community volunteering nurtures empathy and teamwork, I disagree with making three months unpaid service mandatory for every young adult.\n\n"
-            "Clearly, assisting at flood relief centers, clinics, or youth reading rooms teaches practical communication across diverse age groups far better than textbooks alone.\n\n"
-            "However, compulsory unpaid labor places an unfair burden on teenagers from low-income families who must start earning immediately after exams to fund tuition or support parents. "
-            "A fairer approach is offering modest stipends and university credit options so participation remains genuinely accessible.\n\n"
-            "In short, rewarding voluntary service outperforms mandatory unpaid programs."
+            "Proposals requiring school leavers to finish three months of unpaid civic service before starting university or salaried employment regularly generate debate "
+            "between social solidarity and personal fairness. Although meaningful neighborhood volunteering undeniably cultivates practical maturity and empathy, I strongly disagree "
+            "with making unpaid labor compulsory for every young citizen.\n\n"
+            "Supporters reasonably observe that structured civic work pushes sheltered teenagers outside narrow classroom circles. Assisting elderly neighbors, organizing community "
+            "reading desks, planting riverbank mangrove saplings, or coordinating flood-shelter logistics teaches genuine teamwork, patience, and cross-generational communication "
+            "far faster than textbook civics lessons. Many volunteers also uncover lasting career interests in nursing, urban planning, or teaching during hands-on community service.\n\n"
+            "However, compelling every eighteen-year-old to work ninety days without pay places a disproportionately harsh burden on lower-income households. Young adults from modest "
+            "backgrounds frequently rely on post-exam summer shifts to cover university textbook deposits, commuting passes, or household groceries; forcing unpaid service delays vital "
+            "earnings while imposing minimal sacrifice on affluent families. Moreover, reluctant conscripts often deliver lukewarm effort that burdens already stretched charity coordinators.\n\n"
+            "A far fairer alternative preserves civic service as a meaningful voluntary pathway backed by modest daily transport stipends, subsidized lunches, recognized workplace mentor references, and transferable university elective course credits "
+            "so civic participation remains genuinely accessible to enthusiastic youth regardless of household financial income.\n\n"
+            "In conclusion, while hands-on community service enriches young character, empathy, social awareness, and leadership immensely, financial equity and authentic civic goodwill are far better served by rewarding "
+            "voluntary youth engagement generously than enforcing mandatory unpaid labor across schools."
         ),
     },
 ]

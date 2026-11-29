@@ -1,10 +1,10 @@
 # Speakaboo Loop State
 
-- **Current Phase:** Phase 4 — Quality Audits, Scoring Honesty & UI Rollout (Section 6 & Section 7)
-- **Current Task:** P4-01 & P4-02 — Content Loop Audit across all 4 skills & 4+4 mocks + Scoring Honesty Loop (`eval/` suite: weak < middle < strong, 3x repeatability <= 0.5 band, honest short/nonsense refusal)
-- **Next Exact Action:** Create `backend/tests/test_content_loop_audit.py` (auditing all 160 Listening Qs, 320 Reading Qs, 14 Writing tasks, Speaking sets, Book lessons & Vocab loops for single unambiguous answers, verbatim passage/script proof, natural Bangla, zero copyrighted leakage, and zero false `teacher_checked` flags) + `eval/test_samples.json` & `backend/tests/test_scoring_honesty_eval.py` (3x repeatability & ordering check).
+- **Current Phase:** Phase 4 — Final Blocked Gate (`P4-03` waiting on owner approval/assets)
+- **Current Task:** Awaiting owner answers (`Q8` Sticker Pop Home approval before restyling remaining screens, `Q2` USB Android phone connection, `Q7` Groq Orpheus TTS terms, `Q3–Q5` pronunciation/calibration/pricing)
+- **Next Exact Action:** Once the owner reviews `design/after/home_v4_light.png`, `home_v4_dark.png`, and `home_v4_light_lower.png` (**Q8**) and optionally connects their Android phone (**Q2**), restyle all remaining Flutter screens to Sticker Pop, verify large-font (`1.3x`) & Bangla toggles on-device in Light & Dark mode, and mark `P4-03` done.
 - **Last Verified Baseline:**
-  - Backend pytest: `205 passed` (2026-11-29)
+  - Backend pytest: `211 passed` (`TEST_MODE=true`, 2026-11-29)
   - `check_docs.py`: `PASSED`
   - Flutter analyze: `No issues found!`
   - Flutter test: `69/69 passed` (`flutter test --no-pub`)
