@@ -486,15 +486,18 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     children: [
                       Icon(Icons.card_giftcard, color: colors.accent, size: 24),
                       const SizedBox(width: 8),
-                      Text(
-                        'Refer Friends (+100 XP)',
-                        style: TextStyle(
-                          fontSize: SpeakabooTheme.baseFontSize,
-                          fontWeight: FontWeight.bold,
-                          color: colors.textPrimary,
+                      Expanded(
+                        child: Text(
+                          'Refer Friends (+100 XP)',
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(
+                            fontSize: SpeakabooTheme.baseFontSize,
+                            fontWeight: FontWeight.bold,
+                            color: colors.textPrimary,
+                          ),
                         ),
                       ),
-                      const Spacer(),
+                      const SizedBox(width: 8),
                       Text(
                         'Code: ${_referral?.referralCode ?? "..."}',
                         style: TextStyle(

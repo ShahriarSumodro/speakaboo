@@ -676,7 +676,18 @@ class ApiService {
     if (response.statusCode != 200) {
       throw ApiException('Failed to load missions', response.statusCode);
     }
-    return MissionsResponse.fromJson(jsonDecode(response.body));
+    final decoded = jsonDecode(utf8.decode(response.bodyBytes));
+    if (decoded is List) {
+      return MissionsResponse(
+        date: '',
+        missions: decoded
+            .map((m) => Mission.fromJson(m as Map<String, dynamic>))
+            .toList(),
+        streak: 0,
+        freezes: 0,
+      );
+    }
+    return MissionsResponse.fromJson(decoded as Map<String, dynamic>);
   }
 
   /// Claim a completed mission reward.

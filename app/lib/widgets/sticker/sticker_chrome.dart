@@ -97,7 +97,7 @@ class StickerBottomNav extends StatelessWidget {
       child: SafeArea(
         top: false,
         child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6),
+          padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 6),
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceAround,
             children: List.generate(items.length, (i) {
@@ -113,7 +113,7 @@ class StickerBottomNav extends StatelessWidget {
                   child: AnimatedContainer(
                     duration: const Duration(milliseconds: 140),
                     constraints: const BoxConstraints(minHeight: SpeakabooTheme.minTapTarget),
-                    padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 4),
+                    padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 2),
                     decoration: BoxDecoration(
                       color: selected ? c.lime : Colors.transparent,
                       borderRadius: BorderRadius.circular(SpeakabooTheme.radiusFull),
@@ -130,15 +130,17 @@ class StickerBottomNav extends StatelessWidget {
                           color: selected ? c.onAccent : c.textSecondary,
                         ),
                         const SizedBox(height: 2),
-                        Text(
-                          item.label,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: SpeakabooTheme.bodyStyle(
-                            color: selected ? c.onAccent : c.textSecondary,
-                            size: 11,
-                            weight: selected ? FontWeight.w800 : FontWeight.w600,
-                            height: 1.1,
+                        FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: Text(
+                            item.label,
+                            maxLines: 1,
+                            style: SpeakabooTheme.bodyStyle(
+                              color: selected ? c.onAccent : c.textSecondary,
+                              size: 11,
+                              weight: selected ? FontWeight.w800 : FontWeight.w600,
+                              height: 1.1,
+                            ),
                           ),
                         ),
                       ],

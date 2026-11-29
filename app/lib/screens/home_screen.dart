@@ -23,6 +23,13 @@ import '../theme/speakaboo_theme.dart';
 import '../widgets/playful/playful.dart';
 import '../widgets/sticker/sticker.dart';
 import 'character_detail_screen.dart';
+import 'ielts_book_screen.dart';
+import 'ielts_exams_progress_screen.dart';
+import 'ielts_listening_screen.dart';
+import 'ielts_reading_screen.dart';
+import 'ielts_speaking_screen.dart';
+import 'ielts_writing_screen.dart';
+import 'onboarding_screen.dart';
 import 'scenarios_screen.dart';
 import 'settings_screen.dart';
 import 'shadowing_screen.dart';
@@ -115,6 +122,20 @@ class _HomeScreenState extends State<HomeScreen> {
     setState(() => _heroMood = moods[nextIdx]);
   }
 
+  void _openDiagnosticAndPlan() {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => OnboardingScreen(
+          onFinish: () {
+            Navigator.pop(context);
+            _loadData();
+          },
+        ),
+      ),
+    );
+  }
+
   void _openFreeTalk() {
     final conv = context.read<ConversationProvider>();
     final auth = context.read<AuthProvider>();
@@ -134,7 +155,7 @@ class _HomeScreenState extends State<HomeScreen> {
     final profile = auth.profile;
 
     final name = profile?.displayName ?? 'Learner';
-    final isGeneral = profile?.examType == 'general';
+    final isGeneral = (profile?.examType ?? '').toLowerCase().contains('general');
     final trackLabel = isGeneral ? 'IELTS General' : 'IELTS Academic';
     final banglaOn = profile?.banglaHelpEnabled ?? true;
     final targetBand = profile?.targetBand ?? 8.0;
@@ -218,6 +239,16 @@ class _HomeScreenState extends State<HomeScreen> {
                       textColor: banglaOn ? c.onAccent : c.textPrimary,
                       tiltDegrees: 1.5,
                     ),
+                    InkWell(
+                      onTap: _openDiagnosticAndPlan,
+                      borderRadius: BorderRadius.circular(SpeakabooTheme.radiusFull),
+                      child: PillLabel(
+                        text: '4-Skill Diagnostic',
+                        icon: Icons.assessment_rounded,
+                        backgroundColor: c.lime,
+                        tiltDegrees: -1.0,
+                      ),
+                    ),
                   ],
                 ),
                 const SizedBox(height: SpeakabooTheme.spacingMd),
@@ -249,7 +280,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   icon: Icons.bolt_rounded,
                   variant: PopButtonVariant.lime,
                   fullWidth: true,
-                  onPressed: () => widget.onNavigateTab?.call(3),
+                  onPressed: _openDiagnosticAndPlan,
                 ),
                 const SizedBox(height: SpeakabooTheme.spacingLg),
 
@@ -343,6 +374,93 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     ],
                   ),
+                ),
+                const SizedBox(height: SpeakabooTheme.spacingLg),
+
+                // 7B. IELTS 4-Skill Studio, Book & Full Mocks (Live 1-Tap Access)
+                Text(
+                  'IELTS 4-Skill Studio & Book',
+                  style: SpeakabooTheme.displayStyle(
+                    color: c.textPrimary,
+                    size: SpeakabooTheme.sectionSize,
+                  ),
+                ),
+                const SizedBox(height: SpeakabooTheme.spacing12),
+                GridView.count(
+                  crossAxisCount: 2,
+                  mainAxisSpacing: SpeakabooTheme.spacing12,
+                  crossAxisSpacing: SpeakabooTheme.spacing12,
+                  childAspectRatio: 1.55,
+                  shrinkWrap: true,
+                  physics: const NeverScrollableScrollPhysics(),
+                  children: [
+                    _PracticeModeStickerCard(
+                      icon: Icons.record_voice_over_rounded,
+                      title: 'IELTS Speaking',
+                      subtitle: 'Parts 1–3 & Mock',
+                      backgroundColor: c.pastelPink,
+                      tiltDegrees: -1.0,
+                      onTap: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => const IeltsSpeakingScreen()),
+                      ),
+                    ),
+                    _PracticeModeStickerCard(
+                      icon: Icons.edit_note_rounded,
+                      title: 'IELTS Writing',
+                      subtitle: 'Task 1 & 2 • Band 8',
+                      backgroundColor: c.pastelYellow,
+                      tiltDegrees: 1.0,
+                      onTap: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => const IeltsWritingScreen()),
+                      ),
+                    ),
+                    _PracticeModeStickerCard(
+                      icon: Icons.headphones_rounded,
+                      title: 'IELTS Listening',
+                      subtitle: '4 Parts • 40 Qs',
+                      backgroundColor: c.pastelSky,
+                      tiltDegrees: 0.8,
+                      onTap: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => const IeltsListeningScreen()),
+                      ),
+                    ),
+                    _PracticeModeStickerCard(
+                      icon: Icons.menu_book_rounded,
+                      title: 'IELTS Reading',
+                      subtitle: '40 Qs • Highlights',
+                      backgroundColor: c.pastelMint,
+                      tiltDegrees: -0.8,
+                      onTap: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => const IeltsReadingScreen()),
+                      ),
+                    ),
+                    _PracticeModeStickerCard(
+                      icon: Icons.auto_stories_rounded,
+                      title: 'IELTS Book',
+                      subtitle: 'Lessons & Vocab',
+                      backgroundColor: c.pastelYellow,
+                      tiltDegrees: -1.0,
+                      onTap: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => const IeltsBookScreen()),
+                      ),
+                    ),
+                    _PracticeModeStickerCard(
+                      icon: Icons.fact_check_rounded,
+                      title: 'Exams & Mocks',
+                      subtitle: '4+4 Tests & Bank',
+                      backgroundColor: c.pastelMint,
+                      tiltDegrees: 1.0,
+                      onTap: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => const IeltsExamsProgressScreen()),
+                      ),
+                    ),
+                  ],
                 ),
                 const SizedBox(height: SpeakabooTheme.spacingLg),
 
