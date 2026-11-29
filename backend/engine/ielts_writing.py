@@ -234,6 +234,257 @@ WRITING_TASKS: list[dict[str, Any]] = [
             "mass transit alongside staggered work schedules provides a realistic way to restore time and calm to daily city life."
         ),
     },
+    {
+        "id": "wt1_acad_table_line",
+        "exam_type": "ielts_academic",
+        "task_number": 1,
+        "visual_type": "chart",
+        "title": "University Commuter Travel Modes (2014 vs. 2024)",
+        "min_words": 150,
+        "recommended_minutes": 20,
+        "prompt": (
+            "The table compares the percentage of university students using four daily commuting modes in 2014 and 2024. "
+            "Summarise the main trends and highlight notable shifts across the decade."
+        ),
+        "bangla_hint": "মূল প্রবণতা ও কোন যাতায়াত মাধ্যম সবচেয়ে বেশি কমেছে বা বেড়েছে তা স্পষ্টভাবে তুলনা করুন।",
+        "visual_data": {
+            "columns": ["Travel Mode", "2014 (%)", "2024 (%)"],
+            "rows": [
+                ["City Bus & Rail", 34, 49],
+                ["Private Car", 28, 12],
+                ["Bicycle", 15, 23],
+                ["Walking", 23, 16],
+            ],
+        },
+        "band8_sample": (
+            "The table shows shifts in primary commuting methods used by university students between 2014 and 2024. "
+            "Overall, public transit and cycling gained popularity substantially over the decade, whereas private car commuting dropped sharply.\n\n"
+            "City buses and rail consistently remained the dominant mode, rising from 34% in 2014 to nearly half of all students at 49% in 2024. "
+            "Cycling also experienced steady growth, expanding from 15% to 23% to overtake walking as the second most common option.\n\n"
+            "By contrast, driving private cars fell by more than half from 28% down to just 12%. Walking declined more moderately from 23% to 16%."
+        ),
+    },
+    {
+        "id": "wt1_gen_semi_formal_neighborhood",
+        "exam_type": "ielts_general",
+        "task_number": 1,
+        "visual_type": "letter",
+        "title": "Neighborhood Library Hours Extension (Semi-Formal Letter)",
+        "min_words": 150,
+        "recommended_minutes": 20,
+        "prompt": (
+            "Your local neighborhood library currently closes early on Fridays, right when many students and office workers arrive. "
+            "Write a polite letter to the Head Librarian (whom you know by name):\n"
+            "- explain why weekend and Friday evening access helps local readers\n"
+            "- note which study rooms or sections are needed most\n"
+            "- offer to help organize a volunteer supervision roster."
+        ),
+        "bangla_hint": "নম্র ও গঠনমূলক সেমি-ফরমাল ভাষায় ৩টি পয়েন্টই লিখুন।",
+        "visual_data": {"tone": "Semi-Formal", "bullets": 3},
+        "band8_sample": (
+            "Dear Ms. Choudhury,\n\n"
+            "I hope you are well. I am writing as a regular library member to ask whether Friday closing hours could be extended from 5:00 PM to 8:00 PM.\n\n"
+            "Many college candidates and daytime employees finish work after 5:30 PM and value having a quiet, bright room to revise away from busy street traffic. "
+            "Keeping the upper silent reading wing and reference shelf open would give dozens of regular visitors a dependable study space.\n\n"
+            "To keep staffing costs manageable, three fellow members and I would gladly volunteer on a rotating roster to monitor desk returns between 5:30 PM and 8:00 PM. "
+            "Please let me know if we can discuss a short one-month trial.\n\n"
+            "Yours sincerely,\nNadia Rahman"
+        ),
+    },
+    {
+        "id": "wt1_gen_informal_friend",
+        "exam_type": "ielts_general",
+        "task_number": 1,
+        "visual_type": "letter",
+        "title": "Welcoming a Visiting Friend to Your City (Informal Letter)",
+        "min_words": 150,
+        "recommended_minutes": 20,
+        "prompt": (
+            "A close friend from another city is coming to stay nearby for a short weekend workshop. "
+            "Write an informal letter:\n"
+            "- say how glad you are about the visit\n"
+            "- give practical travel tips from the train station\n"
+            "- suggest an evening plan after the workshop ends."
+        ),
+        "bangla_hint": "বন্ধুসুলভ ঘরোয়া ইংরেজিতে ৩টি বুলেট স্পষ্টভাবে লিখুন।",
+        "visual_data": {"tone": "Informal", "bullets": 3},
+        "band8_sample": (
+            "Hi Tariq,\n\n"
+            "It was awesome to hear that your design workshop brings you to town next Friday! Count me in for catching up properly after all these months.\n\n"
+            "Once your afternoon train pulls into Central Station, skip the main highway cabs since roadworks slow everything down around five. "
+            "Take the east footbridge straight onto Metro Line 2 and hop off at Lakeview Stop, which sits five minutes on foot from my apartment.\n\n"
+            "On Saturday evening after your workshop wraps up, why don't we grab riverside grilled fish at Old Pier Market and take a slow walk before heading back? "
+            "Text me your carriage number once you board.\n\n"
+            "Warmly,\nKamal"
+        ),
+    },
+    {
+        "id": "wt1_gen_formal_service_complaint",
+        "exam_type": "ielts_general",
+        "task_number": 1,
+        "visual_type": "letter",
+        "title": "Faulty Parcel Locker Repair Notice (Formal Letter)",
+        "min_words": 150,
+        "recommended_minutes": 20,
+        "prompt": (
+            "Your apartment building's shared parcel locker system has malfunctioned three times this month, delaying study textbooks. "
+            "Write a formal letter to the Building Manager:\n"
+            "- describe the specific locker problem and dates it happened\n"
+            "- explain why reliable delivery access matters to residents\n"
+            "- state what action you expect this week."
+        ),
+        "bangla_hint": "স্পষ্ট ফরমাল টোনে সমস্যা, প্রভাব ও নির্দিষ্ট সমাধানের দাবি লিখুন।",
+        "visual_data": {"tone": "Formal", "bullets": 3},
+        "band8_sample": (
+            "Dear Building Manager,\n\n"
+            "I am writing on behalf of Flat 4C to report repeated malfunctions in our ground-floor parcel locker terminal on 4, 11, and 18 October.\n\n"
+            "On each occasion, the keypad froze after courier scans, leaving textbooks and urgent documents locked inside for over forty-eight hours. "
+            "With several residents preparing for autumn licensing exams, reliable daytime parcel collection is essential rather than optional.\n\n"
+            "Could you arrange an engineer inspection before Thursday afternoon and temporarily place an attended logbook at the security desk until repairs are verified? "
+            "I look forward to your prompt confirmation.\n\n"
+            "Yours faithfully,\nFarhana Karim"
+        ),
+    },
+    {
+        "id": "wt2_acad_university_practical",
+        "exam_type": "ielts_academic",
+        "task_number": 2,
+        "visual_type": "essay",
+        "title": "Academic Theory vs. Practical Work Placements at University",
+        "min_words": 250,
+        "recommended_minutes": 40,
+        "prompt": (
+            "Some educators believe university degrees should concentrate purely on academic theory, while others argue that mandatory workplace placements deserve equal credit. "
+            "Discuss both views and give your own opinion."
+        ),
+        "bangla_hint": "উভয় মতামত নিরপেক্ষভাবে আলোচনা করে শেষে আপনার স্পষ্ট মতামত দিন।",
+        "visual_data": {"essay_type": "Discuss Both Views", "min_words": 250},
+        "band8_sample": (
+            "Universities continually debate how far degree programs should balance theoretical scholarship against hands-on industry placements. "
+            "While rigorous conceptual grounding remains the hallmark of higher education, I believe assessed workplace internships enrich graduates significantly when integrated carefully.\n\n"
+            "Supporters of purely academic curricula argue that core theory builds adaptable thinkers. Workplace tools change every few years, whereas solid mastery of physics, economics, "
+            "or linguistics equips students to diagnose unfamiliar challenges long after graduation. Short internships also risk narrowing coursework around commercial trends.\n\n"
+            "Conversely, mandatory supervised placements reveal why theoretical models often break down under real budget, team, and ethical pressures. Nursing students, engineers, "
+            "and teachers who spend one structured semester alongside seasoned practitioners return to final-year seminars asking sharper analytical questions and transitioning smoothly into employment.\n\n"
+            "In conclusion, university degrees work best neither as trade workshops nor as detached ivory towers: pairing deep academic theory with one well-mentored placement offers the strongest preparation."
+        ),
+    },
+    {
+        "id": "wt2_acad_remote_mentorship",
+        "exam_type": "ielts_academic",
+        "task_number": 2,
+        "visual_type": "essay",
+        "title": "Recorded Lectures vs. Live Classroom Debate",
+        "min_words": 250,
+        "recommended_minutes": 40,
+        "prompt": (
+            "As recorded video lectures become widely available online, some argue physical lecture halls are no longer necessary. "
+            "Do the advantages of replacing physical lectures outweigh the disadvantages?"
+        ),
+        "bangla_hint": "সুবিধা ও অসুবিধা তুলনা করে কোনটি বেশি ভারী তা যুক্তিসহ লিখুন।",
+        "visual_data": {"essay_type": "Advantages / Disadvantages", "min_words": 250},
+        "band8_sample": (
+            "Digital lecture libraries have transformed access to higher learning, allowing students anywhere to replay complex explanations at their own pace. "
+            "Despite these undeniable conveniences, replacing physical classes entirely brings substantial drawbacks that outweigh complete elimination of in-person instruction.\n\n"
+            "Granted, recorded modules offer remarkable flexibility and cost savings. Rural learners and part-time workers can pause dense derivations, review subtitles, and avoid long commutes.\n\n"
+            "However, passive video watching rarely matches the intellectual energy of live seminar questioning. When lecturers test ideas on a whiteboard and catch puzzled expressions immediately, "
+            "misconceptions get corrected on the spot. Moreover, peer conversations right outside the classroom forge lasting collaborative networks.\n\n"
+            "Therefore, recorded explanations serve best as revision companions rather than wholesale substitutes for live classroom dialogue."
+        ),
+    },
+    {
+        "id": "wt2_acad_public_art_libraries",
+        "exam_type": "ielts_academic",
+        "task_number": 2,
+        "visual_type": "essay",
+        "title": "Funding Local Museums & Cultural Archives vs. Infrastructure",
+        "min_words": 250,
+        "recommended_minutes": 40,
+        "prompt": (
+            "In growing economies, critics say public money spent preserving local museums and historic archives should instead go strictly to roads and power grids. "
+            "To what extent do you agree or disagree?"
+        ),
+        "bangla_hint": "নিরপেক্ষ যুক্তিসহ ভারসাম্যপূর্ণ অবস্থান নিন।",
+        "visual_data": {"essay_type": "Agree / Disagree", "min_words": 250},
+        "band8_sample": (
+            "Tight municipal budgets often spark tension between essential physical utilities and cultural preservation. Although reliable transport and electricity deserve top funding priority, "
+            "I disagree with eliminating support for local museums and public archives.\n\n"
+            "Clean energy, clinics, and transit directly unlock productivity and safety; no society should neglect basic infrastructure when clinics lack power.\n\n"
+            "Yet cultural archives occupy a remarkably modest budget fraction while protecting irreplaceable community memory, regional craft skills, and free educational visits for school cohorts. "
+            "Once historic records vanish through neglect, no future prosperity can reconstruct them.\n\n"
+            "Consequently, balanced public budgeting should prioritize vital infrastructure while reserving steady protective grants for civic museums."
+        ),
+    },
+    {
+        "id": "wt2_gen_weekend_learning",
+        "exam_type": "ielts_general",
+        "task_number": 2,
+        "visual_type": "essay",
+        "title": "Adult Evening & Weekend Skill Classes",
+        "min_words": 250,
+        "recommended_minutes": 40,
+        "prompt": (
+            "Many working adults wish to learn new vocational or language skills but struggle to find affordable evening courses. "
+            "Why is adult retraining increasingly important, and how can employers and local councils make it easier?"
+        ),
+        "bangla_hint": "প্রয়োজনীয়তা এবং কীভাবে সহজ করা যায় — দুটি অংশই উদাহরণসহ লিখুন।",
+        "visual_data": {"essay_type": "Two-Part Question", "min_words": 250},
+        "band8_sample": (
+            "Mid-career learning has moved from optional hobby to economic necessity as workplace tools and communication standards evolve rapidly. "
+            "This essay explores why adult training matters today and how local councils alongside employers can lower barriers.\n\n"
+            "First, workplace automation shifts demand toward language fluency, data literacy, and supervisory coordination, leaving workers without ongoing training vulnerable to stagnation. "
+            "Equally, parents or employees supporting households cannot quit full-time jobs for two-year diplomas.\n\n"
+            "Practical support requires evening schedules and shared funding. Councils can open high school classrooms after 6:00 PM at subsidized fees, while employers should grant paid study leave "
+            "and recognize short modular certificates fairly.\n\n"
+            "Together, flexible schedules and shared tuition keep adult talent adaptable across changing careers."
+        ),
+    },
+    {
+        "id": "wt2_gen_local_markets_supermarkets",
+        "exam_type": "ielts_general",
+        "task_number": 2,
+        "visual_type": "essay",
+        "title": "Neighborhood Corner Shops vs. Large Retail Chains",
+        "min_words": 250,
+        "recommended_minutes": 40,
+        "prompt": (
+            "In many towns, large chain supermarkets have replaced small independent neighborhood grocery shops. "
+            "Is this a positive or negative development overall?"
+        ),
+        "bangla_hint": "ভালো ও মন্দ উভয় দিক বিচার করে স্পষ্ট সিদ্ধান্ত লিখুন।",
+        "visual_data": {"essay_type": "Positive / Negative", "min_words": 250},
+        "band8_sample": (
+            "Large supermarket chains have rapidly reshaped urban grocery shopping by offering air-conditioned aisles and standardized pricing. "
+            "While shoppers gain real convenience, I view the disappearance of small independent stores as a predominantly negative trend for neighborhood cohesion and small-scale livelihoods.\n\n"
+            "Admittedly, major chains keep fresh produce chilled cleanly and allow busy families to buy weekly essentials in a single evening trip.\n\n"
+            "Nevertheless, small family grocers circulate income directly inside the local street economy, carry regional farm harvests, and serve elderly residents living within short walking distance. "
+            "When high commercial rents push independent shopkeepers out, high streets grow quieter and less personal.\n\n"
+            "Therefore, urban planners should maintain affordable market stalls alongside modern retail rather than letting chains monopolize food access."
+        ),
+    },
+    {
+        "id": "wt2_gen_volunteer_youth",
+        "exam_type": "ielts_general",
+        "task_number": 2,
+        "visual_type": "essay",
+        "title": "Community Volunteering Before University or Employment",
+        "min_words": 250,
+        "recommended_minutes": 40,
+        "prompt": (
+            "Some people think young adults should complete three months of unpaid community service before entering university or full-time work. "
+            "To what extent do you agree or disagree?"
+        ),
+        "bangla_hint": "সপক্ষে ও বিপক্ষে যুক্তি দিয়ে আপনার মতামত পরিষ্কার করুন।",
+        "visual_data": {"essay_type": "Agree / Disagree", "min_words": 250},
+        "band8_sample": (
+            "Proposals to involve school leavers in civic service regularly spark debate between social responsibility and financial fairness. "
+            "Although community volunteering nurtures empathy and teamwork, I disagree with making three months unpaid service mandatory for every young adult.\n\n"
+            "Clearly, assisting at flood relief centers, clinics, or youth reading rooms teaches practical communication across diverse age groups far better than textbooks alone.\n\n"
+            "However, compulsory unpaid labor places an unfair burden on teenagers from low-income families who must start earning immediately after exams to fund tuition or support parents. "
+            "A fairer approach is offering modest stipends and university credit options so participation remains genuinely accessible.\n\n"
+            "In short, rewarding voluntary service outperforms mandatory unpaid programs."
+        ),
+    },
 ]
 
 WRITING_TASK_MAP = {t["id"]: t for t in WRITING_TASKS}

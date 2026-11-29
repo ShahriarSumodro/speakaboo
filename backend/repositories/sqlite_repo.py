@@ -579,6 +579,54 @@ class SqliteRepository(BaseRepository):
                 created_at REAL NOT NULL,
                 FOREIGN KEY (user_id) REFERENCES users(id)
             );
+
+            -- v4 Phase 3.7: Question Bookmarks, Mistake Queue & Full Mocks
+            CREATE TABLE IF NOT EXISTS question_bookmarks (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                item_id TEXT NOT NULL,
+                skill TEXT NOT NULL,
+                exam_type TEXT NOT NULL,
+                question_type TEXT NOT NULL,
+                title TEXT NOT NULL,
+                notes TEXT DEFAULT '',
+                created_at REAL NOT NULL,
+                UNIQUE(user_id, item_id),
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
+
+            CREATE TABLE IF NOT EXISTS exam_mistake_queue (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                skill TEXT NOT NULL,
+                question_id TEXT NOT NULL,
+                paper_id TEXT NOT NULL,
+                question_type TEXT NOT NULL,
+                prompt TEXT NOT NULL,
+                user_answer TEXT DEFAULT '',
+                correct_answer TEXT NOT NULL,
+                proving_detail TEXT DEFAULT '',
+                resolved INTEGER DEFAULT 0,
+                created_at REAL NOT NULL,
+                UNIQUE(user_id, skill, question_id),
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
+
+            CREATE TABLE IF NOT EXISTS full_mock_attempts (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                mock_id TEXT NOT NULL,
+                exam_type TEXT NOT NULL,
+                listening_band REAL,
+                reading_band REAL,
+                writing_band REAL,
+                speaking_band REAL,
+                overall_band REAL,
+                is_complete INTEGER DEFAULT 0,
+                result_json TEXT NOT NULL,
+                created_at REAL NOT NULL,
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
             
             CREATE INDEX IF NOT EXISTS idx_users_device ON users(device_id);
             CREATE INDEX IF NOT EXISTS idx_conversations_user ON conversations(user_id);
@@ -1429,6 +1477,9 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM listening_play_locks WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM reading_attempts WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM reading_annotations WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM question_bookmarks WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM exam_mistake_queue WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM full_mock_attempts WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM users WHERE id = ?", (user_id,))
         self._conn.commit()
         return True
@@ -1998,6 +2049,155 @@ class SqliteRepository(BaseRepository):
         )
         self._conn.commit()
         return cur.rowcount > 0
+
+    # --- Question Bookmarks, Mistake Queue & Full Mocks (v4 Phase 3.7) ---
+    async def save_bookmark(
+        self,
+        user_id: str,
+        item_id: str,
+        skill: str,
+        exam_type: str,
+        question_type: str,
+        title: str,
+        notes: str = "",
+    ) -> Dict[str, Any]:
+        import uuid
+        bid = str(uuid.uuid4())
+        now = time.time()
+        self._conn.execute(
+            """
+            INSERT INTO question_bookmarks (id, user_id, item_id, skill, exam_type, question_type, title, notes, created_at)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(user_id, item_id) DO UPDATE SET
+                notes = excluded.notes,
+                title = excluded.title,
+                created_at = excluded.created_at
+            """,
+            (bid, user_id, item_id, skill, exam_type, question_type, title, notes, now),
+        )
+        self._conn.commit()
+        return {
+            "id": bid,
+            "user_id": user_id,
+            "item_id": item_id,
+            "skill": skill,
+            "exam_type": exam_type,
+            "question_type": question_type,
+            "title": title,
+            "notes": notes,
+            "created_at": now,
+        }
+
+    async def list_bookmarks(self, user_id: str, skill: Optional[str] = None) -> List[Dict[str, Any]]:
+        query = "SELECT * FROM question_bookmarks WHERE user_id = ?"
+        params: list[Any] = [user_id]
+        if skill:
+            query += " AND skill = ?"
+            params.append(skill.strip().lower())
+        query += " ORDER BY created_at DESC"
+        rows = self._conn.execute(query, tuple(params)).fetchall()
+        return [dict(r) for r in rows]
+
+    async def delete_bookmark(self, user_id: str, item_id: str) -> bool:
+        cur = self._conn.execute(
+            "DELETE FROM question_bookmarks WHERE user_id = ? AND item_id = ?",
+            (user_id, item_id),
+        )
+        self._conn.commit()
+        return cur.rowcount > 0
+
+    async def set_exam_mistake_resolution(
+        self,
+        user_id: str,
+        skill: str,
+        question_id: str,
+        resolved: bool = True,
+        paper_id: str = "",
+        question_type: str = "",
+        prompt: str = "",
+        user_answer: str = "",
+        correct_answer: str = "",
+        proving_detail: str = "",
+    ) -> Dict[str, Any]:
+        import uuid
+        mid = str(uuid.uuid4())
+        now = time.time()
+        res_int = 1 if resolved else 0
+        self._conn.execute(
+            """
+            INSERT INTO exam_mistake_queue
+                (id, user_id, skill, question_id, paper_id, question_type, prompt, user_answer, correct_answer, proving_detail, resolved, created_at)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(user_id, skill, question_id) DO UPDATE SET
+                resolved = excluded.resolved,
+                created_at = excluded.created_at
+            """,
+            (mid, user_id, skill, question_id, paper_id, question_type, prompt, user_answer, correct_answer, proving_detail, res_int, now),
+        )
+        self._conn.commit()
+        return {"user_id": user_id, "skill": skill, "question_id": question_id, "resolved": resolved}
+
+    async def list_resolved_mistake_keys(self, user_id: str) -> set[tuple[str, str]]:
+        rows = self._conn.execute(
+            "SELECT skill, question_id FROM exam_mistake_queue WHERE user_id = ? AND resolved = 1",
+            (user_id,),
+        ).fetchall()
+        return {(r["skill"], r["question_id"]) for r in rows}
+
+    async def save_full_mock_attempt(
+        self,
+        user_id: str,
+        mock_id: str,
+        exam_type: str,
+        listening_band: Optional[float],
+        reading_band: Optional[float],
+        writing_band: Optional[float],
+        speaking_band: Optional[float],
+        overall_band: Optional[float],
+        is_complete: bool,
+        result_data: Dict[str, Any],
+    ) -> str:
+        import uuid
+        attempt_id = str(uuid.uuid4())
+        self._conn.execute(
+            """
+            INSERT INTO full_mock_attempts
+                (id, user_id, mock_id, exam_type, listening_band, reading_band, writing_band, speaking_band, overall_band, is_complete, result_json, created_at)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (
+                attempt_id,
+                user_id,
+                mock_id,
+                exam_type,
+                listening_band,
+                reading_band,
+                writing_band,
+                speaking_band,
+                overall_band,
+                1 if is_complete else 0,
+                json.dumps(result_data),
+                time.time(),
+            ),
+        )
+        self._conn.commit()
+        return attempt_id
+
+    async def list_full_mock_attempts(self, user_id: str, limit: int = 20) -> List[Dict[str, Any]]:
+        rows = self._conn.execute(
+            "SELECT * FROM full_mock_attempts WHERE user_id = ? ORDER BY created_at DESC LIMIT ?",
+            (user_id, limit),
+        ).fetchall()
+        out = []
+        for r in rows:
+            data = json.loads(r["result_json"])
+            data["id"] = r["id"]
+            data["mock_id"] = r["mock_id"]
+            data["exam_type"] = r["exam_type"]
+            data["is_complete"] = bool(r["is_complete"])
+            data["created_at"] = r["created_at"]
+            out.append(data)
+        return out
 
     # --- Helpers ---
     @staticmethod

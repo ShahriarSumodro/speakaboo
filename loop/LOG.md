@@ -129,3 +129,18 @@
 - **Proof:** `check_docs.py` PASSED; `202/202` pytest pass (`test_ielts_book.py`); `dart analyze lib test` No issues found; `68/68` Flutter tests pass (`ielts_book_test.dart`).
 - **Scores:** P3-06 completeness `9.5/10`.
 - **Next:** Execute **P3-07** (Question Bank, Bookmarks, My Mistakes, 4 Academic + 4 General Full Mocks, Official Overall Rounding, Progress Analytics & Exam Countdown).
+
+
+## Round 14 — 2026-11-29 (P3-07: Question Bank, Bookmarks, My Mistakes, 4+4 Full Mocks & Progress Analytics)
+- **Actions:**
+  - Expanded `backend/engine/ielts_writing.py` with additional original Academic Task 1 (campus commuting survey), 3 General Task 1 letters (semi-formal neighborhood library, informal visiting friend, formal parcel locker notice), and 6 Task 2 essays (3 Academic, 3 General) so **all 4 Full Academic Mocks and all 4 Full General Mocks** pair distinct Reading, Writing T1, Writing T2, Listening, and Speaking sets.
+  - Added `question_bookmarks`, `exam_mistake_queue`, and `full_mock_attempts` SQLite tables, methods, and `delete_user_data` privacy purge in `backend/repositories/sqlite_repo.py`.
+  - Built `backend/engine/exams_and_progress.py` & `backend/routes/exams.py`:
+    - Filterable Question Bank across L/R/W/S & `ContentStore` Studio items (`draft`/`ai_checked`/`teacher_checked`).
+    - Official IELTS Overall Band Score rounding (`.25` -> `.5`, `.75` -> whole) with honest incomplete-section refusal, approximate L/R labeling, and unconnected pronunciation notice.
+    - `"My Mistakes"` queue built dynamically from wrong Reading/Listening items + logged Writing/Speaking error patterns, with review toggle.
+    - Progress analytics by skill, question type, error type, chronological timeline, old-vs-new answer comparisons, and `Asia/Dhaka` exam countdown — strictly keeping XP/streaks separate from Band estimates.
+  - Built Flutter `ielts_exams_models.dart`, `ApiService` exam/progress methods, `IeltsExamsProgressScreen`, `ielts_exams_progress_test.dart`, and updated `docs/MODULE_MAP.md`.
+- **Proof:** `check_docs.py` PASSED; `203/203` pytest pass (`test_exams_and_progress.py`); `dart analyze lib test` No issues found; `69/69` Flutter tests pass (`ielts_exams_progress_test.dart`).
+- **Scores:** P3-07 completeness `9.5/10`.
+- **Next:** Execute **P3-08** (Data-driven Examiner/Coach/Practice Friend + onboarding mascot, learner memory, per-chat goals & target words, "AI, can make mistakes" label, zero-code temporary 4th character test, and documented hardware connection hook).
