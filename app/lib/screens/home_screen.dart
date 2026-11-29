@@ -451,7 +451,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                     _PracticeModeStickerCard(
                       icon: Icons.fact_check_rounded,
-                      title: 'Exams & Mocks',
+                      title: 'Full Mocks',
                       subtitle: '4+4 Tests & Bank',
                       backgroundColor: c.pastelMint,
                       tiltDegrees: 1.0,
