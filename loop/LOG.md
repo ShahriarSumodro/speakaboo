@@ -155,3 +155,13 @@
 - **Proof:** `check_docs.py` PASSED; `204/204` pytest pass (`test_characters_v4.py`); `dart analyze lib test` No issues found; `69/69` Flutter tests pass.
 - **Scores:** P3-08 completeness `9.5/10`.
 - **Next:** Execute **P3-09** (Habit & Money: light streak/XP/kind repair, 30/60/90-day passes in configurable settings, sandbox/test billing mode, Play Billing Bangladesh compliance, About & store disclaimer).
+
+
+## Round 16 — 2026-11-29 (P3-09: 30/60/90-Day Passes, Sandbox Mode, Play Billing Compliance & Mandatory IELTS Disclaimer)
+- **Actions:**
+  - Added configurable `pass_30_price_bdt`, `pass_60_price_bdt`, and `pass_90_price_bdt` settings in `backend/config.py` and wired `pass_30d`, `pass_60d`, and `pass_90d` purposes + dynamic 30/60/90-day entitlement expiries in `backend/providers/payment.py` and `backend/routes/payment.py`.
+  - Enforced `sandbox_mode=True` default, transparent pricing with `no_fake_countdown=True`, and clear Google Play Billing compliance vs direct APK notes in `/api/payment/plans` and `docs/STORE_COPY.md`.
+  - Updated `app/lib/screens/settings_screen.dart` to replace remaining legacy kid-safety subtitle with 16+ copy and prominently show `"Speakaboo is not affiliated with or endorsed by the IELTS owners."` in About & `docs/STORE_COPY.md`.
+- **Proof:** `check_docs.py` PASSED; `205/205` pytest pass (`test_habit_and_money_v4.py`); `dart analyze lib test` No issues found; `69/69` Flutter tests pass.
+- **Scores:** P3-09 completeness `9.5/10` (live payments kept cleanly in test/sandbox mode until owner approval per Section 0 & Section 5.9).
+- **Next:** Execute **P4-01** (Content Loop Audit) and **P4-02** (`eval/` Scoring Honesty Loop), then summarize Q1–Q8 blockers & Phase 4 rollout status in `loop/FINAL_REPORT.md`.

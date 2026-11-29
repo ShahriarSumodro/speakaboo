@@ -15,7 +15,10 @@ from backend.repositories import get_repository
 from backend.repositories.sqlite_repo import BaseRepository
 from backend.models.user import Entitlement
 from backend.providers.payment import (
-    get_payment_gateway, PaymentPurpose, PaymentStatus,
+    PASS_DURATION_DAYS,
+    get_payment_gateway,
+    PaymentPurpose,
+    PaymentStatus,
 )
 
 router = APIRouter(prefix="/api/payment", tags=["payment"])
@@ -29,9 +32,27 @@ class PlanInfo(BaseModel):
     description: str
 
 
+class PassOptionInfo(BaseModel):
+    id: str
+    name: str
+    duration_days: int
+    price_bdt: int
+    daily_minutes: int
+    google_play_sku: str
+    description: str
+
+
 class PricingResponse(BaseModel):
     monthly_plan: PlanInfo
     character_unlock_price_bdt: int
+    free_daily_minutes: int = 10
+    sandbox_mode: bool = True
+    no_fake_countdown: bool = True
+    billing_compliance: str = (
+        "Google Play builds must use Google Play Billing for digital subscriptions/passes in Bangladesh; "
+        "bKash/Nagad checkout is reserved for direct non-Play builds after owner merchant approval."
+    )
+    passes: List[PassOptionInfo] = []
 
 
 class CheckoutRequest(BaseModel):
@@ -103,8 +124,37 @@ class EntitlementResponse(BaseModel):
 
 @router.get("/plans", response_model=PricingResponse)
 async def get_plans_and_pricing():
-    """Get active subscription plans and per-character unlock prices."""
+    """Get configurable 30/60/90-day exam passes, free daily allowance & compliance metadata."""
     settings = load_settings()
+    passes = [
+        PassOptionInfo(
+            id="pass_30d",
+            name="30-Day IELTS Pass",
+            duration_days=30,
+            price_bdt=settings.payment.pass_30_price_bdt,
+            daily_minutes=settings.usage.basic_daily_minutes,
+            google_play_sku="speakaboo_pass_30d",
+            description="Full 4-skill IELTS practice, Book lessons & full mocks for 30 days.",
+        ),
+        PassOptionInfo(
+            id="pass_60d",
+            name="60-Day IELTS Sprint Pass",
+            duration_days=60,
+            price_bdt=settings.payment.pass_60_price_bdt,
+            daily_minutes=settings.usage.premium_daily_minutes,
+            google_play_sku="speakaboo_pass_60d",
+            description="Full 4-skill IELTS prep + 4+4 complete timed mocks for 60 days.",
+        ),
+        PassOptionInfo(
+            id="pass_90d",
+            name="90-Day Band 8+ Pass",
+            duration_days=90,
+            price_bdt=settings.payment.pass_90_price_bdt,
+            daily_minutes=settings.usage.premium_daily_minutes,
+            google_play_sku="speakaboo_pass_90d",
+            description="Complete 90-day IELTS Academic & General mastery pass.",
+        ),
+    ]
     return PricingResponse(
         monthly_plan=PlanInfo(
             id="monthly",
@@ -114,6 +164,9 @@ async def get_plans_and_pricing():
             description="30 minutes speaking practice every day, all scenarios and topics unlocked.",
         ),
         character_unlock_price_bdt=settings.payment.character_unlock_price_bdt,
+        free_daily_minutes=settings.usage.free_daily_minutes,
+        sandbox_mode=settings.payment.sandbox_mode,
+        passes=passes,
     )
 
 
@@ -142,6 +195,15 @@ async def create_checkout(
     if request.purpose == "monthly_plan":
         purpose = PaymentPurpose.MONTHLY_PLAN
         amount = settings.payment.monthly_plan_price_bdt
+    elif request.purpose == "pass_30d":
+        purpose = PaymentPurpose.PASS_30D
+        amount = settings.payment.pass_30_price_bdt
+    elif request.purpose == "pass_60d":
+        purpose = PaymentPurpose.PASS_60D
+        amount = settings.payment.pass_60_price_bdt
+    elif request.purpose == "pass_90d":
+        purpose = PaymentPurpose.PASS_90D
+        amount = settings.payment.pass_90_price_bdt
     elif request.purpose == "character_unlock":
         purpose = PaymentPurpose.CHARACTER_UNLOCK
         amount = settings.payment.character_unlock_price_bdt
@@ -220,7 +282,9 @@ async def verify_payment(
         if user_obj:
             uid = user_obj.user_id
 
-    expires_at = (time.time() + (30 * 86400)) if res.entitlement_type == "plan" else None
+    purpose_str = existing["purpose"] if existing else "monthly_plan"
+    days = PASS_DURATION_DAYS.get(purpose_str, 30)
+    expires_at = (time.time() + (days * 86400)) if res.entitlement_type == "plan" else None
     ent = Entitlement(
         user_id=uid,
         type=res.entitlement_type,
@@ -262,7 +326,9 @@ async def payment_webhook(
                 uid = user_intent.user_id
 
         if uid:
-            expires_at = (time.time() + (30 * 86400)) if res.entitlement_type == "plan" else None
+            purpose_str = existing["purpose"] if existing else "monthly_plan"
+            days = PASS_DURATION_DAYS.get(purpose_str, 30)
+            expires_at = (time.time() + (days * 86400)) if res.entitlement_type == "plan" else None
             await repo.add_entitlement(
                 Entitlement(
                     user_id=uid,

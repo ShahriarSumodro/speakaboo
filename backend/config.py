@@ -112,6 +112,9 @@ class PaymentConfig:
     bkash_app_key: str = ""
     nagad_merchant_id: str = ""
     monthly_plan_price_bdt: int = 200
+    pass_30_price_bdt: int = 299
+    pass_60_price_bdt: int = 499
+    pass_90_price_bdt: int = 699
     character_unlock_price_bdt: int = 350
 
 
@@ -267,6 +270,9 @@ def load_settings() -> Settings:
             bkash_app_key=_env("BKASH_APP_KEY", ""),
             nagad_merchant_id=_env("NAGAD_MERCHANT_ID", ""),
             monthly_plan_price_bdt=_env_int("MONTHLY_PLAN_PRICE_BDT", 200),
+            pass_30_price_bdt=_env_int("PASS_30_PRICE_BDT", 299),
+            pass_60_price_bdt=_env_int("PASS_60_PRICE_BDT", 499),
+            pass_90_price_bdt=_env_int("PASS_90_PRICE_BDT", 699),
             character_unlock_price_bdt=_env_int("CHARACTER_UNLOCK_PRICE_BDT", 350),
         ),
         features=FeatureFlags(

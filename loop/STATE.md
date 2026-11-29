@@ -1,10 +1,10 @@
 # Speakaboo Loop State
 
-- **Current Phase:** Phase 3 — Features (Section 5 Order)
-- **Current Task:** P3-09 — Habit & Money: light streak/XP & kind streak repair, reminder settings, configurable 30/60/90-day passes + free daily allowance, zero fake countdowns, Play Billing compliance for Bangladesh vs direct APK sandbox mode, and mandatory "Speakaboo is not affiliated with or endorsed by the IELTS owners" disclaimer in About & store metadata
-- **Next Exact Action:** Configure 30/60/90-day pass prices in `backend/config.py`, expose dynamic pass tiers & sandbox-only checkout for `pass_30d`/`pass_60d`/`pass_90d` in `backend/routes/payment.py` (with Play Billing compliance notes), verify/wire About & store disclaimer in `settings_screen.dart` & `docs/STORE_COPY.md`, test streak repair + pass grants + disclaimers, verify & commit P3-09.
+- **Current Phase:** Phase 4 — Quality Audits, Scoring Honesty & UI Rollout (Section 6 & Section 7)
+- **Current Task:** P4-01 & P4-02 — Content Loop Audit across all 4 skills & 4+4 mocks + Scoring Honesty Loop (`eval/` suite: weak < middle < strong, 3x repeatability <= 0.5 band, honest short/nonsense refusal)
+- **Next Exact Action:** Create `backend/tests/test_content_loop_audit.py` (auditing all 160 Listening Qs, 320 Reading Qs, 14 Writing tasks, Speaking sets, Book lessons & Vocab loops for single unambiguous answers, verbatim passage/script proof, natural Bangla, zero copyrighted leakage, and zero false `teacher_checked` flags) + `eval/test_samples.json` & `backend/tests/test_scoring_honesty_eval.py` (3x repeatability & ordering check).
 - **Last Verified Baseline:**
-  - Backend pytest: `204 passed` (2026-11-29)
+  - Backend pytest: `205 passed` (2026-11-29)
   - `check_docs.py`: `PASSED`
   - Flutter analyze: `No issues found!`
   - Flutter test: `69/69 passed` (`flutter test --no-pub`)

@@ -22,8 +22,19 @@ class PaymentStatus(str, Enum):
 
 class PaymentPurpose(str, Enum):
     MONTHLY_PLAN = "monthly_plan"
+    PASS_30D = "pass_30d"
+    PASS_60D = "pass_60d"
+    PASS_90D = "pass_90d"
     CHARACTER_UNLOCK = "character_unlock"
     STREAK_FREEZE = "streak_freeze"
+
+
+PASS_DURATION_DAYS: dict[str, int] = {
+    PaymentPurpose.MONTHLY_PLAN.value: 30,
+    PaymentPurpose.PASS_30D.value: 30,
+    PaymentPurpose.PASS_60D.value: 60,
+    PaymentPurpose.PASS_90D.value: 90,
+}
 
 
 @dataclass
@@ -164,8 +175,12 @@ class _BaseSandboxGateway(PaymentGateway):
 
         intent.status = PaymentStatus.COMPLETED
         txn_id = f"{self._txn_prefix}{uuid.uuid4().hex[:8].upper()}"
-        ent_type = "plan" if intent.purpose == PaymentPurpose.MONTHLY_PLAN else "character"
-        ent_val = "monthly" if intent.purpose == PaymentPurpose.MONTHLY_PLAN else intent.target_id
+        if intent.purpose.value in PASS_DURATION_DAYS:
+            ent_type = "plan"
+            ent_val = intent.purpose.value if intent.purpose != PaymentPurpose.MONTHLY_PLAN else "monthly"
+        else:
+            ent_type = "character"
+            ent_val = intent.target_id
 
         return PaymentVerificationResult(
             payment_id=payment_id,

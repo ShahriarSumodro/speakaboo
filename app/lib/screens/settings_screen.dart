@@ -10,7 +10,6 @@ import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
 import '../services/notification_service.dart';
 import '../widgets/dev_server_dialog.dart';
-import 'debug_gallery_screen.dart';
 import 'diagnostics_screen.dart';
 
 class SettingsScreen extends StatefulWidget {
@@ -57,7 +56,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
     );
 
     if (picked != null) {
-      final formatted = '${picked.hour.toString().padLeft(2, '0')}:${picked.minute.toString().padLeft(2, '0')}';
+      final formatted =
+          '${picked.hour.toString().padLeft(2, '0')}:${picked.minute.toString().padLeft(2, '0')}';
       await NotificationService.setReminderTime(formatted);
       if (mounted) {
         setState(() => _reminderTime = formatted);
@@ -78,10 +78,15 @@ class _SettingsScreenState extends State<SettingsScreen> {
         builder: (ctx) => AlertDialog(
           title: Text(doc['title'] ?? 'Privacy Policy'),
           content: SingleChildScrollView(
-            child: Text(doc['body'] ?? doc['text'] ?? 'Privacy policy details...'),
+            child: Text(
+              doc['body'] ?? doc['text'] ?? 'Privacy policy details...',
+            ),
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Close')),
+            TextButton(
+              onPressed: () => Navigator.pop(ctx),
+              child: const Text('Close'),
+            ),
           ],
         ),
       );
@@ -99,7 +104,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
           'This will permanently erase your profile, conversations, vocabulary notebook, and speaking history from our servers. This action cannot be undone.',
         ),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Cancel')),
+          TextButton(
+            onPressed: () => Navigator.pop(ctx),
+            child: const Text('Cancel'),
+          ),
           ElevatedButton(
             onPressed: () async {
               Navigator.pop(ctx);
@@ -108,18 +116,27 @@ class _SettingsScreenState extends State<SettingsScreen> {
               if (mounted) {
                 if (ok) {
                   ScaffoldMessenger.of(context).showSnackBar(
-                    const SnackBar(content: Text('All personal data has been erased.')),
+                    const SnackBar(
+                      content: Text('All personal data has been erased.'),
+                    ),
                   );
                   Navigator.pop(context); // Exit settings
                 } else {
                   ScaffoldMessenger.of(context).showSnackBar(
-                    const SnackBar(content: Text('Failed to delete data. Check connection.')),
+                    const SnackBar(
+                      content: Text('Failed to delete data. Check connection.'),
+                    ),
                   );
                 }
               }
             },
-            style: ElevatedButton.styleFrom(backgroundColor: context.colors.error),
-            child: const Text('Erase Everything', style: TextStyle(color: Colors.white)),
+            style: ElevatedButton.styleFrom(
+              backgroundColor: context.colors.error,
+            ),
+            child: const Text(
+              'Erase Everything',
+              style: TextStyle(color: Colors.white),
+            ),
           ),
         ],
       ),
@@ -150,7 +167,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 padding: const EdgeInsets.all(SpeakabooTheme.spacingMd),
                 decoration: BoxDecoration(
                   color: colors.surface,
-                  borderRadius: BorderRadius.circular(SpeakabooTheme.radiusCard),
+                  borderRadius: BorderRadius.circular(
+                    SpeakabooTheme.radiusCard,
+                  ),
                   border: Border.all(color: colors.borderSubtle),
                 ),
                 child: Column(
@@ -174,7 +193,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       padding: const EdgeInsets.all(4),
                       decoration: BoxDecoration(
                         color: colors.surfaceWarm,
-                        borderRadius: BorderRadius.circular(SpeakabooTheme.radiusFull),
+                        borderRadius: BorderRadius.circular(
+                          SpeakabooTheme.radiusFull,
+                        ),
                       ),
                       child: Row(
                         children: [
@@ -194,7 +215,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                                 child: AnimatedContainer(
                                   duration: const Duration(milliseconds: 220),
                                   curve: Curves.easeOutCubic,
-                                  padding: const EdgeInsets.symmetric(vertical: 10),
+                                  padding: const EdgeInsets.symmetric(
+                                    vertical: 10,
+                                  ),
                                   decoration: BoxDecoration(
                                     color: current == option.$1
                                         ? colors.primary
@@ -242,15 +265,26 @@ class _SettingsScreenState extends State<SettingsScreen> {
           // Developer Server URL
           ListTile(
             tileColor: colors.surface,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm)),
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm),
+            ),
             leading: Icon(Icons.settings_ethernet, color: colors.accent),
-            title: Text('Server Connection (Dev)', style: TextStyle(color: colors.textPrimary)),
-            subtitle: Text(AppConfig.backendUrl, style: TextStyle(color: colors.textSecondary)),
+            title: Text(
+              'Server Connection (Dev)',
+              style: TextStyle(color: colors.textPrimary),
+            ),
+            subtitle: Text(
+              AppConfig.backendUrl,
+              style: TextStyle(color: colors.textSecondary),
+            ),
             trailing: Icon(Icons.chevron_right, color: colors.textSecondary),
             onTap: () {
-              DevServerDialog.show(context, onSaved: () {
-                if (mounted) setState(() {});
-              });
+              DevServerDialog.show(
+                context,
+                onSaved: () {
+                  if (mounted) setState(() {});
+                },
+              );
             },
           ),
           const SizedBox(height: 8),
@@ -259,10 +293,21 @@ class _SettingsScreenState extends State<SettingsScreen> {
           ListTile(
             key: const Key('settings_diagnostics_tile'),
             tileColor: colors.surface,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm)),
-            leading: Icon(Icons.health_and_safety_outlined, color: colors.accent),
-            title: Text('Diagnostics', style: TextStyle(color: colors.textPrimary)),
-            subtitle: Text('Test server, auth, STT, AI reply, voice, topics & vocab', style: TextStyle(color: colors.textSecondary)),
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm),
+            ),
+            leading: Icon(
+              Icons.health_and_safety_outlined,
+              color: colors.accent,
+            ),
+            title: Text(
+              'Diagnostics',
+              style: TextStyle(color: colors.textPrimary),
+            ),
+            subtitle: Text(
+              'Test server, auth, STT, AI reply, voice, topics & vocab',
+              style: TextStyle(color: colors.textSecondary),
+            ),
             trailing: Icon(Icons.chevron_right, color: colors.textSecondary),
             onTap: () {
               Navigator.push(
@@ -277,12 +322,27 @@ class _SettingsScreenState extends State<SettingsScreen> {
           ListTile(
             key: const Key('experiment_variant_tile'),
             tileColor: colors.surface,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm)),
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm),
+            ),
             leading: Icon(Icons.science_outlined, color: colors.accent),
-            title: Text('Teaching Engine Variant', style: TextStyle(color: colors.textPrimary)),
-            subtitle: Text('EXP001: Balanced Recast (Ellis 2005) • EXP003: Active', style: TextStyle(color: colors.textSecondary)),
+            title: Text(
+              'Teaching Engine Variant',
+              style: TextStyle(color: colors.textPrimary),
+            ),
+            subtitle: Text(
+              'EXP001: Balanced Recast (Ellis 2005) • EXP003: Active',
+              style: TextStyle(color: colors.textSecondary),
+            ),
             trailing: Chip(
-              label: const Text('ACTIVE', style: TextStyle(fontSize: 10, color: Colors.white, fontWeight: FontWeight.bold)),
+              label: const Text(
+                'ACTIVE',
+                style: TextStyle(
+                  fontSize: 10,
+                  color: Colors.white,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
               backgroundColor: colors.accent,
               side: BorderSide(color: colors.accent),
               visualDensity: VisualDensity.compact,
@@ -293,10 +353,21 @@ class _SettingsScreenState extends State<SettingsScreen> {
           // Daily Practice Reminders
           SwitchListTile(
             tileColor: colors.surface,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm)),
-            secondary: Icon(Icons.notifications_active_outlined, color: colors.accent),
-            title: Text('Daily Practice Reminder', style: TextStyle(color: colors.textPrimary)),
-            subtitle: Text(_remindersEnabled ? 'Scheduled for $_reminderTime' : 'Disabled', style: TextStyle(color: colors.textSecondary)),
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm),
+            ),
+            secondary: Icon(
+              Icons.notifications_active_outlined,
+              color: colors.accent,
+            ),
+            title: Text(
+              'Daily Practice Reminder',
+              style: TextStyle(color: colors.textPrimary),
+            ),
+            subtitle: Text(
+              _remindersEnabled ? 'Scheduled for $_reminderTime' : 'Disabled',
+              style: TextStyle(color: colors.textSecondary),
+            ),
             value: _remindersEnabled,
             onChanged: (val) async {
               await NotificationService.setEnabled(val);
@@ -307,10 +378,18 @@ class _SettingsScreenState extends State<SettingsScreen> {
             const SizedBox(height: 8),
             ListTile(
               tileColor: colors.surface,
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm)),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm),
+              ),
               leading: Icon(Icons.access_time, color: colors.accent),
-              title: Text('Reminder Time', style: TextStyle(color: colors.textPrimary)),
-              subtitle: Text('Current time: $_reminderTime (Asia/Dhaka)', style: TextStyle(color: colors.textSecondary)),
+              title: Text(
+                'Reminder Time',
+                style: TextStyle(color: colors.textPrimary),
+              ),
+              subtitle: Text(
+                'Current time: $_reminderTime (Asia/Dhaka)',
+                style: TextStyle(color: colors.textSecondary),
+              ),
               trailing: Icon(Icons.chevron_right, color: colors.textSecondary),
               onTap: _selectReminderTime,
             ),
@@ -320,39 +399,60 @@ class _SettingsScreenState extends State<SettingsScreen> {
           // Privacy Policy
           ListTile(
             tileColor: colors.surface,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm)),
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm),
+            ),
             leading: Icon(Icons.privacy_tip_outlined, color: colors.accent),
             title: Text('Privacy Policy', style: TextStyle(color: colors.textPrimary)),
-            subtitle: Text('Kid safety, zero raw audio storage, data rights', style: TextStyle(color: colors.textSecondary)),
+            subtitle: Text('Learner safety (16+), zero raw audio storage, data rights', style: TextStyle(color: colors.textSecondary)),
             trailing: Icon(Icons.chevron_right, color: colors.textSecondary),
             onTap: _showPrivacyPolicy,
           ),
           const SizedBox(height: 8),
 
-          // Component Gallery (Design System)
-          ListTile(
-            tileColor: colors.surface,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm)),
-            leading: Icon(Icons.widgets_outlined, color: colors.accent),
-            title: Text('Component Gallery', style: TextStyle(color: colors.textPrimary)),
-            subtitle: Text('Inspect playful buttons, cards, states & moods', style: TextStyle(color: colors.textSecondary)),
-            trailing: Icon(Icons.chevron_right, color: colors.textSecondary),
-            onTap: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (_) => const DebugGalleryScreen()),
-              );
-            },
+          // About & Official Trademark Notice
+          Container(
+            key: const Key('settings_about_disclaimer'),
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              color: colors.surface,
+              borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  'About Speakaboo',
+                  style: TextStyle(
+                    fontWeight: FontWeight.bold,
+                    color: colors.textPrimary,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  'Speakaboo is not affiliated with or endorsed by the IELTS owners.',
+                  style: TextStyle(color: colors.textSecondary),
+                ),
+              ],
+            ),
           ),
           const SizedBox(height: 8),
 
           // Delete Account / Right to be Forgotten
           ListTile(
             tileColor: colors.surface,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm)),
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm),
+            ),
             leading: Icon(Icons.delete_forever, color: colors.error),
-            title: Text('Delete My Data', style: TextStyle(color: colors.error)),
-            subtitle: Text('Permanently erase account and history', style: TextStyle(color: colors.textSecondary)),
+            title: Text(
+              'Delete My Data',
+              style: TextStyle(color: colors.error),
+            ),
+            subtitle: Text(
+              'Permanently erase account and history',
+              style: TextStyle(color: colors.textSecondary),
+            ),
             onTap: _confirmDeleteData,
           ),
         ],
