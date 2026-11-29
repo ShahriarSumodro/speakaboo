@@ -96,8 +96,8 @@ def load_character(character_id: str) -> Character:
     )
 
 
-def list_characters() -> list[Character]:
-    """Load all characters from the characters directory."""
+def list_characters(include_mascot: bool = False) -> list[Character]:
+    """Load characters dynamically from JSON files. By default excludes onboarding mascot."""
     characters = []
     if not CHARACTERS_DIR.exists():
         logger.warning(f"Characters directory not found: {CHARACTERS_DIR}")
@@ -105,7 +105,10 @@ def list_characters() -> list[Character]:
 
     for path in sorted(CHARACTERS_DIR.glob("*.json")):
         try:
-            characters.append(load_character(path.stem))
+            char = load_character(path.stem)
+            if not include_mascot and char.role == "mascot":
+                continue
+            characters.append(char)
         except (FileNotFoundError, ValueError, KeyError) as e:
             logger.error(f"Failed to load character {path.stem}: {e}")
 
@@ -119,6 +122,11 @@ def build_system_prompt(
     practice_mode: str = "accuracy",  # "accuracy", "fluency", or "mock"
     coach_mode: str = "balanced",     # "gentle", "balanced", "strict"
     age_band: str = "adult",          # "teen" (16-18) or "adult" (18+)
+    learner_goal: str = "",
+    weak_points: Optional[list[str]] = None,
+    last_topic: str = "",
+    session_goal: str = "",
+    target_words: Optional[list[str]] = None,
 ) -> str:
     """Build the pedagogical system prompt for a companion (16+ IELTS & fluency learners)."""
     parts = [
@@ -179,6 +187,22 @@ PEDAGOGY - ACCURACY MODE ({coach_mode.upper()}):
 
     if character.rules:
         parts.append("\nCharacter-specific rules:\n" + "\n".join(f"- {r}" for r in character.rules))
+
+    memory_lines: list[str] = []
+    if learner_goal:
+        memory_lines.append(f"- Learner goal: {learner_goal}")
+    if weak_points:
+        memory_lines.append(f"- Known weak points to watch: {', '.join(weak_points[:4])}")
+    if last_topic:
+        memory_lines.append(f"- Previous conversation topic: {last_topic}")
+    if session_goal:
+        memory_lines.append(f"- Goal for this session: {session_goal}")
+    if target_words and character.role != "examiner" and practice_mode != "mock":
+        memory_lines.append(f"- Target words to encourage gently: {', '.join(target_words[:5])}")
+    if memory_lines:
+        parts.append("\nLEARNER MEMORY & SESSION TARGETS:\n" + "\n".join(memory_lines))
+
+    parts.append(f"\nHonesty label: {character.ai_disclaimer}")
 
     parts.append("""
 RULES (always follow):

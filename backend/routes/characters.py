@@ -74,9 +74,9 @@ def _to_response(c) -> CharacterResponse:
 
 
 @router.get("/", response_model=list[CharacterResponse])
-async def get_characters():
-    """List all available characters as the single source of truth."""
-    characters = list_characters()
+async def get_characters(include_mascot: bool = False):
+    """List available speaking companions as the single source of truth."""
+    characters = list_characters(include_mascot=include_mascot)
     return [_to_response(c) for c in characters]
 
 

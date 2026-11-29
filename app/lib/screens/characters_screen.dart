@@ -47,7 +47,8 @@ class _CharactersScreenState extends State<CharactersScreen> {
         _isLoading = false;
       });
       await CacheService.set('characters_list', remote.map((c) => c.toJson()).toList());
-    } catch (_) {
+    } catch (e) {
+      debugPrint('[characters_screen] refresh failed: $e');
       if (_characters.isEmpty) {
         setState(() => _isLoading = false);
       }
@@ -141,6 +142,14 @@ class _CharactersScreenState extends State<CharactersScreen> {
                                       style: SpeakabooTheme.bodyStyle(
                                         color: colors.textSecondary,
                                         size: SpeakabooTheme.captionSize,
+                                      ),
+                                    ),
+                                    const SizedBox(height: 4),
+                                    Text(
+                                      c.aiDisclaimer,
+                                      style: SpeakabooTheme.bodyStyle(
+                                        color: colors.textSecondary,
+                                        size: 11,
                                       ),
                                     ),
                                   ],

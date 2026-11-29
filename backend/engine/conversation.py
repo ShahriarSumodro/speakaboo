@@ -78,9 +78,14 @@ class ConversationState:
     user_transcripts: list[str] = field(default_factory=list)
     turn_count: int = 0
     total_stt_seconds: float = 0.0
-    practice_mode: str = "accuracy"  # "accuracy" or "fluency"
+    practice_mode: str = "accuracy"  # "accuracy", "fluency", or "mock"
     coach_mode: str = "balanced"    # "gentle", "balanced", "strict"
-    age_band: str = "teen"          # "kid", "teen", "adult"
+    age_band: str = "teen"          # "teen", "adult"
+    learner_goal: str = ""
+    weak_points: list[str] = field(default_factory=list)
+    last_topic: str = ""
+    session_goal: str = ""
+    target_words: list[str] = field(default_factory=list)
     bot_speech_seconds: float = 0.0
     bot_words_count: int = 0
     user_words_count: int = 0
@@ -118,6 +123,11 @@ class ConversationEngine:
         practice_mode: str = "accuracy",
         coach_mode: str = "balanced",
         age_band: str = "teen",
+        learner_goal: str = "",
+        weak_points: Optional[list[str]] = None,
+        last_topic: str = "",
+        session_goal: str = "",
+        target_words: Optional[list[str]] = None,
     ) -> ConversationState:
         """Start a new conversation or return an existing one."""
         cid = conversation_id or str(uuid.uuid4())
@@ -126,6 +136,16 @@ class ConversationEngine:
             state.practice_mode = practice_mode
             state.coach_mode = coach_mode
             state.age_band = age_band
+            if learner_goal:
+                state.learner_goal = learner_goal
+            if weak_points:
+                state.weak_points = list(weak_points)
+            if last_topic:
+                state.last_topic = last_topic
+            if session_goal:
+                state.session_goal = session_goal
+            if target_words:
+                state.target_words = list(target_words)
             return state
 
         state = ConversationState(
@@ -135,6 +155,11 @@ class ConversationEngine:
             practice_mode=practice_mode,
             coach_mode=coach_mode,
             age_band=age_band,
+            learner_goal=learner_goal,
+            weak_points=list(weak_points or []),
+            last_topic=last_topic,
+            session_goal=session_goal,
+            target_words=list(target_words or []),
         )
         self._conversations[cid] = state
         return state
@@ -660,6 +685,11 @@ class ConversationEngine:
             practice_mode=state.practice_mode,
             coach_mode=state.coach_mode,
             age_band=state.age_band,
+            learner_goal=state.learner_goal,
+            weak_points=state.weak_points,
+            last_topic=state.last_topic,
+            session_goal=state.session_goal,
+            target_words=state.target_words,
         )
         messages = [Message(role="system", content=system_prompt)]
         messages.extend(self._trim_history(state.history))

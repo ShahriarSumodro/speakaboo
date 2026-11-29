@@ -23,3 +23,10 @@ app/lib/main.dart (MultiProvider + MaterialApp with SpeakabooTheme light/dark)
               └── app/lib/services/ (ApiService, AudioService, AuthStorage, CacheService, BillingProvider)
                     └── app/lib/models/ & app/lib/config/ (AppConfig, SpeakabooColors)
 ```
+
+
+## Reserved Physical Companion Connection Hook (Section 5.8)
+
+Speakaboo works 100% standalone on smartphones. To support a future physical companion device (plush/desk speaker) without blocking the current app, a dedicated, unused integration seam is kept cleanly isolated:
+- **Flutter Entry Point:** [app/lib/screens/device_pairing_screen.dart](file:///f:/Speakaboo/app/lib/screens/device_pairing_screen.dart) (`DevicePairingScreen`) provides an empty-state BLE discovery UI (no fake/mock hardware devices), connection state toggles (`_relayMic`, `_relaySpeaker`), and a reserved handshake banner.
+- **Audio Engine Seam:** `AudioService` routes microphone capture and TTS playback locally on the phone by default; future BLE firmware simply binds external PCM input/output streams behind the `_relayMic` / `_relaySpeaker` toggles without changing Conversation Engine or AI Plug Room interfaces.

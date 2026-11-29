@@ -68,6 +68,8 @@ class StartConversationRequest(BaseModel):
     practice_mode: Optional[str] = "accuracy"
     coach_mode: Optional[str] = "balanced"
     age_band: Optional[str] = None
+    session_goal: Optional[str] = None
+    target_words: Optional[list[str]] = None
 
 
 class StartConversationResponse(BaseModel):
@@ -78,6 +80,10 @@ class StartConversationResponse(BaseModel):
     trial_seconds_remaining: Optional[int] = None
     tts_error: Optional[str] = None
     audio_unavailable: bool = False
+    ai_disclaimer: str = "AI character — can make mistakes. Practice estimate only."
+    session_goal: str = ""
+    target_words: list[str] = []
+    memory_context: dict = {}
 
 
 class HintRequest(BaseModel):
@@ -276,6 +282,19 @@ async def start_conversation(request: StartConversationRequest):
     if not age_band and prof and prof.age_band:
         age_band = prof.age_band.value if hasattr(prof.age_band, "value") else str(prof.age_band)
 
+    memory = await repo.get_character_memory(request.user_id, request.character_id)
+    mistakes = await repo.get_mistakes(request.user_id, limit=3)
+    weak_points = [f"{m.category}: {m.better}" for m in mistakes if getattr(m, "better", "")]
+    if memory and memory.get("weakness_summary"):
+        weak_points.insert(0, str(memory["weakness_summary"]))
+
+    learner_goal = ""
+    if prof:
+        learner_goal = f"{prof.exam_type} (target Band {prof.target_band})" if getattr(prof, "goal", "") == "" else f"{prof.goal} ({prof.exam_type}, Band {prof.target_band})"
+    last_topic = (memory or {}).get("last_topic", "") or ""
+    session_goal = request.session_goal or (character.missions[0] if character.missions else "")
+    target_words = list(request.target_words or [])
+
     state = engine.start_conversation(
         character_id=request.character_id,
         user_id=request.user_id,
@@ -283,20 +302,23 @@ async def start_conversation(request: StartConversationRequest):
         practice_mode=request.practice_mode or "accuracy",
         coach_mode=request.coach_mode or "balanced",
         age_band=age_band or "teen",
+        learner_goal=learner_goal,
+        weak_points=weak_points,
+        last_topic=last_topic,
+        session_goal=session_goal,
+        target_words=target_words,
     )
 
     # Check companion memory for personalized greeting
     greeting = character.greeting
-    memory = await repo.get_character_memory(request.user_id, request.character_id)
     if memory and memory.get("learner_name") and memory["learner_name"] != "Learner":
         name = memory["learner_name"]
-        last_topic = memory.get("last_topic")
         if last_topic:
             greeting = f"Welcome back, {name}! Are you ready to continue our conversation about {last_topic}?"
         else:
             greeting = f"Welcome back, {name}! Great to see you again for our daily talk."
-    elif memory and memory.get("last_topic"):
-        greeting = f"Welcome back! Are you ready to practice more speaking about {memory['last_topic']}?"
+    elif last_topic:
+        greeting = f"Welcome back! Are you ready to practice more speaking about {last_topic}?"
 
     return StartConversationResponse(
         conversation_id=state.id,
@@ -304,6 +326,14 @@ async def start_conversation(request: StartConversationRequest):
         greeting=greeting,
         is_trial=is_trial,
         trial_seconds_remaining=trial_seconds_remaining,
+        ai_disclaimer=character.ai_disclaimer,
+        session_goal=session_goal,
+        target_words=target_words,
+        memory_context={
+            "learner_goal": learner_goal,
+            "weak_points": weak_points,
+            "last_topic": last_topic,
+        },
     )
 
 

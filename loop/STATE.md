@@ -1,10 +1,10 @@
 # Speakaboo Loop State
 
 - **Current Phase:** Phase 3 — Features (Section 5 Order)
-- **Current Task:** P3-08 — Characters: Examiner/Coach/Practice Friend + Onboarding Mascot from JSON data, memory of goal/weak points/last topic, goals & target words per chat, "AI, can make mistakes" badge, zero-code temporary 4th character proof test, and documented unused hardware connection hook
-- **Next Exact Action:** Add `mascot` onboarding helper entry (`speakaboo_mascot.json` or mascot metadata endpoint), verify character memory + per-chat goals/target words wiring in `conversation.py` & UI, document physical companion connection point in `docs/ARCHITECTURE.md` & `device_pairing_screen.dart`, add automated pytest creating and hot-loading a temporary 4th character JSON with zero code changes then deleting it, and verify/commit P3-08.
+- **Current Task:** P3-09 — Habit & Money: light streak/XP & kind streak repair, reminder settings, configurable 30/60/90-day passes + free daily allowance, zero fake countdowns, Play Billing compliance for Bangladesh vs direct APK sandbox mode, and mandatory "Speakaboo is not affiliated with or endorsed by the IELTS owners" disclaimer in About & store metadata
+- **Next Exact Action:** Configure 30/60/90-day pass prices in `backend/config.py`, expose dynamic pass tiers & sandbox-only checkout for `pass_30d`/`pass_60d`/`pass_90d` in `backend/routes/payment.py` (with Play Billing compliance notes), verify/wire About & store disclaimer in `settings_screen.dart` & `docs/STORE_COPY.md`, test streak repair + pass grants + disclaimers, verify & commit P3-09.
 - **Last Verified Baseline:**
-  - Backend pytest: `203 passed` (2026-11-29)
+  - Backend pytest: `204 passed` (2026-11-29)
   - `check_docs.py`: `PASSED`
   - Flutter analyze: `No issues found!`
   - Flutter test: `69/69 passed` (`flutter test --no-pub`)

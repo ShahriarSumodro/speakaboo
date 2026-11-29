@@ -144,3 +144,14 @@
 - **Proof:** `check_docs.py` PASSED; `203/203` pytest pass (`test_exams_and_progress.py`); `dart analyze lib test` No issues found; `69/69` Flutter tests pass (`ielts_exams_progress_test.dart`).
 - **Scores:** P3-07 completeness `9.5/10`.
 - **Next:** Execute **P3-08** (Data-driven Examiner/Coach/Practice Friend + onboarding mascot, learner memory, per-chat goals & target words, "AI, can make mistakes" label, zero-code temporary 4th character test, and documented hardware connection hook).
+
+
+## Round 15 — 2026-11-29 (P3-08: Data-Driven Characters, Onboarding Mascot, Learner Memory, Zero-Code 4th Character Proof & Hardware Hook)
+- **Actions:**
+  - Authored `backend/characters/speakaboo_mascot.json` (`Mina (Guide)`, `role: "mascot"`) dynamically excluded from playable companions unless `include_mascot=true` (keeping core 3 playable companions: Examiner `Dr. Tariq Rahman`, Coach `Professor Anika`, Practice Friend `Detective Kabir`).
+  - Enhanced `build_system_prompt`, `ConversationState`, and `/api/conversation/start` to inject persistent learner memory (`learner_goal`, logged `weak_points`, `last_topic`), per-chat `session_goal` & `target_words` (disabled in neutral Examiner mock mode), and explicit `ai_disclaimer` (`"AI character — can make mistakes. Practice estimate only."`).
+  - Documented the unused physical companion hardware hook in `docs/ARCHITECTURE.md` alongside `DevicePairingScreen` and surfaced `aiDisclaimer` + clean error logging in `app/lib/screens/characters_screen.dart`.
+  - Proved zero-code extensibility in `backend/tests/test_characters_v4.py` by dynamically dropping a temporary 4th character JSON (`Chef Zaman`), verifying `/api/characters/` and `/api/conversation/start` work cleanly without code edits, and deleting it cleanly afterward.
+- **Proof:** `check_docs.py` PASSED; `204/204` pytest pass (`test_characters_v4.py`); `dart analyze lib test` No issues found; `69/69` Flutter tests pass.
+- **Scores:** P3-08 completeness `9.5/10`.
+- **Next:** Execute **P3-09** (Habit & Money: light streak/XP/kind repair, 30/60/90-day passes in configurable settings, sandbox/test billing mode, Play Billing Bangladesh compliance, About & store disclaimer).
