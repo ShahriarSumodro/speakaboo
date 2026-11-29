@@ -3,10 +3,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:speakaboo/screens/ielts_book_screen.dart';
 import 'package:speakaboo/services/api_service.dart';
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  setUp(() async {
+    SharedPreferences.setMockInitialValues({});
+  });
+
   testWidgets('IELTS Book loads 7-step lessons, personalized grammar, 5-word vocab reuse & 6-step pronunciation',
       (tester) async {
     final mockClient = MockClient((request) async {
@@ -152,6 +159,7 @@ void main() {
     });
 
     final api = ApiService(baseUrl: 'http://test.local', client: mockClient);
+    api.setAuthToken('test-token');
 
     await tester.pumpWidget(
       MaterialApp(

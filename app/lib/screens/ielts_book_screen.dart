@@ -75,7 +75,7 @@ class _IeltsBookScreenState extends State<IeltsBookScreen> {
   String? _resolvedUserId() {
     if (widget.userId != null) return widget.userId;
     try {
-      return context.read<AuthProvider>().profile?.id;
+      return context.read<AuthProvider>().profile?.userId;
     } catch (_) {
       return null;
     }

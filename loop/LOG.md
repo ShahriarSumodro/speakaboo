@@ -116,3 +116,16 @@
 - **Proof:** `check_docs.py` PASSED; `201/201` pytest pass; `dart analyze` No issues found; `67/67` Flutter tests pass.
 - **Scores:** P3-05 completeness `9.5/10`.
 - **Next:** Execute **P3-06** (Book lessons/worked examples, error-linked Grammar path, 5-word Vocabulary Loop + reuse + SRS, Pronunciation Ladder).
+
+
+## Round 13 — 2026-11-29 (P3-06: IELTS Book Lessons, Error-Linked Grammar, 5-Word Vocab Loop & Pronunciation Ladder)
+- **Actions:**
+  - Built `backend/engine/ielts_book.py` & `backend/routes/book_ielts.py` delivering:
+    - 7-step IELTS Book lessons (`lesson`, `strategy`, `worked_example`, `weak_vs_strong`, `guided_practice`, `timed_test`, `review_checklist`) across Reading, Listening, Writing, and Speaking with switchable Bangla summaries and honest `review_status` (`ai_checked`).
+    - Personalized Grammar Path built directly from the learner's logged `mistake_logs` (or clean starter foundation with honest note when no slips exist yet).
+    - 5-Word Vocabulary Loops (`mitigate/tangible/feasible/deteriorate/pragmatic` and `consistent/disparity/scarcity/incentive/overlook`) with phonetics, collocations, bilingual EN/BN stories, quick quiz, active sentence reuse validation (`verify_vocab_reuse`), and automatic enrollment into SQLite Leitner SRS (`vocabulary_items` via `dhaka_date_add(1)`).
+    - 6-Step Pronunciation Ladder (`hear_difference` -> `word` -> `phrase` -> `stress` -> `sentence` -> `talk`) with honest notice that automated phoneme scoring is not yet connected.
+  - Wired `app/lib/models/ielts_book_models.dart`, `ApiService` endpoints, `IeltsBookScreen`, `app/test/ielts_book_test.dart`, and `docs/MODULE_MAP.md`.
+- **Proof:** `check_docs.py` PASSED; `202/202` pytest pass (`test_ielts_book.py`); `dart analyze lib test` No issues found; `68/68` Flutter tests pass (`ielts_book_test.dart`).
+- **Scores:** P3-06 completeness `9.5/10`.
+- **Next:** Execute **P3-07** (Question Bank, Bookmarks, My Mistakes, 4 Academic + 4 General Full Mocks, Official Overall Rounding, Progress Analytics & Exam Countdown).
