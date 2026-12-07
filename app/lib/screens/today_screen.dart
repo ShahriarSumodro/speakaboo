@@ -15,8 +15,10 @@ import '../theme/speakaboo_theme.dart';
 import '../widgets/friendly_error.dart';
 import '../widgets/sticker/sticker.dart';
 import 'ielts_speaking_screen.dart';
+import 'ielts_writing_screen.dart';
 import 'settings_screen.dart';
 import 'topic_screen.dart';
+import 'vocabulary_screen.dart';
 
 /// Whole days from today (Asia/Dhaka, UTC+6) to [examDate] (`YYYY-MM-DD`); null if unset/invalid/past.
 int? daysUntilExam(String examDate, {DateTime? nowUtc}) {
@@ -41,7 +43,7 @@ class TodayScreen extends StatefulWidget {
 
 class _TodayScreenState extends State<TodayScreen> {
   LearningProgress? _progress;
-  NextUp? _next;
+  DailyPlan? _plan;
   String? _courseId;
   Object? _error;
   bool _loading = true;
@@ -63,7 +65,7 @@ class _TodayScreenState extends State<TodayScreen> {
     try {
       final courses = await api.listCourses();
       LearningProgress? progress;
-      NextUp? next;
+      DailyPlan? plan;
       String? courseId;
       try {
         progress = await api.getProgress(auth.userId);
@@ -73,15 +75,15 @@ class _TodayScreenState extends State<TodayScreen> {
       if (courses.isNotEmpty) {
         courseId = courses.first['id'] as String;
         try {
-          next = await api.getCourseNextUp(courseId);
+          plan = await api.getDailyPlan(courseId);
         } on ApiException catch (e) {
-          debugPrint('[Today] next-up unavailable: $e');
+          debugPrint('[Today] daily plan unavailable: $e');
         }
       }
       if (!mounted) return;
       setState(() {
         _progress = progress;
-        _next = next;
+        _plan = plan;
         _courseId = courseId;
         _loading = false;
       });
@@ -94,18 +96,72 @@ class _TodayScreenState extends State<TodayScreen> {
     }
   }
 
-  Future<void> _openLesson() async {
-    final next = _next;
-    final courseId = _courseId;
-    if (next == null || courseId == null) {
+  Future<void> _openStep(DailyStep step) async {
+    if (step.locked) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Finish the earlier steps first.')),
+      );
+      return;
+    }
+    Widget? page;
+    final target = step.target;
+    if (target == 'vocabulary') {
+      page = const VocabularyScreen();
+    } else if (target.startsWith('topic:') && _courseId != null) {
+      page = TopicScreen(courseId: _courseId!, topicId: target.substring(6));
+    } else if (target == 'speaking') {
+      page = const IeltsSpeakingScreen();
+    } else if (target == 'writing') {
+      page = const IeltsWritingScreen();
+    } else if (target == 'reflect') {
+      await _showReflection();
+      return;
+    } else {
       widget.onNavigateTab?.call(1);
       return;
     }
-    await Navigator.push(
-      context,
-      MaterialPageRoute(builder: (_) => TopicScreen(courseId: courseId, topicId: next.topic.id)),
-    );
+    await Navigator.push(context, MaterialPageRoute(builder: (_) => page!));
     if (mounted) _load();
+  }
+
+  Future<void> _showReflection() async {
+    final plan = _plan;
+    if (plan == null) return;
+    await showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      builder: (ctx) => Padding(
+        padding: const EdgeInsets.fromLTRB(24, 8, 24, 32),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              plan.allDone ? 'Great work today' : '${plan.doneCount} of ${plan.total} steps done',
+              style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 22),
+            ),
+            const SizedBox(height: 12),
+            for (final s in plan.steps.where((s) => s.id != 'reflect'))
+              Padding(
+                padding: const EdgeInsets.only(bottom: 6),
+                child: Row(children: [
+                  Icon(s.done ? Icons.check_circle_rounded : Icons.radio_button_unchecked_rounded,
+                      size: 20, color: s.done ? ctx.colors.lime : ctx.colors.textSecondary),
+                  const SizedBox(width: 10),
+                  Expanded(child: Text('${s.title}: ${s.detail}')),
+                ]),
+              ),
+            const SizedBox(height: 12),
+            Text(
+              plan.allDone
+                  ? 'Come back tomorrow: your spaced review and next lesson will be ready.'
+                  : 'Finish the open steps to complete today and protect your streak.',
+              style: TextStyle(color: ctx.colors.textSecondary, height: 1.4),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 
   @override
@@ -119,7 +175,7 @@ class _TodayScreenState extends State<TodayScreen> {
     return Scaffold(
       body: DotBackground(
         child: SafeArea(
-          child: _error != null && _next == null && _progress == null
+          child: _error != null && _plan == null && _progress == null
               ? FriendlyError(error: _error!, onRetry: _load, context: 'Today')
               : RefreshIndicator(
                   onRefresh: _load,
@@ -147,13 +203,13 @@ class _TodayScreenState extends State<TodayScreen> {
                       const SizedBox(height: SpeakabooTheme.spacingMd),
                       _StatusStrip(streak: streak, daysToExam: days, targetBand: profile?.targetBand),
                       const SizedBox(height: SpeakabooTheme.spacingLg),
-                      if (_loading && _next == null)
+                      if (_loading && _plan == null)
                         const Padding(
                           padding: EdgeInsets.symmetric(vertical: 48),
                           child: Center(child: CircularProgressIndicator()),
                         )
                       else
-                        _LessonCard(next: _next, onStart: _openLesson),
+                        _DailyLoopCard(plan: _plan, onStep: _openStep, onOpenLearn: () => widget.onNavigateTab?.call(1)),
                       const SizedBox(height: SpeakabooTheme.spacingLg),
                       StickerCard(
                         backgroundColor: c.surface,
@@ -230,38 +286,111 @@ class _StatusStrip extends StatelessWidget {
   }
 }
 
-class _LessonCard extends StatelessWidget {
-  final NextUp? next;
-  final VoidCallback onStart;
+class _DailyLoopCard extends StatelessWidget {
+  final DailyPlan? plan;
+  final ValueChanged<DailyStep> onStep;
+  final VoidCallback onOpenLearn;
 
-  const _LessonCard({required this.next, required this.onStart});
+  const _DailyLoopCard({required this.plan, required this.onStep, required this.onOpenLearn});
 
   @override
   Widget build(BuildContext context) {
     final c = context.colors;
-    final n = next;
+    final p = plan;
+    if (p == null) {
+      return StickerCard(
+        backgroundColor: c.yellow,
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const PillLabel(text: "TODAY'S LESSON"),
+            const SizedBox(height: 12),
+            const Text('Pick your first lesson',
+                style: TextStyle(fontWeight: FontWeight.w900, fontSize: 24, height: 1.15)),
+            const SizedBox(height: 6),
+            const Text('Open the Learn tab to see every lesson in order.'),
+            const SizedBox(height: 16),
+            PopButton(label: 'Open Learn', icon: Icons.menu_book_rounded, onPressed: onOpenLearn, fullWidth: true),
+          ],
+        ),
+      );
+    }
     return StickerCard(
       backgroundColor: c.yellow,
       padding: const EdgeInsets.all(20),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const PillLabel(text: "TODAY'S LESSON"),
-          const SizedBox(height: 12),
-          Text(
-            n?.topic.title ?? 'Pick your first lesson',
-            style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 24, height: 1.15),
+          Row(children: [
+            const PillLabel(text: "TODAY'S PLAN"),
+            const Spacer(),
+            Text('${p.doneCount} of ${p.total}', style: const TextStyle(fontWeight: FontWeight.w800)),
+          ]),
+          const SizedBox(height: 10),
+          LinearProgressIndicator(
+            value: p.total == 0 ? 0 : p.doneCount / p.total,
+            minHeight: 8,
+            borderRadius: BorderRadius.circular(4),
           ),
-          const SizedBox(height: 6),
-          Text(
-            n == null
-                ? 'Open the Learn tab to see every lesson in order.'
-                : '${n.reason} · about ${n.topic.estimatedMinutes} min',
-            style: const TextStyle(fontSize: 14, height: 1.35),
-          ),
-          const SizedBox(height: 16),
-          PopButton(label: n == null ? 'Open Learn' : 'Start lesson', icon: Icons.play_arrow_rounded, onPressed: onStart, fullWidth: true),
+          if (p.reason.isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Text(p.reason, style: const TextStyle(fontSize: 13.5, height: 1.35)),
+          ],
+          const SizedBox(height: 8),
+          for (final step in p.steps) _StepRow(step: step, onTap: () => onStep(step)),
         ],
+      ),
+    );
+  }
+}
+
+class _StepRow extends StatelessWidget {
+  final DailyStep step;
+  final VoidCallback onTap;
+
+  const _StepRow({required this.step, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.colors;
+    final muted = step.locked ? c.textSecondary : c.textPrimary;
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(8),
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 48),
+        child: Row(
+          children: [
+            Icon(
+              step.done
+                  ? Icons.check_circle_rounded
+                  : step.locked
+                      ? Icons.lock_outline_rounded
+                      : Icons.radio_button_unchecked_rounded,
+              color: step.done ? c.textPrimary : muted,
+              size: 24,
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Text(step.title,
+                      style: TextStyle(
+                        fontWeight: FontWeight.w800,
+                        fontSize: 15,
+                        color: muted,
+                        decoration: step.done ? TextDecoration.lineThrough : null,
+                      )),
+                  Text(step.detail, style: TextStyle(fontSize: 12.5, color: c.textSecondary)),
+                ],
+              ),
+            ),
+            if (!step.done && !step.locked) const Icon(Icons.chevron_right_rounded),
+          ],
+        ),
       ),
     );
   }

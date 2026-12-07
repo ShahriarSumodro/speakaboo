@@ -1372,6 +1372,12 @@ class ApiService {
   Future<NextUp> getCourseNextUp(String courseId) async =>
       NextUp.fromJson(await _getJson(Uri.parse('$baseUrl/api/course/$courseId/next-up'), 'Could not pick your next lesson'));
 
+  Future<DailyPlan> getDailyPlan(String courseId) async =>
+      DailyPlan.fromJson(await _getJson(Uri.parse('$baseUrl/api/course/$courseId/daily-plan'), 'Could not load your plan for today'));
+
+  Future<BandTrend> getBandTrend() async =>
+      BandTrend.fromJson(await _getJson(Uri.parse('$baseUrl/api/progress/band-trend'), 'Could not load your progress'));
+
   Future<TopicContent> getCourseTopic(String courseId, String topicId) async => TopicContent.fromJson(
       await _getJson(Uri.parse('$baseUrl/api/course/$courseId/topics/$topicId'), 'Could not load this lesson'));
 

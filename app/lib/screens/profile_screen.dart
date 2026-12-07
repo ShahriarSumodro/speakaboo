@@ -2,6 +2,7 @@
 library;
 
 import 'package:flutter/material.dart';
+import '../widgets/band_trend_card.dart';
 import 'package:provider/provider.dart';
 import '../config/theme.dart';
 import '../models/learning_models.dart';
@@ -317,6 +318,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
               level: level,
               weeklyMinutes: _progress?.weeklyMinutes ?? 0.0,
             ),
+            const SizedBox(height: SpeakabooTheme.spacingMd),
+
+            const BandTrendCard(),
             const SizedBox(height: SpeakabooTheme.spacingMd),
 
             // Metrics Row

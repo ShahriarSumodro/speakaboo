@@ -217,3 +217,95 @@ class AnswerResult {
         explanation: (j['explanation'] as String?) ?? '',
       );
 }
+
+/// One step of today's lesson loop (Recall, Learn, Practise, Speak/Write, Fix it, Reflect).
+class DailyStep {
+  final String id;
+  final String title;
+  final String detail;
+  final String target; // vocabulary | topic:<id> | learn | speaking | writing | reflect
+  final bool done;
+  final bool locked;
+
+  const DailyStep({
+    required this.id,
+    required this.title,
+    required this.detail,
+    required this.target,
+    required this.done,
+    required this.locked,
+  });
+
+  factory DailyStep.fromJson(Map<String, dynamic> j) => DailyStep(
+        id: (j['id'] as String?) ?? '',
+        title: (j['title'] as String?) ?? '',
+        detail: (j['detail'] as String?) ?? '',
+        target: (j['target'] as String?) ?? '',
+        done: (j['done'] as bool?) ?? false,
+        locked: (j['locked'] as bool?) ?? false,
+      );
+}
+
+class DailyPlan {
+  final String date;
+  final List<DailyStep> steps;
+  final int doneCount;
+  final int total;
+  final bool allDone;
+  final String reason;
+  final String topicId;
+
+  const DailyPlan({
+    required this.date,
+    required this.steps,
+    required this.doneCount,
+    required this.total,
+    required this.allDone,
+    required this.reason,
+    required this.topicId,
+  });
+
+  factory DailyPlan.fromJson(Map<String, dynamic> j) => DailyPlan(
+        date: (j['date'] as String?) ?? '',
+        steps: ((j['steps'] as List<dynamic>?) ?? [])
+            .map((s) => DailyStep.fromJson(s as Map<String, dynamic>))
+            .toList(),
+        doneCount: (j['done_count'] as num?)?.toInt() ?? 0,
+        total: (j['total'] as num?)?.toInt() ?? 0,
+        allDone: (j['all_done'] as bool?) ?? false,
+        reason: (j['reason'] as String?) ?? '',
+        topicId: (j['topic_id'] as String?) ?? '',
+      );
+}
+
+/// Band estimates over time for one skill.
+class SkillTrend {
+  final List<double> bands; // oldest first
+  final double? latest;
+  final double? change; // first -> latest, null until there are two marks
+
+  const SkillTrend({required this.bands, required this.latest, required this.change});
+
+  factory SkillTrend.fromJson(Map<String, dynamic> j) => SkillTrend(
+        bands: ((j['points'] as List<dynamic>?) ?? [])
+            .map((p) => ((p as Map<String, dynamic>)['band'] as num).toDouble())
+            .toList(),
+        latest: (j['latest'] as num?)?.toDouble(),
+        change: (j['change'] as num?)?.toDouble(),
+      );
+}
+
+class BandTrend {
+  final SkillTrend speaking;
+  final SkillTrend writing;
+
+  const BandTrend({required this.speaking, required this.writing});
+
+  factory BandTrend.fromJson(Map<String, dynamic> j) {
+    final skills = (j['skills'] as Map<String, dynamic>?) ?? {};
+    return BandTrend(
+      speaking: SkillTrend.fromJson((skills['speaking'] as Map<String, dynamic>?) ?? {}),
+      writing: SkillTrend.fromJson((skills['writing'] as Map<String, dynamic>?) ?? {}),
+    );
+  }
+}

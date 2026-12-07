@@ -1,4 +1,12 @@
+import 'dart:convert';
+
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+import 'package:provider/provider.dart';
+import 'package:speakaboo/providers/auth_provider.dart';
+import 'package:speakaboo/theme/speakaboo_theme.dart';
 import 'package:speakaboo/screens/today_screen.dart';
 import 'package:speakaboo/widgets/friendly_error.dart';
 import 'package:speakaboo/services/api_service.dart';
@@ -25,6 +33,8 @@ void main() {
     });
   });
 
+  todayWidgetTests();
+
   group('friendlyMessage', () {
     test('never leaks raw exception text', () {
       expect(friendlyMessage(StateError('boom: secret internals')), 'Something went wrong. Please try again.');
@@ -40,5 +50,66 @@ void main() {
       expect(friendlyMessage(ApiException('x', 503)), contains('busy'));
       expect(friendlyMessage(ApiException('x', 500)), contains('our side'));
     });
+  });
+}
+
+// ---- widget test: the daily loop renders and locks steps ----
+Widget _todayApp(MockClient client) {
+  final api = ApiService(baseUrl: 'http://localhost:8000', client: client, authToken: 'test-token');
+  return MultiProvider(
+    providers: [
+      Provider<ApiService>.value(value: api),
+      ChangeNotifierProvider<AuthProvider>.value(value: AuthProvider(api: api)),
+    ],
+    child: MaterialApp(theme: SpeakabooTheme.theme, home: const TodayScreen()),
+  );
+}
+
+Map<String, dynamic> _step(String id, String title, {bool done = false, bool locked = false, String target = 'learn'}) =>
+    {'id': id, 'title': title, 'detail': '$title detail', 'target': target, 'done': done, 'locked': locked};
+
+void todayWidgetTests() {
+  testWidgets('Today shows the six-step loop with progress and a locked Fix step', (tester) async {
+    final client = MockClient((request) async {
+      final path = request.url.path;
+      if (path == '/api/course/list') {
+        return http.Response(jsonEncode({'courses': [{'id': 'c1'}]}), 200);
+      }
+      if (path == '/api/course/c1/daily-plan') {
+        return http.Response(
+          jsonEncode({
+            'date': '2026-12-08',
+            'steps': [
+              _step('recall', 'Recall', done: true, target: 'vocabulary'),
+              _step('learn', 'Learn', target: 'topic:t1'),
+              _step('practise', 'Practise', target: 'topic:t1'),
+              _step('produce', 'Speak', target: 'speaking'),
+              _step('fix', 'Fix it', locked: true, target: 'speaking'),
+              _step('reflect', 'Reflect', locked: true, target: 'reflect'),
+            ],
+            'done_count': 1,
+            'total': 6,
+            'all_done': false,
+            'reason': 'Next topic in the course.',
+            'topic_id': 't1',
+          }),
+          200,
+        );
+      }
+      return http.Response(jsonEncode({'detail': 'nope'}), 404);
+    });
+    await tester.pumpWidget(_todayApp(client));
+    for (var i = 0; i < 6; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+    expect(find.text("TODAY'S PLAN"), findsOneWidget);
+    expect(find.text('1 of 6'), findsOneWidget);
+    expect(find.text('Recall'), findsOneWidget);
+    expect(find.byIcon(Icons.check_circle_rounded), findsOneWidget);
+    expect(find.byIcon(Icons.lock_outline_rounded), findsNWidgets(2));
+
+    await tester.tap(find.text('Fix it'));
+    await tester.pump();
+    expect(find.text('Finish the earlier steps first.'), findsOneWidget);
   });
 }
