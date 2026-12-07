@@ -15,7 +15,7 @@ def test_examiner_coach_friend_mascot_memory_and_zero_code_fourth_character():
     chars = list_characters(include_mascot=True)
     by_id = {c.id: c for c in chars}
     assert {"examiner_tariq", "professor_anika", "dhaka_detective", "speakaboo_mascot"}.issubset(by_id.keys())
-    assert len(list_characters()) == 3
+    assert len(list_characters()) == 5
 
     # Examiner neutrality & Coach/Practice Friend roles
     examiner = by_id["examiner_tariq"]

@@ -144,7 +144,7 @@ async def _check_entitlements_and_caps(state, character):
             if seconds_used >= 120.0:
                 raise HTTPException(
                     status_code=403,
-                    detail=f"Your 2-minute free trial with {character.name} has ended! Unlock {character.name} for {character.price_bdt} BDT to continue.",
+                    detail=f"Your 2-minute free trial with {character.name} has ended. An IELTS Pass keeps this chat going, along with every other character.",
                 )
 
     # 2. Check Daily Practice Cap
@@ -276,7 +276,7 @@ async def start_conversation(
             if seconds_used >= 120.0:
                 raise HTTPException(
                     status_code=403,
-                    detail=f"Your 2-minute free trial with {character.name} has ended! Unlock {character.name} for {character.price_bdt} BDT to continue.",
+                    detail=f"Your 2-minute free trial with {character.name} has ended. An IELTS Pass keeps this chat going, along with every other character.",
                 )
             is_trial = True
             trial_seconds_remaining = max(0, int(120 - seconds_used))

@@ -56,3 +56,4 @@ app/devtools_options.yaml
 logs/
 backend/audio/
 eval/live_eval_output.txt
+work/

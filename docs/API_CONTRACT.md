@@ -88,3 +88,17 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 - `POST /api/ielts-writing/evaluate`, `/evaluate-combined`, `POST /api/ielts-speaking/evaluate` — Rubric-based AI marking (`engine/rubric_scoring.py`). If the AI marker is unavailable the API returns **503** `{"code": "scoring_unavailable"}`; it never returns a made-up band.
 - `POST /api/ielts-speaking/transcribe` — Multipart audio → real STT transcript + duration
 - `POST /api/ielts-listening/part-audio` — Returns `audio/wav` for one part (built once, cached on disk; Mock mode plays once)
+
+
+## v6 additions
+- `GET /api/course/{course_id}/daily-plan` (auth) — today's 6-step loop with inferred completion
+- `GET /api/progress/band-trend` (auth) — Speaking/Writing band estimates over time
+- `POST /api/reliability/events` (auth) — product events (allow-listed names only)
+- `GET /api/reliability/metrics` (studio owner) — D1/D7 retention and event counts
+- `POST /api/payment/manual-trxid` (auth) — queue a bKash/Nagad TrxID for review (grants nothing)
+- `GET /api/payment/manual-pending`, `POST /api/payment/manual-approve/{payment_id}?approve=true|false` (studio owner)
+- `POST /api/payment/refund` is studio-owner only; `/checkout`, `/verify`, `/entitlements/*`, `/restore/*` need login and ownership
+- `POST /api/payment/webhook` requires `X-Signature` (HMAC-SHA256 of the body with `PAYMENT_WEBHOOK_SECRET`) outside sandbox
+- Quota errors are `429 {"detail": {"code": "quota_exceeded", "feature", "limit", "paid", "message"}}`
+- `POST /api/group/start`, `POST /api/group/turn` (feature flag `MULTI_CHARACTER_GROUP_CHAT`)
+- `WS /api/device/stream?token=&conversation_id=` — push-to-talk audio protocol documented in `backend/routes/device.py`

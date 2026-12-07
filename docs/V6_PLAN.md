@@ -1,7 +1,7 @@
 # Speakaboo v6 — Three-Lens Review & Launch Plan
 
 Written 2026-12-08 against branch `speakaboo-v5` (commit `c0a6101`).
-Status: **PROPOSAL — waiting for owner approval.** Nothing in here has been built yet.
+Status: **APPROVED and BUILT** (owner said go on 2026-12-08). What was done and what is still open: see the v6 section of `docs/ROADMAP.md` and `docs/KNOWN_ISSUES.md`. Owner decisions: 16+ IELTS-only; Free + IELTS Pass; Google sign-in postponed; no human teacher yet (AI checks content, only a human sets `teacher_checked`); phases 7-8 built as far as hardware/licences allow.
 
 The three reviewers:
 - **The Teacher (T)** — has taught English and other subjects for decades and knows learning science: memory, motivation, feedback, how to sequence material, and how to turn it into a digital course.

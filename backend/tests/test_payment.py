@@ -184,7 +184,7 @@ async def test_locked_character_requires_unlock(repo, client):
             files={"audio": ("test.wav", b"\x00" * 1000, "audio/wav")},
         )
         assert res.status_code == 403
-        assert "unlock" in res.json()["detail"].lower()
+        assert "ielts pass" in res.json()["detail"].lower()
     finally:
         conv_mod.load_character = orig_load
 

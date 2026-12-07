@@ -42,7 +42,7 @@ async def test_locked_character_allows_2_minute_trial_and_caps():
     res = client.post("/api/conversation/start", json={"user_id": user_id, "character_id": character_id})
     assert res.status_code == 403
     assert "2-minute free trial" in res.json()["detail"]
-    assert "350 BDT" in res.json()["detail"]
+    assert "IELTS Pass" in res.json()["detail"]
 
     # 5. After unlocking the character with an entitlement, access is restored
     await repo.add_entitlement(Entitlement(

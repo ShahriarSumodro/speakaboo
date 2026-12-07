@@ -19,6 +19,7 @@ QUOTAS: dict[str, tuple[int, int]] = {
     "quota_speaking_mark": (1, 10),
     "quota_speaking_stt": (6, 40),
     "quota_conversation_start": (6, 30),
+    "quota_group_turn": (4, 40),  # one unit per speaker reply: a group turn costs 2 LLM calls
 }
 
 _LABELS = {
@@ -26,6 +27,7 @@ _LABELS = {
     "quota_speaking_mark": "Speaking marks",
     "quota_speaking_stt": "Speaking recordings",
     "quota_conversation_start": "conversations",
+    "quota_group_turn": "group chat replies",
 }
 
 

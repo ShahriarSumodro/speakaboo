@@ -1,4 +1,4 @@
-# Speakaboo Roadmap (v5)
+# Speakaboo Roadmap (v6)
 
 Status legend: ✅ done · 🟡 started / partly · ⬜ not started · 🔒 needs something from the owner
 
@@ -35,3 +35,26 @@ Principles: characters are data (`backend/characters/*.json`); a new character n
 ## Phase 8 — Group chat + film-clip shadowing ⬜ (design only)
 - **Group chat:** orchestrate N characters with a turn-taker (who speaks next, max 2 sentences each), shared transcript, one TTS voice per character. Needs per-turn cost limits (N× calls) — design with the daily AI spend ledger (`ai_cost_logs`) first.
 - **Clip shadowing:** needs licensed clips; the existing Shadowing screen already scores repeat-after-me with real STT (WPM + word accuracy). Add subtitles + loop playback once clips are licensed.
+
+
+---
+
+# v6 — three-lens review and launch plan (see docs/V6_PLAN.md)
+
+| Phase | What | Status |
+|---|---|---|
+| A. Safety | Auth on all payment/AI routes, owner-only refunds, signed webhooks, sandbox off by default, daily AI quota, manual TrxID needs owner approval, CORS tightened | ✅ |
+| B. Focus | Today · Learn · Practice · Me; Home hub, Scenarios, Topics, debug gallery removed; friendly errors; 16+ audience | ✅ |
+| C. Learning loop | Daily 6-step plan, mistake/rubric-driven next-up, free redo of a marked task, per-skill band trend, 30 original AI-checked draft topics | ✅ (content needs a human teacher check 🔒) |
+| D. Habit | Opt-in reminders (one a day, Dhaka time), 3-step onboarding ending in a spoken band estimate, exam countdown, honest share text | ✅ (reminders untested on a real phone 🔒) |
+| E. Accounts and money | One paywall (IELTS Pass 30/60/90), pass unlocks every character, 30-day tokens, abuse-proof referrals | 🟡 Google sign-in postponed by owner; Google Play Billing and a live bKash/Nagad gateway need owner accounts 🔒 |
+| F. Launch | Product events + owner metrics (D1/D7), crash reporting, CI, Bangla strings for onboarding/paywall/errors/settings | 🟡 Postgres/Redis not done (see Known Issues) |
+| 7. Characters + device | Two original sitcom-style characters; WebSocket audio protocol for a device (`/api/device/stream`) | 🟡 backend done and tested; no hardware or app pairing screen yet 🔒 |
+| 8. Group chat + clips | Group-chat turn-taker with per-speaker cost control (flag off by default) | 🟡 backend done and tested; no app screen yet; film-clip shadowing blocked on licensed clips 🔒 |
+
+## Next
+1. Real phone test of mic, audio and reminders (Phase D/6).
+2. A human teacher reads the 30 core topics, then sets `teacher_checked`.
+3. Choose and open the real payment path (Play Billing, or a licensed bKash aggregator) and set `MANUAL_BKASH_NUMBER` for now.
+4. Turn `MULTI_CHARACTER_GROUP_CHAT=true` after building the group-chat screen.
+5. Read `GET /api/reliability/metrics` (owner login) weekly; the launch gates are in docs/V6_PLAN.md.

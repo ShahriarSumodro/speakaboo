@@ -8,7 +8,8 @@
    - Every user message and AI reply passes `check_content_safety()`. Unsafe AI replies raise `SafetyError` and are replaced with safe fallbacks.
    - Kid band (`age_band == "kid"`) additionally filters mild profanity (`inappropriate_language`).
    - Raw audio is NEVER stored; `DELETE /api/privacy/user/{user_id}` purges all 16 user-scoped tables.
-3. **Entitlements & Caps:**
+3. **Entitlements & Caps (v6):** only IELTS Passes (30/60/90 days) are sold; an active pass unlocks every character. Daily AI marks (Asia/Dhaka day): free = 1 Writing, 1 Speaking, 6 recordings, 6 conversations, 4 group replies; pass = 6 / 10 / 40 / 30 / 40. Re-marking a task already marked today is free (max 2). Nothing unlocks from a typed TrxID until the owner approves it. Referral rewards are paid only after the friend practises in 3 different lessons.
+3a. **Legacy caps:**
    - Daily limits (Asia/Dhaka UTC+6): `FREE` = 10 min, `BASIC` (or active `plan` entitlement) = 30 min, `PREMIUM` = 120 min.
    - Locked characters allow a 120-second (2-minute) free trial before requiring unlock.
 4. **Gamification & SRS:**

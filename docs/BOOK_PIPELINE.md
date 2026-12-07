@@ -42,3 +42,9 @@ Do **one chapter first**; the prompt in `backend/engine/content_generation.py` i
 - **Listening books:** you need the audio script text; run `scripts/build_listening_audio.py` to make audio once.
 - **Copyright:** you said you hold the rights. Paraphrasing is still enforced by the copy-guard so the app doesn't ship the book's exact wording, and `source_ref` keeps the page reference for your own audit.
 - **More variants later:** raise variants per group by re-running with `--force` on weak topics, or hand-write extra variants in the JSON.
+
+
+## No book yet? Original starter content
+`python pipeline/seed_original.py work/core` writes 30 short topic briefs (our own words, general IELTS technique), then run
+`pipeline/generate.py ... --course-id ielts_core_v1` and `pipeline/seed_original.py work/core --finish ielts_core_v1`.
+The result is `ai_checked` (answer keys blind-checked by the AI) or `draft`; only a human sets `teacher_checked`.
