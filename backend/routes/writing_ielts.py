@@ -17,7 +17,7 @@ from backend.engine.ielts_writing import (
     evaluate_writing_submission,
     list_writing_tasks,
 )
-from backend.engine.ai_quota import consume_ai_quota
+from backend.engine.ai_quota import consume_ai_quota, consume_ai_quota_unless_redo
 from backend.providers.registry import get_ai_switchboard
 from backend.repositories import get_repository
 
@@ -49,7 +49,8 @@ async def evaluate_writing(
     auth_user: str = Depends(get_current_user_id),
 ):
     """Evaluate Task 1 or Task 2 essay with 4 criteria, line fixes, Band 8 sample, and rewrite diff."""
-    await consume_ai_quota(auth_user, "quota_writing_mark")
+    prior_marks = await (await get_repository()).list_writing_attempts(auth_user, task_id=req.task_id, limit=5)
+    await consume_ai_quota_unless_redo(auth_user, "quota_writing_mark", [a["created_at"] for a in prior_marks])
     switchboard = get_ai_switchboard()
     report = await evaluate_writing_submission(
         task_id=req.task_id,

@@ -16,7 +16,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from backend.config import load_settings, validate_providers
-from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, studio, diagnostic, speaking_ielts, writing_ielts, listening_ielts, reading_ielts, book_ielts, exams, course
+from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, studio, diagnostic, speaking_ielts, writing_ielts, listening_ielts, reading_ielts, book_ielts, exams, course, progress
 from backend.engine.telemetry import telemetry
 from backend.engine.rubric_scoring import ScoringUnavailable
 from backend.engine.auth_token import assert_secret_configured
@@ -206,3 +206,4 @@ app.include_router(reading_ielts.router)
 app.include_router(book_ielts.router)
 app.include_router(exams.router)
 app.include_router(course.router)
+app.include_router(progress.router)

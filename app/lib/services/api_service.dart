@@ -491,7 +491,9 @@ class ApiService {
       String detailMsg = 'Failed to process turn';
       try {
         final body = jsonDecode(response.body);
-        if (body is Map && body['detail'] != null) {
+        if (body is Map && body['detail'] is Map && (body['detail'] as Map)['message'] is String) {
+          detailMsg = (body['detail'] as Map)['message'] as String;
+        } else if (body is Map && body['detail'] != null) {
           detailMsg = body['detail'].toString();
         }
       } catch (e) {
@@ -2074,6 +2076,10 @@ String _serverDetail(http.Response response, String fallback) {
   try {
     final body = jsonDecode(utf8.decode(response.bodyBytes));
     if (body is Map && body['detail'] is String) return body['detail'] as String;
+    // Quota errors carry {code, message, ...}: show the plain message.
+    if (body is Map && body['detail'] is Map && (body['detail'] as Map)['message'] is String) {
+      return (body['detail'] as Map)['message'] as String;
+    }
   } on FormatException catch (e) {
     debugPrint('Non-JSON error body (${response.statusCode}): $e');
   }

@@ -9,6 +9,7 @@
   "estimated_minutes": 15,
   "review_status": "draft",
   "source_ref": "original-mock",
+  "focus": ["task", "coherence"],
   "blocks": [
     {
       "id": "rule", "kind": "rule", "title": "Answer the question in your introduction",

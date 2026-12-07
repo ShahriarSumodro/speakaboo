@@ -66,3 +66,25 @@ async def consume_ai_quota(user_id: str, feature: str) -> int:
         )
     await repo.log_ai_cost(user_id, feature, "quota", "quota", "-", units=1, cost_usd=0.0)
     return limit - used - 1
+
+
+MAX_FREE_REDOS = 2
+
+
+def is_free_redo(prior_attempt_timestamps: list[float]) -> bool:
+    """A rewrite/redo of a task already marked today is free (up to MAX_FREE_REDOS times).
+
+    Revising is where learners improve most, so the daily mark limit must not block it.
+    """
+    from backend.engine.daily_loop import dhaka_date_of
+    from backend.repositories.sqlite_repo import dhaka_today
+
+    today = dhaka_today()
+    done_today = sum(1 for ts in prior_attempt_timestamps if dhaka_date_of(ts) == today)
+    return 1 <= done_today <= MAX_FREE_REDOS
+
+
+async def consume_ai_quota_unless_redo(user_id: str, feature: str, prior_attempt_timestamps: list[float]) -> None:
+    if is_free_redo(prior_attempt_timestamps):
+        return
+    await consume_ai_quota(user_id, feature)

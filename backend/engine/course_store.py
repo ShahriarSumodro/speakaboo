@@ -109,6 +109,8 @@ class Topic(BaseModel):
     estimated_minutes: int = Field(default=10, ge=1, le=90)
     review_status: ReviewStatus = "draft"
     source_ref: str = ""  # e.g. "book 1, pp. 34-41" (never shown as a quote of the book)
+    # What weakness this lesson fixes: any of grammar | vocabulary | coherence | task (see engine/learner_focus.py)
+    focus: list[Literal["grammar", "vocabulary", "coherence", "task"]] = Field(default_factory=list)
     blocks: list[Block] = Field(min_length=1)
     question_groups: list[QuestionGroup] = Field(default_factory=list)
 

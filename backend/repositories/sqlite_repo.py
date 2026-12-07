@@ -167,6 +167,8 @@ class BaseRepository(ABC):
     async def get_payments_by_user(self, user_id: str) -> List[dict]: ...
     @abstractmethod
     async def list_payments_by_status(self, status: str, limit: int = 100) -> List[dict]: ...
+    @abstractmethod
+    async def list_marked_attempts(self, user_id: str, limit: int = 60) -> List[Dict[str, Any]]: ...
 
     # --- Experiments & Analytics ---
     @abstractmethod
@@ -1463,6 +1465,37 @@ class SqliteRepository(BaseRepository):
             "SELECT * FROM payments WHERE user_id = ? ORDER BY created_at DESC", (user_id,)
         ).fetchall()
         return [dict(r) for r in rows]
+
+    async def list_marked_attempts(self, user_id: str, limit: int = 60) -> List[Dict[str, Any]]:
+        """Writing + Speaking marks, newest first: skill, band range, criteria bands, task key, timestamp."""
+        out: List[Dict[str, Any]] = []
+        for skill, table, key_cols in (
+            ("writing", "writing_attempts", "task_id"),
+            ("speaking", "speaking_attempts", "set_id || ':' || part"),
+        ):
+            rows = self._conn.execute(
+                f"SELECT {key_cols} AS task_key, band_low, band_high, report_json, created_at "
+                f"FROM {table} WHERE user_id = ? ORDER BY created_at DESC LIMIT ?",
+                (user_id, limit),
+            ).fetchall()
+            for r in rows:
+                if r["band_low"] is None or r["band_high"] is None:
+                    continue
+                try:
+                    report = json.loads(r["report_json"])
+                except ValueError:
+                    logger.warning("Skipping attempt with unreadable report for user %s", user_id)
+                    continue
+                crit = {k: v.get("band") for k, v in (report.get("criteria") or {}).items() if isinstance(v, dict)}
+                out.append({
+                    "skill": skill,
+                    "task_key": r["task_key"],
+                    "band": round((float(r["band_low"]) + float(r["band_high"])) / 2, 1),
+                    "criteria": crit,
+                    "created_at": r["created_at"],
+                })
+        out.sort(key=lambda a: a["created_at"], reverse=True)
+        return out[:limit]
 
     async def list_payments_by_status(self, status: str, limit: int = 100) -> List[dict]:
         rows = self._conn.execute(

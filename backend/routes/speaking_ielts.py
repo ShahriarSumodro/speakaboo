@@ -21,7 +21,7 @@ from backend.engine.ielts_speaking import (
     get_speaking_sets,
     get_stuck_hint,
 )
-from backend.engine.ai_quota import consume_ai_quota
+from backend.engine.ai_quota import consume_ai_quota, consume_ai_quota_unless_redo
 from backend.providers.registry import get_ai_switchboard
 from backend.repositories import get_repository
 
@@ -104,7 +104,10 @@ async def evaluate_speaking(
     auth_user: str = Depends(get_current_user_id),
 ):
     """Evaluate Speaking response, return 4-criteria report + Band 8 rewrite + attempt comparison."""
-    await consume_ai_quota(auth_user, "quota_speaking_mark")
+    prior_marks = await (await get_repository()).list_speaking_attempts(
+        user_id=auth_user, set_id=req.set_id, part=req.part, limit=5
+    )
+    await consume_ai_quota_unless_redo(auth_user, "quota_speaking_mark", [a["created_at"] for a in prior_marks])
     switchboard = get_ai_switchboard()
     report = await evaluate_speaking_attempt(
         transcript=req.transcript,

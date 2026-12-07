@@ -9,6 +9,7 @@
   "estimated_minutes": 15,
   "review_status": "draft",
   "source_ref": "original-mock",
+  "focus": ["coherence"],
   "blocks": [
     {
       "id": "rule", "kind": "rule", "title": "Use a simple 4-part shape",

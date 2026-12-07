@@ -136,10 +136,15 @@ def test_free_learner_gets_one_writing_mark_a_day_then_429_and_pass_unlocks_more
     body = {"task_id": "wt1_acad_chart", "essay_text": essay}
     first = client.post("/api/ielts-writing/evaluate", headers=headers, json=body)
     assert first.status_code == 200, first.text
-    second = client.post("/api/ielts-writing/evaluate", headers=headers, json=body)
+    # a *new* task needs another mark (re-marking the same task is a free redo, see test_v6_learning_loop)
+    second = client.post(
+        "/api/ielts-writing/evaluate", headers=headers, json={**body, "task_id": "wt2_urban_housing_parks"}
+    )
     assert second.status_code == 429
     assert second.json()["detail"]["code"] == "quota_exceeded"
     assert second.json()["detail"]["paid"] is False
     grant_test_pass(client, uid, headers)
-    third = client.post("/api/ielts-writing/evaluate", headers=headers, json=body)
+    third = client.post(
+        "/api/ielts-writing/evaluate", headers=headers, json={**body, "task_id": "wt2_urban_housing_parks"}
+    )
     assert third.status_code == 200

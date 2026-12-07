@@ -13,6 +13,8 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
 from backend.engine import adaptive
+from backend.engine.daily_loop import build_daily_plan
+from backend.engine.learner_focus import focus_tags
 from backend.engine.auth_token import get_current_user_id, get_optional_user_id
 from backend.engine.course_store import AUTO_GRADED, CourseStore, Topic, get_course_store, grade_variant
 from backend.providers.base import Message, ProviderError
@@ -124,12 +126,41 @@ async def get_next_up(course_id: str, user_id: str = Depends(get_current_user_id
     store = _store()
     if store.get_course(course_id) is None:
         raise HTTPException(status_code=404, detail=f"Course '{course_id}' not found")
-    answers = await (await get_repository()).get_course_answers(user_id, course_id)
-    pick = adaptive.next_up(store.topics_of(course_id), answers, dhaka_today())
+    repo = await get_repository()
+    answers = await repo.get_course_answers(user_id, course_id)
+    focus = await _focus_for(user_id)
+    pick = adaptive.next_up(store.topics_of(course_id), answers, dhaka_today(), focus=focus)
     if pick is None:
         raise HTTPException(status_code=404, detail="This course has no topics yet")
     topic = _topic_or_404(course_id, pick["topic_id"])
     return {**pick, "topic": _summary(topic, adaptive.topic_status(topic.id, answers))}
+
+
+async def _focus_for(user_id: str) -> list[str]:
+    """Weakness tags from the learner's last marks and conversation mistakes."""
+    repo = await get_repository()
+    marks = await repo.list_marked_attempts(user_id, limit=6)
+    mistakes = await repo.get_mistakes(user_id, limit=20)
+    categories = [m.category for m in mistakes for _ in range(max(1, int(m.count)))]
+    return focus_tags(categories, marks)
+
+
+@router.get("/{course_id}/daily-plan")
+async def get_daily_plan(course_id: str, user_id: str = Depends(get_current_user_id)):
+    """Today's loop: Recall, Learn, Practise, Produce, Fix, Reflect, with what is already done."""
+    store = _store()
+    if store.get_course(course_id) is None:
+        raise HTTPException(status_code=404, detail=f"Course '{course_id}' not found")
+    repo = await get_repository()
+    today = dhaka_today()
+    answers = await repo.get_course_answers(user_id, course_id)
+    pick = adaptive.next_up(store.topics_of(course_id), answers, today, focus=await _focus_for(user_id))
+    title = _topic_or_404(course_id, pick["topic_id"]).title if pick else ""
+    due = await repo.get_due_vocabulary(user_id, today)
+    marks = await repo.list_marked_attempts(user_id, limit=40)
+    return build_daily_plan(
+        today=today, due_vocab_count=len(due), pick=pick, topic_title=title, answers=answers, marked_attempts=marks
+    )
 
 
 @router.get("/{course_id}/topics/{topic_id}")

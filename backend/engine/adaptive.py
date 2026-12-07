@@ -26,6 +26,13 @@ REVIEW_AFTER_DAYS = (1, 3, 7, 14)  # spaced intervals, indexed by how many times
 EXPLORE_RATE = 0.2
 RECENT_WINDOW = 6
 
+_FOCUS_WORDS = {
+    "grammar": "grammar accuracy",
+    "vocabulary": "word choice",
+    "coherence": "organising and linking your ideas",
+    "task": "answering the question fully",
+}
+
 Answer = dict[str, Any]  # row from course_answers: group_id, variant_id, correct, style, date, created_at
 
 
@@ -82,8 +89,17 @@ def _days_between(d1: str, d2: str) -> int:
     return (datetime.strptime(d2, "%Y-%m-%d") - datetime.strptime(d1, "%Y-%m-%d")).days
 
 
-def next_up(topics: list[Topic], answers: list[Answer], today: str) -> Optional[dict[str, Any]]:
-    """Return {topic_id, reason_code, reason} for what the learner should do next."""
+def next_up(
+    topics: list[Topic],
+    answers: list[Answer],
+    today: str,
+    focus: Optional[list[str]] = None,
+) -> Optional[dict[str, Any]]:
+    """Return {topic_id, reason_code, reason} for what the learner should do next.
+
+    `focus` = weakness tags from recent marks/mistakes (engine/learner_focus.py). A not-yet-mastered
+    topic that fixes the top weakness goes right after "weak" and before spaced review.
+    """
     if not topics:
         return None
     statuses = {t.id: topic_status(t.id, answers) for t in topics}
@@ -93,6 +109,15 @@ def next_up(topics: list[Topic], answers: list[Answer], today: str) -> Optional[
         worst = min(weak, key=lambda t: statuses[t.id].recent_accuracy or 0.0)
         pct = round((statuses[worst.id].recent_accuracy or 0) * 100)
         return {"topic_id": worst.id, "reason_code": "weak", "reason": f"You got {pct}% right here recently. Let's strengthen it."}
+
+    for tag in focus or []:
+        match = [t for t in topics if tag in t.focus and statuses[t.id].status != "mastered"]
+        if match:
+            return {
+                "topic_id": match[0].id,
+                "reason_code": "mistakes",
+                "reason": f"Your recent work shows {_FOCUS_WORDS.get(tag, tag)} is your biggest chance to improve.",
+            }
 
     due = []
     for t in topics:
