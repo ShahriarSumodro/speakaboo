@@ -50,3 +50,8 @@ htmlcov/
 # Misc
 *.log
 .env.local
+
+backend/.voice_cache/
+app/devtools_options.yaml
+logs/
+backend/audio/

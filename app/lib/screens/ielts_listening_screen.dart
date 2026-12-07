@@ -7,6 +7,7 @@ import '../config/theme.dart';
 import '../models/ielts_listening_models.dart';
 import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
+import '../services/audio_service.dart';
 
 class IeltsListeningScreen extends StatefulWidget {
   const IeltsListeningScreen({super.key});
@@ -81,7 +82,8 @@ class _IeltsListeningScreenState extends State<IeltsListeningScreen> {
     try {
       final api = context.read<ApiService>();
       final auth = context.read<AuthProvider>();
-      await api.getListeningPartAudio(
+      final audio = context.read<AudioService>();
+      final wav = await api.getListeningPartAudio(
         userId: auth.userId.isEmpty ? null : auth.userId,
         testId: _paper!.id,
         partNumber: part.partNumber,
@@ -90,6 +92,7 @@ class _IeltsListeningScreenState extends State<IeltsListeningScreen> {
       if (mounted) {
         setState(() => _playCounts[part.partNumber] = used + 1);
       }
+      await audio.playAudio(wav, timeout: const Duration(minutes: 8));
     } catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('$e')));

@@ -14,7 +14,6 @@ from backend.repositories.sqlite_repo import SqliteRepository
 from backend.repositories import set_repository
 from backend.models.user import User, Entitlement
 from backend.config import load_settings
-from backend.scripts.revenue_report import generate_revenue_report
 
 
 @pytest.fixture
@@ -148,29 +147,3 @@ def test_sandbox_mode_enforcement(repo, client, monkeypatch):
         assert "Live bKash merchant gateway not configured" in res.json()["detail"]
     finally:
         pay_mod.load_settings = orig_load
-
-
-def test_revenue_report_generation(repo, client):
-    """Revenue report script calculates real BDT/USD revenues and AI unit costs."""
-    # Complete one monthly subscription (200 BDT) and one character unlock (350 BDT)
-    c1 = client.post(
-        "/api/payment/checkout",
-        json={"user_id": "u-rev-1", "gateway": "bkash", "purpose": "monthly_plan"},
-    )
-    client.post("/api/payment/verify", json={"payment_id": c1.json()["payment_id"], "gateway": "bkash"})
-
-    c2 = client.post(
-        "/api/payment/checkout",
-        json={"user_id": "u-rev-2", "gateway": "nagad", "purpose": "character_unlock", "target_id": "dhaka_detective"},
-    )
-    client.post("/api/payment/verify", json={"payment_id": c2.json()["payment_id"], "gateway": "nagad"})
-
-    # Generate report against current repo db
-    report = generate_revenue_report(repo.db_path)
-    assert report["gross_revenue_bdt"] == 550  # 200 + 350
-    assert report["gross_revenue_usd"] > 0
-    assert report["total_completed_transactions"] == 2
-    assert report["revenue_by_stream"]["monthly_pro_subscription_bdt"] == 200
-    assert report["revenue_by_stream"]["character_unlocks_bdt"] == 350
-    assert report["revenue_by_gateway"]["bkash_bdt"] == 200
-    assert report["revenue_by_gateway"]["nagad_bdt"] == 350

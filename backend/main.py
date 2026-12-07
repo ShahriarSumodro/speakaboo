@@ -16,8 +16,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from backend.config import load_settings, validate_providers
-from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, studio, diagnostic, speaking_ielts, writing_ielts, listening_ielts, reading_ielts, book_ielts, exams
+from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, studio, diagnostic, speaking_ielts, writing_ielts, listening_ielts, reading_ielts, book_ielts, exams, course
 from backend.engine.telemetry import telemetry
+from backend.engine.rubric_scoring import ScoringUnavailable
 
 # Ring buffer of last 30 HTTP requests for /api/debug/last_requests
 _last_requests: deque[dict] = deque(maxlen=30)
@@ -155,6 +156,13 @@ async def http_exception_handler(request: Request, exc: HTTPException):
     return JSONResponse(status_code=exc.status_code, content={"detail": exc.detail}, headers=exc.headers)
 
 
+@app.exception_handler(ScoringUnavailable)
+async def scoring_unavailable_handler(request: Request, exc: ScoringUnavailable):
+    """AI marking failed: tell the learner honestly instead of showing a fake band."""
+    logger.warning("Scoring unavailable on %s: %s", request.url.path, exc)
+    return JSONResponse(status_code=503, content={"detail": str(exc), "code": "scoring_unavailable"})
+
+
 @app.exception_handler(Exception)
 async def global_exception_handler(request: Request, exc: Exception):
     """Catch-all exception handler. Never leak internal errors to client."""
@@ -195,3 +203,4 @@ app.include_router(listening_ielts.router)
 app.include_router(reading_ielts.router)
 app.include_router(book_ielts.router)
 app.include_router(exams.router)
+app.include_router(course.router)

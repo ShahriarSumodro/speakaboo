@@ -74,6 +74,8 @@ class MockLlmProvider(LlmProvider):
         if self._next_response is not None:
             content = self._next_response
             self._next_response = None
+        elif messages[0].content.startswith("You are a strict, experienced IELTS"):
+            content = _mock_rubric_json(messages)
         elif json_mode:
             # Return a valid correction JSON response
             content = json.dumps({
@@ -145,3 +147,33 @@ class MockTtsProvider(TtsProvider):
     @property
     def name(self) -> str:
         return "mock_tts"
+
+
+def _mock_rubric_json(messages: list[Message]) -> str:
+    """TEST-ONLY stand-in for an examiner: derives crude bands from the learner text.
+
+    Exists so route/pipeline tests run offline. Real marking quality is checked against
+    the live model by `eval/run_live_eval.py`, never by this function.
+    """
+    import re
+
+    user = messages[-1].content
+    learner = user.split("<<<LEARNER_TEXT>>>")[1].strip() if "<<<LEARNER_TEXT>>>" in user else user
+    words = re.findall(r"[A-Za-z']+", learner.lower())
+    sentences = [x.strip() for x in re.split(r"[.!?]+", learner) if x.strip()]
+    n = max(1, len(words))
+    unique = len(set(words)) / n
+    avg_sent = n / max(1, len(sentences))
+    avg_len = sum(len(w) for w in words) / n
+    linking = sum(1 for w in ("however", "because", "although", "therefore", "for example", "while") if w in learner.lower())
+    base = 4.5 + min(1.5, n / 150) + min(1.0, linking * 0.4) + (0.5 if avg_len > 4.4 else 0) + (0.5 if avg_sent > 11 else 0) + (0.5 if unique > 0.55 else 0)
+    band = max(4.0, min(8.5, round(base * 2) / 2))
+    quote = " ".join(learner.split()[:6])
+    keys = re.findall(r'"(\w+)": \{"band"', messages[0].content)
+    criteria = {k: {"band": band, "note": "Mock examiner note.", "evidence": [quote]} for k in keys}
+    original_key = "quote" if '"quote":' in messages[0].content else "original"
+    return json.dumps({
+        "criteria": criteria,
+        "fixes": [{original_key: quote, "issue": "Mock issue.", "improved": "Mock improvement."}],
+        "band8_sample": "Mock Band 8 sample " + "text " * 40,
+    })

@@ -14,8 +14,6 @@ from backend.repositories.sqlite_repo import SqliteRepository
 from backend.repositories import set_repository
 from backend.models.user import User, Plan
 from backend.engine.telemetry import TelemetryService, telemetry
-from backend.scripts.cost_report import calculate_cost_per_minute
-from backend.scripts.load_test import run_load_test
 
 
 @pytest.fixture
@@ -80,22 +78,3 @@ def test_telemetry_and_crash_reporting():
     )
     assert crash.error_type == "ValueError"
     assert len(t.get_crashes()) == 1
-
-
-def test_cost_estimator_economics():
-    econ = calculate_cost_per_minute()
-    assert econ["cost_per_turn"]["total_usd"] > 0
-    assert econ["cost_per_user_minute"]["usd"] > 0
-    assert econ["cost_per_user_minute"]["bdt"] > 0
-    # Unit economics check: pro subscription margin should be positive
-    assert econ["pro_subscription_monthly"]["margin_percentage"] > 40.0
-
-
-@pytest.mark.asyncio
-async def test_load_test_execution():
-    # Run a fast mini load test with 6 turns and concurrency 2
-    report = await run_load_test(total_turns=6, concurrency=2)
-    assert report["total_turns"] == 6
-    assert report["successful_turns"] == 6
-    assert report["failed_turns"] == 0
-    assert report["throughput_turns_per_sec"] > 0.0

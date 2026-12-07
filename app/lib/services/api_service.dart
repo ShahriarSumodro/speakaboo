@@ -1341,9 +1341,32 @@ class ApiService {
       }),
     );
     if (response.statusCode != 200) {
-      throw ApiException('Failed to evaluate IELTS speaking attempt', response.statusCode);
+      throw ApiException(_serverDetail(response, 'Failed to evaluate IELTS speaking attempt'), response.statusCode);
     }
     return SpeakingEvalResult.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  /// Transcribe a recorded IELTS Speaking answer with real STT.
+  Future<({String transcript, double durationSeconds})> transcribeIeltsSpeaking({
+    required Uint8List audioBytes,
+    String audioFormat = 'wav',
+  }) async {
+    final request = http.MultipartRequest(
+      'POST',
+      Uri.parse('$baseUrl/api/ielts-speaking/transcribe'),
+    );
+    request.fields['audio_format'] = audioFormat;
+    request.files.add(http.MultipartFile.fromBytes('audio', audioBytes, filename: 'answer.$audioFormat'));
+    final streamed = await _client.send(request).timeout(AppConfig.requestTimeout);
+    final response = await http.Response.fromStream(streamed);
+    if (response.statusCode != 200) {
+      throw ApiException(_serverDetail(response, 'Could not transcribe your recording'), response.statusCode);
+    }
+    final body = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return (
+      transcript: (body['transcript'] as String?) ?? '',
+      durationSeconds: (body['duration_seconds'] as num?)?.toDouble() ?? 0.0,
+    );
   }
 
   /// Fetch user's past IELTS Speaking attempts for Compare view.
@@ -1432,7 +1455,7 @@ class ApiService {
       }),
     );
     if (response.statusCode != 200) {
-      throw ApiException('Failed to evaluate writing', response.statusCode);
+      throw ApiException(_serverDetail(response, 'Failed to evaluate writing'), response.statusCode);
     }
     return WritingEvalResponse.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
   }
@@ -1503,7 +1526,7 @@ class ApiService {
   }
 
   /// Fetch multi-voice part audio (enforces plays-once in Mock mode).
-  Future<Map<String, dynamic>> getListeningPartAudio({
+  Future<Uint8List> getListeningPartAudio({
     String? userId,
     required String testId,
     required int partNumber,
@@ -1523,9 +1546,9 @@ class ApiService {
       throw ApiException('Plays once only in Mock mode.', 409);
     }
     if (response.statusCode != 200) {
-      throw ApiException('Failed to load part audio', response.statusCode);
+      throw ApiException(_serverDetail(response, 'Failed to load part audio'), response.statusCode);
     }
-    return jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+    return response.bodyBytes;
   }
 
   /// Grade Listening answers and return approximate band, transcripts, and explanations.
@@ -1962,6 +1985,17 @@ class ApiService {
 }
 
 /// API error with status code and retry hint.
+/// Server-provided `detail` message (FastAPI error body) or [fallback].
+String _serverDetail(http.Response response, String fallback) {
+  try {
+    final body = jsonDecode(utf8.decode(response.bodyBytes));
+    if (body is Map && body['detail'] is String) return body['detail'] as String;
+  } on FormatException catch (e) {
+    debugPrint('Non-JSON error body (${response.statusCode}): $e');
+  }
+  return fallback;
+}
+
 class ApiException implements Exception {
   final String message;
   final int statusCode;
@@ -1970,5 +2004,5 @@ class ApiException implements Exception {
   ApiException(this.message, this.statusCode, {this.retryable = false});
 
   @override
-  String toString() => 'ApiException($statusCode): $message';
+  String toString() => message;
 }

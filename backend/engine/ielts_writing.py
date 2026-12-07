@@ -19,6 +19,7 @@ import re
 from typing import Any, Optional
 
 from backend.engine.diagnostic import _is_nonsense_or_spam
+from backend.engine.rubric_scoring import rubric_score
 from backend.engine.ielts_band import (
     compute_writing_combined_band,
     format_band_range,
@@ -568,13 +569,6 @@ def get_writing_task(task_id: str) -> Optional[dict[str, Any]]:
     return dict(t) if t else None
 
 
-_WRITING_COHESIVES = {
-    "however", "therefore", "moreover", "furthermore", "consequently", "meanwhile",
-    "nevertheless", "overall", "initially", "subsequently", "finally", "although",
-    "whereas", "despite", "in conclusion", "in summary", "admittedly", "for example",
-}
-
-
 def _prompt_overlap_ratio(essay: str, prompt: str) -> float:
     e_words = set(re.findall(r"[a-z]{4,}", essay.lower()))
     p_words = set(re.findall(r"[a-z]{4,}", prompt.lower()))
@@ -583,47 +577,6 @@ def _prompt_overlap_ratio(essay: str, prompt: str) -> float:
     if len(e_words) <= 40:
         return len(e_words & p_words) / len(e_words)
     return 0.0
-
-
-def _build_line_by_line_fixes(text: str, min_words: int) -> list[dict[str, Any]]:
-    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+|\n+", text.strip()) if s.strip()]
-    fixes: list[dict[str, Any]] = []
-    for idx, sent in enumerate(sentences[:8], start=1):
-        words = sent.split()
-        issue = ""
-        improved = sent
-        if sent[0].islower():
-            issue = "Sentence begins with a lowercase letter."
-            improved = sent[0].upper() + sent[1:]
-        elif len(words) <= 6 and not sent.startswith(("Dear ", "Yours ")):
-            issue = "Very short sentence — expand or join with a subordinating clause ('because', 'which')."
-            improved = f"{sent.rstrip('.')} because clear supporting details strengthen your argument."
-        elif "very " in sent.lower():
-            issue = "Replace weak intensifier 'very + adjective' with a stronger academic adjective."
-            improved = re.sub(r"\bvery\s+good\b", "highly effective", sent, flags=re.IGNORECASE)
-            improved = re.sub(r"\bvery\s+bad\b", "severely detrimental", improved, flags=re.IGNORECASE)
-            if improved == sent:
-                improved = re.sub(r"\bvery\s+", "considerably ", sent, flags=re.IGNORECASE)
-        elif not sent.endswith((".", "!", "?", ",")) and not sent.startswith(("Dear ", "Yours ")):
-            issue = "Missing end punctuation."
-            improved = sent + "."
-
-        if issue:
-            fixes.append({
-                "line_number": idx,
-                "original": sent,
-                "issue": issue,
-                "improved": improved,
-            })
-
-    if not fixes and sentences:
-        fixes.append({
-            "line_number": 1,
-            "original": sentences[0],
-            "issue": f"Polish precision toward Band 8+ by ensuring an explicit overview/thesis (target >= {min_words} words).",
-            "improved": sentences[0],
-        })
-    return fixes[:5]
 
 
 async def evaluate_writing_submission(
@@ -680,112 +633,38 @@ async def evaluate_writing_submission(
             "band8_sample": task["band8_sample"],
         }
 
-    paragraphs = [p.strip() for p in re.split(r"\n\s*\n|\n", clean) if p.strip()]
-    sentences = [s.strip() for s in re.split(r"[.!?]+", clean) if s.strip()]
-    avg_sentence_len = word_count / max(1, len(sentences))
-    unique_ratio = len(set(words)) / word_count
-    avg_word_len = sum(len(w) for w in words) / word_count
-    lower_clean = clean.lower()
-    cohesive_hits = sum(1 for c in _WRITING_COHESIVES if c in lower_clean)
-    has_numbers = bool(re.search(r"\d+%|\d+", clean))
-
-    # 1. Task Achievement / Response
-    ta_score = 5.0
-    if word_count >= min_words + 20:
-        ta_score += 1.5
-    elif word_count >= min_words:
-        ta_score += 1.0
-    else:
-        # Honest under-length penalty
-        shortfall_ratio = (min_words - word_count) / min_words
-        ta_score -= min(1.5, shortfall_ratio * 2.0)
-
-    if task_num == 1 and task["visual_type"] == "chart" and has_numbers:
-        ta_score += 0.6
-    elif task_num == 2 and len(paragraphs) >= 3:
-        ta_score += 0.6
-    ta_band = round_to_ielts_band(ta_score)
-
-    # 2. Coherence & Cohesion
-    cc_score = 4.8
-    if len(paragraphs) >= 3:
-        cc_score += 1.0
-    elif len(paragraphs) == 2:
-        cc_score += 0.5
-    if cohesive_hits >= 4:
-        cc_score += 1.2
-    elif cohesive_hits >= 2:
-        cc_score += 0.7
-    elif cohesive_hits >= 1:
-        cc_score += 0.3
-    cc_band = round_to_ielts_band(cc_score)
-
-    # 3. Lexical Resource
-    lr_score = 4.7
-    if avg_word_len >= 4.9 and unique_ratio >= 0.62:
-        lr_score += 1.8
-    elif avg_word_len >= 4.5 and unique_ratio >= 0.54:
-        lr_score += 1.1
-    elif unique_ratio >= 0.48:
-        lr_score += 0.5
-    if "very " in lower_clean:
-        lr_score -= 0.2
-    lr_band = round_to_ielts_band(lr_score)
-
-    # 4. Grammatical Range & Accuracy
-    gr_score = 4.8
-    subordinators = sum(1 for w in words if w in {"although", "whereas", "while", "because", "which", "since", "unless"})
-    if avg_sentence_len >= 15.0 and subordinators >= 2:
-        gr_score += 1.7
-    elif avg_sentence_len >= 11.0 and subordinators >= 1:
-        gr_score += 1.0
-    elif avg_sentence_len >= 8.0:
-        gr_score += 0.4
-    gr_band = round_to_ielts_band(gr_score)
-
-    overall_mid = round_to_ielts_band((ta_band + cc_band + lr_band + gr_band) / 4.0)
-    low, high, range_label = format_band_range(overall_mid, half_width=0.5)
-    line_fixes = _build_line_by_line_fixes(clean, min_words)
-
-    if brain_provider is not None:
-        try:
-            sys_p = (
-                "You are a strict IELTS Writing examiner. Return ONLY valid JSON with key "
-                "'line_fixes' (list of 1 to 4 objects: line_number, original, issue, improved)."
-            )
-            raw = await brain_provider.generate_response(
-                system_prompt=sys_p,
-                messages=[{"role": "user", "content": f"Task: {task['prompt']}\nEssay:\n{clean}"}],
-                max_tokens=400,
-            )
-            cleaned_json = raw.strip()
-            if "```json" in cleaned_json:
-                cleaned_json = cleaned_json.split("```json", 1)[1].split("```", 1)[0].strip()
-            elif "```" in cleaned_json:
-                cleaned_json = cleaned_json.split("```", 1)[1].split("```", 1)[0].strip()
-            parsed = json.loads(cleaned_json)
-            if isinstance(parsed.get("line_fixes"), list) and parsed["line_fixes"]:
-                valid = [
-                    {
-                        "line_number": int(f.get("line_number", idx + 1)),
-                        "original": str(f.get("original", "")),
-                        "issue": str(f.get("issue", "")),
-                        "improved": str(f.get("improved", "")),
-                    }
-                    for idx, f in enumerate(parsed["line_fixes"][:5])
-                    if f.get("issue") and f.get("improved")
-                ]
-                if valid:
-                    line_fixes = valid
-        except Exception:
-            pass
-
     below_min = word_count < min_words
     warning = (
         f"Under minimum word count ({word_count}/{min_words} words). Under-length penalties apply in real IELTS."
         if below_min
         else f"Meets minimum {min_words}-word target ({word_count} words)."
     )
+
+    criteria_keys = [ta_name, "coherence_and_cohesion", "lexical_resource", "grammatical_range_and_accuracy"]
+    marked = await rubric_score(
+        brain_provider,
+        skill="writing",
+        task_prompt=f"IELTS Writing Task {task_num} ({task['exam_type']}). Minimum {min_words} words.\n{task['prompt']}",
+        learner_text=clean,
+        criteria_keys=criteria_keys,
+        fix_original_key="original",
+    )
+    criteria = marked["criteria"]
+    if below_min:
+        # Real IELTS caps Task Achievement/Response for under-length answers.
+        cap = 5.0 if (min_words - word_count) / min_words > 0.2 else 6.0
+        criteria[ta_name]["band"] = min(criteria[ta_name]["band"], cap)
+        criteria[ta_name]["note"] = (criteria[ta_name]["note"] + " " + warning).strip()
+
+    overall_mid = round_to_ielts_band(sum(c["band"] for c in criteria.values()) / 4.0)
+    low, high, range_label = format_band_range(overall_mid, half_width=0.5)
+    for c in criteria.values():
+        c["range_label"] = format_band_range(c["band"], 0.5)[2]
+
+    line_fixes = [
+        {"line_number": idx + 1, "original": f["original"], "issue": f["issue"], "improved": f["improved"]}
+        for idx, f in enumerate(marked["fixes"])
+    ]
 
     return {
         "sufficient_evidence": True,
@@ -800,28 +679,7 @@ async def evaluate_writing_submission(
         "range_label": range_label,
         "overall_mid": overall_mid,
         "is_ai_estimate": True,
-        "criteria": {
-            ta_name: {
-                "band": ta_band,
-                "range_label": format_band_range(ta_band, 0.5)[2],
-                "note": warning,
-            },
-            "coherence_and_cohesion": {
-                "band": cc_band,
-                "range_label": format_band_range(cc_band, 0.5)[2],
-                "note": f"{len(paragraphs)} paragraph(s), {cohesive_hits} linking devices detected.",
-            },
-            "lexical_resource": {
-                "band": lr_band,
-                "range_label": format_band_range(lr_band, 0.5)[2],
-                "note": f"Lexical variety {unique_ratio:.2f}; avg word length {avg_word_len:.1f} chars.",
-            },
-            "grammatical_range_and_accuracy": {
-                "band": gr_band,
-                "range_label": format_band_range(gr_band, 0.5)[2],
-                "note": f"Avg sentence length {avg_sentence_len:.1f} words; {subordinators} complex clauses.",
-            },
-        },
+        "criteria": criteria,
         "line_fixes": line_fixes,
         "band8_sample": task["band8_sample"],
         "can_rewrite": True,

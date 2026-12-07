@@ -15,8 +15,10 @@ Rules enforced:
 """
 
 import json
+import os
 from pathlib import Path
 import re
+import struct
 from typing import Any, Optional
 
 from backend.engine.conversation import ConversationEngine
@@ -106,16 +108,73 @@ def load_listening_test(
     }
 
 
-async def synthesize_listening_part_audio(
+def listening_audio_dir() -> Path:
+    """Where finished Listening WAV files live (override with LISTENING_AUDIO_DIR)."""
+    override = os.environ.get("LISTENING_AUDIO_DIR")
+    return Path(override) if override else Path(__file__).resolve().parent.parent / "audio" / "listening"
+
+
+def listening_audio_path(test_id: str, part_number: int) -> Path:
+    if not re.fullmatch(r"[a-z0-9_\-]+", test_id):
+        raise ValueError(f"Invalid listening test id: {test_id}")
+    return listening_audio_dir() / f"{test_id}_part{int(part_number)}.wav"
+
+
+def _parse_wav(data: bytes) -> tuple[tuple[int, int, int], bytes]:
+    """Return ((channels, rate, bits), pcm). Tolerates streaming headers whose sizes are 0xFFFFFFFF."""
+    if data[:4] != b"RIFF" or data[8:12] != b"WAVE":
+        raise ValueError("TTS did not return a WAV file")
+    pos, fmt = 12, None
+    while pos + 8 <= len(data):
+        cid, size = data[pos : pos + 4], struct.unpack("<I", data[pos + 4 : pos + 8])[0]
+        body = pos + 8
+        if cid == b"fmt ":
+            channels, rate = struct.unpack("<HI", data[body + 2 : body + 8])
+            bits = struct.unpack("<H", data[body + 14 : body + 16])[0]
+            fmt = (channels, rate, bits)
+        elif cid == b"data":
+            if fmt is None:
+                raise ValueError("WAV data chunk before fmt chunk")
+            end = len(data) if size == 0xFFFFFFFF or body + size > len(data) else body + size
+            return fmt, data[body:end]
+        pos = body + size + (size & 1)
+    raise ValueError("WAV has no data chunk")
+
+
+def _join_wavs(parts: list[bytes], gap_seconds: float = 0.6) -> bytes:
+    fmt0: Optional[tuple[int, int, int]] = None
+    pcm_all = bytearray()
+    for raw in parts:
+        fmt, pcm = _parse_wav(raw)
+        if fmt0 is None:
+            fmt0 = fmt
+        elif fmt != fmt0:
+            raise ValueError(f"Inconsistent WAV formats: {fmt0} vs {fmt}")
+        pcm_all += pcm
+        channels, rate, bits = fmt
+        pcm_all += b"\x00" * (int(rate * gap_seconds) * channels * bits // 8)
+    assert fmt0 is not None
+    channels, rate, bits = fmt0
+    header = b"RIFF" + struct.pack("<I", 36 + len(pcm_all)) + b"WAVE"
+    header += b"fmt " + struct.pack("<IHHIIHH", 16, 1, channels, rate, rate * channels * bits // 8, channels * bits // 8, bits)
+    return header + b"data" + struct.pack("<I", len(pcm_all)) + bytes(pcm_all)
+
+
+async def build_listening_part_audio(
     test_id: str,
     part_number: int,
-    voice_provider: Any = None,
-) -> dict[str, Any]:
-    """Synthesize multi-voice dialogue/lecture lines for a Listening part via AI Plug Room.
+    voice_provider: Any,
+    on_wait: Optional[Any] = None,
+    force: bool = False,
+) -> Path:
+    """Synthesize one Listening part ONCE (multi-voice) and store it as a WAV file.
 
     Strictly respects the 200-char TTS chunk limit via `ConversationEngine._split_text`.
-    Falls back cleanly to segment scripts with `audio_available=False` if TTS is down/unaccepted.
+    Raises on any TTS failure: a half-built exam recording is never saved.
     """
+    out = listening_audio_path(test_id, part_number)
+    if out.exists() and not force:
+        return out
     path = LISTENING_DATA_DIR / f"{test_id}.json"
     if not path.exists():
         raise ValueError(f"Unknown listening test: {test_id}")
@@ -124,41 +183,20 @@ async def synthesize_listening_part_audio(
     if part is None:
         raise ValueError(f"Part {part_number} not found in {test_id}")
 
-    segments_audio: list[dict[str, Any]] = []
-    any_audio = False
+    wavs: list[bytes] = []
     for seg in part.get("segments", []):
         voice_id = VOICE_SLOT_TO_VOICE_ID.get(seg.get("voice_slot", "austin"), "austin")
-        chunks = ConversationEngine._split_text(seg["line"], max_chars=200)
-        audio_b64_list: list[str] = []
-        tts_error = ""
-        if voice_provider is not None:
-            import base64
-            for chunk in chunks:
-                try:
-                    audio_bytes = await voice_provider.synthesize(text=chunk, voice_id=voice_id)
-                    if audio_bytes:
-                        audio_b64_list.append(base64.b64encode(audio_bytes).decode("ascii"))
-                        any_audio = True
-                except Exception as exc:
-                    tts_error = str(exc)
-                    break
-
-        segments_audio.append({
-            "speaker": seg["speaker"],
-            "voice_id": voice_id,
-            "line": seg["line"],
-            "chunks_count": len(chunks),
-            "audio_base64": audio_b64_list,
-            "tts_error": tts_error,
-        })
-
-    return {
-        "test_id": test_id,
-        "part_number": part_number,
-        "title": part["title"],
-        "audio_available": any_audio,
-        "segments": segments_audio,
-    }
+        for chunk in ConversationEngine._split_text(seg["line"], max_chars=200):
+            result = await voice_provider.synthesize(text=chunk, voice_id=voice_id)
+            wavs.append(result.audio)
+    if not wavs:
+        raise ValueError(f"{test_id} part {part_number} has no segments to speak")
+    joined = _join_wavs(wavs)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    tmp = out.with_suffix(".tmp")
+    tmp.write_bytes(joined)
+    tmp.replace(out)
+    return out
 
 
 def _norm_answer(val: str) -> str:

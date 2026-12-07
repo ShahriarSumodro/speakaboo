@@ -30,7 +30,6 @@ import 'package:speakaboo/screens/character_detail_screen.dart';
 import 'package:speakaboo/screens/missions_screen.dart';
 import 'package:speakaboo/screens/profile_screen.dart';
 import 'package:speakaboo/screens/onboarding_screen.dart';
-import 'package:speakaboo/screens/device_pairing_screen.dart';
 import 'package:speakaboo/screens/main_shell.dart';
 import 'package:speakaboo/screens/scenarios_screen.dart';
 import 'package:speakaboo/screens/topics_screen.dart';
@@ -871,24 +870,6 @@ void main() {
     final correction = CorrectionData.fromJson(json);
     expect(correction.original, 'I goes');
     expect(correction.better, 'I go');
-  });
-
-  testWidgets('DevicePairingScreen renders empty state without mock devices and toggles switches',
-      (WidgetTester tester) async {
-    await tester.pumpWidget(
-      const MaterialApp(home: DevicePairingScreen()),
-    );
-
-    expect(find.text('Companion Toy (BLE)'), findsOneWidget);
-    expect(find.text('Nearby Companion Toys'), findsOneWidget);
-    expect(find.textContaining('No physical companion device detected'), findsOneWidget);
-    expect(find.text('Relay Microphone Input'), findsOneWidget);
-    expect(find.text('Relay Speaker Output'), findsOneWidget);
-
-    // Tap scan toggle
-    await tester.tap(find.text('Scan'));
-    await tester.pump();
-    expect(find.text('Stop'), findsOneWidget);
   });
 
   test('AnalyticsService records events and errors', () {

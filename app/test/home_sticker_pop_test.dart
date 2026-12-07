@@ -203,7 +203,7 @@ void main() {
         final image = await boundary.toImage(pixelRatio: 2.75);
         final byteData = await image.toByteData(format: ui.ImageByteFormat.png);
         if (byteData != null) {
-          final out = File('../design/after/$filename');
+          final out = File('../build/shots/$filename');
           out.parent.createSync(recursive: true);
           out.writeAsBytesSync(byteData.buffer.asUint8List());
         }
@@ -224,7 +224,7 @@ void main() {
           final image = await boundary.toImage(pixelRatio: 2.75);
           final byteData = await image.toByteData(format: ui.ImageByteFormat.png);
           if (byteData != null) {
-            final out = File('../design/after/home_v4_light_lower.png');
+            final out = File('../build/shots/home_v4_light_lower.png');
             out.parent.createSync(recursive: true);
             out.writeAsBytesSync(byteData.buffer.asUint8List());
           }

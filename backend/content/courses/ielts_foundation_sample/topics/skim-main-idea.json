@@ -1,0 +1,50 @@
+{
+  "id": "skim-main-idea",
+  "course_id": "ielts_foundation_sample",
+  "chapter_id": "ch1-reading",
+  "order": 2,
+  "skill": "reading",
+  "title": "Skimming for the Main Idea",
+  "title_bn": "মূল ভাব খুঁজে বের করা (স্কিমিং)",
+  "estimated_minutes": 10,
+  "review_status": "draft",
+  "source_ref": "original-mock",
+  "blocks": [
+    {
+      "id": "rule", "kind": "rule", "title": "Skim before you answer",
+      "body_md": "Skimming means reading **quickly** to understand the overall idea, not every word. Read the title, the first sentence of each paragraph, and the last sentence of the passage. This takes about one minute and tells you what the passage is *about*.",
+      "body_bn": "প্রতিটি শব্দ না পড়ে শিরোনাম, প্রতিটি অনুচ্ছেদের প্রথম বাক্য এবং শেষ বাক্য পড়ুন।"
+    },
+    {
+      "id": "tip", "kind": "tip", "title": "Main idea vs detail",
+      "body_md": "A **main idea** covers the whole paragraph or passage. A **detail** is one example or number inside it. If an answer option mentions only one example, it is probably a detail, not the main idea.",
+      "body_bn": ""
+    },
+    {
+      "id": "example", "kind": "example", "title": "Worked example",
+      "body_md": "Paragraph: *Many cities are planting trees along busy roads. Trees cool the air in summer, reduce noise, and help people feel calmer. In one study, residents of green streets reported better sleep.*\n\nMain idea: **Trees along roads bring several benefits to city life.** 'Better sleep' is only one detail.",
+      "body_bn": ""
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "g-main",
+      "type": "mcq",
+      "skill_tag": "main-idea",
+      "variants": [
+        {"id": "a", "passage": "Cycling to work is becoming popular in large cities. It saves money on fuel, keeps people fit, and avoids traffic jams. Some companies now offer showers and safe bike parking for staff.", "stem": "What is the main idea of the paragraph?", "options": ["Cycling to work has several advantages and is growing in popularity", "Companies should build more showers", "Fuel is very expensive", "Traffic jams are getting worse"], "answer": "Cycling to work has several advantages and is growing in popularity", "explanation": "The paragraph lists several benefits of cycling. The other options each mention just one detail."},
+        {"id": "b", "passage": "Learning a second language in childhood is often easier than in adulthood. Children copy sounds naturally and are less afraid of making mistakes. However, adults can learn faster in the beginning because they understand grammar rules.", "stem": "Which sentence best expresses the main idea?", "options": ["Children and adults learn languages in different ways", "Adults never learn languages well", "Children are afraid of mistakes", "Grammar rules are boring"], "answer": "Children and adults learn languages in different ways", "explanation": "The paragraph compares both groups. The other options are wrong or only one small detail."},
+        {"id": "c", "passage": "Public libraries are changing. Besides books, many now lend tools, host free classes, and offer quiet rooms for study. In some towns the library has become the centre of community life.", "stem": "What is the passage mostly about?", "options": ["How libraries are offering more than books", "Why books are disappearing", "The cost of free classes", "Quiet rooms in schools"], "answer": "How libraries are offering more than books", "explanation": "Tools, classes and study rooms are examples of the bigger idea: libraries now offer more than books."}
+      ]
+    },
+    {
+      "id": "g-technique",
+      "type": "fill",
+      "skill_tag": "skimming-technique",
+      "variants": [
+        {"id": "a", "stem": "When skimming, you read the first sentence of each ______ to find the topic.", "answer": "paragraph", "accepted": ["paragraphs"], "explanation": "Each paragraph usually opens with its topic sentence."},
+        {"id": "b", "stem": "Skimming means reading ______ to understand the general idea. (one word)", "answer": "quickly", "accepted": ["fast", "rapidly"], "explanation": "Skimming is fast reading for the overall idea, not word-by-word reading."}
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@ IELTS Speaking Routes (Parts 1, 2, 3, Learn vs. Mock, Mic Check, Read-Aloud, Rea
 
 import base64
 from typing import Optional
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, UploadFile
 from pydantic import BaseModel, Field
 
 from backend.engine.auth_token import (
@@ -76,6 +76,23 @@ async def fetch_speaking_hint(req: HintRequest):
     if not res["allowed"]:
         raise HTTPException(status_code=400, detail=res["reason"])
     return res
+
+
+@router.post("/transcribe")
+async def transcribe_speaking_audio(
+    audio: UploadFile = File(...),
+    audio_format: str = Form("wav"),
+):
+    """Speech-to-text for an IELTS Speaking answer recorded on the phone (real STT, no mocks)."""
+    audio_bytes = await audio.read()
+    if len(audio_bytes) < 2000:
+        raise HTTPException(status_code=400, detail="Recording is empty or too short. Hold the mic and speak.")
+    board = get_ai_switchboard()
+    try:
+        result = await board.ears.transcribe(audio_bytes, language="en", format=audio_format)
+    except Exception as exc:
+        raise HTTPException(status_code=502, detail=f"Speech recognition failed: {exc}") from exc
+    return {"transcript": result.text.strip(), "duration_seconds": result.duration_seconds}
 
 
 @router.post("/evaluate")

@@ -107,7 +107,7 @@ class AudioService extends ChangeNotifier {
   }
 
   /// Play audio from bytes and wait until playback completes (or times out).
-  Future<void> playAudio(Uint8List audioBytes) async {
+  Future<void> playAudio(Uint8List audioBytes, {Duration timeout = const Duration(seconds: 20)}) async {
     try {
       _state = AudioState.playing;
       notifyListeners();
@@ -126,7 +126,7 @@ class AudioService extends ChangeNotifier {
 
       await player.play(DeviceFileSource(path));
       await completer.future.timeout(
-        const Duration(seconds: 20),
+        timeout,
         onTimeout: () {
           sub.cancel();
         },

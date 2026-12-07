@@ -1,0 +1,13 @@
+{
+  "id": "ielts_foundation_sample",
+  "title": "IELTS Foundation (Sample Course)",
+  "title_bn": "আইইএলটিএস ফাউন্ডেশন (নমুনা কোর্স)",
+  "exam_type": "ielts",
+  "level": "band4-6",
+  "description": "Sample course used to build and test the app. Original mock-up content written for development; replace with your paraphrased book content via the pipeline.",
+  "license_note": "Original sample content. Not taken from any published book.",
+  "chapters": [
+    {"id": "ch1-reading", "title": "Chapter 1: Reading Skills", "title_bn": "অধ্যায় ১: রিডিং দক্ষতা", "order": 1},
+    {"id": "ch2-output", "title": "Chapter 2: Speaking & Writing Essentials", "title_bn": "অধ্যায় ২: স্পিকিং ও রাইটিং", "order": 2}
+  ]
+}

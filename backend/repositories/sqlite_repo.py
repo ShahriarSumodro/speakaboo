@@ -552,6 +552,23 @@ class SqliteRepository(BaseRepository):
                 FOREIGN KEY (user_id) REFERENCES users(id)
             );
 
+            -- v5: course progress (one row per answered question; everything adaptive is derived from this)
+            CREATE TABLE IF NOT EXISTS course_answers (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                course_id TEXT NOT NULL,
+                topic_id TEXT NOT NULL,
+                group_id TEXT NOT NULL,
+                variant_id TEXT NOT NULL,
+                correct INTEGER NOT NULL,
+                style TEXT NOT NULL DEFAULT '',
+                attempt_no INTEGER NOT NULL DEFAULT 1,
+                date TEXT NOT NULL,
+                created_at REAL NOT NULL,
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
+            CREATE INDEX IF NOT EXISTS idx_course_answers_user ON course_answers(user_id, course_id, created_at);
+
             -- v4 Phase 3.5: IELTS Reading Attempts & Passage Highlights/Notes
             CREATE TABLE IF NOT EXISTS reading_attempts (
                 id TEXT PRIMARY KEY,
@@ -1801,6 +1818,55 @@ class SqliteRepository(BaseRepository):
             rep["created_at"] = r["created_at"]
             out.append(rep)
         return out
+
+    # --- v5 Course progress ---
+    async def record_course_answer(
+        self,
+        user_id: str,
+        course_id: str,
+        topic_id: str,
+        group_id: str,
+        variant_id: str,
+        correct: bool,
+        style: str = "",
+    ) -> int:
+        """Store one answer. Returns attempt_no (how many times this learner has answered this variant)."""
+        import uuid
+
+        prior = self._conn.execute(
+            "SELECT COUNT(*) AS n FROM course_answers WHERE user_id = ? AND course_id = ? AND topic_id = ? "
+            "AND group_id = ? AND variant_id = ?",
+            (user_id, course_id, topic_id, group_id, variant_id),
+        ).fetchone()["n"]
+        self._conn.execute(
+            """
+            INSERT INTO course_answers (id, user_id, course_id, topic_id, group_id, variant_id, correct,
+                                        style, attempt_no, date, created_at)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (str(uuid.uuid4()), user_id, course_id, topic_id, group_id, variant_id, 1 if correct else 0,
+             style, int(prior) + 1, dhaka_today(), time.time()),
+        )
+        self._conn.commit()
+        return int(prior) + 1
+
+    async def get_course_answers(
+        self, user_id: str, course_id: str, topic_id: Optional[str] = None
+    ) -> List[Dict[str, Any]]:
+        sql = "SELECT * FROM course_answers WHERE user_id = ? AND course_id = ?"
+        args: list = [user_id, course_id]
+        if topic_id:
+            sql += " AND topic_id = ?"
+            args.append(topic_id)
+        rows = self._conn.execute(sql + " ORDER BY created_at ASC", args).fetchall()
+        return [{**dict(r), "correct": bool(r["correct"])} for r in rows]
+
+    async def count_ai_feature_uses(self, user_id: str, feature: str, date: Optional[str] = None) -> int:
+        row = self._conn.execute(
+            "SELECT COUNT(*) AS n FROM ai_cost_logs WHERE user_id = ? AND feature = ? AND date = ?",
+            (user_id, feature, date or dhaka_today()),
+        ).fetchone()
+        return int(row["n"])
 
     # --- IELTS Listening Plays-Once & Attempts (v4 Phase 3.4) ---
     async def get_listening_play_count(

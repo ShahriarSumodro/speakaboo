@@ -11,6 +11,7 @@ import '../config/theme.dart';
 import '../models/ielts_speaking_models.dart';
 import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
+import '../services/audio_service.dart';
 
 class IeltsSpeakingScreen extends StatefulWidget {
   const IeltsSpeakingScreen({super.key});
@@ -39,6 +40,10 @@ class _IeltsSpeakingScreenState extends State<IeltsSpeakingScreen> {
   Map<String, dynamic>? _micStatus;
   Map<String, dynamic>? _customSituation;
   bool _submitting = false;
+  bool _recording = false;
+  bool _transcribing = false;
+  final Stopwatch _recordWatch = Stopwatch();
+  double _answerSeconds = 0;
 
   @override
   void initState() {
@@ -151,6 +156,53 @@ class _IeltsSpeakingScreenState extends State<IeltsSpeakingScreen> {
     }
   }
 
+  /// Hold-free toggle: tap to start recording, tap again to stop and transcribe with real STT.
+  Future<void> _toggleRecording() async {
+    final audio = context.read<AudioService>();
+    final api = context.read<ApiService>();
+    final messenger = ScaffoldMessenger.of(context);
+    if (!_recording) {
+      final started = await audio.startRecording();
+      if (!mounted) return;
+      if (!started) {
+        messenger.showSnackBar(SnackBar(content: Text(audio.errorMessage ?? 'Could not start the microphone.')));
+        return;
+      }
+      _recordWatch
+        ..reset()
+        ..start();
+      setState(() => _recording = true);
+      return;
+    }
+    _recordWatch.stop();
+    final seconds = _recordWatch.elapsed.inMilliseconds / 1000.0;
+    setState(() {
+      _recording = false;
+      _transcribing = true;
+    });
+    final bytes = await audio.stopRecording();
+    if (bytes == null) {
+      if (mounted) {
+        setState(() => _transcribing = false);
+        messenger.showSnackBar(const SnackBar(content: Text('No audio was captured. Please try again.')));
+      }
+      return;
+    }
+    try {
+      final res = await api.transcribeIeltsSpeaking(audioBytes: bytes);
+      if (!mounted) return;
+      setState(() {
+        _transcriptCtrl.text = res.transcript;
+        _answerSeconds = res.durationSeconds > 0 ? res.durationSeconds : seconds;
+        _transcribing = false;
+      });
+    } catch (e) {
+      if (!mounted) return;
+      setState(() => _transcribing = false);
+      messenger.showSnackBar(SnackBar(content: Text('$e')));
+    }
+  }
+
   Future<void> _submitForEvaluation() async {
     if (_activeSet == null) return;
     final text = _transcriptCtrl.text.trim();
@@ -168,7 +220,7 @@ class _IeltsSpeakingScreenState extends State<IeltsSpeakingScreen> {
         mode: _mode,
         prompt: prompt,
         transcript: text,
-        durationSeconds: 60.0,
+        durationSeconds: _answerSeconds > 0 ? _answerSeconds : (text.split(RegExp(r'\s+')).length / 2.2).clamp(1.0, 300.0),
       );
       if (mounted) {
         setState(() {
@@ -355,13 +407,27 @@ class _IeltsSpeakingScreenState extends State<IeltsSpeakingScreen> {
                       ],
 
                       const SizedBox(height: 12),
+                      Center(
+                        child: FilledButton.icon(
+                          onPressed: _transcribing ? null : _toggleRecording,
+                          style: FilledButton.styleFrom(
+                            backgroundColor: _recording ? Colors.red : null,
+                            minimumSize: const Size(220, 56),
+                          ),
+                          icon: Icon(_recording ? Icons.stop_rounded : Icons.mic_rounded),
+                          label: Text(_transcribing
+                              ? 'Transcribing...'
+                              : (_recording ? 'Tap to stop & transcribe' : 'Tap to record your answer')),
+                        ),
+                      ),
+                      const SizedBox(height: 12),
                       TextField(
                         controller: _transcriptCtrl,
                         maxLines: 4,
                         decoration: const InputDecoration(
                           border: OutlineInputBorder(),
-                          labelText: 'Your Spoken Answer Transcript',
-                          hintText: 'Speak or enter your response to evaluate across all 4 criteria...',
+                          labelText: 'What we heard (you can fix any word)',
+                          hintText: 'Record your answer above — the transcript appears here.',
                         ),
                       ),
                       const SizedBox(height: 12),

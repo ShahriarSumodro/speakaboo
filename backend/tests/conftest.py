@@ -6,7 +6,10 @@ import os
 # Ensure test mode is enabled for automated unit tests so mock providers are permitted
 os.environ["TEST_MODE"] = "true"
 
+import tempfile
 import pytest
+
+os.environ.setdefault("LISTENING_AUDIO_DIR", tempfile.mkdtemp(prefix="speakaboo_listen_"))
 from fastapi.testclient import TestClient
 
 from backend.main import app

@@ -83,7 +83,8 @@ def test_listening_routes_mock_plays_once_audio_chunks_and_grading(monkeypatch):
         "mode": "mock",
     })
     assert play1.status_code == 200
-    assert len(play1.json()["segments"]) >= 5
+    assert play1.headers["content-type"] == "audio/wav"
+    assert play1.content[:4] == b"RIFF"
 
     play2 = client.post("/api/ielts-listening/part-audio", headers=headers, json={
         "test_id": "listen_set_1",

@@ -1,0 +1,50 @@
+{
+  "id": "speaking-part2-structure",
+  "course_id": "ielts_foundation_sample",
+  "chapter_id": "ch2-output",
+  "order": 1,
+  "skill": "speaking",
+  "title": "Speaking Part 2: Keep Talking for Two Minutes",
+  "title_bn": "স্পিকিং পার্ট ২: দুই মিনিট কথা চালিয়ে যাওয়া",
+  "estimated_minutes": 15,
+  "review_status": "draft",
+  "source_ref": "original-mock",
+  "blocks": [
+    {
+      "id": "rule", "kind": "rule", "title": "Use a simple 4-part shape",
+      "body_md": "In the one-minute preparation time, write 4 words, one for each part:\n\n1. **Setting**: what / who / when / where\n2. **Story**: what happened\n3. **Feelings**: how you felt and why\n4. **Meaning**: why it matters to you now\n\nIf you run out of ideas, move to the next part instead of stopping.",
+      "body_bn": "প্রস্তুতির এক মিনিটে ৪টি শব্দ লিখুন: কোথায়/কখন, কী ঘটল, কেমন লাগল, কেন গুরুত্বপূর্ণ।"
+    },
+    {
+      "id": "tip", "kind": "tip", "title": "Fluency beats perfect grammar",
+      "body_md": "A short pause to think is fine. Repeating the same word again and again is not. Use phrases like *'What I remember most is...'*, *'The reason is that...'*, *'Looking back...'* to keep going smoothly.",
+      "body_bn": ""
+    },
+    {
+      "id": "mistake", "kind": "mistake", "title": "Do not memorise a speech",
+      "body_md": "Memorised answers sound unnatural and examiners notice. Practise the *shape*, then speak freely about whatever the card asks.",
+      "body_bn": ""
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "g-opening",
+      "type": "mcq",
+      "skill_tag": "part2-structure",
+      "variants": [
+        {"id": "a", "stem": "Cue card: Describe a person who helped you. Which opening is best?", "options": ["My uncle helped me when I was preparing for my first job interview two years ago.", "Helping is good.", "I do not know who to talk about.", "My uncle."], "answer": "My uncle helped me when I was preparing for my first job interview two years ago.", "explanation": "It names who, what and when in one clear sentence, which gives you the setting and a story to continue."},
+        {"id": "b", "stem": "Cue card: Describe a place you visited. Which opening is best?", "options": ["I'd like to talk about a lake in Sylhet that I visited with my cousins last winter.", "Place is nice.", "I went there.", "There are many places in my country."], "answer": "I'd like to talk about a lake in Sylhet that I visited with my cousins last winter.", "explanation": "It gives place, people and time, and invites the next part of the story."},
+        {"id": "c", "stem": "You can only think of one more sentence. Which keeps you talking best?", "options": ["Looking back, that day taught me to ask for help earlier.", "That is all.", "I have nothing else.", "Yes."], "answer": "Looking back, that day taught me to ask for help earlier.", "explanation": "It links the story to the 'meaning' part and shows reflection, so you can add more detail naturally."}
+      ]
+    },
+    {
+      "id": "g-speak",
+      "type": "speak",
+      "skill_tag": "part2-practice",
+      "variants": [
+        {"id": "a", "stem": "Your turn: speak for 1-2 minutes.", "task_prompt": "Describe a time when you learned something useful from a friend. Say who the friend is, what you learned, how you learned it, and why it was useful."},
+        {"id": "b", "stem": "Your turn: speak for 1-2 minutes.", "task_prompt": "Describe a place in your city where you like to spend free time. Say where it is, what you do there, who you go with, and why you like it."}
+      ]
+    }
+  ]
+}

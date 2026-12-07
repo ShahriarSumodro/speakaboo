@@ -19,6 +19,7 @@ import re
 import struct
 from typing import Any, Optional
 
+from backend.engine.rubric_scoring import rubric_score
 from backend.engine.diagnostic import _is_nonsense_or_spam
 from backend.engine.ielts_band import format_band_range, round_to_ielts_band
 
@@ -414,148 +415,42 @@ async def evaluate_speaking_attempt(
             "band8_sample": "",
         }
 
-    # Heuristic baseline signals (also ensures eval consistency across 3 repeats)
-    sentences = [s.strip() for s in re.split(r"[.!?]+", clean) if s.strip()]
-    avg_sentence_len = word_count / max(1, len(sentences))
-    unique_ratio = len(set(words)) / word_count
-    avg_word_len = sum(len(w) for w in words) / word_count
-    lower_clean = clean.lower()
-    marker_hits = sum(1 for m in _DISCOURSE_MARKERS if m in lower_clean)
     dur_min = max(0.2, duration_seconds / 60.0)
     wpm = round(word_count / dur_min, 1)
 
-    # 1. Fluency & Coherence
-    fc_score = 4.6
-    if word_count >= (120 if part_norm == "part2" else 55):
-        fc_score += 1.6
-    elif word_count >= (80 if part_norm == "part2" else 35):
-        fc_score += 1.0
-    elif word_count >= (45 if part_norm == "part2" else 20):
-        fc_score += 0.5
-    if marker_hits >= 4:
-        fc_score += 1.5
-    elif marker_hits >= 2:
-        fc_score += 0.8
-    elif marker_hits >= 1:
-        fc_score += 0.4
-    if 85 <= wpm <= 165:
-        fc_score += 0.7
-    fc_band = round_to_ielts_band(fc_score)
-
-    # 2. Lexical Resource
-    lr_score = 4.5
-    if unique_ratio >= 0.68 and avg_word_len >= 5.0:
-        lr_score += 2.3
-    elif unique_ratio >= 0.62 and avg_word_len >= 4.6:
-        lr_score += 1.6
-    elif unique_ratio >= 0.54 and avg_word_len >= 4.2:
-        lr_score += 0.9
-    elif unique_ratio >= 0.45:
-        lr_score += 0.4
-    if marker_hits >= 3:
-        lr_score += 0.8
-    elif marker_hits >= 1:
-        lr_score += 0.3
-    if word_count >= 110:
-        lr_score += 0.6
-    lr_band = round_to_ielts_band(lr_score)
-
-    # 3. Grammatical Range & Accuracy
-    gr_score = 4.6
-    if avg_sentence_len >= 16.0 and len(sentences) >= 4:
-        gr_score += 2.2
-    elif avg_sentence_len >= 13.0 and len(sentences) >= 2:
-        gr_score += 1.4
-    elif avg_sentence_len >= 9.5:
-        gr_score += 0.8
-    elif avg_sentence_len >= 7.0:
-        gr_score += 0.4
-    subordinators = sum(1 for w in words if w in {"which", "although", "whereas", "because", "while", "since", "unless", "whenever", "though"})
-    if subordinators >= 3:
-        gr_score += 1.3
-    elif subordinators == 2:
-        gr_score += 0.8
-    elif subordinators == 1:
-        gr_score += 0.4
-    gr_band = round_to_ielts_band(gr_score)
+    criteria_keys = ["fluency_and_coherence", "lexical_resource", "grammatical_range_and_accuracy"]
+    marked = await rubric_score(
+        brain_provider,
+        skill="speaking",
+        task_prompt=f"IELTS Speaking {part_norm}. Question/cue card: {prompt or '(free topic)'}\n"
+        f"Spoken for {duration_seconds:.0f} seconds ({wpm:.0f} words per minute).",
+        learner_text=clean,
+        criteria_keys=criteria_keys,
+        fix_original_key="quote",
+        max_tokens=1000,
+    )
+    crit = marked["criteria"]
 
     # Overall mean over the 3 scored criteria (pronunciation strictly excluded!)
-    overall_center = round_to_ielts_band((fc_band + lr_band + gr_band) / 3.0)
+    overall_center = round_to_ielts_band(sum(c["band"] for c in crit.values()) / 3.0)
     low, high, range_label = format_band_range(overall_center, half_width=0.5)
-    quotes = _extract_user_quotes(clean, max_quotes=3)
 
-    # Deterministic fallback fixes + Band 8 rewrite (upgraded by brain_provider if live)
-    fixes = []
-    if marker_hits < 2:
-        fixes.append({
-            "quote": quotes[0] if quotes else clean[:60],
-            "issue": "Add clearer linking words (e.g., 'mainly because', 'on top of that', 'looking back').",
-            "improved": f"Honestly, {quotes[0] if quotes else 'this matters'} mainly because it built steady habits over time.",
-        })
-    if avg_word_len < 4.5 or unique_ratio < 0.60:
-        fixes.append({
-            "quote": quotes[-1] if quotes else clean[:60],
-            "issue": "Replace repeated simple words with natural Band 8 collocations.",
-            "improved": "Use precise expressions like 'practical turning point', 'consistent routine', or 'tangible progress'.",
-        })
-    if avg_sentence_len < 12.0:
-        fixes.append({
-            "quote": quotes[0] if quotes else clean[:60],
-            "issue": "Combine short separate clauses with 'which' or 'although'.",
-            "improved": "Try linking a main idea with its result using ', which gradually helped me feel far more confident.'",
-        })
-    if not fixes:
-        fixes.append({
-            "quote": quotes[0] if quotes else clean[:60],
-            "issue": "Add one concrete real-world detail or time contrast to lift toward Band 8.5.",
-            "improved": "Include a brief past-vs-present contrast (e.g., 'Whereas earlier I hesitated..., nowadays I can...').",
-        })
-    fixes = fixes[:3]
-
-    band8_sample = (
-        f"Looking at the question ({prompt or 'this topic'}), one clear approach is to combine steady daily effort "
-        "with honest self-review. Initially, I found staying consistent challenging because distractions kept breaking "
-        "my focus; however, once I scheduled short timed sessions, my accuracy improved noticeably. Looking back, "
-        "that simple adjustment proved to be a turning point in my confidence."
-    )
-
-    # Enrich fixes & Band 8 rewrite using brain_provider when connected (never throws on empty mock output)
-    if brain_provider is not None:
-        try:
-            sys_p = (
-                "You are an IELTS Speaking coach. Return ONLY valid JSON with keys: "
-                "'fixes' (list of 1 to 3 objects with quote, issue, improved) and "
-                "'band8_sample' (string ~75-110 words directly answering the prompt while staying faithful to the student's topic)."
-            )
-            usr_p = f"Part: {part_norm}\nPrompt: {prompt}\nStudent transcript: {clean}"
-            raw_ai = await brain_provider.generate_response(
-                system_prompt=sys_p,
-                messages=[{"role": "user", "content": usr_p}],
-                max_tokens=450,
-            )
-            cleaned_json = raw_ai.strip()
-            if "```json" in cleaned_json:
-                cleaned_json = cleaned_json.split("```json", 1)[1].split("```", 1)[0].strip()
-            elif "```" in cleaned_json:
-                cleaned_json = cleaned_json.split("```", 1)[1].split("```", 1)[0].strip()
-            parsed = json.loads(cleaned_json)
-            if isinstance(parsed.get("fixes"), list) and parsed["fixes"]:
-                valid_fixes = [
-                    {
-                        "quote": str(f.get("quote", quotes[0] if quotes else "")),
-                        "issue": str(f.get("issue", "")),
-                        "improved": str(f.get("improved", "")),
-                    }
-                    for f in parsed["fixes"][:3]
-                    if f.get("issue")
-                ]
-                if valid_fixes:
-                    fixes = valid_fixes
-            if isinstance(parsed.get("band8_sample"), str) and len(parsed["band8_sample"].split()) >= 35:
-                band8_sample = parsed["band8_sample"].strip()
-        except Exception:
-            # Deterministic coach rewrite already prepared cleanly above
-            pass
+    criteria_out: dict[str, Any] = {}
+    for key, c in crit.items():
+        criteria_out[key] = {
+            "scored": True,
+            "band": c["band"],
+            "range_label": format_band_range(c["band"], 0.5)[2],
+            "evidence": c["evidence"],
+            "note": c["note"],
+        }
+    criteria_out["pronunciation"] = {
+        "scored": False,
+        "band": None,
+        "range_label": "Not scored",
+        "evidence": [],
+        "note": "Pronunciation not scored — excluded until a pronunciation scoring provider is connected.",
+    }
 
     return {
         "sufficient_evidence": True,
@@ -572,38 +467,9 @@ async def evaluate_speaking_attempt(
             f"AI practice estimate ({word_count} words, {wpm:.0f} WPM). "
             "Pronunciation not scored — range reflects Fluency & Coherence, Lexical Resource, and Grammar only."
         ),
-        "criteria": {
-            "fluency_and_coherence": {
-                "scored": True,
-                "band": fc_band,
-                "range_label": format_band_range(fc_band, 0.5)[2],
-                "evidence": quotes[:2],
-                "note": f"Detected {marker_hits} discourse connectors across {len(sentences)} turns/sentences.",
-            },
-            "lexical_resource": {
-                "scored": True,
-                "band": lr_band,
-                "range_label": format_band_range(lr_band, 0.5)[2],
-                "evidence": quotes[:1],
-                "note": f"Lexical variety ratio {unique_ratio:.2f} (avg word length {avg_word_len:.1f} chars).",
-            },
-            "grammatical_range_and_accuracy": {
-                "scored": True,
-                "band": gr_band,
-                "range_label": format_band_range(gr_band, 0.5)[2],
-                "evidence": quotes[-1:] if quotes else [],
-                "note": f"Average clause/sentence span {avg_sentence_len:.1f} words ({subordinators} complex subordinators).",
-            },
-            "pronunciation": {
-                "scored": False,
-                "band": None,
-                "range_label": "Not scored",
-                "evidence": [],
-                "note": "Pronunciation not scored — excluded until a pronunciation scoring provider is connected.",
-            },
-        },
-        "fixes": fixes,
-        "band8_sample": band8_sample,
+        "criteria": criteria_out,
+        "fixes": marked["fixes"],
+        "band8_sample": marked["band8_sample"],
         "can_retry": True,
     }
 

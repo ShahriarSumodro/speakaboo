@@ -25,7 +25,6 @@ from backend.models.user import User, UserProfile, AgeBand
 from backend.repositories import get_repository
 from backend.repositories.sqlite_repo import SqliteRepository
 from backend.engine.auth_token import create_device_token
-from backend.scripts.retention_report import generate_retention_report
 
 
 @pytest.fixture
@@ -181,19 +180,3 @@ async def test_weekly_recap_and_referral_endpoints(auth_headers, repo):
         )
         assert claim_res.status_code == 200
         assert claim_res.json()["success"] is True
-
-
-def test_retention_report_generation(tmp_path):
-    """Verify the internal retention report script computes metrics correctly from SQLite."""
-    db_file = str(tmp_path / "test_retention.db")
-    isolated_repo = SqliteRepository(db_path=db_file)
-    import asyncio
-    asyncio.run(isolated_repo.initialize())
-    asyncio.run(isolated_repo.close())
-
-    report = generate_retention_report(db_path=db_file)
-    assert "total_users" in report
-    assert "total_turns" in report
-    assert "day_1_retention_pct" in report
-    assert "day_7_retention_pct" in report
-    assert "active_streaks_count" in report

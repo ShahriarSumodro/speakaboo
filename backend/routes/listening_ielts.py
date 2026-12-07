@@ -3,7 +3,7 @@ IELTS Listening Routes (4 Parts, 40 Questions, Plays Once in Mock Mode, Multi-Vo
 """
 
 from typing import Dict, Optional
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException, Query, Response
 from pydantic import BaseModel, Field
 
 from backend.engine.auth_token import (
@@ -15,7 +15,7 @@ from backend.engine.ielts_listening import (
     grade_listening_submission,
     list_listening_tests,
     load_listening_test,
-    synthesize_listening_part_audio,
+    build_listening_part_audio,
 )
 from backend.providers.registry import get_ai_switchboard
 from backend.repositories import get_repository
@@ -77,11 +77,20 @@ async def get_listening_part_audio(
             await repo.increment_listening_play_count(target_user, req.test_id, req.part_number)
 
     switchboard = get_ai_switchboard()
-    return await synthesize_listening_part_audio(
-        test_id=req.test_id,
-        part_number=req.part_number,
-        voice_provider=switchboard.voice,
-    )
+    try:
+        wav_path = await build_listening_part_audio(
+            test_id=req.test_id,
+            part_number=req.part_number,
+            voice_provider=switchboard.voice,
+        )
+    except ValueError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+    except Exception as exc:
+        raise HTTPException(
+            status_code=503,
+            detail=f"Listening audio is not ready yet ({exc}). Run scripts/build_listening_audio.py or try again later.",
+        ) from exc
+    return Response(content=wav_path.read_bytes(), media_type="audio/wav")
 
 
 @router.post("/grade")
