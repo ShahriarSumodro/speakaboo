@@ -28,7 +28,6 @@ import 'package:speakaboo/screens/talk_screen.dart';
 import 'package:speakaboo/screens/characters_screen.dart';
 import 'package:speakaboo/screens/character_detail_screen.dart';
 import 'package:speakaboo/screens/profile_screen.dart';
-import 'package:speakaboo/screens/onboarding_screen.dart';
 import 'package:speakaboo/screens/main_shell.dart';
 import 'package:speakaboo/screens/shadowing_screen.dart';
 import 'package:speakaboo/screens/vocabulary_screen.dart';
@@ -435,41 +434,6 @@ void main() {
 
     expect(find.text('Vocabulary Notebook'), findsOneWidget);
     expect(find.text('Parent Dashboard'), findsNothing);
-  });
-
-  testWidgets('OnboardingScreen displays level options and start button',
-      (WidgetTester tester) async {
-    bool finished = false;
-    final mockClient = MockClient((request) async => http.Response('{}', 200));
-    final api = ApiService(baseUrl: 'http://localhost:8000', client: mockClient);
-    final auth = AuthProvider(api: api);
-    addTearDown(auth.dispose);
-
-    await tester.pumpWidget(
-      MultiProvider(
-        providers: [
-          Provider<ApiService>.value(value: api),
-          ChangeNotifierProvider<AuthProvider>.value(value: auth),
-        ],
-        child: MaterialApp(
-          home: OnboardingScreen(onFinish: () => finished = true),
-        ),
-      ),
-    );
-
-    expect(find.textContaining('Welcome to'), findsOneWidget);
-    expect(find.text('Child (6-12)'), findsNothing);
-    expect(find.text('Student (16-18)'), findsOneWidget);
-    expect(find.text('Adult (18+)'), findsOneWidget);
-    expect(find.text('IELTS Academic (Band 8+)'), findsOneWidget);
-    expect(find.textContaining('Beginner'), findsOneWidget);
-    expect(find.textContaining('Intermediate'), findsOneWidget);
-    expect(find.textContaining('Advanced'), findsOneWidget);
-
-    await tester.ensureVisible(find.text('Start Speaking Practice'));
-    await tester.pump(const Duration(milliseconds: 200));
-    await tester.tap(find.text('Start Speaking Practice'));
-    expect(finished, isTrue);
   });
 
   testWidgets('HintSheet renders sentence starter, model answer, and vocabulary',

@@ -1,0 +1,201 @@
+{
+  "id": "matching-headings",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch1-reading",
+  "order": 1,
+  "skill": "reading",
+  "title": "Mastering Matching Headings: Find the Core Idea",
+  "title_bn": "শিরোনাম মিলানো: মূল ধারণা খুঁজে বের করা",
+  "estimated_minutes": 20,
+  "review_status": "ai_checked",
+  "source_ref": "pages 0-0",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "rule-1",
+      "kind": "rule",
+      "title": "Focus on the Main Idea, Not Details",
+      "body_md": "When matching headings, your goal is to identify the **central theme** of the paragraph, not a specific fact or example mentioned within it. A correct heading summarizes the entire section. If a heading describes only one sentence or a minor detail, it is incorrect, even if the words appear in the text. Always ask: 'What is this paragraph primarily about?'",
+      "body_bn": "শিরোনাম মিলানোর সময় আপনার লক্ষ্য হওয়া উচিত প্যারাগ্রাফের কেন্দ্রীয় বিষয়বস্তু চিহ্নিত করা, কোনো নির্দিষ্ট তথ্য বা উদাহরণ নয়।"
+    },
+    {
+      "id": "example-1",
+      "kind": "example",
+      "title": "Analyzing a Sample Paragraph",
+      "body_md": "**Paragraph:** 'The invention of the printing press in the 15th century revolutionized how information was shared. Before this device, books were copied by hand, making them rare and expensive. After its introduction, knowledge spread rapidly across Europe, leading to a surge in literacy rates and scientific discovery.'\n\n**Possible Headings:**\nA. The Cost of Books\nB. The Impact of the Printing Press\nC. Hand-Copying Techniques\n\n**Analysis:** Option A mentions 'cost,' which is a detail. Option C mentions 'hand-copying,' which is a pre-invention detail. Option B captures the main idea: the overall effect of the new technology. Therefore, **B** is the correct answer.",
+      "body_bn": ""
+    },
+    {
+      "id": "mistake-1",
+      "kind": "mistake",
+      "title": "Avoiding the 'Word Trap'",
+      "body_md": "A common error is choosing a heading because it contains words found in the paragraph. Test makers often create 'distractor' headings that use similar vocabulary but describe a different concept. For instance, if a paragraph discusses 'pollution from factories,' a heading like 'Factory Safety Measures' might look tempting because of the word 'factory,' but it is wrong because the paragraph is not about safety. Always check if the **concept** matches, not just the words.",
+      "body_bn": ""
+    },
+    {
+      "id": "tip-1",
+      "kind": "tip",
+      "title": "The First and Last Sentence Strategy",
+      "body_md": "To save time, read the **first sentence** (often the topic sentence) and the **last sentence** (often the conclusion) of each paragraph first. These two sentences usually contain the main idea. If you are still unsure, skim the middle sentences for supporting details. This method helps you eliminate incorrect options quickly before reading the entire text in detail.",
+      "body_bn": ""
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "qg-1",
+      "type": "mcq",
+      "skill_tag": "main-idea-identification",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Choose the best heading for the following paragraph.",
+          "passage": "Urbanization has led to a significant increase in traffic congestion in major cities. As more people move to urban centers for jobs, the number of vehicles on the road rises sharply. This results in longer commute times and higher levels of air pollution, affecting the health of residents.",
+          "options": [
+            "The Benefits of City Living",
+            "Consequences of Rapid Urban Growth",
+            "How to Reduce Car Usage",
+            "The History of Traffic Lights"
+          ],
+          "answer": "Consequences of Rapid Urban Growth",
+          "accepted": [],
+          "explanation": "The paragraph describes negative outcomes (congestion, pollution) resulting from people moving to cities, which aligns with 'Consequences of Rapid Urban Growth.'",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Select the most appropriate title for this text.",
+          "passage": "Remote work has become a standard practice in many tech companies. Employees no longer need to commute to an office, saving time and reducing stress. This shift has also allowed firms to hire talent from different countries, expanding their global reach without increasing office space costs.",
+          "options": [
+            "The Decline of the Office",
+            "Advantages of Working from Home",
+            "How to Hire International Staff",
+            "Stress Management Techniques"
+          ],
+          "answer": "Advantages of Working from Home",
+          "accepted": [],
+          "explanation": "The text lists positive aspects like saving time, reducing stress, and expanding reach, which are all advantages of remote work.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Which heading best summarizes the main point of the paragraph?",
+          "passage": "The introduction of renewable energy sources, such as solar and wind power, has reduced dependence on fossil fuels. This transition helps lower carbon emissions and stabilizes energy prices in the long term. Consequently, many governments are investing heavily in green infrastructure to meet climate goals.",
+          "options": [
+            "The High Cost of Solar Panels",
+            "The Role of Fossil Fuels in the Economy",
+            "Benefits of Renewable Energy Adoption",
+            "Government Spending on Roads"
+          ],
+          "answer": "Benefits of Renewable Energy Adoption",
+          "accepted": [],
+          "explanation": "The paragraph focuses on the positive effects (reduced dependence, lower emissions, stable prices) of using renewable energy.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "qg-2",
+      "type": "mcq",
+      "skill_tag": "distractor-avoidance",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Match the heading to the paragraph, avoiding options that mention specific details only.",
+          "passage": "The human brain is composed of billions of neurons that communicate through electrical signals. These connections allow us to process information, form memories, and control bodily functions. Damage to specific areas of the brain can result in various neurological disorders, highlighting the complexity of this organ.",
+          "options": [
+            "Treating Neurological Disorders",
+            "The Structure and Function of the Brain",
+            "How Neurons Generate Electricity",
+            "Memory Loss in the Elderly"
+          ],
+          "answer": "The Structure and Function of the Brain",
+          "accepted": [],
+          "explanation": "The paragraph explains what the brain is made of and what it does. Options A, C, and D focus on specific details or treatments, not the overall main idea.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Identify the correct heading for the following text.",
+          "passage": "The Great Barrier Reef is the world's largest coral reef system. It is home to a vast array of marine life, including fish, turtles, and sharks. However, rising ocean temperatures and pollution are threatening its survival, leading to widespread coral bleaching events in recent years.",
+          "options": [
+            "Types of Fish in the Ocean",
+            "Threats to the Great Barrier Reef",
+            "How to Dive Safely",
+            "The Economic Value of Coral"
+          ],
+          "answer": "Threats to the Great Barrier Reef",
+          "accepted": [],
+          "explanation": "While the first sentence introduces the reef, the bulk of the paragraph discusses the dangers (temperature, pollution, bleaching) it faces.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Choose the heading that captures the primary focus of the paragraph.",
+          "passage": "Social media platforms have changed how people communicate and consume news. Users can share opinions instantly and connect with others globally. However, this constant connectivity has been linked to increased feelings of anxiety and isolation among young adults, who often compare their lives to curated online images.",
+          "options": [
+            "The History of the Internet",
+            "Negative Psychological Effects of Social Media",
+            "How to Create a Profile",
+            "Global Communication Networks"
+          ],
+          "answer": "Negative Psychological Effects of Social Media",
+          "accepted": [],
+          "explanation": "The paragraph starts with a general statement but focuses on the negative impact (anxiety, isolation) on mental health, making this the main idea.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "qg-3",
+      "type": "mcq",
+      "skill_tag": "first-last-sentence-strategy",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Using the first and last sentences, determine the best heading.",
+          "passage": "The industrial revolution marked a major turning point in human history. It shifted economies from agrarian and handicraft-based to machine manufacturing. This transformation led to urbanization, the rise of the middle class, and significant changes in social structures that persist today.",
+          "options": [
+            "Agricultural Practices in the 18th Century",
+            "The Social and Economic Impact of Industrialization",
+            "How Machines Are Built",
+            "The Life of a Factory Worker"
+          ],
+          "answer": "The Social and Economic Impact of Industrialization",
+          "accepted": [],
+          "explanation": "The first sentence introduces the topic, and the last sentence summarizes the lasting social and economic changes, confirming the main idea.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Select the heading that best fits the paragraph's main theme.",
+          "passage": "Dietary habits play a crucial role in maintaining long-term health. Consuming a balanced diet rich in fruits, vegetables, and whole grains can prevent chronic diseases such as diabetes and heart conditions. Conversely, a diet high in processed foods and sugar is associated with obesity and other health risks.",
+          "options": [
+            "The Taste of Whole Grains",
+            "The Relationship Between Diet and Health",
+            "How to Cook Vegetables",
+            "The Cost of Healthy Food"
+          ],
+          "answer": "The Relationship Between Diet and Health",
+          "accepted": [],
+          "explanation": "The first sentence states the importance of diet for health, and the last sentence contrasts healthy and unhealthy effects, supporting the main theme of the diet-health link.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Identify the most suitable heading for the text below.",
+          "passage": "The concept of 'slow travel' has gained popularity among tourists who wish to experience destinations more deeply. Instead of rushing through multiple cities, travelers stay in one location for a longer period. This approach allows for a better understanding of local culture and reduces the environmental impact of frequent flights.",
+          "options": [
+            "The Environmental Cost of Flying",
+            "The Philosophy and Benefits of Slow Travel",
+            "How to Pack for a Trip",
+            "Popular Tourist Destinations"
+          ],
+          "answer": "The Philosophy and Benefits of Slow Travel",
+          "accepted": [],
+          "explanation": "The first sentence introduces the concept, and the last sentence highlights the benefits (cultural understanding, lower impact), defining the main idea.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}

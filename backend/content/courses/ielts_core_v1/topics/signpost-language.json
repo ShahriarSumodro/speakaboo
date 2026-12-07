@@ -1,0 +1,192 @@
+{
+  "id": "signpost-language",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch2-listening",
+  "order": 4,
+  "skill": "listening",
+  "title": "Signpost Language in Lectures",
+  "title_bn": "লেকচারে সাইনপোস্ট ভাষা",
+  "estimated_minutes": 20,
+  "review_status": "ai_checked",
+  "source_ref": "pages 0-0",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "rule",
+      "title": "Definition of signpost expressions",
+      "body_md": "Signpost words are short phrases that tell listeners when a speaker is starting a new point, showing contrast, or wrapping up. Examples include *firstly*, *however*, *in contrast*, and *to sum up*. Recognising them helps you follow the structure of a lecture.",
+      "body_bn": "সাইনপোস্ট শব্দগুলো শোনার সময় বক্তা কোন দিক পরিবর্তন করছে তা জানায়।"
+    },
+    {
+      "id": "b2",
+      "kind": "example",
+      "title": "Sample lecture excerpt",
+      "body_md": "\"Firstly, the experiment measured temperature. However, the results were inconsistent. In contrast, the control group showed stable readings. To sum up, the data suggest a need for further study.\"",
+      "body_bn": ""
+    },
+    {
+      "id": "b3",
+      "kind": "mistake",
+      "title": "Common error",
+      "body_md": "Learners often place *however* in the middle of a sentence without a semicolon, which can blur the contrast signal. Correct: \"The sample was large; however, the variance remained high.\"",
+      "body_bn": ""
+    },
+    {
+      "id": "b4",
+      "kind": "tip",
+      "title": "Listening tip",
+      "body_md": "When you hear a signpost word, pause briefly and note the type of information it introduces – first point, contrast, or summary. This habit improves note‑taking and answer accuracy.",
+      "body_bn": ""
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "g1",
+      "type": "mcq",
+      "skill_tag": "listening",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "In the short talk, what does the word 'firstly' indicate?",
+          "passage": "Firstly, the researcher explains the method used in the study.",
+          "options": [
+            "A) introducing the first point",
+            "B) giving an example",
+            "C) concluding the talk"
+          ],
+          "answer": "A) introducing the first point",
+          "accepted": [],
+          "explanation": "The phrase 'firstly' appears at the start, signalling the first item.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "What does 'firstly' signal in the following sentence?",
+          "passage": "Firstly, we will examine the data trends over the past decade.",
+          "options": [
+            "A) introducing the first point",
+            "B) presenting a contrast",
+            "C) summarising the argument"
+          ],
+          "answer": "A) introducing the first point",
+          "accepted": [],
+          "explanation": "'Firstly' marks the opening of the initial point in the passage.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Identify the function of 'firstly' in this excerpt.",
+          "passage": "Firstly, the speaker outlines the problem that needs solving.",
+          "options": [
+            "A) introducing the first point",
+            "B) offering a solution",
+            "C) ending the discussion"
+          ],
+          "answer": "A) introducing the first point",
+          "accepted": [],
+          "explanation": "The word 'firstly' is used to start the first listed idea.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "mcq",
+      "skill_tag": "listening",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "What does 'however' convey in the sentence below?",
+          "passage": "The results were promising; however, further testing is required.",
+          "options": [
+            "A) a contrast or exception",
+            "B) a summary",
+            "C) the first step"
+          ],
+          "answer": "A) a contrast or exception",
+          "accepted": [],
+          "explanation": "'However' follows a semicolon and introduces a contrasting idea.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "In the excerpt, the phrase 'however' signals what?",
+          "passage": "The budget is limited; however, we can still achieve the goal.",
+          "options": [
+            "A) a contrast or exception",
+            "B) a conclusion",
+            "C) an example"
+          ],
+          "answer": "A) a contrast or exception",
+          "accepted": [],
+          "explanation": "The use of 'however' after a clause shows a contrasting point.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "What is the purpose of 'however' in this passage?",
+          "passage": "The weather was sunny; however, the event was postponed.",
+          "options": [
+            "A) a contrast or exception",
+            "B) an introduction",
+            "C) a summary"
+          ],
+          "answer": "A) a contrast or exception",
+          "accepted": [],
+          "explanation": "'However' indicates a shift from the expected outcome, creating contrast.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "mcq",
+      "skill_tag": "listening",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "What role does 'to sum up' play in the following line?",
+          "passage": "To sum up, the study confirms the hypothesis.",
+          "options": [
+            "A) to give a final summary",
+            "B) to introduce a new idea",
+            "C) to show contrast"
+          ],
+          "answer": "A) to give a final summary",
+          "accepted": [],
+          "explanation": "'To sum up' appears at the end, signalling a summary of the discussion.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Identify the function of 'to sum up' in this sentence.",
+          "passage": "To sum up, we have identified three main challenges.",
+          "options": [
+            "A) to give a final summary",
+            "B) to start a new point",
+            "C) to present an example"
+          ],
+          "answer": "A) to give a final summary",
+          "accepted": [],
+          "explanation": "The phrase 'to sum up' introduces the concluding overview.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "What does 'to sum up' indicate here?",
+          "passage": "To sum up, the findings suggest further research is needed.",
+          "options": [
+            "A) to give a final summary",
+            "B) to contrast earlier data",
+            "C) to list the first item"
+          ],
+          "answer": "A) to give a final summary",
+          "accepted": [],
+          "explanation": "'To sum up' signals that the speaker is summarising the main points.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}

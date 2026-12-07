@@ -1,0 +1,163 @@
+{
+  "id": "spelling-and-numbers",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch2-listening",
+  "order": 5,
+  "skill": "listening",
+  "title": "Spelling, Numbers and Plurals",
+  "title_bn": "বানান, সংখ্যা এবং বহুবচন",
+  "estimated_minutes": 15,
+  "review_status": "draft",
+  "source_ref": "pages 0-0",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "rule-1",
+      "kind": "rule",
+      "title": "Distinguish Similar Sounds",
+      "body_md": "In the Listening section, you must write exactly what you hear. Do not rely on context alone. For example, the letter 'E' and the letter 'I' sound very similar, and the number 15 sounds close to 50. Always listen for the specific vowel sound or the tens digit to avoid these common traps.",
+      "body_bn": "লিসেনিং সেকশনে আপনি যা শুনছেন তা ঠিকভাবে লিখতে হবে। শুধু প্রেক্ষাপটের ওপর নির্ভর করবেন না। যেমন, 'E' এবং 'I' বর্ণ দুটির উচ্চারণ খুব কাছাকাছি, এবং ১৫ ও ৫০ সংখ্যা দুটির শব্দও মিলে যায়। এই ভুল এড়াতে সর্বদা নির্দিষ্ট স্বরধ্বনি বা দশকের সংখ্যার ওপর মনোযোগ দিন।"
+    },
+    {
+      "id": "example-1",
+      "kind": "example",
+      "title": "Singular vs. Plural Nouns",
+      "body_md": "If the speaker says 'two apples', you must write 'apples' with an 's'. If you write 'apple', it is marked wrong. Similarly, if the speaker says 'the children are playing', the answer is 'children', not 'child'. Always check if the noun is singular or plural based on the quantity mentioned.",
+      "body_bn": "যদি স্পিকার 'two apples' বলেন, তবে আপনাকে 'apples' লিখতে হবে, 's' সহ। যদি আপনি 'apple' লেখেন, তবে তা ভুল হিসেবে গণ্য হবে। একইভাবে, যদি স্পিকার 'the children are playing' বলেন, তবে উত্তর হবে 'children', 'child' নয়। উল্লেখিত পরিমাণের ভিত্তিতে বস্তুটি একবচন নাকি বহুবচন তা সর্বদা যাচাই করুন।"
+    },
+    {
+      "id": "mistake-1",
+      "kind": "mistake",
+      "title": "The 'Fifty' vs 'Fifteen' Trap",
+      "body_md": "Many learners confuse 15 and 50 because the sounds are similar. In a phone number or address, 'fifteen' ends with a clear 'teen' sound, while 'fifty' ends with a 'ty' sound. If the speaker says 'My room is 50', writing '15' will lose you the point. Listen for the ending sound carefully.",
+      "body_bn": "অনেক শিক্ষার্থী ১৫ এবং ৫০ সংখ্যা দুটি বিভ্রান্ত করেন কারণ শব্দগুলো মিলে যায়। ফোন নম্বর বা ঠিকানায়, 'fifteen' শব্দের শেষে পরিষ্কার 'teen' শব্দ থাকে, আর 'fifty' শব্দের শেষে 'ty' শব্দ থাকে। যদি স্পিকার 'My room is 50' বলেন, তবে '15' লেখলে আপনি পয়েন্ট হারাবেন। শেষের শব্দের ওপর সতর্কভাবে কান দেন।"
+    },
+    {
+      "id": "tip-1",
+      "kind": "tip",
+      "title": "Check Your Spelling",
+      "body_md": "Before the recording ends, use the remaining time to check your answers. Look for missing letters, especially the final 's' in plurals. Also, verify if you have written the correct letter name. For instance, ensure you did not write 'eye' instead of 'I' when asked for a letter.",
+      "body_bn": "রেকর্ডিং শেষ হওয়ার আগে, অবশিষ্ট সময় ব্যবহার করে আপনার উত্তরগুলো পরীক্ষা করুন। বহুবচনে শেষের 's' সহ অনুপস্থিত অক্ষরগুলোর খোঁজ নিন। এছাড়া, আপনি সঠিক বর্ণের নাম লিখেছেন কিনা তা যাচাই করুন। যেমন, বর্ণের জন্য জিজ্ঞাসা করা হলে 'I' এর বদলে 'eye' লিখেননি কিনা তা নিশ্চিত হোন।"
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "qg-1",
+      "type": "mcq",
+      "skill_tag": "listening-phonics",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Listen to the transcript. Which letter is mentioned?",
+          "passage": "The code for the gate is E, not I. Please check again.",
+          "options": [
+            "E",
+            "I",
+            "B"
+          ],
+          "answer": "E",
+          "accepted": [],
+          "explanation": "The transcript explicitly states 'The code... is E, not I', identifying the letter as E.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Listen to the transcript. Which letter is mentioned?",
+          "passage": "Your registration number starts with the letter I, not E. Do not confuse them.",
+          "options": [
+            "I",
+            "E",
+            "L"
+          ],
+          "answer": "I",
+          "accepted": [],
+          "explanation": "The speaker clarifies that the number starts with 'I' and warns against confusing it with 'E'.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Listen to the transcript. Which letter is mentioned?",
+          "passage": "The password contains the letter B. It is not the letter D.",
+          "options": [
+            "B",
+            "D",
+            "P"
+          ],
+          "answer": "B",
+          "accepted": [],
+          "explanation": "The transcript directly identifies the letter as 'B' and distinguishes it from 'D'.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "qg-2",
+      "type": "fill",
+      "skill_tag": "listening-numbers",
+      "variants": [
+        {
+          "id": "b",
+          "stem": "Complete the sentence with the correct number.",
+          "passage": "The room number is fifty. It is not fifteen. Please write 50.",
+          "options": [],
+          "answer": "50",
+          "accepted": [
+            "fifty"
+          ],
+          "explanation": "The speaker states the room number is 'fifty' and explicitly rejects 'fifteen'.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Complete the sentence with the correct number.",
+          "passage": "The ticket price is twenty-five dollars. Do not write twenty.",
+          "options": [],
+          "answer": "25",
+          "accepted": [
+            "twenty-five",
+            "twenty five"
+          ],
+          "explanation": "The transcript specifies the price as 'twenty-five dollars' and warns against writing 'twenty'.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "qg-3",
+      "type": "fill",
+      "skill_tag": "listening-plurals",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Complete the sentence with the correct noun form.",
+          "passage": "I bought three apples from the market. They were fresh.",
+          "options": [],
+          "answer": "apples",
+          "accepted": [],
+          "explanation": "The quantity 'three' indicates a plural noun, so 'apples' is correct, not 'apple'.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Complete the sentence with the correct noun form.",
+          "passage": "The two children are playing in the garden. They are happy.",
+          "options": [],
+          "answer": "children",
+          "accepted": [],
+          "explanation": "The quantity 'two' requires the plural form 'children', not the singular 'child'.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Complete the sentence with the correct noun form.",
+          "passage": "She has five cats. They are all black.",
+          "options": [],
+          "answer": "cats",
+          "accepted": [],
+          "explanation": "The quantity 'five' necessitates the plural noun 'cats', not the singular 'cat'.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}

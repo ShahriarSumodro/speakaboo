@@ -1,15 +1,22 @@
-/// Onboarding screen with IELTS Academic/General track selection, target band,
-/// exam date, daily minutes, Bangla toggle, try-before-signup entry, and 4-skill diagnostic.
+/// First-run onboarding: goal, exam date, then a real spoken answer with an instant band estimate.
+///
+/// Three short steps (under two minutes):
+///   1. Which IELTS and what target band?
+///   2. When is your exam, and how many minutes a day?
+///   3. Say one Part 1 answer: real microphone + speech-to-text + AI marking, with one concrete upgrade.
+/// The speaking step can be skipped. The estimate is honest: a range, not an official score.
 library;
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import '../config/theme.dart';
-import '../models/diagnostic_models.dart';
+
+import '../models/ielts_speaking_models.dart';
 import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
-import '../widgets/playful/playful.dart';
+import '../services/audio_service.dart';
+import '../theme/speakaboo_theme.dart';
 import '../widgets/friendly_error.dart';
+import '../widgets/sticker/sticker.dart';
 
 class OnboardingScreen extends StatefulWidget {
   final VoidCallback onFinish;
@@ -21,417 +28,159 @@ class OnboardingScreen extends StatefulWidget {
 }
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
-  String _selectedAgeBand = 'adult';
-  String _selectedGoal = 'IELTS Academic (Band 8+)';
+  static const _bands = [6.0, 6.5, 7.0, 7.5, 8.0];
+  static const _minutes = [10, 15, 20, 30];
+
+  int _step = 0;
   String _examType = 'ielts_academic';
-  double _targetBand = 8.0;
-  int _dailyMinutes = 30;
+  double _targetBand = 7.0;
+  DateTime? _examDate;
+  int _dailyMinutes = 15;
   bool _banglaHelp = true;
-  String _selectedLevel = 'intermediate';
 
-  final TextEditingController _examDateController = TextEditingController();
-  final TextEditingController _writingDiagCtrl = TextEditingController();
-  final TextEditingController _speakingDiagCtrl = TextEditingController();
+  // speaking step
+  IeltsSpeakingSet? _set;
+  String _question = '';
+  String? _loadError;
+  bool _recording = false;
+  bool _working = false; // transcribing or marking
+  String _status = '';
+  SpeakingEvalResult? _result;
+  final Stopwatch _clock = Stopwatch();
 
-  @override
-  void dispose() {
-    _examDateController.dispose();
-    _writingDiagCtrl.dispose();
-    _speakingDiagCtrl.dispose();
-    super.dispose();
+  String _dateText(DateTime d) =>
+      '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+
+  Future<void> _saveProfile({required bool completed}) async {
+    final ok = await context.read<AuthProvider>().updateProfile({
+      'exam_type': _examType,
+      'goal': _examType == 'ielts_general' ? 'IELTS General' : 'IELTS Academic',
+      'target_band': _targetBand,
+      'exam_date': _examDate == null ? '' : _dateText(_examDate!),
+      'daily_goal_minutes': _dailyMinutes,
+      'bangla_help_enabled': _banglaHelp,
+      'age_band': 'adult',
+      'onboarding_completed': completed,
+    });
+    if (!ok) debugPrint('[onboarding] profile was not saved');
   }
 
-  void _saveProfileAndContinue({required bool markCompleted}) {
+  Future<void> _pickDate() async {
+    final now = DateTime.now();
+    final picked = await showDatePicker(
+      context: context,
+      initialDate: _examDate ?? now.add(const Duration(days: 60)),
+      firstDate: now,
+      lastDate: now.add(const Duration(days: 730)),
+      helpText: 'Your IELTS exam date',
+    );
+    if (picked != null && mounted) setState(() => _examDate = picked);
+  }
+
+  Future<void> _goToSpeaking() async {
+    setState(() => _step = 2);
+    await _saveProfile(completed: false);
+    if (!mounted) return;
     try {
-      context.read<AuthProvider>().updateProfile({
-        'level': _selectedLevel,
-        'age_band': _selectedAgeBand,
-        'goal': _selectedGoal,
-        'exam_type': _examType,
-        'target_band': _targetBand,
-        'exam_date': _examDateController.text.trim(),
-        'daily_goal_minutes': _dailyMinutes,
-        'bangla_help_enabled': _banglaHelp,
-        'onboarding_completed': markCompleted,
-      }).catchError((Object e) {
-        debugPrint('[onboarding_screen] profile save error: $e');
-        return false;
+      final data = await context.read<ApiService>().getIeltsSpeakingSets();
+      if (!mounted) return;
+      if (data.sets.isEmpty || data.sets.first.part1.isEmpty) {
+        throw StateError('No speaking questions are installed.');
+      }
+      setState(() {
+        _set = data.sets.first;
+        _question = data.sets.first.part1.first;
+        _loadError = null;
       });
     } catch (e) {
-      debugPrint('[onboarding_screen] profile save error: $e');
+      if (!mounted) return;
+      setState(() => _loadError = friendlyMessage(e, context: 'onboarding'));
     }
-    widget.onFinish();
   }
 
-  Future<void> _openFourSkillDiagnostic() async {
+  Future<void> _toggleRecording() async {
+    final audio = context.read<AudioService>();
     final api = context.read<ApiService>();
-    final auth = context.read<AuthProvider>();
-
-    DiagnosticPackage pkg;
-    try {
-      pkg = await api.getDiagnosticItems(examType: _examType);
-    } catch (e) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(friendlyMessage(e, context: 'onboarding_screen'))),
-        );
+    final messenger = ScaffoldMessenger.of(context);
+    if (!_recording) {
+      final started = await audio.startRecording();
+      if (!mounted) return;
+      if (!started) {
+        messenger.showSnackBar(SnackBar(content: Text(audio.errorMessage ?? 'Could not start the microphone.')));
+        return;
       }
+      _clock
+        ..reset()
+        ..start();
+      setState(() => _recording = true);
       return;
     }
-
-    if (!mounted) return;
-    final readingAnswers = <String, String>{};
-    final listeningAnswers = <String, String>{};
-
-    await showDialog<void>(
-      context: context,
-      builder: (ctx) => StatefulBuilder(
-        builder: (context, setDlgState) => AlertDialog(
-          title: Text('4-Skill Diagnostic (${_examType == 'ielts_general' ? 'General' : 'Academic'})'),
-          content: SizedBox(
-            width: double.maxFinite,
-            child: SingleChildScrollView(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text('1. Reading: ${pkg.readingTitle}', style: const TextStyle(fontWeight: FontWeight.bold)),
-                  const SizedBox(height: 6),
-                  Text(pkg.readingPassage, style: const TextStyle(fontSize: 13, height: 1.4)),
-                  const SizedBox(height: 8),
-                  ...pkg.readingQuestions.map((q) => Padding(
-                        padding: const EdgeInsets.only(bottom: 8),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(q.prompt, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600)),
-                            if (q.options.isNotEmpty)
-                              Wrap(
-                                spacing: 6,
-                                children: q.options.map((opt) {
-                                  final selected = readingAnswers[q.id] == opt;
-                                  return ChoiceChip(
-                                    label: Text(opt, style: const TextStyle(fontSize: 11)),
-                                    selected: selected,
-                                    onSelected: (_) => setDlgState(() => readingAnswers[q.id] = opt),
-                                  );
-                                }).toList(),
-                              )
-                            else
-                              TextField(
-                                decoration: const InputDecoration(hintText: 'Your short answer', isDense: true),
-                                onChanged: (v) => readingAnswers[q.id] = v,
-                              ),
-                          ],
-                        ),
-                      )),
-                  const Divider(),
-                  Text('2. Listening: ${pkg.listeningTitle}', style: const TextStyle(fontWeight: FontWeight.bold)),
-                  const SizedBox(height: 6),
-                  Text(pkg.listeningScript, style: const TextStyle(fontSize: 12, fontStyle: FontStyle.italic)),
-                  const SizedBox(height: 8),
-                  ...pkg.listeningQuestions.map((q) => Padding(
-                        padding: const EdgeInsets.only(bottom: 8),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(q.prompt, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600)),
-                            if (q.options.isNotEmpty)
-                              Wrap(
-                                spacing: 6,
-                                children: q.options.map((opt) {
-                                  final selected = listeningAnswers[q.id] == opt;
-                                  return ChoiceChip(
-                                    label: Text(opt, style: const TextStyle(fontSize: 11)),
-                                    selected: selected,
-                                    onSelected: (_) => setDlgState(() => listeningAnswers[q.id] = opt),
-                                  );
-                                }).toList(),
-                              )
-                            else
-                              TextField(
-                                decoration: const InputDecoration(hintText: 'Your answer', isDense: true),
-                                onChanged: (v) => listeningAnswers[q.id] = v,
-                              ),
-                          ],
-                        ),
-                      )),
-                  const Divider(),
-                  const Text('3. Writing (min 25 words for honest range)', style: TextStyle(fontWeight: FontWeight.bold)),
-                  const SizedBox(height: 4),
-                  Text(pkg.writingPrompt, style: const TextStyle(fontSize: 12)),
-                  if (_banglaHelp && pkg.writingBanglaPrompt.isNotEmpty)
-                    Text(pkg.writingBanglaPrompt, style: const TextStyle(fontSize: 11)),
-                  const SizedBox(height: 6),
-                  TextField(
-                    controller: _writingDiagCtrl,
-                    maxLines: 3,
-                    decoration: const InputDecoration(
-                      border: OutlineInputBorder(),
-                      hintText: 'Write 2–3 clear sentences...',
-                    ),
-                  ),
-                  const SizedBox(height: 10),
-                  const Text('4. Speaking Sample (pronunciation not scored yet)', style: TextStyle(fontWeight: FontWeight.bold)),
-                  const SizedBox(height: 4),
-                  Text(pkg.speakingPrompt, style: const TextStyle(fontSize: 12)),
-                  if (_banglaHelp && pkg.speakingBanglaPrompt.isNotEmpty)
-                    Text(pkg.speakingBanglaPrompt, style: const TextStyle(fontSize: 11)),
-                  const SizedBox(height: 6),
-                  TextField(
-                    controller: _speakingDiagCtrl,
-                    maxLines: 2,
-                    decoration: const InputDecoration(
-                      border: OutlineInputBorder(),
-                      hintText: 'Type or paste what you say...',
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.of(ctx).pop(),
-              child: const Text('Cancel'),
-            ),
-            FilledButton(
-              onPressed: () async {
-                Navigator.of(ctx).pop();
-                await _submitFourSkillDiagnostic(
-                  api: api,
-                  userId: auth.userId.isEmpty ? null : auth.userId,
-                  readingAnswers: readingAnswers,
-                  listeningAnswers: listeningAnswers,
-                );
-              },
-              child: const Text('See Band Range'),
-            ),
-          ],
-        ),
-      ),
-    );
+    _clock.stop();
+    final seconds = _clock.elapsed.inMilliseconds / 1000.0;
+    setState(() {
+      _recording = false;
+      _working = true;
+      _status = 'Listening to your answer…';
+    });
+    try {
+      final bytes = await audio.stopRecording();
+      if (bytes == null) throw StateError('No audio was captured.');
+      final heard = await api.transcribeIeltsSpeaking(audioBytes: bytes);
+      if (!mounted) return;
+      setState(() => _status = 'Marking against IELTS descriptors…');
+      final result = await api.evaluateIeltsSpeaking(
+        setId: _set!.id,
+        part: 'part1',
+        mode: 'learn',
+        prompt: _question,
+        transcript: heard.transcript,
+        durationSeconds: heard.durationSeconds > 0 ? heard.durationSeconds : seconds,
+      );
+      if (!mounted) return;
+      setState(() {
+        _result = result;
+        _working = false;
+      });
+    } catch (e) {
+      if (!mounted) return;
+      setState(() => _working = false);
+      messenger.showSnackBar(SnackBar(content: Text(friendlyMessage(e, context: 'onboarding'))));
+    }
   }
 
-  Future<void> _submitFourSkillDiagnostic({
-    required ApiService api,
-    required String? userId,
-    required Map<String, String> readingAnswers,
-    required Map<String, String> listeningAnswers,
-  }) async {
-    try {
-      final evalRes = await api.evaluateDiagnostic(
-        userId: userId,
-        examType: _examType,
-        targetBand: _targetBand,
-        examDate: _examDateController.text.trim(),
-        dailyMinutes: _dailyMinutes,
-        banglaHelpEnabled: _banglaHelp,
-        readingAnswers: readingAnswers,
-        listeningAnswers: listeningAnswers,
-        writingText: _writingDiagCtrl.text,
-        speakingTranscript: _speakingDiagCtrl.text,
-      );
-
-      if (!mounted) return;
-      await showDialog<void>(
-        context: context,
-        builder: (ctx) => AlertDialog(
-          title: Text('Estimated Range: ${evalRes.overallRangeLabel}'),
-          content: SingleChildScrollView(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(evalRes.overallNote),
-                const SizedBox(height: 10),
-                ...evalRes.skills.entries.map((entry) => Padding(
-                      padding: const EdgeInsets.only(bottom: 6),
-                      child: Text(
-                        '${entry.key.toUpperCase()}: ${entry.value.rangeLabel} — ${entry.value.reason}',
-                        style: const TextStyle(fontSize: 12),
-                      ),
-                    )),
-                if (evalRes.studyPlan.todayTasks.isNotEmpty) ...[
-                  const Divider(),
-                  const Text("Adapted Today's Plan:", style: TextStyle(fontWeight: FontWeight.bold)),
-                  ...evalRes.studyPlan.todayTasks.map((t) => Text('• ${t.title} (${t.minutes} min)', style: const TextStyle(fontSize: 12))),
-                ],
-              ],
-            ),
-          ),
-          actions: [
-            FilledButton(
-              onPressed: () => Navigator.of(ctx).pop(),
-              child: const Text('Apply Plan'),
-            ),
-          ],
-        ),
-      );
-    } catch (e) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(friendlyMessage(e, context: 'onboarding_screen'))),
-        );
-      }
-    }
+  Future<void> _finish() async {
+    await _saveProfile(completed: true);
+    if (mounted) widget.onFinish();
   }
 
   @override
   Widget build(BuildContext context) {
-    final colors = context.colors;
+    final c = context.colors;
     return Scaffold(
-      body: SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.symmetric(
-            horizontal: SpeakabooTheme.spacingXl,
-            vertical: SpeakabooTheme.spacingLg,
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
+      body: DotBackground(
+        child: SafeArea(
+          child: ListView(
+            padding: const EdgeInsets.all(SpeakabooTheme.screenPadding),
             children: [
-              const SizedBox(height: SpeakabooTheme.spacingMd),
-              const Center(
-                child: PlayfulCharacter(
-                  characterId: 'professor_anika',
-                  mood: CharacterMood.encouraging,
-                  size: 96,
-                ),
-              ),
-              const SizedBox(height: SpeakabooTheme.spacingMd),
-              const PlayfulMarkerText(
-                prefix: 'Welcome to ',
-                highlighted: 'Speakaboo!',
-                fontSize: 28,
-                textAlign: TextAlign.center,
-              ),
-              const SizedBox(height: SpeakabooTheme.spacingSm),
-              Text(
-                'Structured IELTS Band 8+ & everyday English fluency for ages 16+.',
-                textAlign: TextAlign.center,
-                style: TextStyle(
-                  fontSize: SpeakabooTheme.baseFontSize,
-                  color: colors.textSecondary,
-                ),
-              ),
-              const SizedBox(height: SpeakabooTheme.spacingLg),
-
-              // 1. Age group (16+ only)
-              Text(
-                'Who is learning?',
-                style: TextStyle(
-                  fontSize: SpeakabooTheme.captionSize,
-                  fontWeight: FontWeight.bold,
-                  color: colors.textSecondary,
-                ),
-              ),
-              const SizedBox(height: SpeakabooTheme.spacingSm),
-              _buildAgeBandSelector(),
-              const SizedBox(height: SpeakabooTheme.spacingMd),
-
-              // 2. Exam Type (Data-driven track)
-              Text(
-                'Choose your exam track:',
-                style: TextStyle(
-                  fontSize: SpeakabooTheme.captionSize,
-                  fontWeight: FontWeight.bold,
-                  color: colors.textSecondary,
-                ),
-              ),
-              const SizedBox(height: SpeakabooTheme.spacingSm),
-              _buildGoalSelector(),
-              const SizedBox(height: SpeakabooTheme.spacingMd),
-
-              // 3. Target Band + Daily Minutes
-              Text(
-                'Target Band & Daily Study Time:',
-                style: TextStyle(
-                  fontSize: SpeakabooTheme.captionSize,
-                  fontWeight: FontWeight.bold,
-                  color: colors.textSecondary,
-                ),
-              ),
-              const SizedBox(height: SpeakabooTheme.spacingSm),
-              Wrap(
-                spacing: 8,
-                children: [6.5, 7.0, 7.5, 8.0, 8.5].map((b) {
-                  return ChoiceChip(
-                    label: Text(b.toStringAsFixed(1)),
-                    selected: _targetBand == b,
-                    onSelected: (_) => setState(() => _targetBand = b),
-                  );
-                }).toList(),
-              ),
-              const SizedBox(height: 8),
-              Wrap(
-                spacing: 8,
-                children: [15, 30, 45, 60].map((m) {
-                  return ChoiceChip(
-                    label: Text('$m min'),
-                    selected: _dailyMinutes == m,
-                    onSelected: (_) => setState(() => _dailyMinutes = m),
-                  );
-                }).toList(),
-              ),
-              const SizedBox(height: SpeakabooTheme.spacingMd),
-
-              // 4. Optional Exam Date + Bangla Toggle
-              TextField(
-                controller: _examDateController,
-                decoration: const InputDecoration(
-                  labelText: 'Target Exam Date (optional, YYYY-MM-DD)',
-                  hintText: 'e.g. 2026-12-20',
-                  border: OutlineInputBorder(),
-                  isDense: true,
-                ),
-              ),
-              SwitchListTile(
-                contentPadding: EdgeInsets.zero,
-                title: const Text('Bangla Support (বাংলা সাহায্য)'),
-                subtitle: const Text('Turn off anytime for pure English immersion'),
-                value: _banglaHelp,
-                onChanged: (v) => setState(() => _banglaHelp = v),
-              ),
-              const SizedBox(height: SpeakabooTheme.spacingSm),
-
-              // 5. Level + 4-Skill Diagnostic
               Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  Text(
-                    'Current Level:',
-                    style: TextStyle(
-                      fontSize: SpeakabooTheme.captionSize,
-                      fontWeight: FontWeight.bold,
-                      color: colors.textSecondary,
+                  for (var i = 0; i < 3; i++)
+                    Expanded(
+                      child: Container(
+                        height: 6,
+                        margin: const EdgeInsets.only(right: 6),
+                        decoration: BoxDecoration(
+                          color: i <= _step ? c.orange : c.surface,
+                          borderRadius: BorderRadius.circular(3),
+                        ),
+                      ),
                     ),
-                  ),
-                  TextButton.icon(
-                    onPressed: _openFourSkillDiagnostic,
-                    icon: const Icon(Icons.assessment_outlined, size: 18),
-                    label: const Text('4-Skill Diagnostic'),
-                  ),
                 ],
               ),
-              const SizedBox(height: SpeakabooTheme.spacingSm),
-              _buildLevelSelector(),
-              const SizedBox(height: SpeakabooTheme.spacingLg),
-
-              FilledButton(
-                onPressed: () => _saveProfileAndContinue(markCompleted: true),
-                style: FilledButton.styleFrom(
-                  minimumSize: const Size(double.infinity, SpeakabooTheme.minTapTarget),
-                ),
-                child: const Text('Start Speaking Practice'),
-              ),
-              const SizedBox(height: SpeakabooTheme.spacingSm),
-              TextButton(
-                onPressed: () => _saveProfileAndContinue(markCompleted: false),
-                child: Text(
-                  'Try Before Sign-Up',
-                  style: TextStyle(color: colors.textSecondary, fontSize: 13, fontWeight: FontWeight.w600),
-                ),
-              ),
+              const SizedBox(height: 24),
+              if (_step == 0) _goalStep(c),
+              if (_step == 1) _dateStep(c),
+              if (_step == 2) _speakStep(c),
             ],
           ),
         ),
@@ -439,138 +188,176 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     );
   }
 
-  Widget _buildAgeBandSelector() {
-    final colors = context.colors;
-    final bands = [
-      {'id': 'teen', 'label': 'Student (16-18)', 'icon': Icons.school},
-      {'id': 'adult', 'label': 'Adult (18+)', 'icon': Icons.work_outline},
-    ];
-
-    return Row(
-      children: bands.map((band) {
-        final isSelected = _selectedAgeBand == band['id'];
-        return Expanded(
-          child: GestureDetector(
-            onTap: () => setState(() => _selectedAgeBand = band['id'] as String),
-            child: Container(
-              margin: const EdgeInsets.symmetric(horizontal: 4),
-              padding: const EdgeInsets.symmetric(vertical: 10),
-              decoration: BoxDecoration(
-                color: isSelected ? colors.accent.withValues(alpha: 0.1) : colors.surface,
-                borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm),
-                border: Border.all(
-                  color: isSelected ? colors.accent : Colors.transparent,
-                  width: 2,
-                ),
-              ),
-              child: Column(
-                children: [
-                  Icon(band['icon'] as IconData, size: 22, color: isSelected ? colors.accent : colors.textSecondary),
-                  const SizedBox(height: 4),
-                  Text(
-                    band['label'] as String,
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      fontSize: 12,
-                      fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
-                      color: isSelected ? colors.accent : colors.textPrimary,
-                    ),
-                  ),
-                ],
-              ),
+  Widget _goalStep(SpeakabooColors c) => Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Text("Let's plan your IELTS", style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
+          const SizedBox(height: 8),
+          Text('Two quick questions, then you will try a real speaking answer.',
+              style: TextStyle(color: c.textSecondary)),
+          const SizedBox(height: 24),
+          const Text('Which IELTS?', style: TextStyle(fontWeight: FontWeight.w800)),
+          const SizedBox(height: 8),
+          Wrap(spacing: 8, children: [
+            ChoiceChip(
+              label: const Text('Academic'),
+              selected: _examType == 'ielts_academic',
+              onSelected: (_) => setState(() => _examType = 'ielts_academic'),
             ),
+            ChoiceChip(
+              label: const Text('General Training'),
+              selected: _examType == 'ielts_general',
+              onSelected: (_) => setState(() => _examType = 'ielts_general'),
+            ),
+          ]),
+          const SizedBox(height: 24),
+          const Text('Your target band', style: TextStyle(fontWeight: FontWeight.w800)),
+          const SizedBox(height: 8),
+          Wrap(spacing: 8, children: [
+            for (final b in _bands)
+              ChoiceChip(
+                label: Text(b.toStringAsFixed(1)),
+                selected: _targetBand == b,
+                onSelected: (_) => setState(() => _targetBand = b),
+              ),
+          ]),
+          const SizedBox(height: 32),
+          PopButton(label: 'Next', onPressed: () => setState(() => _step = 1), fullWidth: true),
+        ],
+      );
+
+  Widget _dateStep(SpeakabooColors c) => Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Text('When is your exam?', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
+          const SizedBox(height: 8),
+          Text('We count down the days and plan your weeks around it.', style: TextStyle(color: c.textSecondary)),
+          const SizedBox(height: 20),
+          OutlinedButton.icon(
+            onPressed: _pickDate,
+            icon: const Icon(Icons.event_rounded),
+            label: Text(_examDate == null ? 'Choose exam date' : _dateText(_examDate!)),
           ),
-        );
-      }).toList(),
-    );
-  }
-
-  Widget _buildGoalSelector() {
-    final colors = context.colors;
-    final options = [
-      ('IELTS Academic (Band 8+)', 'ielts_academic', 'IELTS Academic (Band 8+)'),
-      ('IELTS General Training', 'ielts_general', 'IELTS General'),
-      ('Fluency & Confidence', 'ielts_general', 'Fluency & Career'),
-    ];
-
-    return Wrap(
-      spacing: 8,
-      runSpacing: 8,
-      children: options.map((opt) {
-        final (goalVal, trackId, label) = opt;
-        final isSelected = _selectedGoal == goalVal;
-        return ChoiceChip(
-          label: Text(label),
-          selected: isSelected,
-          onSelected: (_) => setState(() {
-            _selectedGoal = goalVal;
-            _examType = trackId;
-          }),
-          selectedColor: colors.accent.withValues(alpha: 0.15),
-          labelStyle: TextStyle(
-            color: isSelected ? colors.accent : colors.textPrimary,
-            fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
+          TextButton(
+            onPressed: _examDate == null ? null : () => setState(() => _examDate = null),
+            child: const Text('I do not have a date yet'),
           ),
-        );
-      }).toList(),
-    );
-  }
+          const SizedBox(height: 16),
+          const Text('Minutes a day', style: TextStyle(fontWeight: FontWeight.w800)),
+          const SizedBox(height: 8),
+          Wrap(spacing: 8, children: [
+            for (final m in _minutes)
+              ChoiceChip(
+                label: Text('$m min'),
+                selected: _dailyMinutes == m,
+                onSelected: (_) => setState(() => _dailyMinutes = m),
+              ),
+          ]),
+          const SizedBox(height: 8),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text('Bangla help (বাংলা সাহায্য)'),
+            subtitle: const Text('Turn off anytime for pure English'),
+            value: _banglaHelp,
+            onChanged: (v) => setState(() => _banglaHelp = v),
+          ),
+          const SizedBox(height: 16),
+          PopButton(label: 'Next', onPressed: _goToSpeaking, fullWidth: true),
+          TextButton(onPressed: () => setState(() => _step = 0), child: const Text('Back')),
+        ],
+      );
 
-  Widget _buildLevelSelector() {
-    final colors = context.colors;
-    final levels = [
-      {'id': 'beginner', 'label': 'Beginner (A1-A2 / Band 4–5)', 'desc': 'Foundational words & everyday phrases'},
-      {'id': 'intermediate', 'label': 'Intermediate (B1 / Band 5.5–6.5)', 'desc': 'Conversational fluency & core IELTS grammar'},
-      {'id': 'advanced', 'label': 'Advanced (B2+ / Band 7–8.5)', 'desc': 'Academic nuance, idioms & timing precision'},
-    ];
-
+  Widget _speakStep(SpeakabooColors c) {
+    final result = _result;
+    if (result != null) return _resultView(c, result.report);
     return Column(
-      children: levels.map((lvl) {
-        final isSelected = _selectedLevel == lvl['id'];
-        return GestureDetector(
-          onTap: () => setState(() => _selectedLevel = lvl['id']!),
-          child: Container(
-            margin: const EdgeInsets.only(bottom: SpeakabooTheme.spacingSm),
-            padding: const EdgeInsets.all(SpeakabooTheme.spacingMd),
-            decoration: BoxDecoration(
-              color: colors.surface,
-              borderRadius: BorderRadius.circular(SpeakabooTheme.radiusMd),
-              border: isSelected ? Border.all(color: colors.accent, width: 2) : null,
-            ),
-            child: Row(
-              children: [
-                Icon(
-                  isSelected ? Icons.check_circle : Icons.radio_button_unchecked,
-                  color: isSelected ? colors.accent : colors.textSecondary,
-                ),
-                const SizedBox(width: SpeakabooTheme.spacingMd),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        lvl['label']!,
-                        style: TextStyle(
-                          fontSize: SpeakabooTheme.baseFontSize,
-                          fontWeight: FontWeight.bold,
-                          color: colors.textPrimary,
-                        ),
-                      ),
-                      Text(
-                        lvl['desc']!,
-                        style: TextStyle(
-                          fontSize: SpeakabooTheme.captionSize,
-                          color: colors.textSecondary,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ],
-            ),
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Text('Try a real answer', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
+        const SizedBox(height: 8),
+        Text('Speak for about 20 seconds. You get a band estimate and one way to improve.',
+            style: TextStyle(color: c.textSecondary)),
+        const SizedBox(height: 20),
+        if (_loadError != null)
+          Column(children: [
+            Text(_loadError!, textAlign: TextAlign.center),
+            const SizedBox(height: 12),
+            FilledButton(onPressed: _goToSpeaking, child: const Text('Try again')),
+          ])
+        else if (_set == null)
+          const Center(child: CircularProgressIndicator())
+        else ...[
+          StickerCard(
+            backgroundColor: c.yellow,
+            padding: const EdgeInsets.all(18),
+            child: Text(_question, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800, height: 1.25)),
           ),
-        );
-      }).toList(),
+          const SizedBox(height: 24),
+          Center(
+            child: _working
+                ? Column(children: [
+                    const CircularProgressIndicator(),
+                    const SizedBox(height: 12),
+                    Text(_status, style: TextStyle(color: c.textSecondary)),
+                  ])
+                : PopButton(
+                    label: _recording ? 'Tap to finish' : 'Tap and answer',
+                    icon: _recording ? Icons.stop_rounded : Icons.mic_rounded,
+                    onPressed: _toggleRecording,
+                  ),
+          ),
+        ],
+        const SizedBox(height: 16),
+        Center(
+          child: TextButton(
+            onPressed: _working || _recording ? null : _finish,
+            child: const Text('Skip for now'),
+          ),
+        ),
+      ],
+    );
+  }
+
+  Widget _resultView(SpeakabooColors c, SpeakingEvaluationReport report) {
+    final fix = report.fixes.isEmpty ? null : report.fixes.first;
+    final scored = report.sufficientEvidence;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(scored ? 'Your speaking estimate' : 'We need a little more',
+            style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900)),
+        const SizedBox(height: 12),
+        StickerCard(
+          backgroundColor: c.lime,
+          padding: const EdgeInsets.all(20),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(scored ? 'Band ${report.rangeLabel}' : report.rangeLabel,
+                  style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w900)),
+              const SizedBox(height: 4),
+              Text(
+                scored
+                    ? 'An AI estimate from what you said. Pronunciation is not scored yet. Not an official IELTS result.'
+                    : report.reason,
+                style: const TextStyle(height: 1.35),
+              ),
+            ],
+          ),
+        ),
+        if (fix != null) ...[
+          const SizedBox(height: 16),
+          const Text('One upgrade', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+          const SizedBox(height: 6),
+          if (fix.quote.isNotEmpty) Text('You said: "${fix.quote}"', style: TextStyle(color: c.textSecondary)),
+          const SizedBox(height: 4),
+          Text(fix.issue),
+          const SizedBox(height: 4),
+          Text('Try: ${fix.improved}', style: const TextStyle(fontWeight: FontWeight.w700)),
+        ],
+        const SizedBox(height: 24),
+        PopButton(label: 'Start my plan', icon: Icons.arrow_forward_rounded, onPressed: _finish, fullWidth: true),
+      ],
     );
   }
 }

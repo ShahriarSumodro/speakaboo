@@ -1,0 +1,146 @@
+{
+  "id": "scanning-numbers-names",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch1-reading",
+  "order": 6,
+  "skill": "reading",
+  "title": "Scanning for Names, Dates and Numbers",
+  "title_bn": "নাম, তারিখ ও সংখ্যা স্ক্যানিং",
+  "estimated_minutes": 15,
+  "review_status": "ai_checked",
+  "source_ref": "pages 0-0",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "rule",
+      "title": "How to spot capitalised words, dates and figures quickly",
+      "body_md": "When you skim a short text, first glance for words that start with a capital letter (often names), groups of digits (like 2023), and month names. Then glance at the words just before and after to be sure the number belongs to the information you need, not to a side comment.",
+      "body_bn": "বড় অক্ষরে শুরু হওয়া শব্দ, সংখ্যা ও মাসের নাম দ্রুত খুঁজে বের করুন এবং আশেপাশের শব্দ চেক করুন।"
+    },
+    {
+      "id": "b2",
+      "kind": "example",
+      "title": "Demonstration of scanning",
+      "body_md": "Passage: *The workshop, led by Dr. Rahman, will begin on 14 April 2024 and finish on 16 April.*\nScanning: • **Dr. Rahman** – capitalised, likely a name.\n• **14 April 2024** – day‑month‑year pattern, a date.\n• **16 April** – another date, but the question may ask for the start date only, so check the verb *begin*.\nResult: the required date is **14 April 2024**.",
+      "body_bn": ""
+    },
+    {
+      "id": "b3",
+      "kind": "mistake",
+      "title": "Common slip when scanning numbers",
+      "body_md": "Learners often pick a number that appears later in the paragraph, such as a price, even though the question asks for the population figure. Always read the clause that contains the number to verify its meaning.",
+      "body_bn": "প্রশ্নের প্রয়োজনীয় সংখ্যা না দেখে অন্য সংখ্যা বেছে নেওয়া এড়িয়ে চলুন।"
+    },
+    {
+      "id": "b4",
+      "kind": "tip",
+      "title": "Double‑check the surrounding context",
+      "body_md": "After you locate a capitalised word or a digit, read the few words before and after it. This prevents you from confusing a year with a serial number or a ticket count with a capacity figure.",
+      "body_bn": "সংখ্যা বা নামের আগে‑পরে থাকা শব্দগুলো পড়ে নিশ্চিত হন।"
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "qg1",
+      "type": "fill",
+      "skill_tag": "reading_scanning",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Find the date mentioned in the paragraph below.",
+          "passage": "The conference will be held on 12 March 2023 at the city hall.",
+          "options": [],
+          "answer": "12 March 2023",
+          "accepted": [
+            "12 March 2023",
+            "12/03/2023"
+          ],
+          "explanation": "The passage contains the phrase \"12 March 2023\" which is the only date.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Identify the date given in the following text.",
+          "passage": "Our training starts on 5 July 2022 and ends two weeks later.",
+          "options": [],
+          "answer": "5 July 2022",
+          "accepted": [
+            "5 July 2022",
+            "05 July 2022"
+          ],
+          "explanation": "The sentence explicitly states \"5 July 2022\" as the start date.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "What is the deadline date stated in the excerpt?",
+          "passage": "The deadline for applications is 30 September 2024.",
+          "options": [],
+          "answer": "30 September 2024",
+          "accepted": [
+            "30 September 2024",
+            "30/09/2024"
+          ],
+          "explanation": "The only date in the excerpt is \"30 September 2024\".",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "qg2",
+      "type": "mcq",
+      "skill_tag": "reading_scanning",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Which figure represents the stadium's total capacity?",
+          "passage": "The stadium can accommodate 45,000 spectators, but only 30,000 tickets were sold for the opening match.",
+          "options": [
+            "45,000",
+            "30,000",
+            "50,000"
+          ],
+          "answer": "45,000",
+          "accepted": [
+            "45,000"
+          ],
+          "explanation": "The text says \"can accommodate 45,000 spectators\" indicating capacity.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "What is the number of students enrolled this year?",
+          "passage": "The university enrolled 12,500 students this year, while 10,000 graduated last year.",
+          "options": [
+            "12,500",
+            "10,000",
+            "22,500"
+          ],
+          "answer": "12,500",
+          "accepted": [
+            "12,500"
+          ],
+          "explanation": "The passage mentions \"enrolled 12,500 students this year\".",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "How much money was raised by the charity?",
+          "passage": "The charity raised $8,750 in donations, exceeding the target of $5,000.",
+          "options": [
+            "$8,750",
+            "$5,000",
+            "$10,000"
+          ],
+          "answer": "$8,750",
+          "accepted": [
+            "$8,750"
+          ],
+          "explanation": "It states \"raised $8,750 in donations\" as the amount collected.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}

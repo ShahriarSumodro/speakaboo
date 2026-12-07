@@ -365,13 +365,24 @@ class _SettingsScreenState extends State<SettingsScreen> {
               style: TextStyle(color: colors.textPrimary),
             ),
             subtitle: Text(
-              _remindersEnabled ? 'Scheduled for $_reminderTime' : 'Disabled',
+              _remindersEnabled ? 'One reminder a day at $_reminderTime' : 'Off',
               style: TextStyle(color: colors.textSecondary),
             ),
             value: _remindersEnabled,
             onChanged: (val) async {
-              await NotificationService.setEnabled(val);
-              setState(() => _remindersEnabled = val);
+              final messenger = ScaffoldMessenger.of(context);
+              var on = val;
+              if (val) {
+                on = await NotificationService.enableWithPermission();
+                if (!on) {
+                  messenger.showSnackBar(const SnackBar(
+                    content: Text('Reminders need notification permission. You can allow it in your phone settings.'),
+                  ));
+                }
+              } else {
+                await NotificationService.setEnabled(false);
+              }
+              if (mounted) setState(() => _remindersEnabled = on);
             },
           ),
           if (_remindersEnabled) ...[

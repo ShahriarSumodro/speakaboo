@@ -11,6 +11,7 @@ import '../models/course_models.dart';
 import '../models/learning_models.dart';
 import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
+import '../services/notification_service.dart';
 import '../theme/speakaboo_theme.dart';
 import '../widgets/friendly_error.dart';
 import '../widgets/sticker/sticker.dart';
@@ -79,6 +80,16 @@ class _TodayScreenState extends State<TodayScreen> {
         } on ApiException catch (e) {
           debugPrint('[Today] daily plan unavailable: $e');
         }
+      }
+      final profile = auth.profile;
+      try {
+        await NotificationService.reschedule(
+          dueWords: plan?.dueVocabCount ?? 0,
+          streak: progress?.streakDays ?? 0,
+          daysToExam: daysUntilExam(profile?.examDate ?? ''),
+        );
+      } catch (e) {
+        debugPrint('[Today] could not plan reminders: $e');
       }
       if (!mounted) return;
       setState(() {

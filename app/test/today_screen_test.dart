@@ -5,9 +5,11 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:provider/provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:speakaboo/providers/auth_provider.dart';
 import 'package:speakaboo/theme/speakaboo_theme.dart';
 import 'package:speakaboo/screens/today_screen.dart';
+import 'package:speakaboo/services/notification_service.dart';
 import 'package:speakaboo/widgets/friendly_error.dart';
 import 'package:speakaboo/services/api_service.dart';
 
@@ -34,6 +36,7 @@ void main() {
   });
 
   todayWidgetTests();
+  reminderCopyTests();
 
   group('friendlyMessage', () {
     test('never leaks raw exception text', () {
@@ -70,6 +73,7 @@ Map<String, dynamic> _step(String id, String title, {bool done = false, bool loc
 
 void todayWidgetTests() {
   testWidgets('Today shows the six-step loop with progress and a locked Fix step', (tester) async {
+    SharedPreferences.setMockInitialValues({});
     final client = MockClient((request) async {
       final path = request.url.path;
       if (path == '/api/course/list') {
@@ -111,5 +115,29 @@ void todayWidgetTests() {
     await tester.tap(find.text('Fix it'));
     await tester.pump();
     expect(find.text('Finish the earlier steps first.'), findsOneWidget);
+  });
+}
+
+void reminderCopyTests() {
+  group('buildReminderCopy', () {
+    test('today mentions due review words, singular and plural', () {
+      expect(buildReminderCopy(dayIndex: 0, dueWords: 1, streak: 0).title, '1 word is due for review');
+      expect(buildReminderCopy(dayIndex: 0, dueWords: 5, streak: 0).title, '5 words are due for review');
+    });
+
+    test('protects a real streak when nothing is due', () {
+      expect(buildReminderCopy(dayIndex: 0, dueWords: 0, streak: 4).title, 'Keep your 4-day streak');
+    });
+
+    test('never invents a streak or counts for later days', () {
+      final later = buildReminderCopy(dayIndex: 2, dueWords: 9, streak: 9);
+      expect(later.title.contains('9'), isFalse);
+      expect(buildReminderCopy(dayIndex: 0, dueWords: 0, streak: 1).title.contains('streak'), isFalse);
+    });
+
+    test('exam countdown appears only within 60 days', () {
+      expect(buildReminderCopy(dayIndex: 0, dueWords: 0, streak: 0, daysToExam: 30).title, '30 days to your exam');
+      expect(buildReminderCopy(dayIndex: 0, dueWords: 0, streak: 0, daysToExam: 200).title.contains('exam'), isFalse);
+    });
   });
 }

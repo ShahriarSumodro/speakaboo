@@ -19,6 +19,17 @@ Widget _app(MockClient client) {
 }
 
 void main() {
+  test('share text only claims real gains', () {
+    const none = SkillTrend(bands: [6.0], latest: 6.0, change: null);
+    const down = SkillTrend(bands: [6.5, 6.0], latest: 6.0, change: -0.5);
+    const up = SkillTrend(bands: [5.5, 6.5], latest: 6.5, change: 1.0);
+    expect(buildShareText(const BandTrend(speaking: none, writing: down)), isNull);
+    final text = buildShareText(const BandTrend(speaking: up, writing: down))!;
+    expect(text, contains('Speaking'));
+    expect(text, contains('5.5 to 6.5'));
+    expect(text, contains('not an official score'));
+  });
+
   test('DailyPlan parses steps and counts', () {
     final plan = DailyPlan.fromJson({
       'date': '2026-12-08',

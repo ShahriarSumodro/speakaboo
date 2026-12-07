@@ -1,13 +1,9 @@
 import 'dart:convert';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:speakaboo/models/diagnostic_models.dart';
-import 'package:speakaboo/providers/auth_provider.dart';
-import 'package:speakaboo/screens/onboarding_screen.dart';
 import 'package:speakaboo/services/api_service.dart';
 import 'package:speakaboo/services/cache_service.dart';
 
@@ -151,38 +147,5 @@ void main() {
     );
     expect(preview.examType, 'ielts_general');
     expect(preview.banglaHelpEnabled, isFalse);
-  });
-
-  testWidgets('OnboardingScreen supports IELTS target/Bangla/minutes + Try Before Sign-Up', (tester) async {
-    final mockClient = MockClient((req) async {
-      return http.Response(jsonEncode({'status': 'ok'}), 200);
-    });
-    final api = ApiService(baseUrl: 'http://localhost:8000', client: mockClient);
-    final auth = AuthProvider(api: api);
-    addTearDown(auth.dispose);
-
-    bool finished = false;
-    await tester.pumpWidget(
-      MultiProvider(
-        providers: [
-          Provider<ApiService>.value(value: api),
-          ChangeNotifierProvider<AuthProvider>.value(value: auth),
-        ],
-        child: MaterialApp(
-          home: OnboardingScreen(onFinish: () => finished = true),
-        ),
-      ),
-    );
-
-    expect(find.text('IELTS General'), findsOneWidget);
-    expect(find.text('8.0'), findsOneWidget);
-    expect(find.text('30 min'), findsOneWidget);
-    expect(find.text('4-Skill Diagnostic'), findsOneWidget);
-    expect(find.text('Try Before Sign-Up'), findsOneWidget);
-
-    await tester.ensureVisible(find.text('Try Before Sign-Up'));
-    await tester.pump();
-    await tester.tap(find.text('Try Before Sign-Up'));
-    expect(finished, isTrue);
   });
 }

@@ -254,6 +254,7 @@ class DailyPlan {
   final bool allDone;
   final String reason;
   final String topicId;
+  final int dueVocabCount;
 
   const DailyPlan({
     required this.date,
@@ -263,6 +264,7 @@ class DailyPlan {
     required this.allDone,
     required this.reason,
     required this.topicId,
+    this.dueVocabCount = 0,
   });
 
   factory DailyPlan.fromJson(Map<String, dynamic> j) => DailyPlan(
@@ -275,6 +277,7 @@ class DailyPlan {
         allDone: (j['all_done'] as bool?) ?? false,
         reason: (j['reason'] as String?) ?? '',
         topicId: (j['topic_id'] as String?) ?? '',
+        dueVocabCount: (j['due_vocab_count'] as num?)?.toInt() ?? 0,
       );
 }
 

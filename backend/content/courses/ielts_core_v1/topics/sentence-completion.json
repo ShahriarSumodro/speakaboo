@@ -1,0 +1,138 @@
+{
+  "id": "sentence-completion",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch1-reading",
+  "order": 2,
+  "skill": "reading",
+  "title": "Mastering Sentence Completion in Reading",
+  "title_bn": "রিডিংয়ে সেন্টেন্স কমপ্লিশন মাস্টার করুন",
+  "estimated_minutes": 15,
+  "review_status": "draft",
+  "source_ref": "pages 0-0",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "block-1",
+      "kind": "rule",
+      "title": "Strict Word Limits",
+      "body_md": "Always check the instruction line above the questions. If it says 'NO MORE THAN TWO WORDS AND/OR A NUMBER', your answer must be exactly one or two words. Do not add articles like 'the' or 'a' unless they are part of the required phrase. If you write three words, the answer is marked wrong even if the meaning is correct.",
+      "body_bn": "প্রশ্নের উপরের নির্দেশনা দেখুন। যদি 'NO MORE THAN TWO WORDS' লেখা থাকে, তবে উত্তর এক বা দুটি শব্দের বেশি হতে পারবে না। অর্থ সঠিক হলেও তিনটি শব্দ লিখলে উত্তর ভুল হিসেবে গণ্য হবে।"
+    },
+    {
+      "id": "block-2",
+      "kind": "example",
+      "title": "Copying Spelling Exactly",
+      "body_md": "You must copy the spelling from the text exactly as it appears. Do not change singular to plural or present to past tense. For instance, if the text says 'photosynthesis', write 'photosynthesis'. If you write 'photosyntheses' or 'photo synthesis', you will lose the mark. The examiner looks for an exact match in spelling and form.",
+      "body_bn": ""
+    },
+    {
+      "id": "block-3",
+      "kind": "mistake",
+      "title": "Ignoring Grammar Fit",
+      "body_md": "A common error is picking a word that makes sense but breaks the sentence structure. Before finalizing an answer, read the full sentence with your chosen word. Check if the verb tense, subject-verb agreement, and prepositions match the gap. If the gap requires a noun, do not insert a verb. If the sentence needs a plural, do not use a singular form.",
+      "body_bn": ""
+    },
+    {
+      "id": "block-4",
+      "kind": "tip",
+      "title": "Follow Passage Order",
+      "body_md": "In sentence completion tasks, the answers always appear in the same order as they do in the reading passage. If you find the answer for question 11, the answer for question 12 will be later in the text. Use this to save time. If you are stuck on one question, move to the next one and come back later. Do not search the whole text for each question individually.",
+      "body_bn": ""
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "qg-1",
+      "type": "fill",
+      "skill_tag": "scanning",
+      "variants": [
+        {
+          "id": "b",
+          "stem": "Complete the sentence using NO MORE THAN TWO WORDS from the passage.",
+          "passage": "Urban planners in the city decided to restrict vehicle access to the historic district. This measure was implemented to reduce noise pollution and improve air quality for residents.",
+          "options": [],
+          "answer": "vehicle access",
+          "accepted": [
+            "vehicle access"
+          ],
+          "explanation": "The passage mentions 'restrict vehicle access' as the action taken by planners, fitting the gap in the sentence.",
+          "task_prompt": "Planners decided to restrict __________ to the historic district."
+        },
+        {
+          "id": "c",
+          "stem": "Complete the sentence using NO MORE THAN TWO WORDS from the passage.",
+          "passage": "The new software update allows users to customize their dashboard layouts. This feature was highly requested by customers who wanted more control over their interface.",
+          "options": [],
+          "answer": "dashboard layouts",
+          "accepted": [
+            "dashboard layouts"
+          ],
+          "explanation": "The text says users can 'customize their dashboard layouts', which matches the gap in the question.",
+          "task_prompt": "The update allows users to customize their __________."
+        }
+      ]
+    },
+    {
+      "id": "qg-2",
+      "type": "fill",
+      "skill_tag": "grammar-check",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Complete the sentence using NO MORE THAN TWO WORDS from the passage.",
+          "passage": "The bridge was constructed using reinforced concrete. Engineers chose this material because of its superior tensile strength compared to traditional stone.",
+          "options": [],
+          "answer": "reinforced concrete",
+          "accepted": [
+            "reinforced concrete"
+          ],
+          "explanation": "The text identifies 'reinforced concrete' as the material used, which fits grammatically as the object of 'constructed using'.",
+          "task_prompt": "The bridge was constructed using __________."
+        },
+        {
+          "id": "b",
+          "stem": "Complete the sentence using NO MORE THAN TWO WORDS from the passage.",
+          "passage": "Students are required to submit their assignments before the deadline. Late submissions will be penalized by a reduction in the final grade.",
+          "options": [],
+          "answer": "final grade",
+          "accepted": [
+            "final grade"
+          ],
+          "explanation": "The passage states that late work leads to a reduction in the 'final grade', completing the sentence logically.",
+          "task_prompt": "Late submissions will be penalized by a reduction in the __________."
+        },
+        {
+          "id": "c",
+          "stem": "Complete the sentence using NO MORE THAN TWO WORDS from the passage.",
+          "passage": "The museum's collection includes artifacts from the Bronze Age. These items are displayed in the central hall for public viewing.",
+          "options": [],
+          "answer": "Bronze Age",
+          "accepted": [
+            "Bronze Age"
+          ],
+          "explanation": "The text specifies artifacts from the 'Bronze Age', which fits the gap describing the origin of the items.",
+          "task_prompt": "The collection includes artifacts from the __________."
+        }
+      ]
+    },
+    {
+      "id": "qg-3",
+      "type": "fill",
+      "skill_tag": "spelling-accuracy",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Complete the sentence using NO MORE THAN TWO WORDS from the passage.",
+          "passage": "The phenomenon of global warming is primarily driven by greenhouse gases. Carbon dioxide is the most significant contributor to this effect.",
+          "options": [],
+          "answer": "greenhouse gases",
+          "accepted": [
+            "greenhouse gases"
+          ],
+          "explanation": "The text explicitly names 'greenhouse gases' as the drivers of global warming, matching the gap.",
+          "task_prompt": "Global warming is primarily driven by __________."
+        }
+      ]
+    }
+  ]
+}

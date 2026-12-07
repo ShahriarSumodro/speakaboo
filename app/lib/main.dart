@@ -7,7 +7,9 @@ import 'providers/auth_provider.dart';
 import 'providers/conversation_provider.dart';
 import 'services/api_service.dart';
 import 'services/audio_service.dart';
+import 'services/notification_service.dart';
 import 'screens/main_shell.dart';
+import 'screens/onboarding_screen.dart';
 import 'widgets/dev_server_dialog.dart';
 
 /// Speakaboo - English Speaking Companion
@@ -17,6 +19,7 @@ import 'widgets/dev_server_dialog.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await AppConfig.init();
+  await NotificationService.init();
   runApp(const SpeakabooApp());
 }
 
@@ -94,6 +97,9 @@ class _AppRoot extends StatefulWidget {
 }
 
 class _AppRootState extends State<_AppRoot> with WidgetsBindingObserver {
+  /// Set when the learner finishes (or skips) onboarding so the shell shows even if the profile save is slow.
+  bool _onboardingDone = false;
+
   @override
   void initState() {
     super.initState();
@@ -119,7 +125,10 @@ class _AppRootState extends State<_AppRoot> with WidgetsBindingObserver {
 
     return Stack(
       children: [
-        const MainShell(),
+        if (auth.profile != null && !auth.profile!.onboardingCompleted && !_onboardingDone)
+          OnboardingScreen(onFinish: () => setState(() => _onboardingDone = true))
+        else
+          const MainShell(),
         if (!auth.isLoading && !auth.serverConnected)
           Positioned(
             top: 0,

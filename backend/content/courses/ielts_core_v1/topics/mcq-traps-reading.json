@@ -1,0 +1,149 @@
+{
+  "id": "mcq-traps-reading",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch1-reading",
+  "order": 3,
+  "skill": "reading",
+  "title": "Multiple Choice Traps",
+  "title_bn": "মাল্টিপল চয়েস ফাঁদ",
+  "estimated_minutes": 12,
+  "review_status": "ai_checked",
+  "source_ref": "pages 0-0",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "r1",
+      "kind": "rule",
+      "title": "Identify deceptive answer choices",
+      "body_md": "In IELTS reading, some options look correct because they reuse words from the text, but they change the original meaning. Beware of extreme words such as *always*, *never*, *all* that are rarely true. Also, an answer may be factually correct yet does not answer the specific question asked.",
+      "body_bn": "IELTS রিডিং‑এ কিছু বিকল্প টেক্সটের শব্দ পুনরায় ব্যবহার করে, তবে অর্থ বদলে দেয়। *always*, *never*, *all* মতো চরম শব্দে সতর্ক থাকুন; এগুলো খুব কমই সত্য হয়। এছাড়া, কোনো বিকল্প সত্য হলেও প্রশ্নের নির্দিষ্ট চাহিদা পূরণ না করলে তা সঠিক নয়।"
+    },
+    {
+      "id": "e1",
+      "kind": "example",
+      "title": "Sample passage and question",
+      "body_md": "Passage: *The city council announced that the renovation of Central Park would be delayed due to a shortage of budget.*\n\nQuestion: Why did the council postpone the renovation?\n\nA. Lack of funds\nB. Public opposition\nC. Unexpected weather\nD. Legal dispute",
+      "body_bn": ""
+    },
+    {
+      "id": "m1",
+      "kind": "mistake",
+      "title": "Typical error",
+      "body_md": "Choosing option C (*Unexpected weather*) because the word *weather* appears in the passage, even though the text never mentions weather. This choice repeats a word but does not match the reason given.",
+      "body_bn": ""
+    },
+    {
+      "id": "t1",
+      "kind": "tip",
+      "title": "How to avoid traps",
+      "body_md": "Read the question carefully and locate the exact sentence that answers it. Verify that the chosen option uses the same meaning, not just the same keywords. Eliminate any choice containing *always*, *never*, or *all* unless the passage explicitly supports it.",
+      "body_bn": "প্রশ্নটি মনোযোগ দিয়ে পড়ে সঠিক বাক্যটি খুঁজে বের করুন। বিকল্পটি কি একই অর্থ বহন করে, শুধু শব্দই না, তা যাচাই করুন। *always*, *never*, *all* শব্দযুক্ত বিকল্পগুলো কেবল তখনই নিন যখন টেক্সটে তা স্পষ্টভাবে বলা থাকে।"
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "qg-1",
+      "type": "mcq",
+      "skill_tag": "reading_multiple_choice",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "According to the passage, why did the city council postpone the park renovation?",
+          "passage": "The city council announced that the renovation of Central Park would be delayed due to a shortage of budget.",
+          "options": [
+            "A) Lack of funds",
+            "B) Public opposition",
+            "C) Unexpected weather",
+            "D) Legal dispute"
+          ],
+          "answer": "A) Lack of funds",
+          "accepted": [],
+          "explanation": "The passage states the delay is because of a *shortage of budget*, which means lack of funds.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Why were the school exams postponed according to the text?",
+          "passage": "The principal explained that the upcoming exams would be postponed because the school needed to repair the computer lab after a sudden power outage.",
+          "options": [
+            "A) Insufficient teachers",
+            "B) Student protests",
+            "C) Repair of the computer lab",
+            "D) New curriculum rollout"
+          ],
+          "answer": "C) Repair of the computer lab",
+          "accepted": [],
+          "explanation": "The passage mentions the exams are delayed *to repair the computer lab* after a power outage.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "What caused the company to delay its product launch?",
+          "passage": "The tech firm revealed that the launch of its new smartphone would be pushed back because a key component supplier failed to meet the agreed delivery schedule.",
+          "options": [
+            "A) Marketing strategy change",
+            "B) Supplier delivery failure",
+            "C) Design flaws discovered",
+            "D) Regulatory approval issues"
+          ],
+          "answer": "B) Supplier delivery failure",
+          "accepted": [],
+          "explanation": "The text says the delay is due to the *supplier failing to meet the delivery schedule*.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "qg-2",
+      "type": "mcq",
+      "skill_tag": "reading_multiple_choice",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Which statement about the birds' migration is correct according to the passage?",
+          "passage": "Researchers observed that most sparrows travel south during winter, but a few remain in the north if food is abundant.",
+          "options": [
+            "A) All sparrows migrate every winter.",
+            "B) No sparrow stays in the north during winter.",
+            "C) Some sparrows may stay north when food is plentiful.",
+            "D) Sparrows never travel south."
+          ],
+          "answer": "C) Some sparrows may stay north when food is plentiful.",
+          "accepted": [],
+          "explanation": "The passage says *a few remain in the north if food is abundant*, matching option C.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "According to the article, which claim about the river's water level is accurate?",
+          "passage": "The river usually rises during the monsoon, yet measurements this year showed only a modest increase because of upstream dams.",
+          "options": [
+            "A) The river always reaches flood stage during monsoon.",
+            "B) The river never rises above its normal level.",
+            "C) This year the river rose only slightly due to dams.",
+            "D) The river's level is unaffected by seasonal changes."
+          ],
+          "answer": "C) This year the river rose only slightly due to dams.",
+          "accepted": [],
+          "explanation": "The passage notes a *modest increase* this year *because of upstream dams*, which is option C.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "What does the report say about the company's employee turnover?",
+          "passage": "The annual report indicates that employee turnover has decreased slightly, although it is still higher than the industry average.",
+          "options": [
+            "A) Employee turnover has always been low.",
+            "B) Turnover rates are now lower than any competitor.",
+            "C) Turnover has fallen a little but remains above average.",
+            "D) The company has eliminated turnover completely."
+          ],
+          "answer": "C) Turnover has fallen a little but remains above average.",
+          "accepted": [],
+          "explanation": "The passage states turnover *decreased slightly* yet *is still higher than the industry average*, matching option C.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}

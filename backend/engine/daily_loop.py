@@ -93,5 +93,6 @@ def build_daily_plan(
         "total": len(steps),
         "all_done": done_count == len(steps),
         "reason": pick["reason"] if pick else "",
+        "due_vocab_count": due_vocab_count,
         "topic_id": topic_id,
     }

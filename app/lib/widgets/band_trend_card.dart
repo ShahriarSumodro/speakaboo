@@ -5,6 +5,7 @@
 library;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 
 import '../models/course_models.dart';
@@ -12,6 +13,23 @@ import '../services/api_service.dart';
 import '../theme/speakaboo_theme.dart';
 import 'friendly_error.dart';
 import 'sticker/sticker.dart';
+
+/// Share text for the best real improvement, or null when there is nothing honest to brag about yet.
+String? buildShareText(BandTrend t) {
+  String? best;
+  double bestGain = 0;
+  for (final entry in {'Speaking': t.speaking, 'Writing': t.writing}.entries) {
+    final tr = entry.value;
+    final gain = tr.change ?? 0;
+    if (gain > bestGain && tr.bands.length >= 2) {
+      bestGain = gain;
+      best = 'My IELTS ${entry.key} estimate went from ${tr.bands.first.toStringAsFixed(1)} to '
+          '${tr.latest!.toStringAsFixed(1)} on Speakaboo '
+          '(AI estimate, not an official score). Practise with me!';
+    }
+  }
+  return best;
+}
 
 class BandTrendCard extends StatefulWidget {
   const BandTrendCard({super.key});
@@ -67,6 +85,21 @@ class _BandTrendCardState extends State<BandTrendCard> {
             _SkillRow(label: 'Speaking', trend: _trend!.speaking),
             const SizedBox(height: 12),
             _SkillRow(label: 'Writing', trend: _trend!.writing),
+            if (buildShareText(_trend!) != null) ...[
+              const SizedBox(height: 8),
+              Align(
+                alignment: Alignment.centerLeft,
+                child: TextButton.icon(
+                  onPressed: () async {
+                    final messenger = ScaffoldMessenger.of(context);
+                    await Clipboard.setData(ClipboardData(text: buildShareText(_trend!)!));
+                    messenger.showSnackBar(const SnackBar(content: Text('Copied. Paste it in Messenger or Facebook.')));
+                  },
+                  icon: const Icon(Icons.ios_share_rounded, size: 18),
+                  label: const Text('Copy to share'),
+                ),
+              ),
+            ],
           ],
         ],
       ),
