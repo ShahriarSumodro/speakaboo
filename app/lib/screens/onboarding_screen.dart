@@ -10,8 +10,10 @@ library;
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../l10n/app_strings.dart';
 import '../models/ielts_speaking_models.dart';
 import '../providers/auth_provider.dart';
+import '../services/analytics_service.dart';
 import '../services/api_service.dart';
 import '../services/audio_service.dart';
 import '../theme/speakaboo_theme.dart';
@@ -149,6 +151,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   }
 
   Future<void> _finish() async {
+    AnalyticsService().track('onboarding_complete', {'spoke': _result != null});
     await _saveProfile(completed: true);
     if (mounted) widget.onFinish();
   }
@@ -191,27 +194,27 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   Widget _goalStep(SpeakabooColors c) => Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text("Let's plan your IELTS", style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
+          Text(AppStrings.t('ob.title'), style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
           const SizedBox(height: 8),
-          Text('Two quick questions, then you will try a real speaking answer.',
+          Text(AppStrings.t('ob.subtitle'),
               style: TextStyle(color: c.textSecondary)),
           const SizedBox(height: 24),
-          const Text('Which IELTS?', style: TextStyle(fontWeight: FontWeight.w800)),
+          Text(AppStrings.t('ob.which'), style: const TextStyle(fontWeight: FontWeight.w800)),
           const SizedBox(height: 8),
           Wrap(spacing: 8, children: [
             ChoiceChip(
-              label: const Text('Academic'),
+              label: Text(AppStrings.t('ob.academic')),
               selected: _examType == 'ielts_academic',
               onSelected: (_) => setState(() => _examType = 'ielts_academic'),
             ),
             ChoiceChip(
-              label: const Text('General Training'),
+              label: Text(AppStrings.t('ob.general')),
               selected: _examType == 'ielts_general',
               onSelected: (_) => setState(() => _examType = 'ielts_general'),
             ),
           ]),
           const SizedBox(height: 24),
-          const Text('Your target band', style: TextStyle(fontWeight: FontWeight.w800)),
+          Text(AppStrings.t('ob.target'), style: const TextStyle(fontWeight: FontWeight.w800)),
           const SizedBox(height: 8),
           Wrap(spacing: 8, children: [
             for (final b in _bands)
@@ -222,33 +225,33 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               ),
           ]),
           const SizedBox(height: 32),
-          PopButton(label: 'Next', onPressed: () => setState(() => _step = 1), fullWidth: true),
+          PopButton(label: AppStrings.t('ob.next'), onPressed: () => setState(() => _step = 1), fullWidth: true),
         ],
       );
 
   Widget _dateStep(SpeakabooColors c) => Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('When is your exam?', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
+          Text(AppStrings.t('ob.exam_title'), style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
           const SizedBox(height: 8),
-          Text('We count down the days and plan your weeks around it.', style: TextStyle(color: c.textSecondary)),
+          Text(AppStrings.t('ob.exam_sub'), style: TextStyle(color: c.textSecondary)),
           const SizedBox(height: 20),
           OutlinedButton.icon(
             onPressed: _pickDate,
             icon: const Icon(Icons.event_rounded),
-            label: Text(_examDate == null ? 'Choose exam date' : _dateText(_examDate!)),
+            label: Text(_examDate == null ? AppStrings.t('ob.choose_date') : _dateText(_examDate!)),
           ),
           TextButton(
             onPressed: _examDate == null ? null : () => setState(() => _examDate = null),
-            child: const Text('I do not have a date yet'),
+            child: Text(AppStrings.t('ob.no_date')),
           ),
           const SizedBox(height: 16),
-          const Text('Minutes a day', style: TextStyle(fontWeight: FontWeight.w800)),
+          Text(AppStrings.t('ob.minutes'), style: const TextStyle(fontWeight: FontWeight.w800)),
           const SizedBox(height: 8),
           Wrap(spacing: 8, children: [
             for (final m in _minutes)
               ChoiceChip(
-                label: Text('$m min'),
+                label: Text('$m ${AppStrings.lang == 'bn' ? 'মিনিট' : 'min'}'),
                 selected: _dailyMinutes == m,
                 onSelected: (_) => setState(() => _dailyMinutes = m),
               ),
@@ -256,14 +259,14 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           const SizedBox(height: 8),
           SwitchListTile(
             contentPadding: EdgeInsets.zero,
-            title: const Text('Bangla help (বাংলা সাহায্য)'),
-            subtitle: const Text('Turn off anytime for pure English'),
+            title: Text(AppStrings.t('ob.bangla_help')),
+            subtitle: Text(AppStrings.t('ob.bangla_help_sub')),
             value: _banglaHelp,
             onChanged: (v) => setState(() => _banglaHelp = v),
           ),
           const SizedBox(height: 16),
-          PopButton(label: 'Next', onPressed: _goToSpeaking, fullWidth: true),
-          TextButton(onPressed: () => setState(() => _step = 0), child: const Text('Back')),
+          PopButton(label: AppStrings.t('ob.next'), onPressed: _goToSpeaking, fullWidth: true),
+          TextButton(onPressed: () => setState(() => _step = 0), child: Text(AppStrings.t('ob.back'))),
         ],
       );
 
@@ -273,9 +276,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text('Try a real answer', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
+        Text(AppStrings.t('ob.speak_title'), style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
         const SizedBox(height: 8),
-        Text('Speak for about 20 seconds. You get a band estimate and one way to improve.',
+        Text(AppStrings.t('ob.speak_sub'),
             style: TextStyle(color: c.textSecondary)),
         const SizedBox(height: 20),
         if (_loadError != null)
@@ -301,7 +304,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                     Text(_status, style: TextStyle(color: c.textSecondary)),
                   ])
                 : PopButton(
-                    label: _recording ? 'Tap to finish' : 'Tap and answer',
+                    label: _recording ? AppStrings.t('ob.tap_finish') : AppStrings.t('ob.tap_answer'),
                     icon: _recording ? Icons.stop_rounded : Icons.mic_rounded,
                     onPressed: _toggleRecording,
                   ),
@@ -311,7 +314,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         Center(
           child: TextButton(
             onPressed: _working || _recording ? null : _finish,
-            child: const Text('Skip for now'),
+            child: Text(AppStrings.t('ob.skip')),
           ),
         ),
       ],
@@ -324,7 +327,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(scored ? 'Your speaking estimate' : 'We need a little more',
+        Text(scored ? AppStrings.t('ob.estimate') : AppStrings.t('ob.need_more'),
             style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900)),
         const SizedBox(height: 12),
         StickerCard(
@@ -338,7 +341,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               const SizedBox(height: 4),
               Text(
                 scored
-                    ? 'An AI estimate from what you said. Pronunciation is not scored yet. Not an official IELTS result.'
+                    ? AppStrings.t('ob.disclaimer')
                     : report.reason,
                 style: const TextStyle(height: 1.35),
               ),
@@ -347,7 +350,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         ),
         if (fix != null) ...[
           const SizedBox(height: 16),
-          const Text('One upgrade', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+          Text(AppStrings.t('ob.upgrade'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
           const SizedBox(height: 6),
           if (fix.quote.isNotEmpty) Text('You said: "${fix.quote}"', style: TextStyle(color: c.textSecondary)),
           const SizedBox(height: 4),
@@ -356,7 +359,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           Text('Try: ${fix.improved}', style: const TextStyle(fontWeight: FontWeight.w700)),
         ],
         const SizedBox(height: 24),
-        PopButton(label: 'Start my plan', icon: Icons.arrow_forward_rounded, onPressed: _finish, fullWidth: true),
+        PopButton(label: AppStrings.t('ob.start_plan'), icon: Icons.arrow_forward_rounded, onPressed: _finish, fullWidth: true),
       ],
     );
   }

@@ -1,0 +1,40 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r backend/requirements.txt pytest pytest-asyncio httpx
+      - name: Backend tests
+        working-directory: backend
+        env:
+          TEST_MODE: "true"
+        run: python -m pytest tests/ -q --tb=short
+      - name: Docs, API-route parity and content validation
+        env:
+          TEST_MODE: "true"
+        run: |
+          python scripts/check_docs.py
+          python scripts/validate_content.py
+
+  app:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Analyze and test
+        working-directory: app
+        run: |
+          flutter pub get
+          dart analyze lib test
+          flutter test --no-pub

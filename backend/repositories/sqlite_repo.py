@@ -166,6 +166,10 @@ class BaseRepository(ABC):
     @abstractmethod
     async def get_payments_by_user(self, user_id: str) -> List[dict]: ...
     @abstractmethod
+    async def record_events(self, user_id: str, events: List[Dict[str, Any]]) -> int: ...
+    @abstractmethod
+    async def list_events(self, since_date: str, names: Optional[List[str]] = None) -> List[Dict[str, Any]]: ...
+    @abstractmethod
     async def list_payments_by_status(self, status: str, limit: int = 100) -> List[dict]: ...
     @abstractmethod
     async def list_marked_attempts(self, user_id: str, limit: int = 60) -> List[Dict[str, Any]]: ...
@@ -454,6 +458,18 @@ class SqliteRepository(BaseRepository):
             );
 
             -- v4 Phase 2: AI Plug Room Cost & Rate Tracking
+            -- v6: first-party product events (allow-listed names, tiny scalar props, no personal content)
+            CREATE TABLE IF NOT EXISTS product_events (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                name TEXT NOT NULL,
+                props_json TEXT NOT NULL DEFAULT '{}',
+                date TEXT NOT NULL,
+                created_at REAL NOT NULL
+            );
+            CREATE INDEX IF NOT EXISTS idx_pevents_name_date ON product_events(name, date);
+            CREATE INDEX IF NOT EXISTS idx_pevents_user ON product_events(user_id, date);
+
             CREATE TABLE IF NOT EXISTS ai_cost_logs (
                 id TEXT PRIMARY KEY,
                 user_id TEXT NOT NULL,
@@ -1547,6 +1563,25 @@ class SqliteRepository(BaseRepository):
         out.sort(key=lambda a: a["created_at"], reverse=True)
         return out[:limit]
 
+    async def record_events(self, user_id: str, events: List[Dict[str, Any]]) -> int:
+        import uuid as _uuid
+        now = time.time()
+        today = dhaka_today()
+        self._conn.executemany(
+            "INSERT INTO product_events (id, user_id, name, props_json, date, created_at) VALUES (?, ?, ?, ?, ?, ?)",
+            [(str(_uuid.uuid4()), user_id, e["name"], json.dumps(e.get("props", {})), today, now) for e in events],
+        )
+        self._conn.commit()
+        return len(events)
+
+    async def list_events(self, since_date: str, names: Optional[List[str]] = None) -> List[Dict[str, Any]]:
+        sql = "SELECT user_id, name, props_json, date FROM product_events WHERE date >= ?"
+        args: list = [since_date]
+        if names:
+            sql += " AND name IN (" + ",".join("?" for _ in names) + ")"
+            args.extend(names)
+        return [dict(r) for r in self._conn.execute(sql, args).fetchall()]
+
     async def list_payments_by_status(self, status: str, limit: int = 100) -> List[dict]:
         rows = self._conn.execute(
             "SELECT * FROM payments WHERE status = ? ORDER BY created_at ASC LIMIT ?", (status, limit)
@@ -1572,9 +1607,10 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM character_trials WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM character_memories WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM referrals WHERE referrer_user_id = ? OR referee_user_id = ?", (user_id, user_id))
+        cursor.execute("DELETE FROM product_events WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM payments WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM experiment_assignments WHERE user_id = ?", (user_id,))
-        cursor.execute("DELETE FROM analytics_events WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM product_events WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM ai_cost_logs WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM session_checkpoints WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM diagnostic_results WHERE user_id = ?", (user_id,))

@@ -10,6 +10,7 @@ import 'package:provider/provider.dart';
 import '../models/course_models.dart';
 import '../models/learning_models.dart';
 import '../providers/auth_provider.dart';
+import '../services/analytics_service.dart';
 import '../services/api_service.dart';
 import '../services/notification_service.dart';
 import '../theme/speakaboo_theme.dart';
@@ -81,6 +82,8 @@ class _TodayScreenState extends State<TodayScreen> {
           debugPrint('[Today] daily plan unavailable: $e');
         }
       }
+      AnalyticsService().track('app_open', {'steps_done': plan?.doneCount ?? 0});
+      AnalyticsService().flush();
       final profile = auth.profile;
       try {
         await NotificationService.reschedule(

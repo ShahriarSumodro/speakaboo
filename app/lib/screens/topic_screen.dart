@@ -12,6 +12,7 @@ import '../widgets/sticker/sticker.dart';
 import 'ielts_speaking_screen.dart';
 import 'ielts_writing_screen.dart';
 import '../widgets/friendly_error.dart';
+import '../services/analytics_service.dart';
 
 class TopicScreen extends StatefulWidget {
   final String courseId;
@@ -204,6 +205,7 @@ class _QuestionCardState extends State<_QuestionCard> {
     });
     try {
       final q = widget.question;
+      AnalyticsService().track('lesson_answer', {'topic': widget.topicId});
       final res = await context.read<ApiService>().submitCourseAnswer(
             courseId: widget.courseId,
             topicId: widget.topicId,

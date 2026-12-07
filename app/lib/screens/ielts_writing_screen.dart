@@ -13,6 +13,7 @@ import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
 import '../services/offline_sync_service.dart';
 import '../widgets/friendly_error.dart';
+import '../services/analytics_service.dart';
 
 class IeltsWritingScreen extends StatefulWidget {
   const IeltsWritingScreen({super.key});
@@ -127,6 +128,7 @@ class _IeltsWritingScreenState extends State<IeltsWritingScreen> {
     try {
       final api = context.read<ApiService>();
       final auth = context.read<AuthProvider>();
+      AnalyticsService().track('mark_requested', {'skill': 'writing'});
       final res = await api.evaluateWriting(
         userId: auth.userId.isEmpty ? null : auth.userId,
         taskId: _activeTask!.id,

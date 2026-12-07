@@ -8,8 +8,10 @@
   "title_bn": "IELTS স্পিকিং-এ অজানা শব্দের মোকাবিলা",
   "estimated_minutes": 12,
   "review_status": "ai_checked",
-  "source_ref": "pages 0-0",
-  "focus": [],
+  "source_ref": "original-brief",
+  "focus": [
+    "vocabulary"
+  ],
   "blocks": [
     {
       "id": "rule1",

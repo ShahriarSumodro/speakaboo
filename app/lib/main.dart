@@ -1,3 +1,5 @@
+import 'dart:ui' show PlatformDispatcher;
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'config/app_config.dart';
@@ -6,6 +8,7 @@ import 'theme/theme_controller.dart';
 import 'providers/auth_provider.dart';
 import 'providers/conversation_provider.dart';
 import 'services/api_service.dart';
+import 'services/analytics_service.dart';
 import 'services/audio_service.dart';
 import 'services/notification_service.dart';
 import 'screens/main_shell.dart';
@@ -20,6 +23,15 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await AppConfig.init();
   await NotificationService.init();
+  // Unhandled errors are logged and reported (no personal content), never swallowed.
+  FlutterError.onError = (details) {
+    FlutterError.presentError(details);
+    AnalyticsService().recordError(details.exception, details.stack, context: 'flutter');
+  };
+  PlatformDispatcher.instance.onError = (error, stack) {
+    AnalyticsService().recordError(error, stack, context: 'platform');
+    return true;
+  };
   runApp(const SpeakabooApp());
 }
 
@@ -38,6 +50,7 @@ class _SpeakabooAppState extends State<SpeakabooApp> {
   void initState() {
     super.initState();
     _apiService = widget.apiService ?? ApiService();
+    AnalyticsService().attach(_apiService);
   }
 
   @override
@@ -116,6 +129,8 @@ class _AppRootState extends State<_AppRoot> with WidgetsBindingObserver {
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
       context.read<AuthProvider>().checkHealth();
+    } else if (state == AppLifecycleState.paused) {
+      AnalyticsService().flush();
     }
   }
 

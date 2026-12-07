@@ -8,8 +8,10 @@
   "title_bn": "টাস্ক ১: তুলনা ও পরিবর্তন বর্ণনা করা",
   "estimated_minutes": 12,
   "review_status": "ai_checked",
-  "source_ref": "pages 0-0",
-  "focus": [],
+  "source_ref": "original-brief",
+  "focus": [
+    "vocabulary"
+  ],
   "blocks": [
     {
       "id": "b1",

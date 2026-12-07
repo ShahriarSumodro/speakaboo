@@ -10,7 +10,9 @@ library;
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../l10n/app_strings.dart';
 import '../providers/auth_provider.dart';
+import '../services/analytics_service.dart';
 import '../services/api_service.dart';
 import '../theme/speakaboo_theme.dart';
 import 'friendly_error.dart';
@@ -108,6 +110,7 @@ class _PassPaywallState extends State<PassPaywall> {
       final data = await context.read<ApiService>().getPricing();
       if (!mounted) return;
       final pricing = PassPricing.fromJson(data);
+      AnalyticsService().track('paywall_view', {'sandbox': pricing.sandbox});
       setState(() {
         _pricing = pricing;
         _selected = pricing.recommended;
@@ -151,12 +154,13 @@ class _PassPaywallState extends State<PassPaywall> {
   Future<void> _submitTrx() async {
     final id = _trx.text.trim();
     if (id.length < 8) {
-      setState(() => _message = 'Enter the Transaction ID from your bKash/Nagad message (8+ characters).');
+      setState(() => _message = AppStrings.t('pw.trx_short'));
       return;
     }
     setState(() => _busy = true);
     try {
       final res = await context.read<ApiService>().submitManualTrxId(trxId: id, gateway: _gateway, purpose: _selected);
+      AnalyticsService().track('payment_submitted', {'pass': _selected, 'gateway': _gateway});
       if (!mounted) return;
       setState(() {
         _busy = false;
@@ -182,10 +186,10 @@ class _PassPaywallState extends State<PassPaywall> {
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
           children: [
-            const Text('IELTS Pass', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w900)),
+            Text(AppStrings.t('pw.title'), style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900)),
             const SizedBox(height: 4),
             Text(
-              widget.reason ?? 'More speaking and writing marks every day, full mocks and every character.',
+              widget.reason ?? AppStrings.t('pw.default_reason'),
               style: TextStyle(color: c.textSecondary, height: 1.35),
             ),
             const SizedBox(height: 16),
@@ -214,7 +218,7 @@ class _PassPaywallState extends State<PassPaywall> {
                         const SizedBox(width: 12),
                         Expanded(
                           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                            Text('${p.days} days', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+                            Text('${p.days} ${AppStrings.t('pw.days')}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
                             Text(p.description, style: TextStyle(color: c.textSecondary, fontSize: 12.5)),
                           ]),
                         ),
@@ -244,15 +248,15 @@ class _PassPaywallState extends State<PassPaywall> {
                 TextField(
                   controller: _trx,
                   textCapitalization: TextCapitalization.characters,
-                  decoration: const InputDecoration(border: OutlineInputBorder(), labelText: 'Transaction ID', isDense: true),
+                  decoration: InputDecoration(border: const OutlineInputBorder(), labelText: AppStrings.t('pw.trx_label'), isDense: true),
                 ),
                 const SizedBox(height: 8),
-                FilledButton(onPressed: _busy ? null : _submitTrx, child: Text(_busy ? 'Please wait…' : 'Submit for activation')),
+                FilledButton(onPressed: _busy ? null : _submitTrx, child: Text(_busy ? '…' : AppStrings.t('pw.submit'))),
                 const SizedBox(height: 4),
-                Text('We check each payment by hand, usually within a few hours.',
+                Text(AppStrings.t('pw.checked_by_hand'),
                     style: TextStyle(color: c.textSecondary, fontSize: 12)),
               ] else
-                Text('Paying in the app is not switched on yet. Please check back soon.',
+                Text(AppStrings.t('pw.not_on'),
                     style: TextStyle(color: c.textSecondary)),
             ],
             if (_message != null) ...[
@@ -262,7 +266,7 @@ class _PassPaywallState extends State<PassPaywall> {
             const SizedBox(height: 8),
             Align(
               alignment: Alignment.centerRight,
-              child: TextButton(onPressed: () => Navigator.pop(context), child: const Text('Not now')),
+              child: TextButton(onPressed: () => Navigator.pop(context), child: Text(AppStrings.t('pw.not_now'))),
             ),
           ],
         ),

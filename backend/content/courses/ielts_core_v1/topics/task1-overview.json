@@ -8,8 +8,11 @@
   "title_bn": "টাস্ক ১: ওভারভিউ লেখা",
   "estimated_minutes": 15,
   "review_status": "ai_checked",
-  "source_ref": "pages 0-0",
-  "focus": [],
+  "source_ref": "original-brief",
+  "focus": [
+    "task",
+    "coherence"
+  ],
   "blocks": [
     {
       "id": "rule-overview-position",

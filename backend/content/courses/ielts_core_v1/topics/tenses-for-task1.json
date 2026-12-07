@@ -1,0 +1,209 @@
+{
+  "id": "tenses-for-task1",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch5-language",
+  "order": 1,
+  "skill": "grammar",
+  "title": "Tenses for Describing Data",
+  "title_bn": "ডেটা বর্ণনার জন্য কাল",
+  "estimated_minutes": 15,
+  "review_status": "ai_checked",
+  "source_ref": "original-brief",
+  "focus": [
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "r1",
+      "kind": "rule",
+      "title": "Choosing the appropriate tense for data reports",
+      "body_md": "Use past simple when you talk about figures belonging to a finished year. Apply present perfect for a trend that began earlier and still continues. Use will + verb or be going to for future forecasts. Employ present simple for a map, diagram or a process that is always the same.",
+      "body_bn": "সম্পূর্ণ বছরকে নিয়ে আলোচনা করলে অতীত কাল ব্যবহার করুন; চলমান প্রবণতা হলে বর্তমান সম্পূর্ণ কাল; ভবিষ্যৎ পূর্বাভাসে will/going to; মানচিত্র বা প্রক্রিয়া বর্ণনায় বর্তমান সাধারণ কাল।"
+    },
+    {
+      "id": "e1",
+      "kind": "example",
+      "title": "Illustration of each tense",
+      "body_md": "- 2019 saw a 5% rise in exports – *past simple*.\n- Since 2010, exports *have increased* by 20% – *present perfect*.\n- By 2025, exports *will reach* 30 million tonnes – *future*.\n- The chart *shows* the steps of the recycling process – *present simple*.",
+      "body_bn": ""
+    },
+    {
+      "id": "m1",
+      "kind": "mistake",
+      "title": "Common error to avoid",
+      "body_md": "Learners often write *has increased* for a specific year (e.g., \"In 2018 the sales *has increased*\") which is wrong; the correct form is *increased* (past simple).",
+      "body_bn": ""
+    },
+    {
+      "id": "t1",
+      "kind": "tip",
+      "title": "Quick reminder",
+      "body_md": "Finished year → past simple; Ongoing change → present perfect; Prediction → will + base verb; Map/process → present simple.",
+      "body_bn": ""
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "g1",
+      "type": "mcq",
+      "skill_tag": "tense",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Select the verb form that correctly completes the sentence.",
+          "passage": "In 2018, the number of tourists visiting the city ___ (increase) by 12% compared with 2017.",
+          "options": [
+            "increased",
+            "has increased",
+            "will increase",
+            "increase"
+          ],
+          "answer": "increased",
+          "accepted": [
+            "increased"
+          ],
+          "explanation": "The sentence refers to a completed year (2018), so past simple 'increased' is required.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Select the correct verb form for the blank.",
+          "passage": "The 2015 census showed that the literacy rate ___ (rise) to 78%.",
+          "options": [
+            "rose",
+            "has risen",
+            "will rise",
+            "rise"
+          ],
+          "answer": "rose",
+          "accepted": [
+            "rose"
+          ],
+          "explanation": "2015 is a finished year, therefore past simple 'rose' is appropriate.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Choose the appropriate verb to finish the sentence.",
+          "passage": "According to the 2020 report, the unemployment figure ___ (drop) by 3% from the previous year.",
+          "options": [
+            "dropped",
+            "has dropped",
+            "will drop",
+            "drop"
+          ],
+          "answer": "dropped",
+          "accepted": [
+            "dropped"
+          ],
+          "explanation": "2020 is a past, completed period, so past simple 'dropped' is needed.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "fill",
+      "skill_tag": "tense",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Fill the blank with the correct verb form.",
+          "passage": "Since 2000, the average temperature ___ (rise) steadily.",
+          "options": [],
+          "answer": "has risen",
+          "accepted": [
+            "has risen",
+            "has been rising"
+          ],
+          "explanation": "'Since 2000' signals a period up to now, requiring present perfect 'has risen'.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Complete the sentence with the right tense.",
+          "passage": "Over the last decade, the country's export volume ___ (grow) by 15%.",
+          "options": [],
+          "answer": "has grown",
+          "accepted": [
+            "has grown",
+            "has been growing"
+          ],
+          "explanation": "The phrase 'over the last decade' indicates an ongoing change up to now, so present perfect 'has grown' is used.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Insert the appropriate verb form.",
+          "passage": "In recent years, the proportion of online shoppers ___ (increase) dramatically.",
+          "options": [],
+          "answer": "has increased",
+          "accepted": [
+            "has increased",
+            "has been increasing"
+          ],
+          "explanation": "'In recent years' refers to a trend continuing to the present, demanding present perfect 'has increased'.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "mcq",
+      "skill_tag": "tense",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Choose the verb that best fits the sentence.",
+          "passage": "It is expected that the population ___ (reach) 150 million by 2030.",
+          "options": [
+            "reached",
+            "will reach",
+            "has reached",
+            "reaches"
+          ],
+          "answer": "will reach",
+          "accepted": [
+            "will reach"
+          ],
+          "explanation": "Future prediction uses 'will' + base verb, so 'will reach' is correct.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Select the correct verb for the blank.",
+          "passage": "The graph suggests that renewable energy use ___ (grow) over the next five years.",
+          "options": [
+            "grew",
+            "will grow",
+            "has grown",
+            "grow"
+          ],
+          "answer": "will grow",
+          "accepted": [
+            "will grow"
+          ],
+          "explanation": "A forecast about the next five years requires the future form 'will grow'.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Pick the appropriate verb form.",
+          "passage": "Analysts predict that house prices ___ (rise) sharply next year.",
+          "options": [
+            "rose",
+            "will rise",
+            "has risen",
+            "rise"
+          ],
+          "answer": "will rise",
+          "accepted": [
+            "will rise"
+          ],
+          "explanation": "Prediction for next year calls for future simple 'will rise'.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}

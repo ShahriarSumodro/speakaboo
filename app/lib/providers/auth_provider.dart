@@ -7,6 +7,7 @@ import '../models/user_profile.dart';
 import '../services/api_service.dart';
 import '../services/auth_storage.dart';
 import '../services/cache_service.dart';
+import '../l10n/app_strings.dart';
 
 class AuthProvider extends ChangeNotifier {
   final ApiService _api;
@@ -104,6 +105,7 @@ class AuthProvider extends ChangeNotifier {
       if (cached != null) {
         try {
           _profile = UserProfile.fromJson(cached);
+          AppStrings.lang = _profile!.language == 'bn' ? 'bn' : 'en';
         } catch (e) {
           debugPrint('[auth_provider] ignored error: $e');
         }
@@ -112,6 +114,7 @@ class AuthProvider extends ChangeNotifier {
       try {
         final remoteProfile = await _api.getProfile();
         _profile = remoteProfile;
+        AppStrings.lang = remoteProfile.language == 'bn' ? 'bn' : 'en';
         await CacheService.set('profile_$_userId', remoteProfile.toJson());
         setServerConnected(true);
       } catch (e) {
@@ -145,6 +148,7 @@ class AuthProvider extends ChangeNotifier {
     try {
       final updated = await _api.updateProfile(updates);
       _profile = updated;
+      AppStrings.lang = updated.language == 'bn' ? 'bn' : 'en';
       if (_userId != null) {
         await CacheService.set('profile_$_userId', updated.toJson());
       }

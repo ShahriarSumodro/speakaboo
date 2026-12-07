@@ -8,8 +8,10 @@
   "title_bn": "টাস্ক ২: প্রবন্ধের ধরণ চিহ্নিত করা",
   "estimated_minutes": 12,
   "review_status": "draft",
-  "source_ref": "pages 0-0",
-  "focus": [],
+  "source_ref": "original-brief",
+  "focus": [
+    "task"
+  ],
   "blocks": [
     {
       "id": "b1",

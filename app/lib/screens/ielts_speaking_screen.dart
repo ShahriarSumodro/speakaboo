@@ -13,6 +13,7 @@ import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
 import '../services/audio_service.dart';
 import '../widgets/friendly_error.dart';
+import '../services/analytics_service.dart';
 
 class IeltsSpeakingScreen extends StatefulWidget {
   const IeltsSpeakingScreen({super.key});
@@ -214,6 +215,7 @@ class _IeltsSpeakingScreenState extends State<IeltsSpeakingScreen> {
       final prompt = _part == 'part2'
           ? _activeSet!.part2.topic
           : (_part == 'part1' ? _activeSet!.part1.first : _activeSet!.part3.first);
+      AnalyticsService().track('mark_requested', {'skill': 'speaking', 'part': _part});
       final result = await api.evaluateIeltsSpeaking(
         userId: auth.userId.isEmpty ? null : auth.userId,
         setId: _activeSet!.id,

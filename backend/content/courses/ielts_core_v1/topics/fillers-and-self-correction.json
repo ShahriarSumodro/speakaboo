@@ -8,8 +8,10 @@
   "title_bn": "প্রাকৃতিক ফিলার এবং স্ব-সংশোধন",
   "estimated_minutes": 12,
   "review_status": "ai_checked",
-  "source_ref": "pages 0-0",
-  "focus": [],
+  "source_ref": "original-brief",
+  "focus": [
+    "coherence"
+  ],
   "blocks": [
     {
       "id": "b1",

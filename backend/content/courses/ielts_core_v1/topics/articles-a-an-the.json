@@ -1,0 +1,200 @@
+{
+  "id": "articles-a-an-the",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch5-language",
+  "order": 2,
+  "skill": "grammar",
+  "title": "Articles: a, an, the or nothing",
+  "title_bn": "আর্টিকেল: a, an, the বা কিছু নয়",
+  "estimated_minutes": 15,
+  "review_status": "ai_checked",
+  "source_ref": "original-brief",
+  "focus": [
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "rule-first-mention",
+      "kind": "rule",
+      "title": "First Mention vs. Known Information",
+      "body_md": "Use **a** or **an** when introducing a noun for the first time. Switch to **the** when the listener already knows which specific item you are discussing. For example, say 'I bought **a** car' first, then 'I parked **the** car' later.",
+      "body_bn": "যখন কোনো বস্তু প্রথমবার উল্লেখ করা হয় তখন 'a' বা 'an' ব্যবহার করুন। শ্রোতা যেটি সম্পর্কে জানে তখন 'the' ব্যবহার করুন।"
+    },
+    {
+      "id": "rule-general-plural",
+      "kind": "rule",
+      "title": "General Plurals and Uncountables",
+      "body_md": "Do not use any article before plural nouns or uncountable nouns when speaking about things in general. For instance, 'Cats are cute' and 'Water is essential' are correct. Adding 'the' or 'a' here changes the meaning to specific items.",
+      "body_bn": "সাধারণ বহুবচন বা অসংখ্যযোগ্য বস্তু বলতে কোনো আর্টিকেল লাগে না।"
+    },
+    {
+      "id": "mistake-superlative",
+      "kind": "mistake",
+      "title": "The Superlative Trap",
+      "body_md": "A common error is forgetting **the** before superlative adjectives. You must say 'the best', 'the most expensive', or 'the tallest'. Saying 'best' or 'most expensive' without 'the' is grammatically incorrect in standard English.",
+      "body_bn": "সর্বোচ্চ গুণবাচক শব্দের আগে 'the' বসানো আবশ্যক।"
+    },
+    {
+      "id": "tip-unique-things",
+      "kind": "tip",
+      "title": "Unique Objects in the World",
+      "body_md": "Use **the** for things that are unique or one-of-a-kind, such as 'the sun', 'the moon', 'the internet', or 'the government'. Since there is only one of these, the listener always knows exactly which one you mean.",
+      "body_bn": "বিশ্বের একমাত্র বস্তু (যেমন সূর্য, চাঁদ) বলতে 'the' ব্যবহার করুন।"
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "qg-first-mention",
+      "type": "mcq",
+      "skill_tag": "grammar-articles",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Choose the correct article to complete the sentence: 'I saw ___ interesting movie yesterday.'",
+          "passage": "",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "an",
+          "accepted": [],
+          "explanation": "The word 'interesting' starts with a vowel sound, so 'an' is required for a first mention.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Select the appropriate article: 'She bought ___ orange from the market.'",
+          "passage": "",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "an",
+          "accepted": [],
+          "explanation": "The noun 'orange' begins with a vowel sound, requiring the indefinite article 'an'.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Fill the gap: 'He is ___ honest man.'",
+          "passage": "",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "an",
+          "accepted": [],
+          "explanation": "Although 'honest' starts with a consonant letter, the 'h' is silent, creating a vowel sound that needs 'an'.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "qg-general-plural",
+      "type": "fill",
+      "skill_tag": "grammar-articles",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Complete the sentence with the correct article or 'no article': '___ dogs are loyal animals.'",
+          "passage": "",
+          "options": [],
+          "answer": "no article",
+          "accepted": [
+            "nothing",
+            "zero article",
+            ""
+          ],
+          "explanation": "General statements about plural nouns do not take an article.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Fill in the blank: '___ coffee is my favorite drink.'",
+          "passage": "",
+          "options": [],
+          "answer": "no article",
+          "accepted": [
+            "nothing",
+            "zero article",
+            ""
+          ],
+          "explanation": "Uncountable nouns used in a general sense require no article.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Choose the correct option for the gap: '___ children love playing outside.'",
+          "passage": "",
+          "options": [],
+          "answer": "no article",
+          "accepted": [
+            "nothing",
+            "zero article",
+            ""
+          ],
+          "explanation": "The sentence refers to children in general, so no article is used before the plural noun.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "qg-superlative-unique",
+      "type": "mcq",
+      "skill_tag": "grammar-articles",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Select the correct article: 'This is ___ most expensive phone in the store.'",
+          "passage": "",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "the",
+          "accepted": [],
+          "explanation": "Superlative adjectives like 'most expensive' always require the definite article 'the'.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Choose the right article: 'We looked at ___ moon last night.'",
+          "passage": "",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "the",
+          "accepted": [],
+          "explanation": "The moon is a unique object in our solar system, so it takes 'the'.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Identify the correct article: 'She is ___ tallest player on the team.'",
+          "passage": "",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "the",
+          "accepted": [],
+          "explanation": "The superlative form 'tallest' necessitates the use of 'the'.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}

@@ -8,8 +8,10 @@
   "title_bn": "পার্ট ১ – সংক্ষিপ্ত উত্তরকে বিস্তৃত করা",
   "estimated_minutes": 12,
   "review_status": "draft",
-  "source_ref": "pages 0-0",
-  "focus": [],
+  "source_ref": "original-brief",
+  "focus": [
+    "coherence"
+  ],
   "blocks": [
     {
       "id": "r1",

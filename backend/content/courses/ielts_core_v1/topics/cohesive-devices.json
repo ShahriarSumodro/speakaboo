@@ -8,8 +8,10 @@
   "title_bn": "কানেক্টর অতিরিক্ত ব্যবহার না করে আইডিয়া সংযুক্ত করা",
   "estimated_minutes": 15,
   "review_status": "ai_checked",
-  "source_ref": "pages 0-0",
-  "focus": [],
+  "source_ref": "original-brief",
+  "focus": [
+    "coherence"
+  ],
   "blocks": [
     {
       "id": "b1",

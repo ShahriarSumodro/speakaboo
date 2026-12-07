@@ -10,6 +10,7 @@ import 'dart:io' show SocketException;
 import 'package:flutter/material.dart';
 
 import '../theme/speakaboo_theme.dart';
+import '../l10n/app_strings.dart';
 import '../services/api_service.dart';
 import 'pass_paywall.dart';
 
@@ -19,16 +20,16 @@ String friendlyMessage(Object error, {String? context}) {
   if (error is ApiException) {
     final status = error.statusCode;
     if (status == 429) return error.message; // the server already wrote a plain limit message
-    if (status == 401 || status == 403) return 'Please restart the app and try again.';
-    if (status == 503) return 'This feature is busy right now. Please try again in a minute.';
-    if (status >= 500) return 'Something went wrong on our side. Please try again.';
+    if (status == 401 || status == 403) return AppStrings.t('err.auth');
+    if (status == 503) return AppStrings.t('err.busy');
+    if (status >= 500) return AppStrings.t('err.server');
     if (error.message.isNotEmpty && error.message.length < 140) return error.message;
-    return 'That did not work. Please try again.';
+    return AppStrings.t('err.failed');
   }
   if (error is SocketException || error is TimeoutException) {
-    return 'No connection. Check your internet and try again.';
+    return AppStrings.t('err.offline');
   }
-  return 'Something went wrong. Please try again.';
+  return AppStrings.t('err.generic');
 }
 
 class FriendlyError extends StatelessWidget {
@@ -56,7 +57,7 @@ class FriendlyError extends StatelessWidget {
             ),
             if (onRetry != null) ...[
               const SizedBox(height: 16),
-              FilledButton(onPressed: onRetry, child: const Text('Try again')),
+              FilledButton(onPressed: onRetry, child: Text(AppStrings.t('err.retry'))),
             ],
           ],
         ),

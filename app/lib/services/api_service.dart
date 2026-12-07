@@ -1122,6 +1122,23 @@ class ApiService {
     }
   }
 
+  /// Send queued product events (names are allow-listed on the server). Returns true when accepted.
+  Future<bool> sendProductEvents(List<Map<String, dynamic>> events) async {
+    try {
+      final response = await _sendWithAuthRetry(
+        () => _client.post(
+          Uri.parse('$baseUrl/api/reliability/events'),
+          headers: _headers(),
+          body: jsonEncode({'events': events}),
+        ),
+      );
+      return response.statusCode == 200;
+    } catch (e) {
+      debugPrint('[ApiService] sendProductEvents failed: $e');
+      return false;
+    }
+  }
+
   /// Persist session checkpoint for dropped-connection resume.
   Future<Map<String, dynamic>> saveCheckpoint({
     required String userId,

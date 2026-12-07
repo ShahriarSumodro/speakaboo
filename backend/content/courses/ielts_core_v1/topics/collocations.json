@@ -1,0 +1,179 @@
+{
+  "id": "collocations",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch5-language",
+  "order": 7,
+  "skill": "vocabulary",
+  "title": "Collocations That Sound Natural",
+  "title_bn": "স্বাভাবিক শোনানো কলোকেশন",
+  "estimated_minutes": 15,
+  "review_status": "draft",
+  "source_ref": "original-brief",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "rule-1",
+      "kind": "rule",
+      "title": "Words Have Fixed Partners",
+      "body_md": "In English, certain verbs and nouns are permanently linked. You cannot swap them freely. For example, you 'make' a decision, but you 'take' a photo. Using the wrong partner lowers your Lexical Resource score because it sounds unnatural to native speakers.",
+      "body_bn": "ইংরেজিতে কিছু ক্রিয়া এবং বিশেষ্য স্থায়ীভাবে যুক্ত থাকে। আপনি সেগুলোকে সহজে বদলাতে পারেন না।"
+    },
+    {
+      "id": "example-1",
+      "kind": "example",
+      "title": "Common Academic Pairs",
+      "body_md": "Here are five high-frequency pairs you must memorize:\n1. **Make** a decision (not *do* a decision)\n2. **Do** research (not *make* research)\n3. **Heavy** traffic (not *strong* traffic)\n4. **Raise** awareness (not *lift* awareness)\n5. **Pose** a threat (not *put* a threat)",
+      "body_bn": ""
+    },
+    {
+      "id": "mistake-1",
+      "kind": "mistake",
+      "title": "The Translation Trap",
+      "body_md": "Many learners translate directly from Bangla. In Bangla, the verb might be general, but in English, the specific verb matters. For instance, saying 'I did a decision' is a classic error. Always check if the verb 'goes' with the noun in a dictionary or corpus.",
+      "body_bn": ""
+    },
+    {
+      "id": "tip-1",
+      "kind": "tip",
+      "title": "Learn in Chunks",
+      "body_md": "Do not learn single words in isolation. Learn the whole phrase. When you study 'threat', write down 'pose a threat' and 'serious threat'. This helps your brain retrieve the correct partner automatically during the exam.",
+      "body_bn": ""
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "qg-1",
+      "type": "mcq",
+      "skill_tag": "lexical-resource",
+      "variants": [
+        {
+          "id": "b",
+          "stem": "Select the natural phrase: 'Scientists are currently ______ experiments in the laboratory.'",
+          "passage": "",
+          "options": [
+            "making",
+            "doing",
+            "taking",
+            "putting"
+          ],
+          "answer": "doing",
+          "accepted": [],
+          "explanation": "The fixed phrase is 'do experiments' or 'do research'; 'make experiments' is unnatural.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Which word correctly completes: 'The new law aims to ______ public awareness about climate change.'",
+          "passage": "",
+          "options": [
+            "lift",
+            "raise",
+            "bring",
+            "carry"
+          ],
+          "answer": "raise",
+          "accepted": [],
+          "explanation": "The correct collocation is 'raise awareness'; 'lift awareness' is not standard English.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "qg-2",
+      "type": "fill",
+      "skill_tag": "lexical-resource",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Fill in the blank: 'The city suffers from ______ traffic during rush hour.'",
+          "passage": "",
+          "options": [],
+          "answer": "heavy",
+          "accepted": [
+            "dense"
+          ],
+          "explanation": "The standard adjective for traffic volume is 'heavy'; 'strong' or 'big' are incorrect.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Complete the sentence: 'The chemical waste ______ a serious threat to the local river.'",
+          "passage": "",
+          "options": [],
+          "answer": "poses",
+          "accepted": [
+            "presents"
+          ],
+          "explanation": "The verb that collocates with 'threat' is 'pose' (or 'present'); 'put' is incorrect.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Fill in the blank: 'We need to ______ a decision on the budget by Friday.'",
+          "passage": "",
+          "options": [],
+          "answer": "make",
+          "accepted": [],
+          "explanation": "The fixed phrase is 'make a decision'; 'do a decision' is a common error.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "qg-3",
+      "type": "mcq",
+      "skill_tag": "lexical-resource",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Identify the sentence with the CORRECT collocation.",
+          "passage": "",
+          "options": [
+            "He did a mistake in the report.",
+            "He made a mistake in the report.",
+            "He took a mistake in the report.",
+            "He put a mistake in the report."
+          ],
+          "answer": "He made a mistake in the report.",
+          "accepted": [],
+          "explanation": "The correct collocation is 'make a mistake'; 'do a mistake' is incorrect.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Which sentence uses the natural verb-noun pair?",
+          "passage": "",
+          "options": [
+            "The company is doing research on new materials.",
+            "The company is making research on new materials.",
+            "The company is taking research on new materials.",
+            "The company is putting research on new materials."
+          ],
+          "answer": "The company is doing research on new materials.",
+          "accepted": [],
+          "explanation": "The standard phrase is 'do research'; 'make research' is not used in standard English.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Select the correct completion: 'The storm ______ significant damage to the crops.'",
+          "passage": "",
+          "options": [
+            "did",
+            "made",
+            "caused",
+            "took"
+          ],
+          "answer": "caused",
+          "accepted": [
+            "inflicted"
+          ],
+          "explanation": "While 'do damage' is sometimes heard, 'cause damage' is the most natural and formal collocation for results.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}

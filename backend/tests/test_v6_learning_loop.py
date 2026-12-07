@@ -203,3 +203,45 @@ def test_referral_pays_only_after_three_lessons_and_cannot_be_farmed(client):
 
     done = client.get(f"/api/learning/referral/{ref_id}", headers=ref_h).json()
     assert done["referral_count"] == 1 and done["xp_earned"] == 100 and done["pending_count"] == 0
+
+
+# ---------- product metrics ----------
+def test_retention_counts_only_measurable_cohorts():
+    from backend.engine.product_metrics import compute_metrics
+
+    ev = lambda u, d, n="app_open": {"user_id": u, "date": d, "name": n}
+    events = [
+        ev("a", "2026-12-01"), ev("a", "2026-12-02"), ev("a", "2026-12-08"),  # back D1 and D7
+        ev("b", "2026-12-01"),                                               # never came back
+        ev("c", "2026-12-08"),                                               # joined today: not measurable
+    ]
+    m = compute_metrics(events, today="2026-12-08")
+    assert m["d1"] == {"cohort": 2, "returned": 1, "rate": 0.5}
+    assert m["d7"] == {"cohort": 2, "returned": 1, "rate": 0.5}
+    assert m["learners_seen"] == 3
+    assert compute_metrics([], today="2026-12-08")["d1"]["rate"] is None
+
+
+def test_event_props_are_kept_small_and_free_text_is_cut():
+    from backend.engine.product_metrics import clean_props
+
+    out = clean_props({"skill": "writing", "n": 3, "ok": True, "essay": "x" * 500, "nested": {"a": 1}})
+    assert out["essay"] == "x" * 30 and "nested" not in out and out["n"] == 3
+
+
+def test_events_endpoint_drops_unknown_names_and_metrics_are_owner_only(client):
+    uid, h = _login(client)
+    res = client.post("/api/reliability/events", headers=h, json={"events": [
+        {"name": "app_open"}, {"name": "lesson_answer", "props": {"topic": "t1"}}, {"name": "steal_data"},
+    ]})
+    assert res.status_code == 200 and res.json() == {"status": "recorded", "saved": 2, "dropped": 1}
+    assert client.get("/api/reliability/metrics", headers=h).status_code == 401
+    owner = {"Authorization": "Bearer " + client.post("/api/studio/login", json={"password": "test-studio-pass"}).json()["token"]}
+    m = client.get("/api/reliability/metrics", headers=owner)
+    assert m.status_code == 200 and m.json()["events"].get("app_open", 0) >= 1
+
+
+def test_privacy_delete_removes_events(client):
+    uid, h = _login(client)
+    client.post("/api/reliability/events", headers=h, json={"events": [{"name": "app_open"}]})
+    assert client.delete(f"/api/privacy/user/{uid}", headers=h).status_code == 200

@@ -16,6 +16,7 @@ class UserProfile {
   final String examDate; // YYYY-MM-DD or ''
   final bool banglaHelpEnabled;
   final bool onboardingCompleted;
+  final String language; // 'en' or 'bn' (interface language)
   final String createdAt;
   final String updatedAt;
 
@@ -34,6 +35,7 @@ class UserProfile {
     this.examDate = '',
     this.banglaHelpEnabled = true,
     this.onboardingCompleted = false,
+    this.language = 'en',
     required this.createdAt,
     required this.updatedAt,
   });
@@ -54,6 +56,7 @@ class UserProfile {
       examDate: json['exam_date'] ?? '',
       banglaHelpEnabled: json['bangla_help_enabled'] ?? true,
       onboardingCompleted: json['onboarding_completed'] ?? false,
+      language: json['language'] == 'bn' ? 'bn' : 'en',
       createdAt: json['created_at'] ?? '',
       updatedAt: json['updated_at'] ?? '',
     );
@@ -75,6 +78,7 @@ class UserProfile {
       'exam_date': examDate,
       'bangla_help_enabled': banglaHelpEnabled,
       'onboarding_completed': onboardingCompleted,
+      'language': language,
       'created_at': createdAt,
       'updated_at': updatedAt,
     };
@@ -94,6 +98,7 @@ class UserProfile {
     String? examDate,
     bool? banglaHelpEnabled,
     bool? onboardingCompleted,
+    String? language,
   }) {
     return UserProfile(
       userId: userId,
@@ -110,6 +115,7 @@ class UserProfile {
       examDate: examDate ?? this.examDate,
       banglaHelpEnabled: banglaHelpEnabled ?? this.banglaHelpEnabled,
       onboardingCompleted: onboardingCompleted ?? this.onboardingCompleted,
+      language: language ?? this.language,
       createdAt: createdAt,
       updatedAt: updatedAt,
     );

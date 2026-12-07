@@ -8,8 +8,10 @@
   "title_bn": "পার্ট ২: গল্প বলা",
   "estimated_minutes": 12,
   "review_status": "draft",
-  "source_ref": "pages 0-0",
-  "focus": [],
+  "source_ref": "original-brief",
+  "focus": [
+    "coherence"
+  ],
   "blocks": [
     {
       "id": "b1",

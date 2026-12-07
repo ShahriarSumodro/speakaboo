@@ -2,6 +2,7 @@
 library;
 
 import 'package:flutter/material.dart';
+import '../l10n/app_strings.dart';
 import 'package:provider/provider.dart';
 import '../config/app_config.dart';
 import '../config/theme.dart';
@@ -346,6 +347,30 @@ class _SettingsScreenState extends State<SettingsScreen> {
               backgroundColor: colors.accent,
               side: BorderSide(color: colors.accent),
               visualDensity: VisualDensity.compact,
+            ),
+          ),
+          const SizedBox(height: 8),
+
+          // Interface language
+          ListTile(
+            tileColor: colors.surface,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(SpeakabooTheme.radiusSm),
+            ),
+            leading: Icon(Icons.translate_rounded, color: colors.accent),
+            title: Text(AppStrings.t('set.language'), style: TextStyle(color: colors.textPrimary)),
+            trailing: SegmentedButton<String>(
+              showSelectedIcon: false,
+              segments: const [
+                ButtonSegment(value: 'en', label: Text('English')),
+                ButtonSegment(value: 'bn', label: Text('বাংলা')),
+              ],
+              selected: {AppStrings.lang},
+              onSelectionChanged: (v) async {
+                final auth = context.read<AuthProvider>();
+                await auth.updateProfile({'language': v.first});
+                if (mounted) setState(() {});
+              },
             ),
           ),
           const SizedBox(height: 8),

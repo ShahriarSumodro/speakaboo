@@ -1,0 +1,131 @@
+{
+  "id": "conditionals",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch5-language",
+  "order": 6,
+  "skill": "grammar",
+  "title": "Conditionals for Expressing Opinions and Speculation",
+  "title_bn": "মতামত ও অনুমানের জন্য শর্তবাচক বাক্য",
+  "estimated_minutes": 20,
+  "review_status": "draft",
+  "source_ref": "original-brief",
+  "focus": [
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "rule",
+      "title": "How conditional forms work in speaking and writing",
+      "body_md": "In IELTS, we use three main conditional patterns. The *type‑1* (real) conditional talks about a possible present or future situation and uses *if + present simple, will + base verb*. The *type‑2* (unreal present) conditional imagines a present situation that is unlikely and follows *if + past simple, would + base verb*. The *type‑3* (unreal past) conditional reflects on a past event that did not happen and uses *if + past perfect, would have + past participle*. Choose the pattern that matches the time reference and the degree of reality you want to convey.",
+      "body_bn": "ইল্টস-এ তিনটি শর্তবাচক রূপ আছে: বর্তমান/ভবিষ্যৎ সম্ভাবনা, বর্তমান অবাস্তব, এবং অতীত অবাস্তব।"
+    },
+    {
+      "id": "b2",
+      "kind": "example",
+      "title": "Sample sentences for each type",
+      "body_md": "- Type‑1: *If the city builds more parks, residents will enjoy greener spaces.*\n- Type‑2: *If the city built more parks, residents would enjoy greener spaces.*\n- Type‑3: *If the city had built more parks, residents would have enjoyed greener spaces.*",
+      "body_bn": ""
+    },
+    {
+      "id": "b3",
+      "kind": "mistake",
+      "title": "Common error to avoid",
+      "body_md": "Learners often mix the verb tenses, e.g., *If I knew the answer, I will tell you* (wrong). The second part must match the conditional type: *would tell* for type‑2, *will tell* for type‑1.",
+      "body_bn": ""
+    },
+    {
+      "id": "b4",
+      "kind": "tip",
+      "title": "Choosing the right conditional in IELTS tasks",
+      "body_md": "When the prompt asks you to *discuss possible solutions* (future‑oriented), use type‑1. When it asks you to *imagine a different past* (e.g., “what if the government had acted earlier?”), use type‑3. For *speculating about unlikely present situations* (e.g., “if people cared more about the environment…”), use type‑2.",
+      "body_bn": ""
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "g1",
+      "type": "mcq",
+      "skill_tag": "grammar",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Pick the correct verb form for the blank.",
+          "passage": "If the government ___ more money in renewable energy, air quality would improve noticeably.",
+          "options": [
+            "invests",
+            "invested",
+            "will invest",
+            "had invested"
+          ],
+          "answer": "invested",
+          "accepted": [
+            "invested"
+          ],
+          "explanation": "The sentence talks about an unlikely present situation, so the past simple *invested* (type‑2) is required.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Select the verb that fits the blank.",
+          "passage": "If the city ___ additional bike lanes, traffic congestion could be reduced.",
+          "options": [
+            "builds",
+            "built",
+            "will build",
+            "had built"
+          ],
+          "answer": "built",
+          "accepted": [
+            "built"
+          ],
+          "explanation": "The scenario is a present hypothetical, so the past simple *built* (type‑2) is required.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "fill",
+      "skill_tag": "grammar",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Complete the sentence with the correct past‑perfect form.",
+          "passage": "If the researchers ___ their findings last year, the policy changes would have started sooner.",
+          "options": [],
+          "answer": "had published",
+          "accepted": [
+            "had published"
+          ],
+          "explanation": "The clause refers to an unreal past event, needing *had* + past participle – *had published* (type‑3).",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Fill in the blank with the appropriate past‑perfect verb.",
+          "passage": "If the school ___ free internet, students would have accessed more online resources during the lockdown.",
+          "options": [],
+          "answer": "had provided",
+          "accepted": [
+            "had provided"
+          ],
+          "explanation": "A past unreal condition requires the past perfect *had provided* (type‑3).",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Insert the correct past‑perfect verb into the sentence.",
+          "passage": "If the company ___ in staff training, employee turnover would have dropped last quarter.",
+          "options": [],
+          "answer": "had invested",
+          "accepted": [
+            "had invested"
+          ],
+          "explanation": "The sentence describes a missed past action, so the past perfect *had invested* (type‑3) is needed.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}

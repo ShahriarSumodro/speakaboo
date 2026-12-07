@@ -3,6 +3,8 @@ library;
 
 import 'dart:developer' as developer;
 
+import 'api_service.dart';
+
 class AnalyticsEvent {
   final String name;
   final DateTime timestamp;
@@ -23,7 +25,29 @@ class AnalyticsService {
   final List<AnalyticsEvent> _events = [];
   final List<Map<String, dynamic>> _errorLog = [];
 
+  ApiService? _api;
+  final List<Map<String, dynamic>> _pending = [];
+  bool _flushing = false;
+
+  /// Connect to the server so events and errors are sent (best effort, never blocks the UI).
+  void attach(ApiService api) => _api = api;
+
   List<AnalyticsEvent> get events => List.unmodifiable(_events);
+  int get pendingCount => _pending.length;
+
+  /// Send queued events. On failure they stay queued (capped) for the next attempt.
+  Future<void> flush() async {
+    final api = _api;
+    if (api == null || _pending.isEmpty || _flushing) return;
+    _flushing = true;
+    final batch = List<Map<String, dynamic>>.of(_pending.take(50));
+    try {
+      final ok = await api.sendProductEvents(batch);
+      if (ok) _pending.removeRange(0, batch.length);
+    } finally {
+      _flushing = false;
+    }
+  }
   List<Map<String, dynamic>> get errorLog => List.unmodifiable(_errorLog);
 
   /// Track product engagement event.
@@ -37,6 +61,8 @@ class AnalyticsService {
     if (_events.length > 200) {
       _events.removeAt(0);
     }
+    _pending.add({'name': eventName, 'props': properties ?? <String, dynamic>{}});
+    if (_pending.length > 200) _pending.removeAt(0);
     developer.log('📊 [Analytics] $eventName: $properties');
   }
 
@@ -53,11 +79,18 @@ class AnalyticsService {
       _errorLog.removeAt(0);
     }
     developer.log('💥 [CrashReporter] $error (context=$context)');
+    _api?.reportError(
+      errorType: error.runtimeType.toString(),
+      message: error.toString().length > 500 ? error.toString().substring(0, 500) : error.toString(),
+      stackTrace: stackTrace?.toString() ?? '',
+      context: context ?? '',
+    );
   }
 
   /// Clear events (for testing).
   void clear() {
     _events.clear();
     _errorLog.clear();
+    _pending.clear();
   }
 }
