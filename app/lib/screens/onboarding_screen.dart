@@ -9,6 +9,7 @@ import '../models/diagnostic_models.dart';
 import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
 import '../widgets/playful/playful.dart';
+import '../widgets/friendly_error.dart';
 
 class OnboardingScreen extends StatefulWidget {
   final VoidCallback onFinish;
@@ -72,7 +73,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     } catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Could not load diagnostic items: $e')),
+          SnackBar(content: Text(friendlyMessage(e, context: 'onboarding_screen'))),
         );
       }
       return;
@@ -270,7 +271,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     } catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Diagnostic check failed: $e')),
+          SnackBar(content: Text(friendlyMessage(e, context: 'onboarding_screen'))),
         );
       }
     }

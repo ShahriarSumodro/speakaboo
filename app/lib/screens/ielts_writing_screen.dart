@@ -12,6 +12,7 @@ import '../models/ielts_writing_models.dart';
 import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
 import '../services/offline_sync_service.dart';
+import '../widgets/friendly_error.dart';
 
 class IeltsWritingScreen extends StatefulWidget {
   const IeltsWritingScreen({super.key});
@@ -74,7 +75,7 @@ class _IeltsWritingScreenState extends State<IeltsWritingScreen> {
     } catch (e) {
       if (!mounted) return;
       setState(() {
-        _error = 'Could not load writing tasks: $e';
+        _error = 'Could not load writing tasks. ${friendlyMessage(e, context: 'ielts_writing_screen')}';
         _loading = false;
       });
     }
@@ -140,7 +141,7 @@ class _IeltsWritingScreenState extends State<IeltsWritingScreen> {
     } catch (e) {
       if (mounted) {
         setState(() => _submitting = false);
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Evaluation failed: $e')));
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(friendlyMessage(e, context: 'ielts_writing_screen'))));
       }
     }
   }

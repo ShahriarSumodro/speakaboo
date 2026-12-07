@@ -10,12 +10,11 @@ Comprehensive verification checklist for launching Speakaboo to students, parent
   - `play` flavor strictly enforces Google Play In-App Billing for digital subscriptions and character unlocks.
   - `direct` flavor (for direct website APK distribution) uses bKash and Nagad checkout.
   - Zero alternative direct billing links or payment screens inside the Play-distributed build.
-- [ ] **Families Policy & COPPA Compliance:**
-  - Content rating questionnaire verified: Everyone (3+).
-  - Target audience declaration: Children (Ages 6-12) & General Audience.
-  - Zero raw voice audio stored or transmitted to unverified third parties.
-  - Parent Dashboard locked behind PBKDF2 4-digit Parent PIN.
-  - Zero behavioral advertising, third-party analytics trackers, or user profiling.
+- [ ] **Audience (16+ only):** declare Teens and Adults (16+) in Play Console; do NOT enrol in the Families programme. Content rating: Teen/Everyone is fine; no children's-directed features.
+  - Zero raw voice audio stored.
+  - Parent PIN remains available but is not a children's-app control.
+  - No behavioural advertising or third-party analytics SDKs (first-party events only).
+
 - [ ] **Data Safety & Privacy:**
   - Complete Data Safety declarations published in `PLAY_STORE_METADATA.md`.
   - In-app Account & Data deletion mechanism (`DELETE /api/privacy/user/{id}`) operational and tested.

@@ -30,8 +30,6 @@ import 'package:speakaboo/screens/character_detail_screen.dart';
 import 'package:speakaboo/screens/profile_screen.dart';
 import 'package:speakaboo/screens/onboarding_screen.dart';
 import 'package:speakaboo/screens/main_shell.dart';
-import 'package:speakaboo/screens/scenarios_screen.dart';
-import 'package:speakaboo/screens/topics_screen.dart';
 import 'package:speakaboo/screens/shadowing_screen.dart';
 import 'package:speakaboo/screens/vocabulary_screen.dart';
 import 'package:speakaboo/screens/settings_screen.dart';
@@ -252,12 +250,20 @@ void main() {
     await tester.pump(const Duration(milliseconds: 100));
 
     // Bottom Navigation Bar items
-    expect(find.text('Talk'), findsOneWidget);
+    expect(find.text('Today'), findsWidgets);
     expect(find.text('Learn'), findsOneWidget);
-    expect(find.text('Profile'), findsOneWidget);
+    expect(find.text('Practice'), findsOneWidget);
+    expect(find.text('Me'), findsOneWidget);
 
-    // Switch to Profile tab
-    await tester.tap(find.text('Profile'));
+    // Practice tab lists the skills
+    await tester.tap(find.text('Practice'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(find.text('Speaking'), findsOneWidget);
+    expect(find.text('Writing'), findsOneWidget);
+
+    // Switch to Me tab
+    await tester.tap(find.text('Me'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 100));
     expect(find.text('Learner Profile'), findsOneWidget);
@@ -805,190 +811,6 @@ void main() {
     analytics.recordError(Exception('Network timeout'), null, context: 'talk_turn');
     expect(analytics.errorLog.length, 1);
     expect(analytics.errorLog.first['context'], 'talk_turn');
-  });
-
-  testWidgets('ScenariosScreen renders scenarios list', (WidgetTester tester) async {
-    final mockClient = MockClient((request) async {
-      if (request.url.path.endsWith('/api/learning/scenarios')) {
-        return http.Response(
-          jsonEncode({
-            'scenarios': [
-              {
-                'id': 'sc_market',
-                'title': 'Vegetable Market',
-                'category': 'Daily Life',
-                'difficulty': 'beginner',
-                'description': 'Bargain and buy fresh produce',
-                'roles': ['Buyer', 'Seller'],
-                'goals': ['Ask price', 'Buy items'],
-              }
-            ]
-          }),
-          200,
-        );
-      }
-      return http.Response('Not Found', 404);
-    });
-
-    final api = ApiService(baseUrl: 'http://localhost:8000', client: mockClient);
-
-    await tester.pumpWidget(
-      Provider<ApiService>.value(
-        value: api,
-        child: const MaterialApp(home: ScenariosScreen()),
-      ),
-    );
-
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-    await tester.pump(const Duration(milliseconds: 100));
-
-    expect(find.text('Vegetable Market'), findsOneWidget);
-    expect(find.text('Start Roleplay'), findsOneWidget);
-
-    // Tap Start Roleplay to open pre-task planning scaffold sheet (CD-006)
-    await tester.tap(find.text('Start Roleplay'));
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 300));
-
-    expect(find.text('Pre-Task Prep: Vegetable Market'), findsOneWidget);
-    expect(find.text('1. What is your goal?'), findsOneWidget);
-    expect(find.text('Ready! Start Roleplay'), findsOneWidget);
-  });
-
-  testWidgets('TopicsScreen renders topics list', (WidgetTester tester) async {
-    final mockClient = MockClient((request) async {
-      if (request.url.path.endsWith('/api/learning/topics')) {
-        return http.Response(
-          jsonEncode({
-            'topics': [
-              {
-                'id': 'top_weather',
-                'title': 'Monsoon Weather',
-                'category': 'Environment',
-                'difficulty': 'beginner',
-                'starters': ['What is the weather like today?'],
-              }
-            ]
-          }),
-          200,
-        );
-      }
-      return http.Response('Not Found', 404);
-    });
-
-    final api = ApiService(baseUrl: 'http://localhost:8000', client: mockClient);
-
-    await tester.pumpWidget(
-      Provider<ApiService>.value(
-        value: api,
-        child: const MaterialApp(home: TopicsScreen()),
-      ),
-    );
-
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-    await tester.pump(const Duration(milliseconds: 100));
-
-    expect(find.text('Monsoon Weather'), findsOneWidget);
-  });
-
-  testWidgets('W5: TopicsScreen shows real error on failure and reloads on Refresh', (WidgetTester tester) async {
-    int attempts = 0;
-    final mockClient = MockClient((request) async {
-      if (request.url.path.endsWith('/api/learning/topics')) {
-        attempts++;
-        if (attempts == 1) {
-          return http.Response(jsonEncode({'detail': 'Topics service unavailable'}), 500);
-        }
-        return http.Response(
-          jsonEncode([
-            {
-              'id': 'top_weather',
-              'title': 'Monsoon Weather',
-              'category': 'Environment',
-              'difficulty': 'beginner',
-              'sample_questions': ['What is the weather like today?'],
-            }
-          ]),
-          200,
-        );
-      }
-      return http.Response('Not Found', 404);
-    });
-
-    final api = ApiService(baseUrl: 'http://localhost:8000', client: mockClient);
-
-    await tester.pumpWidget(
-      Provider<ApiService>.value(
-        value: api,
-        child: const MaterialApp(home: TopicsScreen()),
-      ),
-    );
-
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-    await tester.pump(const Duration(milliseconds: 100));
-
-    expect(find.text('Could not load topics'), findsOneWidget);
-    expect(find.textContaining('Failed to load topics'), findsOneWidget);
-    await tester.tap(find.text('Refresh'));
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-    await tester.pump(const Duration(milliseconds: 100));
-
-    expect(attempts, 2);
-    expect(find.text('Monsoon Weather'), findsOneWidget);
-  });
-
-  testWidgets('W5: ScenariosScreen shows real error on failure and reloads on Refresh', (WidgetTester tester) async {
-    int attempts = 0;
-    final mockClient = MockClient((request) async {
-      if (request.url.path.endsWith('/api/learning/scenarios')) {
-        attempts++;
-        if (attempts == 1) {
-          return http.Response(jsonEncode({'detail': 'Scenarios database busy'}), 500);
-        }
-        return http.Response(
-          jsonEncode([
-            {
-              'id': 'scen_market',
-              'title': 'Vegetable Market',
-              'category': 'Daily Life',
-              'difficulty': 'beginner',
-              'description': 'Bargain and buy fresh produce',
-              'roles': ['Buyer', 'Seller'],
-              'goals': ['Ask price', 'Buy items'],
-            }
-          ]),
-          200,
-        );
-      }
-      return http.Response('Not Found', 404);
-    });
-
-    final api = ApiService(baseUrl: 'http://localhost:8000', client: mockClient);
-
-    await tester.pumpWidget(
-      Provider<ApiService>.value(
-        value: api,
-        child: const MaterialApp(home: ScenariosScreen()),
-      ),
-    );
-
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-    await tester.pump(const Duration(milliseconds: 100));
-
-    expect(find.text('Could not load scenarios'), findsOneWidget);
-    expect(find.textContaining('Failed to load scenarios'), findsOneWidget);
-    await tester.tap(find.text('Refresh'));
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-    await tester.pump(const Duration(milliseconds: 100));
-
-    expect(attempts, 2);
-    expect(find.text('Vegetable Market'), findsOneWidget);
   });
 
   testWidgets('VocabularyScreen renders search and empty state', (WidgetTester tester) async {

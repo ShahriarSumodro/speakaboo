@@ -8,6 +8,7 @@ import '../models/ielts_listening_models.dart';
 import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
 import '../services/audio_service.dart';
+import '../widgets/friendly_error.dart';
 
 class IeltsListeningScreen extends StatefulWidget {
   const IeltsListeningScreen({super.key});
@@ -51,7 +52,7 @@ class _IeltsListeningScreenState extends State<IeltsListeningScreen> {
     } catch (e) {
       if (!mounted) return;
       setState(() {
-        _error = 'Could not load listening tests: $e';
+        _error = 'Could not load listening tests. ${friendlyMessage(e, context: 'ielts_listening_screen')}';
         _loading = false;
       });
     }
@@ -95,7 +96,7 @@ class _IeltsListeningScreenState extends State<IeltsListeningScreen> {
       await audio.playAudio(wav, timeout: const Duration(minutes: 8));
     } catch (e) {
       if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('$e')));
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(friendlyMessage(e, context: 'ielts_listening_screen'))));
       }
     }
   }

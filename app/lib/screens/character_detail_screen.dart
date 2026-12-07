@@ -12,6 +12,7 @@ import '../services/api_service.dart';
 import '../services/audio_service.dart';
 import '../widgets/playful/playful.dart';
 import '../widgets/unlock_sheet.dart';
+import '../widgets/friendly_error.dart';
 
 class CharacterDetailScreen extends StatefulWidget {
   final Character character;
@@ -137,7 +138,7 @@ class _CharacterDetailScreenState extends State<CharacterDetailScreen> {
     } catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Restore error: $e')),
+          SnackBar(content: Text(friendlyMessage(e, context: 'character_detail_screen'))),
         );
       }
     }
@@ -176,7 +177,7 @@ class _CharacterDetailScreenState extends State<CharacterDetailScreen> {
     } catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Payment error: $e')),
+          SnackBar(content: Text(friendlyMessage(e, context: 'character_detail_screen'))),
         );
       }
     }

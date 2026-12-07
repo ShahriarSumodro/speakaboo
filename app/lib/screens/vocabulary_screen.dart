@@ -10,6 +10,7 @@ import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
 import '../services/cache_service.dart';
 import '../widgets/playful/playful.dart';
+import '../widgets/friendly_error.dart';
 
 class VocabularyScreen extends StatefulWidget {
   const VocabularyScreen({super.key});
@@ -156,7 +157,7 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
                           debugPrint('[vocabulary_screen] add error: $e');
                           final msg = e is ApiException
                               ? e.message
-                              : 'Failed to add word: $e';
+                              : 'Could not add the word. ${friendlyMessage(e, context: "vocabulary")}';
                           if (ctx.mounted) {
                             setDialogState(() {
                               saving = false;

@@ -10,6 +10,7 @@ import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
 import '../widgets/sticker/sticker.dart';
 import 'topic_screen.dart';
+import '../widgets/friendly_error.dart';
 
 class LearnScreen extends StatefulWidget {
   const LearnScreen({super.key});
@@ -61,7 +62,7 @@ class _LearnScreenState extends State<LearnScreen> {
     } catch (e) {
       if (!mounted) return;
       setState(() {
-        _error = '$e';
+        _error = friendlyMessage(e, context: 'learn_screen');
         _loading = false;
       });
     }

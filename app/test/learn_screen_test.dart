@@ -145,7 +145,8 @@ void main() {
     final failing = MockClient((_) async => _json({'detail': 'Server is down'}, 503));
     await tester.pumpWidget(_app(failing, const LearnScreen()));
     await _settle(tester);
-    expect(find.textContaining('Server is down'), findsOneWidget);
+    expect(find.textContaining('busy right now'), findsOneWidget);
+    expect(find.textContaining('Server is down'), findsNothing);
     expect(find.text('Refresh'), findsOneWidget);
   });
 

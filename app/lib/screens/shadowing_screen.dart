@@ -8,6 +8,7 @@ import '../models/learning_models.dart';
 import '../services/api_service.dart';
 import '../services/audio_service.dart';
 import '../services/cache_service.dart';
+import '../widgets/friendly_error.dart';
 
 class ShadowingScreen extends StatefulWidget {
   const ShadowingScreen({super.key});
@@ -135,7 +136,7 @@ class _ShadowingScreenState extends State<ShadowingScreen> {
           debugPrint('[shadowing_screen] evaluate audio error: $e');
           if (mounted) {
             ScaffoldMessenger.of(context).showSnackBar(
-              SnackBar(content: Text('Could not evaluate speech: $e')),
+              SnackBar(content: Text(friendlyMessage(e, context: 'shadowing_screen'))),
             );
           }
         }

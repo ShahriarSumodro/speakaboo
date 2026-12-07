@@ -11,11 +11,9 @@ import '../services/api_service.dart';
 import '../services/cache_service.dart';
 import '../widgets/playful/playful.dart';
 import '../widgets/share_progress_card.dart';
-import 'scenarios_screen.dart';
 import 'settings_screen.dart';
-import 'shadowing_screen.dart';
-import 'topics_screen.dart';
 import 'vocabulary_screen.dart';
+import '../widgets/friendly_error.dart';
 
 class ProfileScreen extends StatefulWidget {
   const ProfileScreen({super.key});
@@ -133,7 +131,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 if (mounted) {
                   ScaffoldMessenger.of(context).showSnackBar(
                     SnackBar(
-                      content: Text('Failed to claim: $e'),
+                      content: Text(friendlyMessage(e, context: 'profile_screen')),
                       backgroundColor: context.colors.error,
                     ),
                   );
@@ -333,40 +331,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
             const SizedBox(height: SpeakabooTheme.spacingLg),
 
-            // Practice Modes Quick Access
-            Text(
-              'Practice Modes',
-              style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold, color: colors.textPrimary),
-            ),
-            const SizedBox(height: 8),
-            Row(
-              children: [
-                Expanded(
-                  child: _buildActionTile(
-                    title: 'Scenarios',
-                    icon: Icons.movie_outlined,
-                    onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ScenariosScreen())),
-                  ),
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: _buildActionTile(
-                    title: 'Topics',
-                    icon: Icons.chat_bubble_outline,
-                    onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const TopicsScreen())),
-                  ),
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: _buildActionTile(
-                    title: 'Shadowing',
-                    icon: Icons.record_voice_over_outlined,
-                    onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ShadowingScreen())),
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: SpeakabooTheme.spacingLg),
 
             // Vocabulary Notebook Card
             InkWell(
@@ -701,29 +665,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
               size: 11,
             ),
             textAlign: TextAlign.center,
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildActionTile({required String title, required IconData icon, required VoidCallback onTap}) {
-    final colors = context.colors;
-    return PlayfulCard(
-      onTap: onTap,
-      padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 8),
-      child: Column(
-        children: [
-          Icon(icon, color: colors.primary, size: 24),
-          const SizedBox(height: 6),
-          Text(
-            title,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: SpeakabooTheme.displayStyle(
-              color: colors.textPrimary,
-              size: SpeakabooTheme.captionSize,
-            ),
           ),
         ],
       ),

@@ -8,6 +8,7 @@ import '../config/theme.dart';
 import '../models/ielts_reading_models.dart';
 import '../providers/auth_provider.dart';
 import '../services/api_service.dart';
+import '../widgets/friendly_error.dart';
 
 class IeltsReadingScreen extends StatefulWidget {
   const IeltsReadingScreen({super.key});
@@ -61,7 +62,7 @@ class _IeltsReadingScreenState extends State<IeltsReadingScreen> {
     } catch (e) {
       if (!mounted) return;
       setState(() {
-        _error = 'Could not load reading papers: $e';
+        _error = 'Could not load reading papers. ${friendlyMessage(e, context: 'ielts_reading_screen')}';
         _loading = false;
       });
     }

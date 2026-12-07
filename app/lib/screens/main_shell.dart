@@ -1,15 +1,15 @@
 /// Main application shell with Sticker Pop bottom navigation bar.
 ///
-/// 4 tabs: Home | Learn (the book) | Talk | Profile
+/// 4 tabs: Today | Learn (the course) | Practice | Me
 /// All tap targets >= 48px.
 library;
 
 import 'package:flutter/material.dart';
 import '../widgets/sticker/sticker.dart';
-import 'home_screen.dart';
 import 'learn_screen.dart';
+import 'practice_screen.dart';
 import 'profile_screen.dart';
-import 'talk_screen.dart';
+import 'today_screen.dart';
 
 class MainShell extends StatefulWidget {
   const MainShell({super.key});
@@ -29,9 +29,9 @@ class _MainShellState extends State<MainShell> {
   @override
   Widget build(BuildContext context) {
     final screens = [
-      HomeScreen(onNavigateTab: _selectTab),
+      TodayScreen(onNavigateTab: _selectTab),
       const LearnScreen(),
-      const TalkScreen(),
+      const PracticeScreen(),
       const ProfileScreen(),
     ];
 
@@ -45,9 +45,9 @@ class _MainShellState extends State<MainShell> {
         onTap: _selectTab,
         items: const [
           StickerNavItem(
-            icon: Icons.home_outlined,
-            activeIcon: Icons.home_rounded,
-            label: 'Home',
+            icon: Icons.today_outlined,
+            activeIcon: Icons.today_rounded,
+            label: 'Today',
           ),
           StickerNavItem(
             icon: Icons.menu_book_outlined,
@@ -55,14 +55,14 @@ class _MainShellState extends State<MainShell> {
             label: 'Learn',
           ),
           StickerNavItem(
-            icon: Icons.chat_bubble_outline_rounded,
-            activeIcon: Icons.chat_bubble_rounded,
-            label: 'Talk',
+            icon: Icons.fitness_center_outlined,
+            activeIcon: Icons.fitness_center_rounded,
+            label: 'Practice',
           ),
           StickerNavItem(
             icon: Icons.person_outline_rounded,
             activeIcon: Icons.person_rounded,
-            label: 'Profile',
+            label: 'Me',
           ),
         ],
       ),

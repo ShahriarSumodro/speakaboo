@@ -11,6 +11,7 @@ import '../widgets/simple_markdown.dart';
 import '../widgets/sticker/sticker.dart';
 import 'ielts_speaking_screen.dart';
 import 'ielts_writing_screen.dart';
+import '../widgets/friendly_error.dart';
 
 class TopicScreen extends StatefulWidget {
   final String courseId;
@@ -50,7 +51,7 @@ class _TopicScreenState extends State<TopicScreen> {
     } catch (e) {
       if (!mounted) return;
       setState(() {
-        _error = '$e';
+        _error = friendlyMessage(e, context: 'topic_screen');
         _loading = false;
       });
     }
@@ -220,7 +221,7 @@ class _QuestionCardState extends State<_QuestionCard> {
     } catch (e) {
       if (!mounted) return;
       setState(() {
-        _error = '$e';
+        _error = friendlyMessage(e, context: 'topic_screen');
         _busy = false;
       });
     }
@@ -249,7 +250,7 @@ class _QuestionCardState extends State<_QuestionCard> {
     } catch (e) {
       if (!mounted) return;
       setState(() {
-        _error = '$e';
+        _error = friendlyMessage(e, context: 'topic_screen');
         _busy = false;
       });
     }

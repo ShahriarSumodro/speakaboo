@@ -18,13 +18,13 @@
 | IELTS Book (7-Stage Lessons, Grammar Path, 5-Word Vocab Loop, Pronunciation Ladder) | `backend/engine/ielts_book.py`, `backend/routes/book_ielts.py` | `app/lib/models/ielts_book_models.dart`, `app/lib/screens/ielts_book_screen.dart` |
 | IELTS Exams & Progress (4+4 Full Mocks, Question Bank, Bookmarks, Mistakes, Analytics) | `backend/engine/exams_and_progress.py`, `backend/routes/exams.py` | `app/lib/models/ielts_exams_models.dart`, `app/lib/screens/ielts_exams_progress_screen.dart` |
 | Vocabulary & Leitner SRS | `backend/engine/vocabulary.py` | `app/lib/screens/vocabulary_screen.dart`, `app/lib/models/learning_models.dart` |
-| Shadowing, Scenarios, Topics | `backend/engine/shadowing.py`, `scenarios.py`, `topics.py`, `backend/routes/learning.py` | `app/lib/screens/shadowing_screen.dart`, `scenarios_screen.dart`, `topics_screen.dart` |
+| Shadowing, Scenarios, Topics | `backend/engine/shadowing.py`, `scenarios.py`, `topics.py`, `backend/routes/learning.py` | `app/lib/screens/shadowing_screen.dart` (Scenarios/Topics screens removed in v6; their backend routes remain, unused by the app) |
 | Payments & Billing | `backend/providers/payment.py`, `backend/routes/payment.py` | `app/lib/services/billing/billing_provider.dart`, `app/lib/widgets/unlock_sheet.dart` |
 | Privacy & Data Portability | `backend/routes/privacy.py` | `app/lib/screens/settings_screen.dart` |
 | Content System & Studio | `backend/engine/content_store.py`, `backend/routes/studio.py` | — |
 | Database | `backend/repositories/sqlite_repo.py`, `backend/models/user.py`, `learning.py` | — |
 | Config & Secrets | `backend/config.py`, `.env.example` | `app/lib/config/app_config.dart`, `app/lib/config/theme.dart` |
-| Sticker Pop Theme & UI Kit | — | `app/lib/theme/speakaboo_theme.dart`, `app/lib/widgets/sticker/sticker.dart`, `app/lib/screens/home_screen.dart`, `app/lib/screens/main_shell.dart`, `app/lib/screens/debug_gallery_screen.dart` |
+| Sticker Pop Theme & UI Kit | — | `app/lib/theme/speakaboo_theme.dart`, `app/lib/widgets/sticker/sticker.dart`, `app/lib/screens/today_screen.dart`, `app/lib/screens/practice_screen.dart`, `app/lib/screens/main_shell.dart`, `app/lib/widgets/friendly_error.dart` |
 | Course content (Book → Chapter → Topic → variants) | `backend/engine/course_store.py`, `backend/routes/course.py`, `backend/content/courses/*` | `app/lib/models/course_models.dart`, `app/lib/screens/learn_screen.dart`, `app/lib/screens/topic_screen.dart` |
 | Adaptive learning rules (variant rotation, mastery, next-up, teaching style) | `backend/engine/adaptive.py` | — |
 | AI rubric marking (Writing/Speaking) | `backend/engine/rubric_scoring.py` | — |
