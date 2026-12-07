@@ -1,0 +1,186 @@
+{
+  "id": "task1-comparison-language",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch3-writing",
+  "order": 2,
+  "skill": "writing",
+  "title": "Task 1: Describing Comparison and Change",
+  "title_bn": "টাস্ক ১: তুলনা ও পরিবর্তন বর্ণনা করা",
+  "estimated_minutes": 12,
+  "review_status": "ai_checked",
+  "source_ref": "pages 0-0",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "rule",
+      "title": "Verb choices for trends",
+      "body_md": "Use verbs such as **rose sharply**, **fell slightly**, or **remained stable** to show how a figure moves over time. Choose the verb that matches the size and direction of the change.",
+      "body_bn": "বৃদ্ধি, হ্রাস বা স্থিতিশীলতা প্রকাশের জন্য উপযুক্ত ক্রিয়া ব্যবহার করুন।"
+    },
+    {
+      "id": "b2",
+      "kind": "example",
+      "title": "Sample description",
+      "body_md": "*In 2010 the share of renewable energy was 5%. By 2015 it **rose sharply** to 12%, while the use of coal **fell slightly** from 45% to 42%.*",
+      "body_bn": ""
+    },
+    {
+      "id": "b3",
+      "kind": "mistake",
+      "title": "Wrong preposition",
+      "body_md": "A common slip is writing *an increase of 10% from 20% to 30%*. The correct form is **an increase from 20% to 30%** or **an increase of 10%**.",
+      "body_bn": ""
+    },
+    {
+      "id": "b4",
+      "kind": "tip",
+      "title": "Comparative expressions",
+      "body_md": "When you compare two numbers, phrases like **twice as high as** or **the highest proportion** make the relationship clear.",
+      "body_bn": ""
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "g1",
+      "type": "mcq",
+      "skill_tag": "vocabulary",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "In 2010 the percentage of households with internet access was 20%. By 2015 it had _______ to 35%.",
+          "passage": "In 2010 the percentage of households with internet access was 20%. By 2015 it had _______ to 35%.",
+          "options": [
+            "rose sharply",
+            "fell slightly",
+            "remained stable"
+          ],
+          "answer": "rose sharply",
+          "accepted": [],
+          "explanation": "The figure grew from 20% to 35%, indicating a sharp rise.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "The share of renewable energy use grew from 5% in 2000 to 12% in 2010. This change _______.",
+          "passage": "The share of renewable energy use grew from 5% in 2000 to 12% in 2010. This change _______.",
+          "options": [
+            "rose sharply",
+            "fell slightly",
+            "remained stable"
+          ],
+          "answer": "rose sharply",
+          "accepted": [],
+          "explanation": "Growth from 5% to 12% shows a sharp increase.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "The unemployment rate dropped from 9% in 2018 to 7% in 2019. It _______.",
+          "passage": "The unemployment rate dropped from 9% in 2018 to 7% in 2019. It _______.",
+          "options": [
+            "rose sharply",
+            "fell slightly",
+            "remained stable"
+          ],
+          "answer": "fell slightly",
+          "accepted": [],
+          "explanation": "A decrease from 9% to 7% is a slight fall.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "fill",
+      "skill_tag": "preposition",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "The number of tourists increased ___ 150,000 to 200,000 between 2012 and 2014.",
+          "passage": "The number of tourists increased ___ 150,000 to 200,000 between 2012 and 2014.",
+          "options": [],
+          "answer": "from",
+          "accepted": [
+            "from"
+          ],
+          "explanation": "The pattern ‘increased from X to Y’ is the standard structure.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Sales rose ___ $5 million to $8 million over the quarter.",
+          "passage": "Sales rose ___ $5 million to $8 million over the quarter.",
+          "options": [],
+          "answer": "from",
+          "accepted": [
+            "from"
+          ],
+          "explanation": "Correct phrase is ‘rose from $5 million to $8 million’.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "The literacy rate grew ___ 70% to 85% during the decade.",
+          "passage": "The literacy rate grew ___ 70% to 85% during the decade.",
+          "options": [],
+          "answer": "from",
+          "accepted": [
+            "from"
+          ],
+          "explanation": "Use ‘grew from 70% to 85%’ to describe the change.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "mcq",
+      "skill_tag": "comparison",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "In 2020 city A had 30% of its population using public transport, which was ____ city B's 15%.",
+          "passage": "In 2020 city A had 30% of its population using public transport, which was ____ city B's 15%.",
+          "options": [
+            "twice as high as",
+            "the highest proportion",
+            "equal to"
+          ],
+          "answer": "twice as high as",
+          "accepted": [],
+          "explanation": "30% is double 15%, so ‘twice as high as’ fits.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "The share of electric cars was 8% in 2019, ____ the 4% recorded in 2015.",
+          "passage": "The share of electric cars was 8% in 2019, ____ the 4% recorded in 2015.",
+          "options": [
+            "twice as high as",
+            "the highest proportion",
+            "equal to"
+          ],
+          "answer": "twice as high as",
+          "accepted": [],
+          "explanation": "8% is exactly twice 4%, matching ‘twice as high as’.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Households with broadband made up 40% in 2021, ____ the 20% in 2019.",
+          "passage": "Households with broadband made up 40% in 2021, ____ the 20% in 2019.",
+          "options": [
+            "twice as high as",
+            "the highest proportion",
+            "equal to"
+          ],
+          "answer": "twice as high as",
+          "accepted": [],
+          "explanation": "40% is double 20%, therefore ‘twice as high as’ is correct.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}

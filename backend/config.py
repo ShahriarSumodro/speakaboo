@@ -110,6 +110,8 @@ class PaymentConfig:
     provider: str = "sandbox"
     sandbox_mode: bool = True
     webhook_secret: str = ""
+    manual_bkash_number: str = ""  # owner's merchant/personal number shown for manual TrxID payments
+    manual_nagad_number: str = ""
     bkash_app_key: str = ""
     nagad_merchant_id: str = ""
     monthly_plan_price_bdt: int = 200
@@ -279,6 +281,8 @@ def load_settings() -> Settings:
                 _env_bool("DEBUG", False) or os.environ.get("TEST_MODE", "").lower() in ("true", "1", "yes"),
             ),
             webhook_secret=_env("PAYMENT_WEBHOOK_SECRET", ""),
+            manual_bkash_number=_env("MANUAL_BKASH_NUMBER", ""),
+            manual_nagad_number=_env("MANUAL_NAGAD_NUMBER", ""),
             bkash_app_key=_env("BKASH_APP_KEY", ""),
             nagad_merchant_id=_env("NAGAD_MERCHANT_ID", ""),
             monthly_plan_price_bdt=_env_int("MONTHLY_PLAN_PRICE_BDT", 200),

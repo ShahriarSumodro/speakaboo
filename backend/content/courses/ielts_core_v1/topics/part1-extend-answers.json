@@ -1,0 +1,44 @@
+{
+  "id": "part1-extend-answers",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch4-speaking",
+  "order": 1,
+  "skill": "speaking",
+  "title": "Part 1 – Expanding Short Replies",
+  "title_bn": "পার্ট ১ – সংক্ষিপ্ত উত্তরকে বিস্তৃত করা",
+  "estimated_minutes": 12,
+  "review_status": "draft",
+  "source_ref": "pages 0-0",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "r1",
+      "kind": "rule",
+      "title": "How to lengthen a short answer",
+      "body_md": "First give a clear yes/no or short reply, then follow it with a reason or a brief example in two‑to‑three sentences. This shows you can speak fluently while staying on topic.",
+      "body_bn": "প্রথমে স্পষ্ট হ্যাঁ/না উত্তর দিন, তারপর ২‑৩ বাক্যে কারণ বা উদাহরণ যোগ করুন।"
+    },
+    {
+      "id": "e1",
+      "kind": "example",
+      "title": "Good model answer",
+      "body_md": "**Question:** Do you enjoy reading?\n**Answer:** Yes, I love reading because it lets me explore different cultures. For instance, I often read novels from South America to learn about their traditions.",
+      "body_bn": ""
+    },
+    {
+      "id": "m1",
+      "kind": "mistake",
+      "title": "Common error",
+      "body_md": "**Question:** Do you enjoy reading?\n**Answer:** Yes, I do.\n*Problem:* The reply stops after a single word and gives no supporting detail, which the examiner expects.\n",
+      "body_bn": ""
+    },
+    {
+      "id": "t1",
+      "kind": "tip",
+      "title": "Linking words to use",
+      "body_md": "Use connectors such as *because*, *for example*, *since*, or *as a result* to attach your reason smoothly to the initial answer.",
+      "body_bn": "কারণ, উদাহরণস্বরূপ, যেহেতু ইত্যাদি সংযোগকারী ব্যবহার করুন।"
+    }
+  ],
+  "question_groups": []
+}

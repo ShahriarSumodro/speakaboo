@@ -136,7 +136,7 @@ async def _check_entitlements_and_caps(state, character):
         ents = await repo.get_entitlements(state.user_id)
         now = time.time()
         has_character = any(
-            e.type == "character" and e.value == character.id and (e.expires_at is None or e.expires_at > now)
+            ((e.type == "character" and e.value == character.id) or e.type == "plan") and (e.expires_at is None or e.expires_at > now)
             for e in ents
         )
         if not has_character:
@@ -238,7 +238,7 @@ async def _record_turn_metrics(state, result):
                 ents = await repo.get_entitlements(state.user_id)
                 now = time.time()
                 has_character = any(
-                    e.type == "character" and e.value == character.id and (e.expires_at is None or e.expires_at > now)
+                    ((e.type == "character" and e.value == character.id) or e.type == "plan") and (e.expires_at is None or e.expires_at > now)
                     for e in ents
                 )
                 if not has_character:
@@ -255,7 +255,7 @@ async def start_conversation(
 ):
     """Start a new conversation with a character."""
     verify_user_access(current_user_id, request.user_id)
-    await consume_ai_quota(request.user_id, "quota_conversation_start")
+    await consume_ai_quota(current_user_id, "quota_conversation_start")
     try:
         character = load_character(request.character_id)
     except FileNotFoundError:
@@ -268,7 +268,7 @@ async def start_conversation(
         ents = await repo.get_entitlements(request.user_id)
         now = time.time()
         has_character = any(
-            e.type == "character" and e.value == character.id and (e.expires_at is None or e.expires_at > now)
+            ((e.type == "character" and e.value == character.id) or e.type == "plan") and (e.expires_at is None or e.expires_at > now)
             for e in ents
         )
         if not has_character:
@@ -395,7 +395,7 @@ async def process_turn(
         ents = await repo.get_entitlements(state.user_id)
         now = time.time()
         has_character = any(
-            e.type == "character" and e.value == character.id and (e.expires_at is None or e.expires_at > now)
+            ((e.type == "character" and e.value == character.id) or e.type == "plan") and (e.expires_at is None or e.expires_at > now)
             for e in ents
         )
         if not has_character:

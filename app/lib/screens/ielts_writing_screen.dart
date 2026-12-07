@@ -141,7 +141,7 @@ class _IeltsWritingScreenState extends State<IeltsWritingScreen> {
     } catch (e) {
       if (mounted) {
         setState(() => _submitting = false);
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(friendlyMessage(e, context: 'ielts_writing_screen'))));
+        showApiError(context, e, context: 'ielts_writing_screen');
       }
     }
   }

@@ -60,6 +60,9 @@ class PricingResponse(BaseModel):
         "bKash/Nagad checkout is reserved for direct non-Play builds after owner merchant approval."
     )
     passes: List[PassOptionInfo] = []
+    recommended_pass: str = "pass_30d"
+    # Where to send money for manual TrxID payments (empty until the owner sets MANUAL_*_NUMBER)
+    manual_payment: Dict[str, str] = {}
 
 
 class CheckoutRequest(BaseModel):
@@ -172,6 +175,12 @@ async def get_plans_and_pricing():
         ),
         character_unlock_price_bdt=settings.payment.character_unlock_price_bdt,
         free_daily_minutes=settings.usage.free_daily_minutes,
+        manual_payment={
+            k: v for k, v in (
+                ("bkash", settings.payment.manual_bkash_number),
+                ("nagad", settings.payment.manual_nagad_number),
+            ) if v
+        },
         sandbox_mode=settings.payment.sandbox_mode,
         passes=passes,
     )
@@ -197,10 +206,7 @@ async def create_checkout(
 
     gateway = get_payment_gateway(request.gateway)
 
-    if request.purpose == "monthly_plan":
-        purpose = PaymentPurpose.MONTHLY_PLAN
-        amount = settings.payment.monthly_plan_price_bdt
-    elif request.purpose == "pass_30d":
+    if request.purpose == "pass_30d":
         purpose = PaymentPurpose.PASS_30D
         amount = settings.payment.pass_30_price_bdt
     elif request.purpose == "pass_60d":
@@ -209,11 +215,8 @@ async def create_checkout(
     elif request.purpose == "pass_90d":
         purpose = PaymentPurpose.PASS_90D
         amount = settings.payment.pass_90_price_bdt
-    elif request.purpose == "character_unlock":
-        purpose = PaymentPurpose.CHARACTER_UNLOCK
-        amount = settings.payment.character_unlock_price_bdt
-        if not request.target_id:
-            raise HTTPException(status_code=400, detail="target_id (character_id) required for character unlock")
+    elif request.purpose in ("monthly_plan", "character_unlock"):
+        raise HTTPException(status_code=400, detail="This is no longer sold. Choose an IELTS Pass (30, 60 or 90 days).")
     else:
         raise HTTPException(status_code=400, detail=f"Unknown purpose: {request.purpose}")
 
@@ -436,8 +439,7 @@ async def refund_payment(
     await repo.update_payment_status(payment["id"], "refunded")
 
     # Determine entitlement to revoke
-    ent_type = "plan" if payment["purpose"] == "monthly_plan" else "character"
-    ent_val = "monthly" if payment["purpose"] == "monthly_plan" else payment["target_id"]
+    ent_type, ent_val, _ = _entitlement_for(payment["purpose"], payment["target_id"])
 
     revoked = await repo.revoke_entitlement(payment["user_id"], ent_type, ent_val)
 
@@ -451,25 +453,24 @@ async def refund_payment(
 
 
 def _purpose_amount(purpose: str) -> int:
+    """Price of a sellable purpose. Only IELTS Passes are sold (v6: no monthly plan, no character unlocks)."""
     pay = load_settings().payment
     table = {
-        "monthly_plan": pay.monthly_plan_price_bdt,
         "pass_30d": pay.pass_30_price_bdt,
         "pass_60d": pay.pass_60_price_bdt,
         "pass_90d": pay.pass_90_price_bdt,
-        "character_unlock": pay.character_unlock_price_bdt,
     }
     if purpose not in table:
-        raise HTTPException(status_code=400, detail=f"Unknown purpose: {purpose}")
+        raise HTTPException(status_code=400, detail="Choose an IELTS Pass (pass_30d, pass_60d or pass_90d).")
     return table[purpose]
 
 
 def _entitlement_for(purpose: str, target_id: str) -> tuple[str, str, Optional[float]]:
     """(type, value, expires_at) granted for an approved payment purpose."""
-    if purpose == "character_unlock":
+    if purpose == "character_unlock":  # legacy rows only; no longer sold
         return "character", target_id, None
     days = PASS_DURATION_DAYS.get(purpose, 30)
-    return "plan", "monthly", time.time() + days * 86400
+    return "plan", purpose, time.time() + days * 86400
 
 
 @router.post("/manual-trxid", response_model=ManualTrxIdResponse)
@@ -488,8 +489,6 @@ async def submit_manual_trxid(
     clean_trx = request.trx_id.strip().upper()
     if len(clean_trx) < 8 or not clean_trx.isalnum():
         raise HTTPException(status_code=400, detail="Invalid Transaction ID format (8+ letters/numbers)")
-    if request.purpose == "character_unlock" and not request.target_id:
-        raise HTTPException(status_code=400, detail="target_id (character_id) required for character unlock")
     amount = _purpose_amount(request.purpose)
 
     pid = f"direct_{clean_trx}"

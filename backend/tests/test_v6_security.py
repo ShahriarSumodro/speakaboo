@@ -148,3 +148,36 @@ def test_free_learner_gets_one_writing_mark_a_day_then_429_and_pass_unlocks_more
         "/api/ielts-writing/evaluate", headers=headers, json={**body, "task_id": "wt2_urban_housing_parks"}
     )
     assert third.status_code == 200
+
+
+def test_monthly_plan_and_character_unlocks_are_no_longer_sold(client):
+    uid, headers = _login(client)
+    for purpose in ("monthly_plan", "character_unlock"):
+        res = client.post("/api/payment/checkout", headers=headers, json={"gateway": "bkash", "purpose": purpose})
+        assert res.status_code == 400, purpose
+        assert "IELTS Pass" in res.json()["detail"]
+        res = client.post(
+            "/api/payment/manual-trxid", headers=headers, json={"trx_id": "TRX12345678", "purpose": purpose}
+        )
+        assert res.status_code == 400, purpose
+
+
+def test_active_pass_unlocks_locked_characters_past_the_trial(client):
+    uid, headers = _login(client)
+    grant_test_pass(client, uid, headers)
+    started = client.post(
+        "/api/conversation/start", headers=headers, json={"user_id": uid, "character_id": "dhaka_detective"}
+    )
+    assert started.status_code == 200, started.text
+    assert started.json().get("is_trial") in (False, None)
+
+
+def test_device_tokens_expire_in_30_days_not_a_year():
+    import time
+
+    from backend.engine.auth_token import create_device_token, verify_device_token
+
+    payload = verify_device_token(create_device_token("u1", "dev1"))
+    lifetime = payload["exp"] - payload["iat"]
+    assert lifetime == 30 * 24 * 3600
+    assert payload["exp"] > time.time()

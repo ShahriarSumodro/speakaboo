@@ -11,8 +11,7 @@ import '../providers/conversation_provider.dart';
 import '../services/api_service.dart';
 import '../services/audio_service.dart';
 import '../widgets/playful/playful.dart';
-import '../widgets/unlock_sheet.dart';
-import '../widgets/friendly_error.dart';
+import '../widgets/pass_paywall.dart';
 
 class CharacterDetailScreen extends StatefulWidget {
   final Character character;
@@ -107,80 +106,10 @@ class _CharacterDetailScreenState extends State<CharacterDetailScreen> {
   }
 
   void _showUnlockDialog(BuildContext context) {
-    showModalBottomSheet(
-      context: context,
-      backgroundColor: Colors.transparent,
-      builder: (_) => UnlockSheet(
-        title: widget.character.name,
-        priceText: '${widget.character.priceBdt} BDT',
-        onPayWithPlay: () => _handlePayment('google_play'),
-        onPayWithBkash: () => _handlePayment('bkash'),
-        onPayWithNagad: () => _handlePayment('nagad'),
-        onRestore: () => _handleRestore(),
-      ),
+    showPassPaywall(
+      context,
+      reason: '${widget.character.name} is included with every IELTS Pass, along with more daily marks and full mocks.',
     );
-  }
-
-  Future<void> _handleRestore() async {
-    Navigator.pop(context);
-    final api = context.read<ApiService>();
-    final auth = context.read<AuthProvider>();
-    try {
-      final restored = await api.restorePurchases(auth.userId);
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text('Purchases restored: ${restored.length} item(s) found.'),
-            backgroundColor: context.colors.success,
-          ),
-        );
-      }
-    } catch (e) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(friendlyMessage(e, context: 'character_detail_screen'))),
-        );
-      }
-    }
-  }
-
-  Future<void> _handlePayment(String gateway) async {
-    Navigator.pop(context); // Close bottom sheet
-    final api = context.read<ApiService>();
-    final auth = context.read<AuthProvider>();
-
-    try {
-      final checkout = await api.createCheckout(
-        userId: auth.userId,
-        gateway: gateway,
-        purpose: 'character_unlock',
-        targetId: widget.character.id,
-      );
-
-      final paymentId = checkout['payment_id'] as String? ?? 'sandbox_pmt_${DateTime.now().millisecondsSinceEpoch}';
-
-      await api.verifyPayment(
-        paymentId: paymentId,
-        gateway: gateway,
-        verificationToken: 'sandbox_verified',
-      );
-
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text('${widget.character.name} unlocked successfully!'),
-            backgroundColor: context.colors.success,
-          ),
-        );
-        _startSpeaking(context);
-      }
-    } catch (e) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(friendlyMessage(e, context: 'character_detail_screen'))),
-        );
-      }
-    }
   }
 
   @override

@@ -122,7 +122,7 @@ class _IeltsSpeakingScreenState extends State<IeltsSpeakingScreen> {
       if (mounted) setState(() => _hintData = hint);
     } catch (e) {
       if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(friendlyMessage(e, context: 'ielts_speaking_screen'))));
+        showApiError(context, e, context: 'ielts_speaking_screen');
       }
     }
   }
@@ -134,7 +134,7 @@ class _IeltsSpeakingScreenState extends State<IeltsSpeakingScreen> {
       if (mounted) setState(() => _micStatus = res);
     } catch (e) {
       if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(friendlyMessage(e, context: 'ielts_speaking_screen'))));
+        showApiError(context, e, context: 'ielts_speaking_screen');
       }
     }
   }
@@ -152,7 +152,7 @@ class _IeltsSpeakingScreenState extends State<IeltsSpeakingScreen> {
       if (mounted) setState(() => _customSituation = res);
     } catch (e) {
       if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(friendlyMessage(e, context: 'ielts_speaking_screen'))));
+        showApiError(context, e, context: 'ielts_speaking_screen');
       }
     }
   }
@@ -200,7 +200,7 @@ class _IeltsSpeakingScreenState extends State<IeltsSpeakingScreen> {
     } catch (e) {
       if (!mounted) return;
       setState(() => _transcribing = false);
-      messenger.showSnackBar(SnackBar(content: Text(friendlyMessage(e, context: 'ielts_speaking_screen'))));
+      if (mounted) showApiError(context, e, context: 'ielts_speaking_screen');
     }
   }
 
@@ -232,7 +232,7 @@ class _IeltsSpeakingScreenState extends State<IeltsSpeakingScreen> {
     } catch (e) {
       if (mounted) {
         setState(() => _submitting = false);
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(friendlyMessage(e, context: 'ielts_speaking_screen'))));
+        showApiError(context, e, context: 'ielts_speaking_screen');
       }
     }
   }

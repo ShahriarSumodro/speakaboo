@@ -36,7 +36,7 @@ def assert_secret_configured(dev_mode: bool) -> None:
         "Speakaboo refused to start: AUTH_SECRET_KEY is not set. Anyone could forge login tokens. "
         "Set a long random value in .env (e.g. `python -c \"import secrets; print(secrets.token_urlsafe(48))\"`)."
     )
-TOKEN_VALID_SECONDS = 365 * 24 * 3600  # 1 year validity for device auth
+TOKEN_VALID_SECONDS = 30 * 24 * 3600  # 30 days; the app silently re-authenticates with its device id on 401 and at launch
 
 
 def _b64url_encode(data: bytes) -> str:

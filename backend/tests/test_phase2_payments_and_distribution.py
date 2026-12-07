@@ -45,7 +45,7 @@ async def test_google_play_billing_flow(client, setup_user):
         json={
             "user_id": uid,
             "gateway": "google_play",
-            "purpose": "monthly_plan",
+            "purpose": "pass_30d",
         },
     )
     assert res.status_code == 200, res.text
@@ -68,13 +68,13 @@ async def test_google_play_billing_flow(client, setup_user):
     assert vdata["success"] is True
     assert vdata["status"] == "completed"
     assert vdata["transaction_id"].startswith("GPA.")
-    assert vdata["entitlement_granted"] == "plan:monthly"
+    assert vdata["entitlement_granted"] == "plan:pass_30d"
 
     # 3. Check entitlements endpoint
     res_ents = client.get(f"/api/payment/entitlements/{uid}")
     assert res_ents.status_code == 200
     ents = res_ents.json()
-    assert any(e["type"] == "plan" and e["value"] == "monthly" and e["is_active"] for e in ents)
+    assert any(e["type"] == "plan" and e["value"] == "pass_30d" and e["is_active"] for e in ents)
 
 
 @pytest.mark.asyncio
@@ -86,7 +86,7 @@ async def test_web_checkout_flow(client, setup_user):
         json={
             "user_id": uid,
             "gateway": "web_checkout",
-            "purpose": "character_unlock",
+            "purpose": "pass_30d",
             "target_id": "detective_kabir",
         },
     )
@@ -107,7 +107,7 @@ async def test_web_checkout_flow(client, setup_user):
     )
     assert res_verify.status_code == 200
     assert res_verify.json()["success"] is True
-    assert res_verify.json()["entitlement_granted"] == "character:detective_kabir"
+    assert res_verify.json()["entitlement_granted"] == "plan:pass_30d"
 
 
 @pytest.mark.asyncio
@@ -119,7 +119,7 @@ async def test_direct_bkash_flow(client, setup_user):
         json={
             "user_id": uid,
             "gateway": "bkash",
-            "purpose": "monthly_plan",
+            "purpose": "pass_30d",
         },
     )
     assert res.status_code == 200
@@ -162,8 +162,7 @@ async def test_refund_and_entitlement_revocation(client, setup_user):
         json={
             "user_id": uid,
             "gateway": "google_play",
-            "purpose": "character_unlock",
-            "target_id": "farmer_reggie",
+            "purpose": "pass_30d",
         },
     )
     pid = checkout.json()["payment_id"]
@@ -178,7 +177,7 @@ async def test_refund_and_entitlement_revocation(client, setup_user):
 
     # Confirm entitlement exists
     ents_before = client.get(f"/api/payment/entitlements/{uid}")
-    assert any(e["value"] == "farmer_reggie" and e["is_active"] for e in ents_before.json())
+    assert any(e["type"] == "plan" and e["is_active"] for e in ents_before.json())
 
     # 2. Issue refund
     res_refund = client.post(
@@ -193,11 +192,11 @@ async def test_refund_and_entitlement_revocation(client, setup_user):
     rdata = res_refund.json()
     assert rdata["success"] is True
     assert rdata["status"] == "refunded"
-    assert rdata["revoked_entitlement"] == "character:farmer_reggie"
+    assert rdata["revoked_entitlement"] == "plan:pass_30d"
 
     # 3. Confirm entitlement is revoked
     ents_after = client.get(f"/api/payment/entitlements/{uid}")
-    assert not any(e["value"] == "farmer_reggie" for e in ents_after.json())
+    assert not any(e["type"] == "plan" for e in ents_after.json())
 
     # 4. Idempotent re-refund
     res_re_refund = client.post(
@@ -220,7 +219,7 @@ async def test_manual_trxid_verification(client, setup_user):
             "user_id": uid,
             "gateway": "bkash",
             "trx_id": test_trx,
-            "purpose": "monthly_plan",
+            "purpose": "pass_30d",
         },
     )
     assert res.status_code == 200, res.text
@@ -236,7 +235,7 @@ async def test_manual_trxid_verification(client, setup_user):
     owner = {"Authorization": "Bearer " + client.post("/api/studio/login", json={"password": "test-studio-pass"}).json()["token"]}
     approved = client.post(f"/api/payment/manual-approve/direct_{test_trx}", headers=owner)
     assert approved.status_code == 200, approved.text
-    assert approved.json()["entitlement_granted"] == "plan:monthly"
+    assert approved.json()["entitlement_granted"] == "plan:pass_30d"
     ents = client.get(f"/api/payment/entitlements/{uid}").json()
     assert any(e["type"] == "plan" and e["is_active"] for e in ents)
 
@@ -247,7 +246,7 @@ async def test_manual_trxid_verification(client, setup_user):
             "user_id": uid,
             "gateway": "bkash",
             "trx_id": test_trx,
-            "purpose": "monthly_plan",
+            "purpose": "pass_30d",
         },
     )
     assert res_dup.status_code == 409

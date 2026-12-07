@@ -169,14 +169,10 @@ async def test_weekly_recap_and_referral_endpoints(auth_headers, repo):
         assert ref_data["referral_code"].startswith("SPK-")
         assert "referral_count" in ref_data
 
-        # Claim referral reward
+        # Using your own code must be refused (no self-referral farming)
         claim_res = await client.post(
             "/api/learning/referral/claim",
             headers=headers,
-            json={
-                "referee_user_id": user_id,
-                "referral_code": ref_data["referral_code"],
-            },
+            json={"referee_user_id": user_id, "referral_code": ref_data["referral_code"]},
         )
-        assert claim_res.status_code == 200
-        assert claim_res.json()["success"] is True
+        assert claim_res.status_code == 400

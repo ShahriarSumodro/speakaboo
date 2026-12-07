@@ -1132,39 +1132,89 @@ class SqliteRepository(BaseRepository):
             "updated_at": row["updated_at"],
         }
 
+    @staticmethod
+    def _referral_code(user_id: str) -> str:
+        import hashlib
+        return "SPK-" + hashlib.md5(user_id.encode()).hexdigest()[:6].upper()
+
+    def _ensure_referral_code(self, user_id: str) -> str:
+        code = self._referral_code(user_id)
+        self._conn.execute(
+            "CREATE TABLE IF NOT EXISTS referral_codes (code TEXT PRIMARY KEY, user_id TEXT NOT NULL)"
+        )
+        self._conn.execute("INSERT OR IGNORE INTO referral_codes (code, user_id) VALUES (?, ?)", (code, user_id))
+        self._conn.commit()
+        return code
+
+    async def find_referrer_by_code(self, code: str) -> Optional[str]:
+        self._conn.execute(
+            "CREATE TABLE IF NOT EXISTS referral_codes (code TEXT PRIMARY KEY, user_id TEXT NOT NULL)"
+        )
+        row = self._conn.execute(
+            "SELECT user_id FROM referral_codes WHERE code = ?", (code.strip().upper(),)
+        ).fetchone()
+        return row["user_id"] if row else None
+
     async def create_referral(self, referrer_id: str, referee_id: str) -> bool:
-        """Record referral and reward both learners with XP and streak freeze."""
+        """Record a PENDING referral. Rewards are paid only by `complete_referral_if_eligible`.
+
+        Returns False for self-referral or if the referee already has a referrer.
+        """
         if referrer_id == referee_id:
             return False
         import uuid as _uuid
+        already = self._conn.execute(
+            "SELECT 1 FROM referrals WHERE referee_user_id = ?", (referee_id,)
+        ).fetchone()
+        if already:
+            return False
         try:
             self._conn.execute(
                 """INSERT INTO referrals (id, referrer_user_id, referee_user_id, reward_claimed, created_at)
                    VALUES (?, ?, ?, 0, ?)""",
                 (str(_uuid.uuid4()), referrer_id, referee_id, time.time()),
             )
-            # Award referrer 100 XP + 1 streak freeze
-            await self.record_activity(referrer_id, xp_earned=100)
-            await self.add_streak_freeze(referrer_id, count=1)
-            # Award referee 50 XP
-            await self.record_activity(referee_id, xp_earned=50)
             self._conn.commit()
             return True
         except sqlite3.IntegrityError:
             return False
 
+    REFERRAL_MIN_LESSONS = 3
+
+    async def complete_referral_if_eligible(self, referee_id: str) -> bool:
+        """Pay both learners once the referred learner has practised in 3 different lessons."""
+        row = self._conn.execute(
+            "SELECT id, referrer_user_id FROM referrals WHERE referee_user_id = ? AND reward_claimed = 0",
+            (referee_id,),
+        ).fetchone()
+        if not row:
+            return False
+        lessons = self._conn.execute(
+            "SELECT COUNT(DISTINCT topic_id) AS n FROM course_answers WHERE user_id = ?", (referee_id,)
+        ).fetchone()["n"]
+        if int(lessons) < self.REFERRAL_MIN_LESSONS:
+            return False
+        self._conn.execute("UPDATE referrals SET reward_claimed = 1 WHERE id = ?", (row["id"],))
+        self._conn.commit()
+        await self.record_activity(row["referrer_user_id"], xp_earned=100)
+        await self.add_streak_freeze(row["referrer_user_id"], count=1)
+        await self.record_activity(referee_id, xp_earned=50)
+        return True
+
     async def get_referral_info(self, user_id: str) -> dict:
-        """Get user referral code and statistics."""
-        import hashlib
-        short_code = "SPK-" + hashlib.md5(user_id.encode()).hexdigest()[:6].upper()
+        """Get user referral code and statistics (only completed referrals earn rewards)."""
+        code = self._ensure_referral_code(user_id)
         rows = self._conn.execute(
-            "SELECT * FROM referrals WHERE referrer_user_id = ?", (user_id,)
+            "SELECT reward_claimed FROM referrals WHERE referrer_user_id = ?", (user_id,)
         ).fetchall()
+        done = sum(1 for r in rows if r["reward_claimed"])
         return {
-            "referral_code": short_code,
-            "referral_count": len(rows),
-            "xp_earned": len(rows) * 100,
-            "freezes_earned": len(rows),
+            "referral_code": code,
+            "referral_count": done,
+            "pending_count": len(rows) - done,
+            "xp_earned": done * 100,
+            "freezes_earned": done,
+            "rule": f"A friend counts once they finish practice in {self.REFERRAL_MIN_LESSONS} different lessons.",
         }
 
     # ========================================================

@@ -646,9 +646,14 @@ async def claim_referral_reward(
 ):
     """Claim a friend's referral code and award both users XP and streak freeze."""
     verify_user_access(current_user_id, request.referee_user_id)
-    # Find matching referrer or use seed
-    success = await repo.create_referral("ref-partner", request.referee_user_id)
+    referrer = await repo.find_referrer_by_code(request.referral_code)
+    if not referrer:
+        raise HTTPException(status_code=404, detail="That referral code was not found.")
+    if referrer == request.referee_user_id:
+        raise HTTPException(status_code=400, detail="You cannot use your own referral code.")
+    if not await repo.create_referral(referrer, request.referee_user_id):
+        raise HTTPException(status_code=409, detail="You have already used a referral code.")
     return {
         "success": True,
-        "message": "Referral reward claimed! 50 bonus XP added to your account.",
+        "message": "Code accepted! You and your friend both get a reward once you finish practice in 3 lessons.",
     }

@@ -8,7 +8,7 @@
 | AI Plug Room (Brain/Ears/Voice/Pronunciation) | `backend/providers/base.py`, `registry.py`, `resilience.py`, `unconnected_pronunciation.py`, `second_test_adapter.py`, `groq_stt.py`, `groq_llm.py`, `groq_tts.py`, `mock.py` | — |
 | Characters & Prompts | `backend/engine/characters.py`, `backend/routes/characters.py`, `backend/characters/*.json` | `app/lib/screens/characters_screen.dart`, `character_detail_screen.dart`, `app/lib/models/character.dart` |
 | Auth, Profile & PIN | `backend/engine/auth_token.py`, `backend/routes/auth.py` | `app/lib/providers/auth_provider.dart`, `app/lib/services/auth_storage.dart`, `app/lib/screens/profile_screen.dart` |
-| Usage Caps & Entitlements | `backend/routes/usage.py`, `backend/routes/conversation.py` | `app/lib/models/usage_info.dart`, `app/lib/widgets/daily_cap_sheet.dart` |
+| Usage Caps & Entitlements | `backend/routes/usage.py`, `backend/routes/conversation.py` | `app/lib/models/usage_info.dart`, `app/lib/widgets/pass_paywall.dart` |
 | Gamification, Streaks, Missions | `backend/engine/gamification.py`, `missions.py`, `level.py`, `placement.py` | `app/lib/screens/learn_screen.dart`, `onboarding_screen.dart` |
 | IELTS Band, 4-Skill Diagnostic & Study Plan | `backend/engine/ielts_band.py`, `diagnostic.py`, `study_plan.py`, `backend/routes/diagnostic.py` | `app/lib/models/diagnostic_models.dart`, `app/lib/screens/onboarding_screen.dart` |
 | IELTS Speaking (Parts 1–3, Mock/Learn, Criteria) | `backend/engine/ielts_speaking.py`, `backend/routes/speaking_ielts.py` | `app/lib/models/ielts_speaking_models.dart`, `app/lib/screens/ielts_speaking_screen.dart` |
@@ -19,7 +19,7 @@
 | IELTS Exams & Progress (4+4 Full Mocks, Question Bank, Bookmarks, Mistakes, Analytics) | `backend/engine/exams_and_progress.py`, `backend/routes/exams.py` | `app/lib/models/ielts_exams_models.dart`, `app/lib/screens/ielts_exams_progress_screen.dart` |
 | Vocabulary & Leitner SRS | `backend/engine/vocabulary.py` | `app/lib/screens/vocabulary_screen.dart`, `app/lib/models/learning_models.dart` |
 | Shadowing, Scenarios, Topics | `backend/engine/shadowing.py`, `scenarios.py`, `topics.py`, `backend/routes/learning.py` | `app/lib/screens/shadowing_screen.dart` (Scenarios/Topics screens removed in v6; their backend routes remain, unused by the app) |
-| Payments & Billing | `backend/providers/payment.py`, `backend/routes/payment.py` | `app/lib/services/billing/billing_provider.dart`, `app/lib/widgets/unlock_sheet.dart` |
+| Payments & Billing | `backend/providers/payment.py`, `backend/routes/payment.py` | `app/lib/widgets/pass_paywall.dart` |
 | Privacy & Data Portability | `backend/routes/privacy.py` | `app/lib/screens/settings_screen.dart` |
 | Content System & Studio | `backend/engine/content_store.py`, `backend/routes/studio.py` | — |
 | Database | `backend/repositories/sqlite_repo.py`, `backend/models/user.py`, `learning.py` | — |
@@ -30,4 +30,10 @@
 | AI rubric marking (Writing/Speaking) | `backend/engine/rubric_scoring.py` | — |
 | Content pipeline (PDF → JSON) | `backend/engine/content_generation.py`, `pipeline/extract_pdf.py`, `pipeline/plan_topics.py`, `pipeline/generate.py`, `scripts/validate_content.py` | — |
 | Listening audio builder | `backend/engine/ielts_listening.py`, `scripts/build_listening_audio.py` | `app/lib/screens/ielts_listening_screen.dart` |
-
+| Daily lesson loop (Recall → Learn → Practise → Produce → Fix → Reflect) | `backend/engine/daily_loop.py`, `backend/routes/course.py` (`/daily-plan`) | `app/lib/screens/today_screen.dart`, `app/lib/models/course_models.dart` |
+| Weakness focus → next-up (mistakes and rubric criteria steer Learn) | `backend/engine/learner_focus.py`, `backend/engine/adaptive.py` | — |
+| Per-skill band trend | `backend/routes/progress.py`, `backend/repositories/sqlite_repo.py` (`list_marked_attempts`) | `app/lib/widgets/band_trend_card.dart` |
+| Daily AI quota (free vs pass, free redo) | `backend/engine/ai_quota.py` | `app/lib/widgets/pass_paywall.dart`, `app/lib/widgets/friendly_error.dart` |
+| Reminders (opt-in, one a day, Asia/Dhaka) | — | `app/lib/services/notification_service.dart`, `app/lib/screens/settings_screen.dart` |
+| First-run onboarding with spoken estimate | — | `app/lib/screens/onboarding_screen.dart` |
+| Practice hub & navigation (Today · Learn · Practice · Me) | — | `app/lib/screens/practice_screen.dart`, `app/lib/screens/main_shell.dart` |

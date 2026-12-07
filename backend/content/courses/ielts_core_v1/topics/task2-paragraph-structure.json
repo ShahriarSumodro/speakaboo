@@ -1,0 +1,158 @@
+{
+  "id": "task2-paragraph-structure",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch3-writing",
+  "order": 3,
+  "skill": "writing",
+  "title": "Task 2: Body Paragraph Structure",
+  "title_bn": "টাস্ক ২: বডি প্যারাগ্রাফের গঠন",
+  "estimated_minutes": 20,
+  "review_status": "ai_checked",
+  "source_ref": "pages 0-0",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "rule",
+      "title": "PEEL framework",
+      "body_md": "A strong body paragraph follows the PEEL order: **P**oint – state the main idea, **E**xplain – clarify why it matters, **E**xample – give a concrete illustration, **L**ink – tie the paragraph back to the essay question or the next paragraph.",
+      "body_bn": "PEEL পদ্ধতি: পয়েন্ট, ব্যাখ্যা, উদাহরণ, লিংক – প্রতিটি অংশ ক্রমানুসারে ব্যবহার করুন।"
+    },
+    {
+      "id": "b2",
+      "kind": "example",
+      "title": "Full PEEL paragraph",
+      "body_md": "**Point:** Online learning saves time. **Explain:** Students can study from home without commuting. **Example:** A Dhaka university reported that its students cut travel time by two hours each day. **Link:** Therefore, incorporating e‑learning can improve overall productivity.",
+      "body_bn": ""
+    },
+    {
+      "id": "b3",
+      "kind": "mistake",
+      "title": "Common error",
+      "body_md": "Many writers place the example before the explanation, e.g., “A university reduced travel time… This saves time.” The order should be **Explain → Example**, not the reverse.",
+      "body_bn": ""
+    },
+    {
+      "id": "b4",
+      "kind": "tip",
+      "title": "One idea per paragraph",
+      "body_md": "Keep each paragraph focused on a single argument. If you notice two unrelated points, split them into separate paragraphs.",
+      "body_bn": ""
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "g1",
+      "type": "mcq",
+      "skill_tag": "writing",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Read the paragraph below and decide which PEEL element is missing.",
+          "passage": "Many people think that online learning saves time. This is because students can study from home without commuting. For example, a university in Dhaka reported that its students reduced travel time by two hours daily.",
+          "options": [
+            "Point",
+            "Explain",
+            "Example",
+            "Link"
+          ],
+          "answer": "Link",
+          "accepted": [
+            "Link"
+          ],
+          "explanation": "The paragraph ends after the example and does not contain a linking sentence that connects back to the essay question.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Read the paragraph and identify the absent PEEL component.",
+          "passage": "Renewable energy reduces pollution. It works by replacing fossil fuels with wind or solar power. Studies in Bangladesh show that solar panels can cut electricity bills.",
+          "options": [
+            "Point",
+            "Explain",
+            "Example",
+            "Link"
+          ],
+          "answer": "Link",
+          "accepted": [
+            "Link"
+          ],
+          "explanation": "No concluding sentence is provided, so the linking part is missing.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Which part of PEEL is not present in the following paragraph?",
+          "passage": "Reading books improves vocabulary. This happens because new words are encountered repeatedly. A survey of 200 students found that those who read daily scored higher in language tests.",
+          "options": [
+            "Point",
+            "Explain",
+            "Example",
+            "Link"
+          ],
+          "answer": "Link",
+          "accepted": [
+            "Link"
+          ],
+          "explanation": "The paragraph stops after the example, lacking a linking sentence.",
+          "task_prompt": ""
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "mcq",
+      "skill_tag": "writing",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Select the sentence that best finishes the paragraph.",
+          "passage": "Exercise benefits mental health by releasing endorphins. Regular workouts also improve sleep quality. ___",
+          "options": [
+            "Therefore, people should consider adding a short walk to their daily routine.",
+            "In conclusion, mental health is important.",
+            "However, some people dislike exercising."
+          ],
+          "answer": "Therefore, people should consider adding a short walk to their daily routine.",
+          "accepted": [
+            "Therefore, people should consider adding a short walk to their daily routine."
+          ],
+          "explanation": "The chosen sentence links the benefits to a practical recommendation, matching the paragraph flow.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Choose the most appropriate concluding sentence.",
+          "passage": "Plastic waste harms marine life by entangling animals. It also introduces toxic chemicals into the food chain. ___",
+          "options": [
+            "Thus, governments must enforce stricter recycling policies.",
+            "Nevertheless, plastic is cheap.",
+            "On the other hand, fish are resilient."
+          ],
+          "answer": "Thus, governments must enforce stricter recycling policies.",
+          "accepted": [
+            "Thus, governments must enforce stricter recycling policies."
+          ],
+          "explanation": "The sentence provides a logical consequence that ties the problem to a solution, completing the paragraph.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Pick the sentence that correctly links the ideas.",
+          "passage": "Learning a second language enhances cultural awareness. It also boosts job prospects in global markets. ___",
+          "options": [
+            "Consequently, many employers value bilingual candidates.",
+            "But learning is hard.",
+            "Finally, language apps are popular."
+          ],
+          "answer": "Consequently, many employers value bilingual candidates.",
+          "accepted": [
+            "Consequently, many employers value bilingual candidates."
+          ],
+          "explanation": "The option offers a linking outcome that follows naturally from the two points made earlier.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}

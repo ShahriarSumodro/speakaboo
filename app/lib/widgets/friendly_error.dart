@@ -11,6 +11,7 @@ import 'package:flutter/material.dart';
 
 import '../theme/speakaboo_theme.dart';
 import '../services/api_service.dart';
+import 'pass_paywall.dart';
 
 /// A short, kind sentence for [error]. The original error is logged with [debugPrint].
 String friendlyMessage(Object error, {String? context}) {
@@ -62,4 +63,14 @@ class FriendlyError extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Shows [error] to the learner: the pass paywall for a daily-limit (429) error, a plain snackbar otherwise.
+void showApiError(BuildContext buildContext, Object error, {String? context}) {
+  final message = friendlyMessage(error, context: context);
+  if (error is ApiException && error.statusCode == 429) {
+    showPassPaywall(buildContext, reason: message);
+    return;
+  }
+  ScaffoldMessenger.of(buildContext).showSnackBar(SnackBar(content: Text(message)));
 }

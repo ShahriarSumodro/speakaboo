@@ -1033,6 +1033,25 @@ class ApiService {
     return jsonDecode(response.body);
   }
 
+  /// Submit a bKash/Nagad Transaction ID for owner review (does not unlock anything by itself).
+  Future<Map<String, dynamic>> submitManualTrxId({
+    required String trxId,
+    required String gateway,
+    required String purpose,
+  }) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.post(
+        Uri.parse('$baseUrl/api/payment/manual-trxid'),
+        headers: _headers(),
+        body: jsonEncode({'trx_id': trxId, 'gateway': gateway, 'purpose': purpose}),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException(_serverDetail(response, 'Could not submit the Transaction ID'), response.statusCode);
+    }
+    return jsonDecode(response.body) as Map<String, dynamic>;
+  }
+
   /// Restore purchases for a user.
   Future<List<dynamic>> restorePurchases(String userId) async {
     final response = await _sendWithAuthRetry(

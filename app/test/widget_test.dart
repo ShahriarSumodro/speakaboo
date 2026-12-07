@@ -7,7 +7,6 @@ import 'package:http/testing.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:speakaboo/config/theme.dart';
-import 'package:speakaboo/config/app_config.dart';
 import 'package:speakaboo/services/api_service.dart';
 import 'package:speakaboo/services/audio_service.dart';
 import 'package:speakaboo/services/analytics_service.dart';
@@ -17,8 +16,6 @@ import 'package:speakaboo/providers/conversation_provider.dart';
 import 'package:speakaboo/widgets/character_face.dart';
 import 'package:speakaboo/widgets/correction_chip.dart';
 import 'package:speakaboo/widgets/empty_state.dart';
-import 'package:speakaboo/widgets/unlock_sheet.dart';
-import 'package:speakaboo/widgets/daily_cap_sheet.dart';
 import 'package:speakaboo/widgets/correction_detail_sheet.dart';
 import 'package:speakaboo/widgets/hint_sheet.dart';
 import 'package:speakaboo/widgets/session_summary_sheet.dart';
@@ -526,131 +523,6 @@ void main() {
     expect(find.text('Start Practice'), findsOneWidget);
     await tester.tap(find.text('Start Practice'));
     expect(tapped, isTrue);
-  });
-
-  testWidgets('UnlockSheet renders bKash and Nagad buttons in direct flavor and Play in play flavor',
-      (WidgetTester tester) async {
-    bool bkashTapped = false;
-    bool nagadTapped = false;
-    bool playTapped = false;
-
-    // Direct flavor
-    AppConfig.flavor = AppFlavor.direct;
-    await tester.pumpWidget(
-      MaterialApp(
-        home: Scaffold(
-          body: UnlockSheet(
-            title: 'Detective Kabir',
-            priceText: '350 BDT',
-            onPayWithPlay: () => playTapped = true,
-            onPayWithBkash: () => bkashTapped = true,
-            onPayWithNagad: () => nagadTapped = true,
-          ),
-        ),
-      ),
-    );
-
-    expect(find.text('Unlock Detective Kabir'), findsOneWidget);
-    expect(find.text('Pay with bKash'), findsOneWidget);
-    expect(find.text('Pay with Nagad'), findsOneWidget);
-    expect(find.text('Unlock with Google Play'), findsNothing);
-
-    await tester.tap(find.text('Pay with bKash'));
-    expect(bkashTapped, isTrue);
-
-    await tester.tap(find.text('Pay with Nagad'));
-    expect(nagadTapped, isTrue);
-
-    // Play flavor
-    AppConfig.flavor = AppFlavor.play;
-    await tester.pumpWidget(
-      MaterialApp(
-        home: Scaffold(
-          body: UnlockSheet(
-            title: 'Detective Kabir',
-            priceText: '350 BDT',
-            onPayWithPlay: () => playTapped = true,
-            onPayWithBkash: () => bkashTapped = true,
-            onPayWithNagad: () => nagadTapped = true,
-          ),
-        ),
-      ),
-    );
-
-    expect(find.text('Unlock with Google Play'), findsOneWidget);
-    expect(find.text('Pay with bKash'), findsNothing);
-    expect(find.text('Pay with Nagad'), findsNothing);
-
-    await tester.tap(find.text('Unlock with Google Play'));
-    expect(playTapped, isTrue);
-  });
-
-  testWidgets('DailyCapSheet renders friendly cap message and upgrade options in both flavors',
-      (WidgetTester tester) async {
-    bool bkashTapped = false;
-    bool nagadTapped = false;
-    bool playTapped = false;
-    bool restoreTapped = false;
-    bool dismissTapped = false;
-
-    // Direct flavor
-    AppConfig.flavor = AppFlavor.direct;
-    await tester.pumpWidget(
-      MaterialApp(
-        home: Scaffold(
-          body: DailyCapSheet(
-            onUpgradePlay: () => playTapped = true,
-            onUpgradeBkash: () => bkashTapped = true,
-            onUpgradeNagad: () => nagadTapped = true,
-            onRestore: () => restoreTapped = true,
-            onDismiss: () => dismissTapped = true,
-          ),
-        ),
-      ),
-    );
-
-    expect(find.text('Daily Practice Completed! 🌟'), findsOneWidget);
-    expect(find.byKey(const Key('streak_celebration_banner')), findsOneWidget);
-    expect(find.text('🔥 Today\'s Speaking Streak Secured!'), findsOneWidget);
-    expect(find.text('Upgrade Pro with bKash (200 BDT/mo)'), findsOneWidget);
-    expect(find.text('Upgrade Pro with Nagad (200 BDT/mo)'), findsOneWidget);
-    expect(find.text('Restore Purchases'), findsOneWidget);
-    expect(find.text('Come Back Tomorrow'), findsOneWidget);
-
-    await tester.tap(find.text('Upgrade Pro with bKash (200 BDT/mo)'));
-    expect(bkashTapped, isTrue);
-
-    await tester.tap(find.text('Upgrade Pro with Nagad (200 BDT/mo)'));
-    expect(nagadTapped, isTrue);
-
-    // Play flavor
-    AppConfig.flavor = AppFlavor.play;
-    await tester.pumpWidget(
-      MaterialApp(
-        home: Scaffold(
-          body: DailyCapSheet(
-            onUpgradePlay: () => playTapped = true,
-            onUpgradeBkash: () => bkashTapped = true,
-            onUpgradeNagad: () => nagadTapped = true,
-            onRestore: () => restoreTapped = true,
-            onDismiss: () => dismissTapped = true,
-          ),
-        ),
-      ),
-    );
-
-    expect(find.text('Upgrade Pro with Google Play (200 BDT/mo)'), findsOneWidget);
-    expect(find.text('Upgrade Pro with bKash (200 BDT/mo)'), findsNothing);
-    expect(find.text('Upgrade Pro with Nagad (200 BDT/mo)'), findsNothing);
-
-    await tester.tap(find.text('Upgrade Pro with Google Play (200 BDT/mo)'));
-    expect(playTapped, isTrue);
-
-    await tester.tap(find.text('Restore Purchases'));
-    expect(restoreTapped, isTrue);
-
-    await tester.tap(find.text('Come Back Tomorrow'));
-    expect(dismissTapped, isTrue);
   });
 
   testWidgets('CorrectionDetailSheet renders tip details',

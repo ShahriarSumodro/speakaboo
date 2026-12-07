@@ -129,7 +129,7 @@ def auth(client):
 
 
 def test_course_listing_and_detail_hide_answers(client):
-    assert client.get("/api/course/list").json()["courses"][0]["id"] == COURSE
+    assert COURSE in [c["id"] for c in client.get("/api/course/list").json()["courses"]]
     detail = client.get(f"/api/course/{COURSE}").json()
     assert detail["topic_count"] == 4 and len(detail["chapters"]) == 2
     topic = client.get(f"/api/course/{COURSE}/topics/tfng-vs-not-given").json()

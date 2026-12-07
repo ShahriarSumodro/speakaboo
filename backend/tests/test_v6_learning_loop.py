@@ -168,3 +168,38 @@ def test_free_learner_can_redo_a_marked_task_without_using_another_mark(client):
     # a different task is a new mark and is blocked by the free daily limit
     other = client.post("/api/ielts-writing/evaluate", headers=h, json={"task_id": "wt2_urban_housing_parks", "essay_text": essay})
     assert other.status_code == 429
+
+
+# ---------- referrals: paid only after the friend does real work ----------
+def test_referral_pays_only_after_three_lessons_and_cannot_be_farmed(client):
+    ref_id, ref_h = _login(client)
+    new_id, new_h = _login(client)
+    code = client.get(f"/api/learning/referral/{ref_id}", headers=ref_h).json()["referral_code"]
+
+    # unknown and own codes are refused
+    assert client.post("/api/learning/referral/claim", headers=new_h,
+                       json={"referee_user_id": new_id, "referral_code": "SPK-NOPE00"}).status_code == 404
+    assert client.post("/api/learning/referral/claim", headers=ref_h,
+                       json={"referee_user_id": ref_id, "referral_code": code}).status_code == 400
+
+    ok = client.post("/api/learning/referral/claim", headers=new_h, json={"referee_user_id": new_id, "referral_code": code})
+    assert ok.status_code == 200
+    # a second code cannot be stacked
+    assert client.post("/api/learning/referral/claim", headers=new_h,
+                       json={"referee_user_id": new_id, "referral_code": code}).status_code == 409
+
+    info = client.get(f"/api/learning/referral/{ref_id}", headers=ref_h).json()
+    assert info["referral_count"] == 0 and info["pending_count"] == 1 and info["xp_earned"] == 0
+
+    topics = CourseStore().topics_of(COURSE)
+    for t in topics[:3]:
+        g = next(g for g in t.question_groups if g.type in ("mcq", "tfng", "fill"))
+        client.post("/api/course/answer", headers=new_h, json={
+            "course_id": COURSE, "topic_id": t.id, "group_id": g.id, "variant_id": g.variants[0].id, "answer": "x",
+        })
+        mid = client.get(f"/api/learning/referral/{ref_id}", headers=ref_h).json()
+        if t is not topics[2]:
+            assert mid["referral_count"] == 0  # not yet: fewer than 3 lessons
+
+    done = client.get(f"/api/learning/referral/{ref_id}", headers=ref_h).json()
+    assert done["referral_count"] == 1 and done["xp_earned"] == 100 and done["pending_count"] == 0

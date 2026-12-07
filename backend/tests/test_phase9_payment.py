@@ -39,7 +39,7 @@ def test_payment_ledger_persistence(repo, client):
     """Checkout correctly writes pending record to SQLite payments ledger."""
     res = client.post(
         "/api/payment/checkout",
-        json={"user_id": "u-ledger-1", "gateway": "bkash", "purpose": "monthly_plan"},
+        json={"user_id": "u-ledger-1", "gateway": "bkash", "purpose": "pass_30d"},
     )
     assert res.status_code == 200
     data = res.json()
@@ -52,8 +52,8 @@ def test_payment_ledger_persistence(repo, client):
     assert saved["id"] == pid
     assert saved["user_id"] == "u-ledger-1"
     assert saved["gateway"] == "bkash"
-    assert saved["amount_bdt"] == 200
-    assert saved["purpose"] == "monthly_plan"
+    assert saved["amount_bdt"] == 299
+    assert saved["purpose"] == "pass_30d"
     assert saved["status"] == "pending"
 
 
@@ -64,7 +64,7 @@ def test_payment_idempotent_verification(repo, client):
         json={
             "user_id": "u-idem-1",
             "gateway": "nagad",
-            "purpose": "character_unlock",
+            "purpose": "pass_30d",
             "target_id": "professor_anika",
         },
     )
@@ -95,16 +95,16 @@ def test_payment_idempotent_verification(repo, client):
     ents_res = client.get("/api/payment/entitlements/u-idem-1")
     ents = ents_res.json()
     assert len(ents) == 1
-    assert ents[0]["type"] == "character"
-    assert ents[0]["value"] == "professor_anika"
-    assert ents[0]["expires_at"] is None  # Permanent unlock
+    assert ents[0]["type"] == "plan"
+    assert ents[0]["value"] == "pass_30d"
+    assert ents[0]["expires_at"] is not None  # a pass expires
 
 
 def test_webhook_idempotency(repo, client):
     """Webhook notifications are idempotent and do not duplicate transactions."""
     c_res = client.post(
         "/api/payment/checkout",
-        json={"user_id": "u-hook-1", "gateway": "bkash", "purpose": "monthly_plan"},
+        json={"user_id": "u-hook-1", "gateway": "bkash", "purpose": "pass_30d"},
     )
     pid = c_res.json()["payment_id"]
 
@@ -141,7 +141,7 @@ def test_sandbox_mode_enforcement(repo, client, monkeypatch):
     try:
         res = client.post(
             "/api/payment/checkout",
-            json={"user_id": "u-sandbox", "gateway": "bkash", "purpose": "monthly_plan"},
+            json={"user_id": "u-sandbox", "gateway": "bkash", "purpose": "pass_30d"},
         )
         assert res.status_code == 503
         assert "not switched on" in res.json()["detail"]

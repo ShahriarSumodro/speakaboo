@@ -226,9 +226,11 @@ async def submit_answer(req: AnswerRequest, user_id: Optional[str] = Depends(get
     correct = grade_variant(group.type, variant, req.answer)
     attempt_no = 1
     if user_id:
-        attempt_no = await (await get_repository()).record_course_answer(
+        repo = await get_repository()
+        attempt_no = await repo.record_course_answer(
             user_id, req.course_id, req.topic_id, req.group_id, req.variant_id, correct, style=req.style
         )
+        await repo.complete_referral_if_eligible(user_id)
     return {
         "correct": correct,
         "correct_answer": variant.answer,

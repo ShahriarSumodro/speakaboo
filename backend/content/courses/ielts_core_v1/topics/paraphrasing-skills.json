@@ -1,0 +1,97 @@
+{
+  "id": "paraphrasing-skills",
+  "course_id": "ielts_core_v1",
+  "chapter_id": "ch3-writing",
+  "order": 6,
+  "skill": "writing",
+  "title": "Paraphrasing the Question",
+  "title_bn": "প্রশ্নের প্যারাফ্রেজিং",
+  "estimated_minutes": 12,
+  "review_status": "draft",
+  "source_ref": "pages 0-0",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "r1",
+      "kind": "rule",
+      "title": "Core ideas of paraphrasing",
+      "body_md": "Replace words with synonyms, switch word classes (e.g., noun → verb), and rearrange the sentence while preserving the exact meaning. Do not alter key terms that have no true synonym.",
+      "body_bn": "শব্দের সমার্থক ব্যবহার, শব্দের ধরণ পরিবর্তন এবং বাক্য গঠন বদলে একই অর্থ রাখতে হবে; কোনো নির্দিষ্ট শব্দের সমার্থক না থাকলে তা অপরিবর্তিত রাখুন।"
+    },
+    {
+      "id": "e1",
+      "kind": "example",
+      "title": "Good paraphrase",
+      "body_md": "Original: *The government plans to increase taxes next year.*\nParaphrase: *The government intends to raise taxes in the upcoming year.*\nHere, **plans → intends**, **increase → raise**, and **next year → upcoming year** are synonyms, and the meaning stays identical.",
+      "body_bn": ""
+    },
+    {
+      "id": "m1",
+      "kind": "mistake",
+      "title": "Common error",
+      "body_md": "Original: *Scientists aim to reduce carbon emissions by 2030.*\nWrong paraphrase: *Scientists hope to increase carbon emissions by 2030.*\nThe word **reduce** was changed to its opposite, which alters the meaning completely.",
+      "body_bn": ""
+    },
+    {
+      "id": "t1",
+      "kind": "tip",
+      "title": "How to spot untouchable words",
+      "body_md": "Look for proper nouns, numbers, dates, and technical terms (e.g., **COVID‑19**, **climate change**). These should stay exactly the same in your paraphrase; only surrounding words may be altered.",
+      "body_bn": ""
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "skill_tag": "paraphrasing",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Select the most accurate paraphrase of the sentence below.",
+          "passage": "The government plans to increase taxes next year.",
+          "options": [
+            "The government intends to raise taxes in the upcoming year.",
+            "The authorities will lower taxes next year.",
+            "The government is thinking about increasing taxes soon.",
+            "Taxes will be increased by the government next year."
+          ],
+          "answer": "The government intends to raise taxes in the upcoming year.",
+          "accepted": [],
+          "explanation": "The answer uses synonyms *plans → intends*, *increase → raise*, and *next year → upcoming year*, matching the original meaning.",
+          "task_prompt": ""
+        },
+        {
+          "id": "b",
+          "stem": "Choose the best paraphrase for the following statement.",
+          "passage": "Scientists aim to reduce carbon emissions by 2030.",
+          "options": [
+            "Scientists aim to lower carbon emissions by the year 2030.",
+            "Scientists hope to increase carbon emissions by 2030.",
+            "Researchers plan to cut carbon output before 2030.",
+            "Scientists are trying to stop carbon emissions entirely."
+          ],
+          "answer": "Scientists aim to lower carbon emissions by the year 2030.",
+          "accepted": [],
+          "explanation": "The option keeps *aim*, replaces *reduce* with *lower*, and expands *by 2030* to *by the year 2030*, preserving meaning.",
+          "task_prompt": ""
+        },
+        {
+          "id": "c",
+          "stem": "Pick the correct paraphrase of the sentence given.",
+          "passage": "The company will launch a new product in March.",
+          "options": [
+            "A new product will be released by the company in March.",
+            "The firm is set to introduce a fresh item during March.",
+            "The company plans to discontinue a product in March.",
+            "The company might consider a new product later."
+          ],
+          "answer": "A new product will be released by the company in March.",
+          "accepted": [],
+          "explanation": "The chosen sentence swaps *launch* with *release* and keeps *new product* and *in March* unchanged, retaining the original sense.",
+          "task_prompt": ""
+        }
+      ]
+    }
+  ]
+}
