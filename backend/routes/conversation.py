@@ -29,7 +29,8 @@ from backend.models.learning import SafetyFlag
 from backend.models.user import MistakeLog
 from backend.engine.missions import MissionsEngine
 from backend.engine.vocabulary import VocabularyEngine
-from backend.engine.auth_token import get_current_user_id
+from backend.engine.auth_token import get_current_user_id, verify_user_access
+from backend.engine.ai_quota import consume_ai_quota
 from backend.engine.placement import evaluate_placement
 
 logger = logging.getLogger("speakaboo.routes.conversation")
@@ -248,8 +249,13 @@ async def _record_turn_metrics(state, result):
 
 
 @router.post("/start", response_model=StartConversationResponse)
-async def start_conversation(request: StartConversationRequest):
+async def start_conversation(
+    request: StartConversationRequest,
+    current_user_id: str = Depends(get_current_user_id),
+):
     """Start a new conversation with a character."""
+    verify_user_access(current_user_id, request.user_id)
+    await consume_ai_quota(request.user_id, "quota_conversation_start")
     try:
         character = load_character(request.character_id)
     except FileNotFoundError:
@@ -342,12 +348,14 @@ async def process_turn(
     conversation_id: str = Form(...),
     audio: UploadFile = File(...),
     audio_format: str = Form("wav"),
+    current_user_id: str = Depends(get_current_user_id),
 ):
     """Process one conversation turn synchronously."""
     engine = get_engine()
     state = engine.get_conversation(conversation_id)
     if not state:
         raise HTTPException(status_code=404, detail=f"Conversation not found: {conversation_id}")
+    verify_user_access(current_user_id, state.user_id)
 
     try:
         character = load_character(state.character_id)
@@ -419,6 +427,7 @@ async def process_stream_turn(
     conversation_id: str = Form(...),
     audio: UploadFile = File(...),
     audio_format: str = Form("wav"),
+    current_user_id: str = Depends(get_current_user_id),
 ):
     """Process a turn with Server-Sent Events (SSE) streaming.
     
@@ -428,6 +437,7 @@ async def process_stream_turn(
     state = engine.get_conversation(conversation_id)
     if not state:
         raise HTTPException(status_code=404, detail=f"Conversation not found: {conversation_id}")
+    verify_user_access(current_user_id, state.user_id)
 
     try:
         character = load_character(state.character_id)
@@ -490,24 +500,32 @@ async def process_stream_turn(
 
 
 @router.post("/hint", response_model=HintResponse)
-async def get_conversation_hint(request: HintRequest):
+async def get_conversation_hint(
+    request: HintRequest,
+    current_user_id: str = Depends(get_current_user_id),
+):
     """Generate a pedagogical sentence starter, model answer, and vocabulary hint."""
     engine = get_engine()
     state = engine.get_conversation(request.conversation_id)
     if not state:
         raise HTTPException(status_code=404, detail=f"Conversation not found: {request.conversation_id}")
+    verify_user_access(current_user_id, state.user_id)
 
     hint = engine.get_hint(request.conversation_id)
     return HintResponse(**hint)
 
 
 @router.post("/summary")
-async def get_session_summary(request: SummaryRequest):
+async def get_session_summary(
+    request: SummaryRequest,
+    current_user_id: str = Depends(get_current_user_id),
+):
     """Retrieve pedagogical coaching summary and retention hook for the session."""
     engine = get_engine()
     state = engine.get_conversation(request.conversation_id)
     if not state:
         raise HTTPException(status_code=404, detail=f"Conversation not found: {request.conversation_id}")
+    verify_user_access(current_user_id, state.user_id)
 
     summary = engine.get_session_summary(request.conversation_id)
 

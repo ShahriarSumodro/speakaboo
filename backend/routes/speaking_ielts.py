@@ -21,6 +21,7 @@ from backend.engine.ielts_speaking import (
     get_speaking_sets,
     get_stuck_hint,
 )
+from backend.engine.ai_quota import consume_ai_quota
 from backend.providers.registry import get_ai_switchboard
 from backend.repositories import get_repository
 
@@ -82,8 +83,10 @@ async def fetch_speaking_hint(req: HintRequest):
 async def transcribe_speaking_audio(
     audio: UploadFile = File(...),
     audio_format: str = Form("wav"),
+    current_user: str = Depends(get_current_user_id),
 ):
     """Speech-to-text for an IELTS Speaking answer recorded on the phone (real STT, no mocks)."""
+    await consume_ai_quota(current_user, "quota_speaking_stt")
     audio_bytes = await audio.read()
     if len(audio_bytes) < 2000:
         raise HTTPException(status_code=400, detail="Recording is empty or too short. Hold the mic and speak.")
@@ -98,9 +101,10 @@ async def transcribe_speaking_audio(
 @router.post("/evaluate")
 async def evaluate_speaking(
     req: EvaluateSpeakingRequest,
-    auth_user: Optional[str] = Depends(get_optional_user_id),
+    auth_user: str = Depends(get_current_user_id),
 ):
     """Evaluate Speaking response, return 4-criteria report + Band 8 rewrite + attempt comparison."""
+    await consume_ai_quota(auth_user, "quota_speaking_mark")
     switchboard = get_ai_switchboard()
     report = await evaluate_speaking_attempt(
         transcript=req.transcript,

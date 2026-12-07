@@ -17,6 +17,7 @@ from backend.engine.ielts_writing import (
     evaluate_writing_submission,
     list_writing_tasks,
 )
+from backend.engine.ai_quota import consume_ai_quota
 from backend.providers.registry import get_ai_switchboard
 from backend.repositories import get_repository
 
@@ -45,9 +46,10 @@ async def get_writing_tasks(exam_type: Optional[str] = Query(default=None)):
 @router.post("/evaluate")
 async def evaluate_writing(
     req: EvaluateWritingRequest,
-    auth_user: Optional[str] = Depends(get_optional_user_id),
+    auth_user: str = Depends(get_current_user_id),
 ):
     """Evaluate Task 1 or Task 2 essay with 4 criteria, line fixes, Band 8 sample, and rewrite diff."""
+    await consume_ai_quota(auth_user, "quota_writing_mark")
     switchboard = get_ai_switchboard()
     report = await evaluate_writing_submission(
         task_id=req.task_id,
@@ -82,8 +84,13 @@ async def evaluate_writing(
 
 
 @router.post("/evaluate-combined")
-async def evaluate_combined_writing(req: EvaluateCombinedWritingRequest):
+async def evaluate_combined_writing(
+    req: EvaluateCombinedWritingRequest,
+    auth_user: str = Depends(get_current_user_id),
+):
     """Evaluate paired Task 1 + Task 2 submission with strict 2x Task 2 weighting."""
+    await consume_ai_quota(auth_user, "quota_writing_mark")
+    await consume_ai_quota(auth_user, "quota_writing_mark")
     switchboard = get_ai_switchboard()
     return await evaluate_writing_combined(
         task1_id=req.task1_id,

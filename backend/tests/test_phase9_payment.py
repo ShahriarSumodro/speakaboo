@@ -144,6 +144,6 @@ def test_sandbox_mode_enforcement(repo, client, monkeypatch):
             json={"user_id": "u-sandbox", "gateway": "bkash", "purpose": "monthly_plan"},
         )
         assert res.status_code == 503
-        assert "Live bKash merchant gateway not configured" in res.json()["detail"]
+        assert "not switched on" in res.json()["detail"]
     finally:
         pay_mod.load_settings = orig_load

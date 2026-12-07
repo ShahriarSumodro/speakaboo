@@ -147,6 +147,11 @@ async def test_unified_entitlements_and_restore(client, setup_user):
     assert isinstance(res.json(), list)
 
 
+def _owner(client):
+    token = client.post("/api/studio/login", json={"password": "test-studio-pass"}).json()["token"]
+    return {"Authorization": f"Bearer {token}"}
+
+
 @pytest.mark.asyncio
 async def test_refund_and_entitlement_revocation(client, setup_user):
     """Test refund endpoint updates payment status and revokes user entitlement."""
@@ -178,6 +183,7 @@ async def test_refund_and_entitlement_revocation(client, setup_user):
     # 2. Issue refund
     res_refund = client.post(
         "/api/payment/refund",
+        headers=_owner(client),
         json={
             "payment_id": pid,
             "reason": "customer_cancelled_subscription",
@@ -196,6 +202,7 @@ async def test_refund_and_entitlement_revocation(client, setup_user):
     # 4. Idempotent re-refund
     res_re_refund = client.post(
         "/api/payment/refund",
+        headers=_owner(client),
         json={"payment_id": pid},
     )
     assert res_re_refund.status_code == 200
@@ -219,8 +226,19 @@ async def test_manual_trxid_verification(client, setup_user):
     assert res.status_code == 200, res.text
     data = res.json()
     assert data["success"] is True
-    assert data["status"] == "completed"
-    assert data["entitlement_granted"] == "plan:monthly"
+    # A typed-in TrxID is NOT trusted: it waits for the owner and unlocks nothing yet.
+    assert data["status"] == "pending_review"
+    assert data["entitlement_granted"] is None
+    ents = client.get(f"/api/payment/entitlements/{uid}").json()
+    assert not any(e["type"] == "plan" and e["is_active"] for e in ents)
+
+    # Owner approves -> pass is granted
+    owner = {"Authorization": "Bearer " + client.post("/api/studio/login", json={"password": "test-studio-pass"}).json()["token"]}
+    approved = client.post(f"/api/payment/manual-approve/direct_{test_trx}", headers=owner)
+    assert approved.status_code == 200, approved.text
+    assert approved.json()["entitlement_granted"] == "plan:monthly"
+    ents = client.get(f"/api/payment/entitlements/{uid}").json()
+    assert any(e["type"] == "plan" and e["is_active"] for e in ents)
 
     # Verify duplicate TrxID rejection (HTTP 409)
     res_dup = client.post(

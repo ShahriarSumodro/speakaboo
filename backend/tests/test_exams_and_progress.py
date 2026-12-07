@@ -14,6 +14,8 @@ def _setup_user(client: TestClient, suffix: str):
     uid = auth.json()["user_id"]
     token = auth.json()["auth_token"]
     headers = {"Authorization": f"Bearer {token}"}
+    from tests.conftest import grant_test_pass
+    grant_test_pass(client, uid, headers)
     client.put(
         "/api/auth/profile",
         headers=headers,

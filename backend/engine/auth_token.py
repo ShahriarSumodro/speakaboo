@@ -159,6 +159,18 @@ async def get_optional_user_id(authorization: Optional[str] = Header(None)) -> O
         return None
 
 
+def resolve_target_user(current_user: str, claimed_user: str = "") -> str:
+    """The user an action applies to: the signed-in user, never someone else.
+
+    A request may still name a `user_id` (older clients do); it is only honoured when it is
+    the signed-in user (or, in TEST_MODE, the shared test user acting for a fixture user).
+    """
+    if not claimed_user:
+        return current_user
+    verify_user_access(current_user, claimed_user)
+    return claimed_user
+
+
 def verify_user_access(current_user: str, target_user: str) -> None:
     """Verify that current authenticated user is authorized to access target user's data."""
     # In test mode with test-user, allow access to target

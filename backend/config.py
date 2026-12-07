@@ -109,6 +109,7 @@ class DatabaseConfig:
 class PaymentConfig:
     provider: str = "sandbox"
     sandbox_mode: bool = True
+    webhook_secret: str = ""
     bkash_app_key: str = ""
     nagad_merchant_id: str = ""
     monthly_plan_price_bdt: int = 200
@@ -148,6 +149,12 @@ def validate_providers(settings: Settings) -> None:
     """
     if settings.server.test_mode:
         return
+
+    if settings.payment.sandbox_mode and not settings.server.debug:
+        raise RuntimeError(
+            "Speakaboo refused to start: PAYMENT_SANDBOX_MODE=true (fake payment gateways that approve any "
+            "payment) is not allowed when DEBUG=false. Set PAYMENT_SANDBOX_MODE=false for a real deployment."
+        )
 
     mock_providers = []
     if settings.stt.provider == "mock":
@@ -266,7 +273,12 @@ def load_settings() -> Settings:
         ),
         payment=PaymentConfig(
             provider=_env("PAYMENT_PROVIDER", "sandbox"),
-            sandbox_mode=_env_bool("PAYMENT_SANDBOX_MODE", True),
+            # Fake gateways are only the default in DEBUG/TEST; a production deploy must opt in explicitly.
+            sandbox_mode=_env_bool(
+                "PAYMENT_SANDBOX_MODE",
+                _env_bool("DEBUG", False) or os.environ.get("TEST_MODE", "").lower() in ("true", "1", "yes"),
+            ),
+            webhook_secret=_env("PAYMENT_WEBHOOK_SECRET", ""),
             bkash_app_key=_env("BKASH_APP_KEY", ""),
             nagad_merchant_id=_env("NAGAD_MERCHANT_ID", ""),
             monthly_plan_price_bdt=_env_int("MONTHLY_PLAN_PRICE_BDT", 200),

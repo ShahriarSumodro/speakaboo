@@ -165,6 +165,8 @@ class BaseRepository(ABC):
     async def update_payment_status(self, payment_id: str, status: str, transaction_id: str = "") -> bool: ...
     @abstractmethod
     async def get_payments_by_user(self, user_id: str) -> List[dict]: ...
+    @abstractmethod
+    async def list_payments_by_status(self, status: str, limit: int = 100) -> List[dict]: ...
 
     # --- Experiments & Analytics ---
     @abstractmethod
@@ -1459,6 +1461,12 @@ class SqliteRepository(BaseRepository):
     async def get_payments_by_user(self, user_id: str) -> List[dict]:
         rows = self._conn.execute(
             "SELECT * FROM payments WHERE user_id = ? ORDER BY created_at DESC", (user_id,)
+        ).fetchall()
+        return [dict(r) for r in rows]
+
+    async def list_payments_by_status(self, status: str, limit: int = 100) -> List[dict]:
+        rows = self._conn.execute(
+            "SELECT * FROM payments WHERE status = ? ORDER BY created_at ASC LIMIT ?", (status, limit)
         ).fetchall()
         return [dict(r) for r in rows]
 

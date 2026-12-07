@@ -75,6 +75,8 @@ def test_speaking_learn_vs_mock_and_attempt_comparison(monkeypatch):
     auth_res = client.post("/api/auth/device", json={"device_id": f"spk-ielts-dev-{uuid.uuid4().hex[:8]}"})
     uid = auth_res.json()["user_id"]
     headers = {"Authorization": f"Bearer {auth_res.json()['token']}"}
+    from tests.conftest import grant_test_pass
+    grant_test_pass(client, uid, headers)
 
     attempt1 = client.post("/api/ielts-speaking/evaluate", headers=headers, json={
         "set_id": first_set["id"],

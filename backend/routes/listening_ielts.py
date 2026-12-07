@@ -58,7 +58,7 @@ async def get_listening_test(
 @router.post("/part-audio")
 async def get_listening_part_audio(
     req: PartAudioRequest,
-    auth_user: Optional[str] = Depends(get_optional_user_id),
+    auth_user: str = Depends(get_current_user_id),
 ):
     """Synthesize multi-voice dialogue audio for one part; enforces plays-once lock in Mock mode."""
     target_user = auth_user or req.user_id

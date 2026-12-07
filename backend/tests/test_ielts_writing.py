@@ -35,6 +35,8 @@ def test_writing_tasks_and_evaluation_and_2x_weighting(monkeypatch):
     auth_res = client.post("/api/auth/device", json={"device_id": f"wrt-dev-{uuid.uuid4().hex[:8]}"})
     uid = auth_res.json()["user_id"]
     headers = {"Authorization": f"Bearer {auth_res.json()['token']}"}
+    from tests.conftest import grant_test_pass
+    grant_test_pass(client, uid, headers)
 
     draft1 = (
         "the chart shows clean electricity share in three coastal towns between 2010 and 2025. "
