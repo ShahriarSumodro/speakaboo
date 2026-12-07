@@ -5,6 +5,9 @@
 ## 1. Repository Layout
 - `backend/` — Python FastAPI backend (SQLite + Groq STT/LLM/TTS + Asia/Dhaka timezone rules).
 - `app/` — Flutter mobile client (`Provider` state management, `ApiService` HTTP/SSE client, warm 60-30-10 theme).
+- `pipeline/` — PDF → course-JSON tooling (`extract_pdf`, `plan_topics`, `generate`); see `docs/BOOK_PIPELINE.md`.
+- `backend/content/courses/` — the learner-facing course JSON (Book → Chapter → Topic → question variants).
+- `eval/` — `run_live_eval.py` checks real-model scoring order/repeatability.
 - `docs/` — Architecture, data flow, module map, API contract, domain rules, decisions, and per-module briefs (`docs/ai/`).
 - `scripts/verify_all.ps1` — Runs backend pytest, `dart analyze`, `flutter test`, and `scripts/check_docs.py`.
 
@@ -29,4 +32,10 @@
 - [docs/MODULE_MAP.md](docs/MODULE_MAP.md) — Where every feature lives
 - [docs/API_CONTRACT.md](docs/API_CONTRACT.md) — All backend endpoints & Flutter client methods
 - [docs/DOMAIN_RULES.md](docs/DOMAIN_RULES.md) — Pedagogical, safety, billing, and retention rules
+- [docs/ROADMAP.md](docs/ROADMAP.md) — Phases 1–8 status and what is next
+- [docs/BOOK_PIPELINE.md](docs/BOOK_PIPELINE.md) — How to turn a PDF book into course JSON
 - [docs/CHANGE_CHECKLIST.md](docs/CHANGE_CHECKLIST.md) — Before-you-commit checklist
+7. **No fake scores:** IELTS Writing/Speaking bands come only from `engine/rubric_scoring.py` (AI against descriptors). If the AI fails, raise `ScoringUnavailable` (HTTP 503). Never reintroduce keyword/length heuristics as a score.
+8. **Course content is JSON, validated:** new lessons/questions go in `backend/content/courses/` and must pass `python scripts/validate_content.py`. Only a human sets `teacher_checked`.
+9. **Pre-build slow audio:** Listening audio is generated once by `scripts/build_listening_audio.py`, never per learner request at scale.
+

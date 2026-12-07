@@ -17,7 +17,25 @@ from fastapi import Header, HTTPException, Depends
 
 logger = logging.getLogger("speakaboo.auth")
 
-AUTH_SECRET_KEY = os.environ.get("AUTH_SECRET_KEY", "speakaboo-secure-device-token-secret-2026")
+_DEV_SECRET = "speakaboo-dev-only-secret-never-use-in-production"
+
+
+def get_auth_secret() -> str:
+    """Signing secret. Read lazily because .env is loaded into os.environ after imports."""
+    return os.environ.get("AUTH_SECRET_KEY") or _DEV_SECRET
+
+
+def assert_secret_configured(dev_mode: bool) -> None:
+    """Refuse to start a production server that would sign tokens with the public dev secret."""
+    if os.environ.get("AUTH_SECRET_KEY"):
+        return
+    if dev_mode:
+        logger.warning("AUTH_SECRET_KEY is not set: using the DEV secret (allowed only in DEBUG/TEST_MODE).")
+        return
+    raise RuntimeError(
+        "Speakaboo refused to start: AUTH_SECRET_KEY is not set. Anyone could forge login tokens. "
+        "Set a long random value in .env (e.g. `python -c \"import secrets; print(secrets.token_urlsafe(48))\"`)."
+    )
 TOKEN_VALID_SECONDS = 365 * 24 * 3600  # 1 year validity for device auth
 
 
@@ -47,7 +65,7 @@ def create_device_token(user_id: str, device_id: str, expires_in: int = TOKEN_VA
     payload_b64 = _b64url_encode(json.dumps(payload, separators=(",", ":")).encode("utf-8"))
     signing_input = f"{header_b64}.{payload_b64}".encode("ascii")
 
-    sig = hmac.new(AUTH_SECRET_KEY.encode("utf-8"), signing_input, hashlib.sha256).digest()
+    sig = hmac.new(get_auth_secret().encode("utf-8"), signing_input, hashlib.sha256).digest()
     sig_b64 = _b64url_encode(sig)
 
     return f"{header_b64}.{payload_b64}.{sig_b64}"
@@ -64,7 +82,7 @@ def verify_device_token(token: str) -> dict:
 
     header_b64, payload_b64, sig_b64 = parts
     signing_input = f"{header_b64}.{payload_b64}".encode("ascii")
-    expected_sig = hmac.new(AUTH_SECRET_KEY.encode("utf-8"), signing_input, hashlib.sha256).digest()
+    expected_sig = hmac.new(get_auth_secret().encode("utf-8"), signing_input, hashlib.sha256).digest()
 
     try:
         actual_sig = _b64url_decode(sig_b64)
@@ -90,7 +108,7 @@ def verify_device_token(token: str) -> dict:
 
 def hash_pin(pin: str) -> str:
     """Hash 4-digit parent PIN using salted SHA-256."""
-    salt = AUTH_SECRET_KEY[:16]
+    salt = get_auth_secret()[:16]
     return hashlib.sha256(f"{salt}:{pin}".encode("utf-8")).hexdigest()
 
 

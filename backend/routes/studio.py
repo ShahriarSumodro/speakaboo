@@ -16,7 +16,7 @@ from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
 
 from backend.config import load_settings
-from backend.engine.auth_token import AUTH_SECRET_KEY
+from backend.engine.auth_token import get_auth_secret
 from backend.engine.content_store import (
     ContentItem,
     ContentKind,
@@ -45,7 +45,7 @@ def set_content_store(store: Optional[ContentStore]) -> None:
 def _create_studio_token() -> str:
     exp = int(time.time()) + 86400
     payload = f"studio_owner:{exp}"
-    sig = hmac.new(AUTH_SECRET_KEY.encode("utf-8"), payload.encode("utf-8"), hashlib.sha256).hexdigest()
+    sig = hmac.new(get_auth_secret().encode("utf-8"), payload.encode("utf-8"), hashlib.sha256).hexdigest()
     return f"{payload}:{sig}"
 
 
@@ -60,7 +60,7 @@ def _verify_studio_token(token: str) -> bool:
     if exp < time.time():
         return False
     payload = f"{parts[0]}:{parts[1]}"
-    expected = hmac.new(AUTH_SECRET_KEY.encode("utf-8"), payload.encode("utf-8"), hashlib.sha256).hexdigest()
+    expected = hmac.new(get_auth_secret().encode("utf-8"), payload.encode("utf-8"), hashlib.sha256).hexdigest()
     return hmac.compare_digest(parts[2], expected)
 
 

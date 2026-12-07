@@ -27,7 +27,6 @@ import 'package:speakaboo/models/learning_models.dart';
 import 'package:speakaboo/screens/talk_screen.dart';
 import 'package:speakaboo/screens/characters_screen.dart';
 import 'package:speakaboo/screens/character_detail_screen.dart';
-import 'package:speakaboo/screens/missions_screen.dart';
 import 'package:speakaboo/screens/profile_screen.dart';
 import 'package:speakaboo/screens/onboarding_screen.dart';
 import 'package:speakaboo/screens/main_shell.dart';
@@ -254,21 +253,8 @@ void main() {
 
     // Bottom Navigation Bar items
     expect(find.text('Talk'), findsOneWidget);
-    expect(find.text('Characters'), findsOneWidget);
-    expect(find.text('Missions'), findsOneWidget);
+    expect(find.text('Learn'), findsOneWidget);
     expect(find.text('Profile'), findsOneWidget);
-
-    // Switch to Characters tab
-    await tester.tap(find.text('Characters'));
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-    expect(find.text('Speaking Companions'), findsOneWidget);
-
-    // Switch to Missions tab
-    await tester.tap(find.text('Missions'));
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-    expect(find.text("Today's Goals"), findsOneWidget);
 
     // Switch to Profile tab
     await tester.tap(find.text('Profile'));
@@ -360,69 +346,6 @@ void main() {
     expect(find.text('Dr. Tariq Rahman'), findsOneWidget);
     expect(find.text('Detective Kabir'), findsOneWidget);
     expect(find.text('Professor Anika'), findsOneWidget);
-  });
-
-  testWidgets('MissionsScreen displays streak and missions',
-      (WidgetTester tester) async {
-    final mockClient = MockClient((request) async {
-      if (request.url.path.contains('/api/learning/missions/')) {
-        return http.Response(
-          jsonEncode({
-            'date': '2026-11-24',
-            'streak': 3,
-            'freezes': 1,
-            'missions': [
-              {
-                'id': 'm_speak_3m',
-                'title': 'Daily Speaker',
-                'description': 'Speak for at least 3 minutes today',
-                'xp_reward': 50,
-                'target': 3,
-                'progress': 1,
-                'completed': false,
-                'claimed': false,
-                'category': 'speaking',
-              },
-              {
-                'id': 'm_new_words_3',
-                'title': 'Word Explorer',
-                'description': 'Learn or use 3 new vocabulary words',
-                'xp_reward': 40,
-                'target': 3,
-                'progress': 3,
-                'completed': true,
-                'claimed': false,
-                'category': 'vocabulary',
-              },
-            ],
-          }),
-          200,
-        );
-      }
-      return http.Response('Not Found', 404);
-    });
-
-    final api = ApiService(baseUrl: 'http://localhost:8000', client: mockClient);
-    final auth = AuthProvider(api: api);
-    addTearDown(auth.dispose);
-
-    await tester.pumpWidget(
-      MultiProvider(
-        providers: [
-          Provider<ApiService>.value(value: api),
-          ChangeNotifierProvider<AuthProvider>.value(value: auth),
-        ],
-        child: const MaterialApp(home: MissionsScreen()),
-      ),
-    );
-
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-    await tester.pump(const Duration(milliseconds: 100));
-
-    expect(find.text('3 Day Streak!'), findsOneWidget);
-    expect(find.text('Daily Speaker'), findsOneWidget);
-    expect(find.text('Word Explorer'), findsOneWidget);
   });
 
   testWidgets('ProfileScreen displays stats and vocabulary notebook',

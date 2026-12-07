@@ -126,7 +126,7 @@ void main() {
     expect(find.text('Stuck? Get Sentence Starters'), findsNothing);
 
     await tester.enterText(find.byType(TextField).first, 'Initially I struggled with clear pacing every evening.');
-    await tester.ensureVisible(find.text('Evaluate Speaking'));
+    await tester.scrollUntilVisible(find.widgetWithText(FilledButton, 'Evaluate Speaking'), 200, scrollable: find.byType(Scrollable).first);
     await tester.pump();
     await tester.tap(find.text('Evaluate Speaking'));
     await tester.pump();

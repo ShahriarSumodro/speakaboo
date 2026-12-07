@@ -75,3 +75,16 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 - `GET /api/studio/items` / `POST /api/studio/items` / `DELETE /api/studio/items/{kind}/{item_id}` — Content CRUD
 - `POST /api/studio/items/{kind}/{item_id}/ai-check` — Run structural Content Loop check
 - `GET /api/content/items` / `GET /api/content/items/{kind}/{item_id}` — Public student feed with honest `review_status` & `review_badge`
+
+## Course / Learn tab (`/api/course`) — v5
+- `GET /api/course/list` — Installed courses
+- `GET /api/course/{course_id}` — Chapters → topics with per-learner status (`new/learning/weak/mastered`) when logged in
+- `GET /api/course/{course_id}/next-up` — Adaptive "what next" (weak → due review → continue → new) with a plain-language reason (auth)
+- `GET /api/course/{course_id}/topics/{topic_id}` — Lesson blocks ordered by the learner's best teaching style + ONE rotated variant per question group (answers never sent)
+- `POST /api/course/answer` — Grade `mcq/tfng/ynng/fill`; records progress; returns correct answer + explanation. `speak/write` groups return 400 (they go to the AI examiner screens)
+- `POST /api/course/explain` — AI re-explanation (`simpler | example | why_wrong`), capped at 8/day per learner (auth)
+
+## IELTS AI marking (v5 behaviour)
+- `POST /api/ielts-writing/evaluate`, `/evaluate-combined`, `POST /api/ielts-speaking/evaluate` — Rubric-based AI marking (`engine/rubric_scoring.py`). If the AI marker is unavailable the API returns **503** `{"code": "scoring_unavailable"}`; it never returns a made-up band.
+- `POST /api/ielts-speaking/transcribe` — Multipart audio → real STT transcript + duration
+- `POST /api/ielts-listening/part-audio` — Returns `audio/wav` for one part (built once, cached on disk; Mock mode plays once)

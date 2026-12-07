@@ -23,6 +23,7 @@ import '../theme/speakaboo_theme.dart';
 import '../widgets/playful/playful.dart';
 import '../widgets/sticker/sticker.dart';
 import 'character_detail_screen.dart';
+import 'characters_screen.dart';
 import 'ielts_book_screen.dart';
 import 'ielts_exams_progress_screen.dart';
 import 'ielts_listening_screen.dart';
@@ -144,7 +145,7 @@ class _HomeScreenState extends State<HomeScreen> {
         conv.status == ConversationStatus.error) {
       conv.startFreeTalk(userId: auth.userId);
     }
-    widget.onNavigateTab?.call(1);
+    widget.onNavigateTab?.call(2); // Talk tab
   }
 
   @override
@@ -339,7 +340,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 // 7. Today's Mission StickerCard
                 StickerCard(
                   backgroundColor: c.surface,
-                  onTap: () => widget.onNavigateTab?.call(3),
+                  onTap: () => widget.onNavigateTab?.call(1), // Learn tab
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
@@ -538,7 +539,10 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     ),
                     TextButton(
-                      onPressed: () => widget.onNavigateTab?.call(2),
+                      onPressed: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => const CharactersScreen()),
+                      ),
                       child: Text(
                         'See all',
                         style: SpeakabooTheme.bodyStyle(

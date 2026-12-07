@@ -11,6 +11,7 @@ import '../models/character.dart';
 import '../models/learning_models.dart';
 import '../models/usage_info.dart';
 import '../models/payment_models.dart';
+import '../models/course_models.dart';
 import '../models/diagnostic_models.dart';
 import '../models/ielts_speaking_models.dart';
 import '../models/ielts_writing_models.dart';
@@ -1344,6 +1345,89 @@ class ApiService {
       throw ApiException(_serverDetail(response, 'Failed to evaluate IELTS speaking attempt'), response.statusCode);
     }
     return SpeakingEvalResult.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  // ---------------------------------------------------------------- Course (Learn tab)
+
+  Future<Map<String, dynamic>> _getJson(Uri uri, String failure) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.get(uri, headers: _headers()),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException(_serverDetail(response, failure), response.statusCode);
+    }
+    return jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+  }
+
+  Future<List<Map<String, dynamic>>> listCourses() async {
+    final body = await _getJson(Uri.parse('$baseUrl/api/course/list'), 'Could not load courses');
+    return (body['courses'] as List<dynamic>).cast<Map<String, dynamic>>();
+  }
+
+  Future<CourseDetail> getCourse(String courseId) async =>
+      CourseDetail.fromJson(await _getJson(Uri.parse('$baseUrl/api/course/$courseId'), 'Could not load the course'));
+
+  Future<NextUp> getCourseNextUp(String courseId) async =>
+      NextUp.fromJson(await _getJson(Uri.parse('$baseUrl/api/course/$courseId/next-up'), 'Could not pick your next lesson'));
+
+  Future<TopicContent> getCourseTopic(String courseId, String topicId) async => TopicContent.fromJson(
+      await _getJson(Uri.parse('$baseUrl/api/course/$courseId/topics/$topicId'), 'Could not load this lesson'));
+
+  Future<AnswerResult> submitCourseAnswer({
+    required String courseId,
+    required String topicId,
+    required String groupId,
+    required String variantId,
+    required String answer,
+    required String style,
+  }) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.post(
+        Uri.parse('$baseUrl/api/course/answer'),
+        headers: _headers(),
+        body: jsonEncode({
+          'course_id': courseId,
+          'topic_id': topicId,
+          'group_id': groupId,
+          'variant_id': variantId,
+          'answer': answer,
+          'style': style,
+        }),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException(_serverDetail(response, 'Could not check your answer'), response.statusCode);
+    }
+    return AnswerResult.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
+  }
+
+  /// AI re-explains a topic. mode: simpler | example | why_wrong. Capped per day by the server.
+  Future<String> explainCourseTopic({
+    required String courseId,
+    required String topicId,
+    required String mode,
+    String? groupId,
+    String? variantId,
+    String learnerAnswer = '',
+  }) async {
+    final response = await _sendWithAuthRetry(
+      () => _client.post(
+        Uri.parse('$baseUrl/api/course/explain'),
+        headers: _headers(),
+        body: jsonEncode({
+          'course_id': courseId,
+          'topic_id': topicId,
+          'mode': mode,
+          'group_id': groupId,
+          'variant_id': variantId,
+          'learner_answer': learnerAnswer,
+        }),
+      ),
+    );
+    if (response.statusCode != 200) {
+      throw ApiException(_serverDetail(response, 'Could not get an explanation'), response.statusCode);
+    }
+    return (jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>)['explanation'] as String;
   }
 
   /// Transcribe a recorded IELTS Speaking answer with real STT.

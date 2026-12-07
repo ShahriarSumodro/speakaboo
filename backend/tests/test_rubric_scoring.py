@@ -90,9 +90,22 @@ async def test_retry_recovers_from_one_bad_answer():
 
 
 @pytest.mark.asyncio
-async def test_provider_error_and_missing_brain_raise_unavailable():
+async def test_provider_error_retries_once_then_raises_unavailable():
+    brain = ScriptedBrain(ProviderError("down", provider="x"), ProviderError("still down", provider="x"))
     with pytest.raises(ScoringUnavailable):
-        await _score(ScriptedBrain(ProviderError("down", provider="x")))
+        await _score(brain)
+    assert brain.calls == 2
+
+
+@pytest.mark.asyncio
+async def test_json_mode_rejection_recovers_with_plain_retry():
+    brain = ScriptedBrain(ProviderError("json_validate_failed", provider="x"), _good())
+    out = await _score(brain)
+    assert out["criteria"]["lexical_resource"]["band"] == 5.5
+
+
+@pytest.mark.asyncio
+async def test_missing_brain_raises_unavailable():
     with pytest.raises(ScoringUnavailable):
         await _score(None)
 

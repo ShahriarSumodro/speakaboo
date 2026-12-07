@@ -427,7 +427,8 @@ async def evaluate_speaking_attempt(
         learner_text=clean,
         criteria_keys=criteria_keys,
         fix_original_key="quote",
-        max_tokens=1000,
+        want_band8=True,
+        max_tokens=1100,
     )
     crit = marked["criteria"]
 

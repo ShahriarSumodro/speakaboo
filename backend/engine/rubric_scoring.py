@@ -104,7 +104,8 @@ async def rubric_score(
     learner_text: str,
     criteria_keys: list[str],
     fix_original_key: str,
-    max_tokens: int = 1100,
+    want_band8: bool = False,
+    max_tokens: int = 900,
 ) -> dict[str, Any]:
     """Mark `learner_text`. Returns {criteria, fixes, band8_sample}. Raises ScoringUnavailable."""
     if brain is None:
@@ -114,11 +115,11 @@ async def rubric_score(
         f'"{k}": {{"band": <1-9 in 0.5 steps>, "note": "<one specific sentence>", "evidence": ["<verbatim quote>"]}}'
         for k in criteria_keys
     )
+    band8_part = ', "band8_sample": "<a Band 8 answer to the SAME task, 80-120 words>"' if want_band8 else ""
     shape = (
         f'{{"criteria": {{{crit_shape}}}, '
         f'"fixes": [{{"{fix_original_key}": "<verbatim learner words>", "issue": "<what is wrong>", '
-        f'"improved": "<corrected/stronger version>"}}] (1-4 items), '
-        '"band8_sample": "<a Band 8 answer to the SAME task, 80-120 words for speaking, full text for writing>"}'
+        f'"improved": "<corrected/stronger version>"}}] (1-4 items){band8_part}}}'
     )
     descriptors = WRITING_DESCRIPTORS if skill.lower() == "writing" else SPEAKING_DESCRIPTORS
     system = _SYSTEM_TEMPLATE.format(skill=skill.capitalize(), descriptors=descriptors, shape=shape)
@@ -129,7 +130,8 @@ async def rubric_score(
     last_error = "unknown"
     for attempt in range(2):
         try:
-            result = await brain.chat(messages=messages, max_tokens=max_tokens, temperature=0.0, json_mode=True)
+            # Strict JSON mode first; if the provider rejects the reply, retry once as plain text and parse it ourselves.
+            result = await brain.chat(messages=messages, max_tokens=max_tokens, temperature=0.0, json_mode=(attempt == 0))
             parsed = _extract_json(result.content)
             raw_criteria = parsed["criteria"]
             criteria: dict[str, Any] = {}
@@ -149,8 +151,10 @@ async def rubric_score(
             band8 = str(parsed.get("band8_sample", "")).strip()
             return {"criteria": criteria, "fixes": fixes, "band8_sample": band8}
         except ProviderError as exc:
-            logger.error("rubric_score provider failure: %s", exc)
-            raise ScoringUnavailable("The AI marker is busy or offline right now. Please try again in a moment.") from exc
+            logger.error("rubric_score provider failure (attempt %d): %s", attempt + 1, exc)
+            if attempt == 1:
+                raise ScoringUnavailable("The AI marker is busy or offline right now. Please try again in a moment.") from exc
+            last_error = f"provider error: {exc}"
         except (KeyError, ValueError, TypeError, AttributeError, json.JSONDecodeError) as exc:
             last_error = f"{type(exc).__name__}: {exc}"
             logger.warning("rubric_score attempt %d invalid output: %s", attempt + 1, last_error)

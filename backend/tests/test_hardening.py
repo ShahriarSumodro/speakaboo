@@ -78,3 +78,14 @@ def test_telemetry_and_crash_reporting():
     )
     assert crash.error_type == "ValueError"
     assert len(t.get_crashes()) == 1
+
+
+def test_production_refuses_to_start_without_auth_secret(monkeypatch):
+    from backend.engine.auth_token import assert_secret_configured
+
+    monkeypatch.delenv("AUTH_SECRET_KEY", raising=False)
+    with pytest.raises(RuntimeError, match="AUTH_SECRET_KEY"):
+        assert_secret_configured(dev_mode=False)
+    assert_secret_configured(dev_mode=True)  # debug/test: allowed with a warning
+    monkeypatch.setenv("AUTH_SECRET_KEY", "x" * 40)
+    assert_secret_configured(dev_mode=False)

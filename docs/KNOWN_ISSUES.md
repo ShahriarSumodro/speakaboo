@@ -1,7 +1,13 @@
 # Speakaboo — Known Issues & Tech Debt
 
-1. **`AUTH_SECRET_KEY` fallback (`backend/engine/auth_token.py:20`):** Falls back to a hardcoded default if `AUTH_SECRET_KEY` env var is unset. Production deployments MUST set `AUTH_SECRET_KEY`.
-2. **Large files still >300 lines:** `sqlite_repo.py` (1367 lines), `api_service.dart` (1096 lines), `conversation.py` (859 lines), `profile_screen.dart` (768 lines) are candidates for future modular splitting.
-3. **Sandbox payment gateways (`backend/providers/payment.py`):** `MockBkashGateway` / `MockNagadGateway` simulate checkout & verification in sandbox mode; live production payments require real bKash/Nagad merchant API integration.
-4. **In-memory conversation & rate-limit state:** `ConversationEngine._conversations` and `main.py:_rate_limits` are in-memory per process; multi-worker deployment requires external store (e.g., Redis).
-5. **Hardcoded `Colors.blueAccent` (`app/lib/screens/missions_screen.dart`):** Streak freeze icon uses `Colors.blueAccent` instead of a theme token.
+1. **Groq free-tier limits:** LLM ~8,000 tokens/min (a Writing/Speaking marking call is ~2k tokens) and TTS ~1,200 characters/min. Fine for development; a paid tier (or a second provider via the AI Plug Room) is required before real users. Listening audio must be pre-built with `scripts/build_listening_audio.py`.
+2. **Scoring quality is unproven against examiners:** AI marking is an *estimate*. `eval/run_live_eval.py` checks ordering and repeatability only. Collect 30+ examiner-marked scripts to calibrate (see docs/ROADMAP.md).
+3. **Pronunciation is not scored** (no provider connected; the app says so).
+4. **Legacy hand-written IELTS content** (`ielts_book.py`, `ielts_writing.py`, `ielts_speaking.py`, `exams_and_progress.py`, `backend/data/*`) still lives in Python/JSON outside the course format. Migrate into `backend/content/courses/` as the book content arrives.
+5. **Reading passages are ~200 words, Listening scripts ~1,000 characters** — shorter than real IELTS (700–900 words / 4–5 minutes). Replace via the content pipeline.
+6. **Overlapping legacy features still present:** Topics/Scenarios/Shadowing vs. IELTS Speaking; `placement.py`/`level.py`/`diagnostic.py`; Missions backend (the Missions tab was removed). Remove once usage data shows what learners ignore.
+7. **Payments are sandbox only** (`MockBkashGateway`/`MockNagadGateway`). Real bKash/Nagad or Google Play Billing is required before charging.
+8. **In-memory state:** conversation state and rate limits are per-process; multi-worker deployment needs Redis.
+9. **`TEST_MODE=true` bypasses login** (`get_current_user_id` returns `test-user`). Never set it on a deployed server. `AUTH_SECRET_KEY` is now mandatory when `DEBUG=false`.
+10. **SQLite is file-based.** Fine for early launch; move to Postgres when concurrent users grow.
+11. **PDF extraction (`pipeline/extract_pdf.py`) is untested on a real book** (PyMuPDF was not installable in the build session). Everything after extraction is covered by tests.

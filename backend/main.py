@@ -19,6 +19,7 @@ from backend.config import load_settings, validate_providers
 from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, studio, diagnostic, speaking_ielts, writing_ielts, listening_ielts, reading_ielts, book_ielts, exams, course
 from backend.engine.telemetry import telemetry
 from backend.engine.rubric_scoring import ScoringUnavailable
+from backend.engine.auth_token import assert_secret_configured
 
 # Ring buffer of last 30 HTTP requests for /api/debug/last_requests
 _last_requests: deque[dict] = deque(maxlen=30)
@@ -51,6 +52,7 @@ async def lifespan(app: FastAPI):
     logger.info("Speakaboo backend starting up")
     # Strict startup validation: enforce real providers and valid keys/models in normal mode
     validate_providers(settings)
+    assert_secret_configured(settings.server.debug or settings.server.test_mode)
     logger.info(f"STT provider: {settings.stt.provider} ({settings.stt.model})")
     logger.info(f"LLM provider: {settings.llm.provider} ({settings.llm.model})")
     logger.info(f"TTS provider: {settings.tts.provider} ({settings.tts.model})")

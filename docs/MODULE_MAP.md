@@ -9,7 +9,7 @@
 | Characters & Prompts | `backend/engine/characters.py`, `backend/routes/characters.py`, `backend/characters/*.json` | `app/lib/screens/characters_screen.dart`, `character_detail_screen.dart`, `app/lib/models/character.dart` |
 | Auth, Profile & PIN | `backend/engine/auth_token.py`, `backend/routes/auth.py` | `app/lib/providers/auth_provider.dart`, `app/lib/services/auth_storage.dart`, `app/lib/screens/profile_screen.dart` |
 | Usage Caps & Entitlements | `backend/routes/usage.py`, `backend/routes/conversation.py` | `app/lib/models/usage_info.dart`, `app/lib/widgets/daily_cap_sheet.dart` |
-| Gamification, Streaks, Missions | `backend/engine/gamification.py`, `missions.py`, `level.py`, `placement.py` | `app/lib/screens/missions_screen.dart`, `onboarding_screen.dart` |
+| Gamification, Streaks, Missions | `backend/engine/gamification.py`, `missions.py`, `level.py`, `placement.py` | `app/lib/screens/learn_screen.dart`, `onboarding_screen.dart` |
 | IELTS Band, 4-Skill Diagnostic & Study Plan | `backend/engine/ielts_band.py`, `diagnostic.py`, `study_plan.py`, `backend/routes/diagnostic.py` | `app/lib/models/diagnostic_models.dart`, `app/lib/screens/onboarding_screen.dart` |
 | IELTS Speaking (Parts 1–3, Mock/Learn, Criteria) | `backend/engine/ielts_speaking.py`, `backend/routes/speaking_ielts.py` | `app/lib/models/ielts_speaking_models.dart`, `app/lib/screens/ielts_speaking_screen.dart` |
 | IELTS Writing (Academic T1, General Letter, Task 2) | `backend/engine/ielts_writing.py`, `backend/routes/writing_ielts.py` | `app/lib/models/ielts_writing_models.dart`, `app/lib/screens/ielts_writing_screen.dart` |
@@ -25,3 +25,9 @@
 | Database | `backend/repositories/sqlite_repo.py`, `backend/models/user.py`, `learning.py` | — |
 | Config & Secrets | `backend/config.py`, `.env.example` | `app/lib/config/app_config.dart`, `app/lib/config/theme.dart` |
 | Sticker Pop Theme & UI Kit | — | `app/lib/theme/speakaboo_theme.dart`, `app/lib/widgets/sticker/sticker.dart`, `app/lib/screens/home_screen.dart`, `app/lib/screens/main_shell.dart`, `app/lib/screens/debug_gallery_screen.dart` |
+| Course content (Book → Chapter → Topic → variants) | `backend/engine/course_store.py`, `backend/routes/course.py`, `backend/content/courses/*` | `app/lib/models/course_models.dart`, `app/lib/screens/learn_screen.dart`, `app/lib/screens/topic_screen.dart` |
+| Adaptive learning rules (variant rotation, mastery, next-up, teaching style) | `backend/engine/adaptive.py` | — |
+| AI rubric marking (Writing/Speaking) | `backend/engine/rubric_scoring.py` | — |
+| Content pipeline (PDF → JSON) | `backend/engine/content_generation.py`, `pipeline/extract_pdf.py`, `pipeline/plan_topics.py`, `pipeline/generate.py`, `scripts/validate_content.py` | — |
+| Listening audio builder | `backend/engine/ielts_listening.py`, `scripts/build_listening_audio.py` | `app/lib/screens/ielts_listening_screen.dart` |
+

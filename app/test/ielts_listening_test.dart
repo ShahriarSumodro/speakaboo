@@ -8,6 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:speakaboo/providers/auth_provider.dart';
 import 'package:speakaboo/screens/ielts_listening_screen.dart';
 import 'package:speakaboo/services/api_service.dart';
+import 'package:speakaboo/services/audio_service.dart';
 import 'package:speakaboo/services/cache_service.dart';
 
 void main() {
@@ -71,7 +72,7 @@ void main() {
         );
       }
       if (req.url.path.endsWith('/api/ielts-listening/part-audio')) {
-        return http.Response.bytes(utf8.encode(jsonEncode({'audio_available': false, 'segments': []})), 200);
+        return http.Response.bytes([0x52, 0x49, 0x46, 0x46], 200, headers: {'content-type': 'audio/wav'});
       }
       if (req.url.path.endsWith('/api/ielts-listening/grade')) {
         return http.Response.bytes(
@@ -105,6 +106,7 @@ void main() {
         providers: [
           Provider<ApiService>.value(value: api),
           ChangeNotifierProvider<AuthProvider>.value(value: auth),
+          ChangeNotifierProvider<AudioService>(create: (_) => AudioService()),
         ],
         child: const MaterialApp(home: IeltsListeningScreen()),
       ),
