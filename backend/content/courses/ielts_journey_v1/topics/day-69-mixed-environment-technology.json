@@ -1,0 +1,430 @@
+{
+  "id": "day-69-mixed-environment-technology",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch10-full-sections",
+  "order": 6,
+  "day": 69,
+  "kind": "mixed",
+  "skill": "vocabulary",
+  "title": "Mixed day: Environment and technology, across all four skills",
+  "title_bn": "মিক্সড ডে: পরিবেশ ও প্রযুক্তি, চার দক্ষতায়",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "putting-day-68-to-work",
+      "kind": "rule",
+      "title": "Putting Day 68 to work",
+      "body_md": "Today you use the **environment and technology** vocabulary in **all four skills**: an announcement at a green energy fair (Listening), a text about smart grids (Reading), cause-effect and balance sentences (Writing) and a Part 3 answer on technology and the environment (Speaking). Technical topics often scare candidates, but the **question types are the same** as always.",
+      "body_bn": "ভয় নেই: প্রশ্নের ধরন আগের মতোই।"
+    },
+    {
+      "id": "reading-technical-passages",
+      "kind": "rule",
+      "title": "Reading technical passages",
+      "body_md": "You do **not** need to understand every technical word. Use **context** and the structure:\n\n- Skim for **purpose**: what is it? how does it work? what are the benefits and problems?\n- **Definitions** appear near the first use: *A smart grid is...*\n- **Contrast words** (*by contrast, however*) separate **supporters** from **critics**.\n- **Numbers** (*roughly ten per cent*) are hedged: *roughly* is not *exactly*; read the exact words in TFNG.",
+      "body_bn": "প্রযুক্তি-পাঠে প্রতিটি শব্দ বোঝা জরুরি নয়; কাঠামো দেখুন।"
+    },
+    {
+      "id": "language-for-describing-how-something-works",
+      "kind": "rule",
+      "title": "Language for describing how something works",
+      "body_md": "- **Function**: *It is used to..., It allows..., It enables...*\n- **Process**: *First,... then,... as a result...* (passive: *data is collected*)\n- **Advantage**: *One benefit is that..., This makes it easier to...*\n- **Concern**: *Critics point out that..., There are concerns about...*\n- **Comparison**: *Unlike traditional grids, smart grids...*\n\nThese structures fit Task 1 processes, Task 2 arguments and Part 3 explanations.",
+      "body_bn": "কীভাবে কাজ করে তা বোঝানোর ভাষা।"
+    },
+    {
+      "id": "task-2-arguments-on-this-theme",
+      "kind": "rule",
+      "title": "Task 2 arguments on this theme",
+      "body_md": "Common prompts: *Should governments or individuals take responsibility for the environment? Does technology do more harm than good? Will AI take people's jobs?* Plan with **two sides** and **one realistic example** each; in the conclusion give a **balanced verdict**.",
+      "body_bn": "দুই দিক ও একটি বাস্তব উদাহরণ।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- *The solar energy is good for the environment.* → *Solar energy is...* (general noun).\n- *It is very useful to save energy* → *It is very useful for saving energy / to save energy* (both fine); do not say *for to save*.\n- *People should aware of pollution.* → *be aware of*.\n- *A lot of electricity are wasted.* → *is wasted*.\n- *Machines will replace human.* → *humans / human workers*.",
+      "body_bn": "be aware of; electricity is (অগণনীয়)।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania at the green energy fair",
+      "blocks": [
+        {
+          "id": "listening",
+          "kind": "example",
+          "title": "Listening",
+          "body_md": "She hears: *entry is free, open from ten, solar demonstration at eleven thirty, twenty spaces for the insulation workshop.* She writes **10**, **11.30**, **20**."
+        },
+        {
+          "id": "reading",
+          "kind": "example",
+          "title": "Reading",
+          "body_md": "In the smart grid text *roughly ten per cent* is not *exactly ten*. For the statement *The pilot reduced demand by exactly ten per cent* she answers **FALSE or NOT GIVEN** depending on the strength of the text; here, *roughly* contradicts *exactly*, so **FALSE**."
+        },
+        {
+          "id": "speaking",
+          "kind": "example",
+          "title": "Speaking",
+          "body_md": "Part 3: *Is technology good for the environment?* *In some ways, yes: smart grids make it easier to use solar power. However, producing devices also creates waste, so it is not a simple answer.*",
+          "body_bn": "সরল উত্তর নয়; দুই দিক।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Technical fear vs technical strategy",
+      "blocks": [
+        {
+          "id": "fear",
+          "kind": "mistake",
+          "title": "Fear",
+          "body_md": "The learner sees *smart grids* and *demand*, feels the passage is too hard and gives up on the first paragraph."
+        },
+        {
+          "id": "strategy",
+          "kind": "rule",
+          "title": "Strategy",
+          "body_md": "The learner finds the definition, notes supporters vs critics, and answers the questions using the exact wording. No technical knowledge is needed.",
+          "body_bn": "প্রযুক্তিগত জ্ঞান ছাড়াই প্রশ্নের উত্তর সম্ভব।"
+        },
+        {
+          "id": "remember",
+          "kind": "rule",
+          "title": "Remember",
+          "body_md": "The IELTS passage always **teaches you what you need**."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Handle a technical Reading text with context and structure",
+      "Use environment and technology chunks in Listening, Writing and Speaking",
+      "Give a balanced answer about technology and the environment"
+    ],
+    "warmup": {
+      "prompt": "Explain in one sentence what the word \"automation\" means, without using the word. How did you do?",
+      "options": [],
+      "reveal": "For example: \"using machines to do work that people used to do.\" Explaining without the word is also how you paraphrase in the test."
+    },
+    "worked_example": {
+      "title": "A balanced Part 3 answer",
+      "task": "Q: \"Is technology helping or harming the environment?\" Give a balanced answer.",
+      "model": "It is a bit of both. On the one hand, technology such as smart grids and solar panels helps us use clean energy. On the other hand, producing devices creates waste and uses resources, so the overall effect depends on how it is used.",
+      "notes": [
+        "*On the one hand... on the other hand* gives structure.",
+        "*depends on* shows a mature view.",
+        "Topic chunks: *clean energy, waste, resources*."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Fix: \"People should aware of pollution.\"",
+        "hint": "Be + adjective.",
+        "answer": "People should be aware of pollution."
+      },
+      {
+        "prompt": "Choose: \"A lot of electricity (is / are) wasted.\"",
+        "hint": "Uncountable.",
+        "answer": "is"
+      },
+      {
+        "prompt": "Rewrite with \"unlike\": \"Traditional grids send power one way. Smart grids collect data.\"",
+        "hint": "Contrast.",
+        "answer": "Unlike traditional grids, smart grids collect data."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "smart grid",
+        "back": "An electricity network that uses digital data.",
+        "bn": "স্মার্ট গ্রিড"
+      },
+      {
+        "front": "peak demand",
+        "back": "The highest use of electricity at one time.",
+        "bn": "সর্বোচ্চ চাহিদা"
+      },
+      {
+        "front": "insulation",
+        "back": "Material that stops heat escaping.",
+        "bn": "তাপ অন্তরণ"
+      },
+      {
+        "front": "privacy concern",
+        "back": "Worry about personal information.",
+        "bn": "গোপনীয়তার উদ্বেগ"
+      },
+      {
+        "front": "pilot scheme",
+        "back": "A small trial before wider use.",
+        "bn": "পরীক্ষামূলক প্রকল্প"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Talk for about one minute: \"Do you think technology will help solve environmental problems? Why or why not?\" Give two sides, one example and use at least three topic chunks.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You gave two sides",
+        "You used three topic chunks",
+        "You gave one example",
+        "You reached a balanced conclusion"
+      ],
+      "model_answer": "I think technology can help, but it is not a complete solution. On the one hand, smart grids and solar panels make it easier to use clean energy. For example, many homes in my country now have rooftop solar panels. On the other hand, producing electronic devices creates waste, so the overall effect depends on how responsibly we use technology.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Environment and technology: handle technical texts with definitions, supporters vs critics and exact wording; use chunks in all skills; be aware of; electricity is uncountable; balance with on the one hand / on the other hand.",
+      "rule_bn": "পরিবেশ ও প্রযুক্তি: সংজ্ঞা ও সমর্থক বনাম সমালোচক; be aware of; electricity অগণনীয়।"
+    },
+    "hook": "Tomorrow is Checkpoint 10, the end of Part 5 (Speed and stamina) with a bigger mini-mock."
+  },
+  "question_groups": [
+    {
+      "id": "technical-vocabulary",
+      "type": "mcq",
+      "skill_tag": "topic vocabulary",
+      "variants": [
+        {
+          "stem": "\"Peak demand\" is:",
+          "options": [
+            "the highest use of electricity at one time",
+            "the lowest price",
+            "a mountain",
+            "a type of meter"
+          ],
+          "answer": "the highest use of electricity at one time",
+          "explanation": "Peak = highest.",
+          "id": "a"
+        },
+        {
+          "stem": "\"A pilot scheme\" is:",
+          "options": [
+            "a small trial before wider use",
+            "a job for a pilot",
+            "an airline",
+            "a type of ticket"
+          ],
+          "answer": "a small trial before wider use",
+          "explanation": "A test version.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Insulation\" helps to:",
+          "options": [
+            "keep heat in or out",
+            "make noise",
+            "produce energy",
+            "cool the planet"
+          ],
+          "answer": "keep heat in or out",
+          "explanation": "Prevents heat loss.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "listen-green-fair",
+      "type": "fill",
+      "skill_tag": "listening: fair announcement",
+      "variants": [
+        {
+          "stem": "Listen. The fair opens at ____ (a time)",
+          "answer": "10",
+          "accepted": [
+            "ten",
+            "10.00",
+            "10 am",
+            "10:00"
+          ],
+          "explanation": "Ten in the morning.",
+          "audio_script": "Welcome to the Green Energy Fair. Entry is free, and the fair is open from ten in the morning until five in the afternoon. The solar demonstration will be held in the main hall at eleven thirty. If you would like to join a workshop on home insulation, you should book a place at the information desk, because there are only twenty spaces. A free bus runs from the central station every half hour.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. The solar demonstration is at ____ (a time)",
+          "answer": "11.30",
+          "accepted": [
+            "11:30",
+            "eleven thirty",
+            "half past eleven",
+            "1130"
+          ],
+          "explanation": "Eleven thirty.",
+          "audio_script": "Welcome to the Green Energy Fair. Entry is free, and the fair is open from ten in the morning until five in the afternoon. The solar demonstration will be held in the main hall at eleven thirty. If you would like to join a workshop on home insulation, you should book a place at the information desk, because there are only twenty spaces. A free bus runs from the central station every half hour.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Number of places in the insulation workshop: ____ (A NUMBER)",
+          "answer": "20",
+          "accepted": [
+            "twenty"
+          ],
+          "explanation": "Twenty spaces.",
+          "audio_script": "Welcome to the Green Energy Fair. Entry is free, and the fair is open from ten in the morning until five in the afternoon. The solar demonstration will be held in the main hall at eleven thirty. If you would like to join a workshop on home insulation, you should book a place at the information desk, because there are only twenty spaces. A free bus runs from the central station every half hour.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "read-smart-grids",
+      "type": "tfng",
+      "skill_tag": "reading: true / false / not given",
+      "variants": [
+        {
+          "stem": "Traditional grids must produce enough electricity for the busiest moment of the day.",
+          "answer": "TRUE",
+          "explanation": "Paragraph 1.",
+          "passage": "Smart Grids\n\nA smart grid is an electricity network that uses digital sensors to match supply with demand in real time. Traditional grids send power in one direction, from large plants to homes, and must produce enough electricity for the busiest moment of the day, even if that moment lasts only an hour. Smart grids, by contrast, can collect data from millions of meters, and can ask households to delay certain tasks, such as running a washing machine, when demand is high. Supporters say this makes it easier to use solar and wind power, whose output changes with the weather. Critics, however, point out that the sensors collect detailed information about people's daily habits, raising concerns about privacy. A pilot scheme in one region reduced peak demand by roughly ten per cent, although the cost of installing the meters was higher than first expected.",
+          "id": "a"
+        },
+        {
+          "stem": "The pilot scheme reduced peak demand by exactly ten per cent.",
+          "answer": "FALSE",
+          "explanation": "The text says roughly ten per cent, not exactly.",
+          "passage": "Smart Grids\n\nA smart grid is an electricity network that uses digital sensors to match supply with demand in real time. Traditional grids send power in one direction, from large plants to homes, and must produce enough electricity for the busiest moment of the day, even if that moment lasts only an hour. Smart grids, by contrast, can collect data from millions of meters, and can ask households to delay certain tasks, such as running a washing machine, when demand is high. Supporters say this makes it easier to use solar and wind power, whose output changes with the weather. Critics, however, point out that the sensors collect detailed information about people's daily habits, raising concerns about privacy. A pilot scheme in one region reduced peak demand by roughly ten per cent, although the cost of installing the meters was higher than first expected.",
+          "id": "b"
+        },
+        {
+          "stem": "Most households have refused to install smart meters.",
+          "answer": "NOT GIVEN",
+          "explanation": "Household attitudes to installation are not given.",
+          "passage": "Smart Grids\n\nA smart grid is an electricity network that uses digital sensors to match supply with demand in real time. Traditional grids send power in one direction, from large plants to homes, and must produce enough electricity for the busiest moment of the day, even if that moment lasts only an hour. Smart grids, by contrast, can collect data from millions of meters, and can ask households to delay certain tasks, such as running a washing machine, when demand is high. Supporters say this makes it easier to use solar and wind power, whose output changes with the weather. Critics, however, point out that the sensors collect detailed information about people's daily habits, raising concerns about privacy. A pilot scheme in one region reduced peak demand by roughly ten per cent, although the cost of installing the meters was higher than first expected.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "write-green-tech",
+      "type": "fill",
+      "skill_tag": "writing: structures",
+      "variants": [
+        {
+          "stem": "Unlike traditional grids, smart grids ____ data from millions of meters. (ONE WORD: verb)",
+          "answer": "collect",
+          "accepted": [
+            "gather",
+            "collects"
+          ],
+          "explanation": "collect data.",
+          "id": "a"
+        },
+        {
+          "stem": "Technology ____ be used to reduce emissions. (ONE WORD: possibility)",
+          "answer": "can",
+          "accepted": [
+            "could",
+            "may"
+          ],
+          "explanation": "can/could/may.",
+          "id": "b"
+        },
+        {
+          "stem": "People should be ____ of the effects of pollution. (ONE WORD)",
+          "answer": "aware",
+          "accepted": [
+            "conscious"
+          ],
+          "explanation": "be aware of.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "speak-balanced",
+      "type": "mcq",
+      "skill_tag": "speaking: balanced answers",
+      "variants": [
+        {
+          "stem": "Which Part 3 answer is the most balanced?",
+          "options": [
+            "It is a bit of both: smart grids help clean energy, but devices create waste.",
+            "Technology is great.",
+            "Technology is bad.",
+            "I do not know."
+          ],
+          "answer": "It is a bit of both: smart grids help clean energy, but devices create waste.",
+          "explanation": "Two sides.",
+          "id": "a"
+        },
+        {
+          "stem": "Which phrase gives the other side?",
+          "options": [
+            "On the other hand,...",
+            "First of all,...",
+            "For example,...",
+            "Because..."
+          ],
+          "answer": "On the other hand,...",
+          "explanation": "Contrast.",
+          "id": "b"
+        },
+        {
+          "stem": "Which phrase shows maturity?",
+          "options": [
+            "It depends on how it is used.",
+            "Everyone agrees.",
+            "It is always good.",
+            "It never works."
+          ],
+          "answer": "It depends on how it is used.",
+          "explanation": "Nuanced.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-62-68",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 68: \"technology\" is:",
+          "options": [
+            "uncountable",
+            "countable: technologies are always",
+            "a verb",
+            "an adjective"
+          ],
+          "answer": "uncountable",
+          "explanation": "Treat as uncountable in general use.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 65: in Reading you should first:",
+          "options": [
+            "skim for structure",
+            "read every word",
+            "start at the last paragraph",
+            "skip"
+          ],
+          "answer": "skim for structure",
+          "explanation": "Structure first.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 64: in Section 4 you should follow:",
+          "options": [
+            "the notes and signposts",
+            "every word",
+            "only the last sentence",
+            "nothing"
+          ],
+          "answer": "the notes and signposts",
+          "explanation": "Notes and signposts.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

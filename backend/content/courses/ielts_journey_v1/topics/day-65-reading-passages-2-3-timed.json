@@ -1,0 +1,413 @@
+{
+  "id": "day-65-reading-passages-2-3-timed",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch10-full-sections",
+  "order": 2,
+  "day": 65,
+  "kind": "lesson",
+  "skill": "reading",
+  "title": "Reading: Passages 2 and 3 under the clock",
+  "title_bn": "রিডিং: প্যাসেজ ২ ও ৩, সময় ধরে",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "how-passages-2-and-3-differ",
+      "kind": "rule",
+      "title": "How Passages 2 and 3 differ",
+      "body_md": "**Passage 2** is usually a **factual or descriptive text** (science, history, environment) with **longer paragraphs** and more question types. **Passage 3** is the **hardest**: **abstract ideas, opinions, dense vocabulary**, and often **Yes/No/Not Given, matching features and multiple choice**.\n\nFrom now on **time is tight**: about **20 minutes each**. You cannot read every word. You need to **read strategically**: structure first, details only when a question asks.",
+      "body_bn": "প্যাসেজ ২ তথ্যমূলক; প্যাসেজ ৩ সবচেয়ে কঠিন ও মতামতভিত্তিক।"
+    },
+    {
+      "id": "a-strategy-for-a-harder-longer-passage",
+      "kind": "rule",
+      "title": "A strategy for a harder, longer passage",
+      "body_md": "1. **Skim for structure in 3 minutes**: title, first and last sentences, signal words (*however, in contrast, the main reason*). Note a 3-word summary of each paragraph.\n2. **Do the easiest question type first** (completion with names and numbers), because it gives you **locations** quickly.\n3. **Then** do the harder types (YNNG, MCQ, headings).\n4. For difficult words, **guess from context**; do not stop.\n5. **Never read a paragraph twice** unless a question sends you there.\n6. In the last 2 minutes, **fill every blank**.",
+      "body_bn": "কাঠামো আগে; সহজ ধরনের প্রশ্ন আগে; কঠিন শব্দে থামবেন না।"
+    },
+    {
+      "id": "inference-and-the-writer-s-voice",
+      "kind": "rule",
+      "title": "Inference and the writer's voice",
+      "body_md": "Passage 3 often asks about the **writer's attitude** or **an inference**:\n\n- *The writer suggests that...* needs **supported inference**, not guess.\n- Look at **evaluative words**: *mistake, overlooks, modest, promising, a resource to be protected*.\n- **Separate** what the writer says from what **critics, experts or psychologists** say.\n- A **concession** (*I am not suggesting...*) often gives you a **NO** answer.",
+      "body_bn": "লেখকের সুর ও মূল্যায়ন-শব্দ খেয়াল করুন।"
+    },
+    {
+      "id": "controlling-time-and-nerves",
+      "kind": "rule",
+      "title": "Controlling time and nerves",
+      "body_md": "When Passage 3 looks hard, **do not panic**. Most questions need only **one or two sentences**. Do the questions you can, then return. Keep a **steady pace** and remember: **every question is worth one mark**, easy or hard. Practise at least **one full 60-minute Reading test per week** in the next two weeks.",
+      "body_bn": "প্রতি প্রশ্নের মান ১ নম্বর; কঠিন লাগলেও স্থির থাকুন।"
+    },
+    {
+      "id": "costly-habits",
+      "kind": "mistake",
+      "title": "Costly habits",
+      "body_md": "- **Reading Passage 3 word by word** to understand it fully.\n- Staying on one **difficult question** for 4 minutes.\n- **Using your own opinion** in YNNG.\n- **Not using order**: most completion tasks follow the passage.\n- **Leaving blanks.**",
+      "body_bn": "পুরো প্যাসেজ শব্দে শব্দে পড়বেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania reads two passages in 40 minutes",
+      "blocks": [
+        {
+          "id": "passage-2",
+          "kind": "example",
+          "title": "Passage 2",
+          "body_md": "She skims *Reclaiming the Riverbank*: A: the problem; B: the experiment; C: wildlife benefits; D: costs and limits. She starts with completion (numbers and names), finds *four-kilometre*, *species*, *open land*."
+        },
+        {
+          "id": "passage-3",
+          "kind": "example",
+          "title": "Passage 3",
+          "body_md": "On *In Praise of Boredom*, she separates **the writer** (*I believe, my point*) from **critics** (*Critics will say...*). For *The writer thinks technology is harmful in itself*, she finds *nor that technology is harmful in itself*: **NO**."
+        },
+        {
+          "id": "finished",
+          "kind": "tip",
+          "title": "Finished",
+          "body_md": "Both passages are done in 38 minutes, leaving 22 for Passage 1 and checking. Strategic reading beat slow reading.",
+          "body_bn": "কৌশলগত পড়া ধীর পড়ার চেয়ে ভালো।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Reading every word vs reading strategically",
+      "blocks": [
+        {
+          "id": "every-word",
+          "kind": "mistake",
+          "title": "Every word",
+          "body_md": "The learner reads Passage 3 slowly, loses 12 minutes on the first paragraph and rushes the last questions."
+        },
+        {
+          "id": "strategically",
+          "kind": "rule",
+          "title": "Strategically",
+          "body_md": "The learner skims structure, answers what is easy, and reads only the sentences a question points to. Same understanding, half the time.",
+          "body_bn": "প্রয়োজনীয় অংশই পড়ুন।"
+        },
+        {
+          "id": "practice",
+          "kind": "rule",
+          "title": "Practice",
+          "body_md": "After each timed passage, check: **How long did the first skim take? Which question type took most time?**"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Skim a long passage for structure in three minutes",
+      "Order question types to save time",
+      "Separate the writer's view from others and make safe inferences"
+    ],
+    "warmup": {
+      "prompt": "Set a one-minute timer. Skim the title and first sentence of each paragraph below, and write a 3-word summary for each.",
+      "options": [],
+      "reveal": "Example: A: problem (river). B: experiment. C: wildlife results. D: costs and limits. Three words per paragraph is enough for a map."
+    },
+    "worked_example": {
+      "title": "Using order and structure",
+      "task": "You must complete: \"The authority removed ____ kilometres of the concrete wall.\" Where do you look and what is the answer?",
+      "model": "Paragraph B: four.",
+      "notes": [
+        "Map: B is the experiment.",
+        "Keyword: removed, concrete wall.",
+        "Answer: four (kilometre stretch)."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Which question type should you do first on a hard passage?",
+        "hint": "Easy locations.",
+        "answer": "Completion with names or numbers: they give you locations quickly."
+      },
+      {
+        "prompt": "\"nor that technology is harmful in itself.\" What answer to \"The writer thinks technology is harmful\"?",
+        "hint": "Concession.",
+        "answer": "NO"
+      },
+      {
+        "prompt": "You do not know the word \"dispute\" in \"one farmer still disputes the compensation\". What do you do?",
+        "hint": "Guess from context.",
+        "answer": "Guess it means disagrees with; move on."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "inference",
+        "back": "A conclusion supported by evidence.",
+        "bn": "অনুমান-সিদ্ধান্ত"
+      },
+      {
+        "front": "concession",
+        "back": "Admitting a point before giving your own.",
+        "bn": "স্বীকারোক্তি"
+      },
+      {
+        "front": "dispute",
+        "back": "To disagree about something.",
+        "bn": "বিরোধ করা"
+      },
+      {
+        "front": "restore",
+        "back": "To bring something back to its earlier state.",
+        "bn": "পুনরুদ্ধার করা"
+      },
+      {
+        "front": "resource",
+        "back": "Something useful that should be used carefully.",
+        "bn": "সম্পদ"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write a three-word summary for each paragraph of this short text, then a one-sentence overall summary: \"(1) Sleep experts recommend eight hours for adults. (2) However, many workers sleep less than six hours because of long commutes and late-night phone use. (3) Companies that allow flexible hours report that tired staff make fewer errors.\"",
+      "min_words": 20,
+      "checklist": [
+        "Each paragraph summary is three words or fewer",
+        "The overall summary covers all three paragraphs",
+        "You used your own words"
+      ],
+      "model_answer": "(1) Recommended sleep hours. (2) Causes of tiredness. (3) Flexible hours help. Overall: Adults need enough sleep, many do not get it, and flexible working can reduce tiredness-related mistakes.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Passages 2 and 3: skim structure in 3 minutes; do easy question types first; read only what a question needs; separate the writer from others; every question is one mark; fill blanks at the end.",
+      "rule_bn": "প্যাসেজ ২-৩: ৩ মিনিটে স্কিম; সহজ প্রশ্ন আগে; লেখককে অন্যদের থেকে আলাদা করুন।"
+    },
+    "hook": "Tomorrow in Writing: Task 1 in twenty minutes, including the plan."
+  },
+  "question_groups": [
+    {
+      "id": "riverbank-tfng",
+      "type": "tfng",
+      "skill_tag": "Passage 2: True / False / Not Given",
+      "variants": [
+        {
+          "stem": "The concrete walls were built to protect farmland from floods.",
+          "answer": "TRUE",
+          "explanation": "Paragraph A.",
+          "passage": "Reclaiming the Riverbank\n\nParagraph A. For three hundred years, the river in the northern valley ran straight and fast between concrete banks, built to protect farmland from floods. Fish numbers fell steadily, and in dry summers the water level dropped so low that boats could not pass.\n\nParagraph B. In 2015, the regional authority decided on an unusual experiment. It removed a four-kilometre stretch of the concrete wall and allowed the river to follow its natural course. Engineers had warned that flooding might worsen, but monitoring over four winters showed the opposite: the winding channel slowed the water, and nearby villages were flooded less often than before.\n\nParagraph C. Wildlife responded quickly. Within two years, the number of fish species in the restored stretch had doubled, and otters were seen for the first time in decades. Local fishermen, initially opposed to the plan, now say that their catches have improved.\n\nParagraph D. The project was not without cost. Restoration required buying land from eleven farmers, and one farmer still disputes the compensation he was offered. The authority admits that the method suits only rivers with open land beside them, and that in towns, where buildings stand close to the water, walls will still be needed.",
+          "id": "a"
+        },
+        {
+          "stem": "Flooding in nearby villages became more frequent after the restoration.",
+          "answer": "FALSE",
+          "explanation": "Villages were flooded less often.",
+          "passage": "Reclaiming the Riverbank\n\nParagraph A. For three hundred years, the river in the northern valley ran straight and fast between concrete banks, built to protect farmland from floods. Fish numbers fell steadily, and in dry summers the water level dropped so low that boats could not pass.\n\nParagraph B. In 2015, the regional authority decided on an unusual experiment. It removed a four-kilometre stretch of the concrete wall and allowed the river to follow its natural course. Engineers had warned that flooding might worsen, but monitoring over four winters showed the opposite: the winding channel slowed the water, and nearby villages were flooded less often than before.\n\nParagraph C. Wildlife responded quickly. Within two years, the number of fish species in the restored stretch had doubled, and otters were seen for the first time in decades. Local fishermen, initially opposed to the plan, now say that their catches have improved.\n\nParagraph D. The project was not without cost. Restoration required buying land from eleven farmers, and one farmer still disputes the compensation he was offered. The authority admits that the method suits only rivers with open land beside them, and that in towns, where buildings stand close to the water, walls will still be needed.",
+          "id": "b"
+        },
+        {
+          "stem": "The project cost more than the authority had expected.",
+          "answer": "NOT GIVEN",
+          "explanation": "The total cost is not compared with expectations.",
+          "passage": "Reclaiming the Riverbank\n\nParagraph A. For three hundred years, the river in the northern valley ran straight and fast between concrete banks, built to protect farmland from floods. Fish numbers fell steadily, and in dry summers the water level dropped so low that boats could not pass.\n\nParagraph B. In 2015, the regional authority decided on an unusual experiment. It removed a four-kilometre stretch of the concrete wall and allowed the river to follow its natural course. Engineers had warned that flooding might worsen, but monitoring over four winters showed the opposite: the winding channel slowed the water, and nearby villages were flooded less often than before.\n\nParagraph C. Wildlife responded quickly. Within two years, the number of fish species in the restored stretch had doubled, and otters were seen for the first time in decades. Local fishermen, initially opposed to the plan, now say that their catches have improved.\n\nParagraph D. The project was not without cost. Restoration required buying land from eleven farmers, and one farmer still disputes the compensation he was offered. The authority admits that the method suits only rivers with open land beside them, and that in towns, where buildings stand close to the water, walls will still be needed.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "riverbank-matching",
+      "type": "mcq",
+      "skill_tag": "Passage 2: matching information",
+      "variants": [
+        {
+          "stem": "Which paragraph describes the problem before the project?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "A",
+          "explanation": "A: straight fast river and falling fish numbers.",
+          "passage": "Reclaiming the Riverbank\n\nParagraph A. For three hundred years, the river in the northern valley ran straight and fast between concrete banks, built to protect farmland from floods. Fish numbers fell steadily, and in dry summers the water level dropped so low that boats could not pass.\n\nParagraph B. In 2015, the regional authority decided on an unusual experiment. It removed a four-kilometre stretch of the concrete wall and allowed the river to follow its natural course. Engineers had warned that flooding might worsen, but monitoring over four winters showed the opposite: the winding channel slowed the water, and nearby villages were flooded less often than before.\n\nParagraph C. Wildlife responded quickly. Within two years, the number of fish species in the restored stretch had doubled, and otters were seen for the first time in decades. Local fishermen, initially opposed to the plan, now say that their catches have improved.\n\nParagraph D. The project was not without cost. Restoration required buying land from eleven farmers, and one farmer still disputes the compensation he was offered. The authority admits that the method suits only rivers with open land beside them, and that in towns, where buildings stand close to the water, walls will still be needed.",
+          "id": "a"
+        },
+        {
+          "stem": "Which paragraph mentions a person who changed their opinion?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "C",
+          "explanation": "C: fishermen initially opposed now say catches improved.",
+          "passage": "Reclaiming the Riverbank\n\nParagraph A. For three hundred years, the river in the northern valley ran straight and fast between concrete banks, built to protect farmland from floods. Fish numbers fell steadily, and in dry summers the water level dropped so low that boats could not pass.\n\nParagraph B. In 2015, the regional authority decided on an unusual experiment. It removed a four-kilometre stretch of the concrete wall and allowed the river to follow its natural course. Engineers had warned that flooding might worsen, but monitoring over four winters showed the opposite: the winding channel slowed the water, and nearby villages were flooded less often than before.\n\nParagraph C. Wildlife responded quickly. Within two years, the number of fish species in the restored stretch had doubled, and otters were seen for the first time in decades. Local fishermen, initially opposed to the plan, now say that their catches have improved.\n\nParagraph D. The project was not without cost. Restoration required buying land from eleven farmers, and one farmer still disputes the compensation he was offered. The authority admits that the method suits only rivers with open land beside them, and that in towns, where buildings stand close to the water, walls will still be needed.",
+          "id": "b"
+        },
+        {
+          "stem": "Which paragraph states a limit on where the method can be used?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "D",
+          "explanation": "D: suits only rivers with open land.",
+          "passage": "Reclaiming the Riverbank\n\nParagraph A. For three hundred years, the river in the northern valley ran straight and fast between concrete banks, built to protect farmland from floods. Fish numbers fell steadily, and in dry summers the water level dropped so low that boats could not pass.\n\nParagraph B. In 2015, the regional authority decided on an unusual experiment. It removed a four-kilometre stretch of the concrete wall and allowed the river to follow its natural course. Engineers had warned that flooding might worsen, but monitoring over four winters showed the opposite: the winding channel slowed the water, and nearby villages were flooded less often than before.\n\nParagraph C. Wildlife responded quickly. Within two years, the number of fish species in the restored stretch had doubled, and otters were seen for the first time in decades. Local fishermen, initially opposed to the plan, now say that their catches have improved.\n\nParagraph D. The project was not without cost. Restoration required buying land from eleven farmers, and one farmer still disputes the compensation he was offered. The authority admits that the method suits only rivers with open land beside them, and that in towns, where buildings stand close to the water, walls will still be needed.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "riverbank-completion",
+      "type": "fill",
+      "skill_tag": "Passage 2: sentence completion",
+      "variants": [
+        {
+          "stem": "The authority removed ____ kilometres of the concrete wall. (ONE WORD)",
+          "answer": "four",
+          "accepted": [
+            "4"
+          ],
+          "explanation": "Paragraph B: \"four-kilometre stretch\".",
+          "passage": "Reclaiming the Riverbank\n\nParagraph A. For three hundred years, the river in the northern valley ran straight and fast between concrete banks, built to protect farmland from floods. Fish numbers fell steadily, and in dry summers the water level dropped so low that boats could not pass.\n\nParagraph B. In 2015, the regional authority decided on an unusual experiment. It removed a four-kilometre stretch of the concrete wall and allowed the river to follow its natural course. Engineers had warned that flooding might worsen, but monitoring over four winters showed the opposite: the winding channel slowed the water, and nearby villages were flooded less often than before.\n\nParagraph C. Wildlife responded quickly. Within two years, the number of fish species in the restored stretch had doubled, and otters were seen for the first time in decades. Local fishermen, initially opposed to the plan, now say that their catches have improved.\n\nParagraph D. The project was not without cost. Restoration required buying land from eleven farmers, and one farmer still disputes the compensation he was offered. The authority admits that the method suits only rivers with open land beside them, and that in towns, where buildings stand close to the water, walls will still be needed.",
+          "id": "a"
+        },
+        {
+          "stem": "The number of fish ____ in the restored stretch had doubled. (ONE WORD)",
+          "answer": "species",
+          "explanation": "Paragraph C.",
+          "passage": "Reclaiming the Riverbank\n\nParagraph A. For three hundred years, the river in the northern valley ran straight and fast between concrete banks, built to protect farmland from floods. Fish numbers fell steadily, and in dry summers the water level dropped so low that boats could not pass.\n\nParagraph B. In 2015, the regional authority decided on an unusual experiment. It removed a four-kilometre stretch of the concrete wall and allowed the river to follow its natural course. Engineers had warned that flooding might worsen, but monitoring over four winters showed the opposite: the winding channel slowed the water, and nearby villages were flooded less often than before.\n\nParagraph C. Wildlife responded quickly. Within two years, the number of fish species in the restored stretch had doubled, and otters were seen for the first time in decades. Local fishermen, initially opposed to the plan, now say that their catches have improved.\n\nParagraph D. The project was not without cost. Restoration required buying land from eleven farmers, and one farmer still disputes the compensation he was offered. The authority admits that the method suits only rivers with open land beside them, and that in towns, where buildings stand close to the water, walls will still be needed.",
+          "id": "b"
+        },
+        {
+          "stem": "The method suits only rivers with ____ beside them. (TWO WORDS)",
+          "answer": "open land",
+          "explanation": "Paragraph D.",
+          "passage": "Reclaiming the Riverbank\n\nParagraph A. For three hundred years, the river in the northern valley ran straight and fast between concrete banks, built to protect farmland from floods. Fish numbers fell steadily, and in dry summers the water level dropped so low that boats could not pass.\n\nParagraph B. In 2015, the regional authority decided on an unusual experiment. It removed a four-kilometre stretch of the concrete wall and allowed the river to follow its natural course. Engineers had warned that flooding might worsen, but monitoring over four winters showed the opposite: the winding channel slowed the water, and nearby villages were flooded less often than before.\n\nParagraph C. Wildlife responded quickly. Within two years, the number of fish species in the restored stretch had doubled, and otters were seen for the first time in decades. Local fishermen, initially opposed to the plan, now say that their catches have improved.\n\nParagraph D. The project was not without cost. Restoration required buying land from eleven farmers, and one farmer still disputes the compensation he was offered. The authority admits that the method suits only rivers with open land beside them, and that in towns, where buildings stand close to the water, walls will still be needed.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "boredom-ynng",
+      "type": "ynng",
+      "skill_tag": "Passage 3: Yes / No / Not Given",
+      "variants": [
+        {
+          "stem": "The writer believes people reach for their phones too quickly when they are idle.",
+          "answer": "YES",
+          "explanation": "\"I believe this reflex is a mistake\".",
+          "passage": "In Praise of Boredom\n\nParents often hurry to fill every free moment of a child's day with activities, and adults themselves reach for their phones at the first sign of an idle minute. I believe this reflex is a mistake. Psychologists who study creativity suggest that boredom pushes the mind to wander, and that wandering is when new connections form. Some writers describe having their best ideas in the shower or on long walks, precisely because nothing else demanded their attention.\n\nCritics will say that boredom is simply wasted time. That view overlooks the difference between idleness and rest. A bored child who is left alone for an afternoon may begin to invent a game, while one who is constantly entertained learns to expect that someone else will supply the fun. I am not suggesting that children should be left alone for hours, nor that technology is harmful in itself. My point is more modest: a little empty time is not a problem to be solved but a resource to be protected.",
+          "id": "a"
+        },
+        {
+          "stem": "The writer thinks technology is harmful in itself.",
+          "answer": "NO",
+          "explanation": "\"nor that technology is harmful in itself\".",
+          "passage": "In Praise of Boredom\n\nParents often hurry to fill every free moment of a child's day with activities, and adults themselves reach for their phones at the first sign of an idle minute. I believe this reflex is a mistake. Psychologists who study creativity suggest that boredom pushes the mind to wander, and that wandering is when new connections form. Some writers describe having their best ideas in the shower or on long walks, precisely because nothing else demanded their attention.\n\nCritics will say that boredom is simply wasted time. That view overlooks the difference between idleness and rest. A bored child who is left alone for an afternoon may begin to invent a game, while one who is constantly entertained learns to expect that someone else will supply the fun. I am not suggesting that children should be left alone for hours, nor that technology is harmful in itself. My point is more modest: a little empty time is not a problem to be solved but a resource to be protected.",
+          "id": "b"
+        },
+        {
+          "stem": "The writer remembers being bored as a child.",
+          "answer": "NOT GIVEN",
+          "explanation": "No personal memory is mentioned.",
+          "passage": "In Praise of Boredom\n\nParents often hurry to fill every free moment of a child's day with activities, and adults themselves reach for their phones at the first sign of an idle minute. I believe this reflex is a mistake. Psychologists who study creativity suggest that boredom pushes the mind to wander, and that wandering is when new connections form. Some writers describe having their best ideas in the shower or on long walks, precisely because nothing else demanded their attention.\n\nCritics will say that boredom is simply wasted time. That view overlooks the difference between idleness and rest. A bored child who is left alone for an afternoon may begin to invent a game, while one who is constantly entertained learns to expect that someone else will supply the fun. I am not suggesting that children should be left alone for hours, nor that technology is harmful in itself. My point is more modest: a little empty time is not a problem to be solved but a resource to be protected.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "boredom-mcq",
+      "type": "mcq",
+      "skill_tag": "Passage 3: multiple choice",
+      "variants": [
+        {
+          "stem": "What is the writer's main point?",
+          "options": [
+            "A little empty time is valuable",
+            "Children should never use technology",
+            "Writers should walk more",
+            "Parents are always wrong"
+          ],
+          "answer": "A little empty time is valuable",
+          "explanation": "The conclusion: empty time is a resource to be protected.",
+          "passage": "In Praise of Boredom\n\nParents often hurry to fill every free moment of a child's day with activities, and adults themselves reach for their phones at the first sign of an idle minute. I believe this reflex is a mistake. Psychologists who study creativity suggest that boredom pushes the mind to wander, and that wandering is when new connections form. Some writers describe having their best ideas in the shower or on long walks, precisely because nothing else demanded their attention.\n\nCritics will say that boredom is simply wasted time. That view overlooks the difference between idleness and rest. A bored child who is left alone for an afternoon may begin to invent a game, while one who is constantly entertained learns to expect that someone else will supply the fun. I am not suggesting that children should be left alone for hours, nor that technology is harmful in itself. My point is more modest: a little empty time is not a problem to be solved but a resource to be protected.",
+          "id": "a"
+        },
+        {
+          "stem": "Why do some writers have good ideas in the shower?",
+          "options": [
+            "Nothing else demands their attention",
+            "The water is warm",
+            "They are bored of writing",
+            "They have a deadline"
+          ],
+          "answer": "Nothing else demands their attention",
+          "explanation": "\"precisely because nothing else demanded their attention\".",
+          "passage": "In Praise of Boredom\n\nParents often hurry to fill every free moment of a child's day with activities, and adults themselves reach for their phones at the first sign of an idle minute. I believe this reflex is a mistake. Psychologists who study creativity suggest that boredom pushes the mind to wander, and that wandering is when new connections form. Some writers describe having their best ideas in the shower or on long walks, precisely because nothing else demanded their attention.\n\nCritics will say that boredom is simply wasted time. That view overlooks the difference between idleness and rest. A bored child who is left alone for an afternoon may begin to invent a game, while one who is constantly entertained learns to expect that someone else will supply the fun. I am not suggesting that children should be left alone for hours, nor that technology is harmful in itself. My point is more modest: a little empty time is not a problem to be solved but a resource to be protected.",
+          "id": "b"
+        },
+        {
+          "stem": "What does the writer say about the critics' view?",
+          "options": [
+            "It overlooks the difference between idleness and rest",
+            "It is completely right",
+            "It is a new idea",
+            "It comes from psychologists"
+          ],
+          "answer": "It overlooks the difference between idleness and rest",
+          "explanation": "\"That view overlooks the difference between idleness and rest.\"",
+          "passage": "In Praise of Boredom\n\nParents often hurry to fill every free moment of a child's day with activities, and adults themselves reach for their phones at the first sign of an idle minute. I believe this reflex is a mistake. Psychologists who study creativity suggest that boredom pushes the mind to wander, and that wandering is when new connections form. Some writers describe having their best ideas in the shower or on long walks, precisely because nothing else demanded their attention.\n\nCritics will say that boredom is simply wasted time. That view overlooks the difference between idleness and rest. A bored child who is left alone for an afternoon may begin to invent a game, while one who is constantly entertained learns to expect that someone else will supply the fun. I am not suggesting that children should be left alone for hours, nor that technology is harmful in itself. My point is more modest: a little empty time is not a problem to be solved but a resource to be protected.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-58-64",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 58: the 90-second rule means:",
+          "options": [
+            "move on from a question taking longer",
+            "spend 90 seconds on each passage",
+            "read for 90 seconds",
+            "finish early"
+          ],
+          "answer": "move on from a question taking longer",
+          "explanation": "Mark and move on.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 44: \"I am not suggesting...\" usually gives:",
+          "options": [
+            "a NO answer",
+            "a YES answer",
+            "a date",
+            "a heading"
+          ],
+          "answer": "a NO answer",
+          "explanation": "A concession often gives NO.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 51: in summary completion you first:",
+          "options": [
+            "read the whole summary",
+            "guess",
+            "copy",
+            "skip"
+          ],
+          "answer": "read the whole summary",
+          "explanation": "Understand it first.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

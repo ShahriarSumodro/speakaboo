@@ -1,0 +1,450 @@
+{
+  "id": "day-64-listening-sections-3-4-timed",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch10-full-sections",
+  "order": 1,
+  "day": 64,
+  "kind": "lesson",
+  "skill": "listening",
+  "title": "Listening: Sections 3 and 4 under time pressure",
+  "title_bn": "লিসেনিং: সময়ের চাপে সেকশন ৩ ও ৪",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "the-hardest-half-of-the-test",
+      "kind": "rule",
+      "title": "The hardest half of the test",
+      "body_md": "Sections 3 and 4 contain **20 questions** and the **hardest listening**: academic discussions and lectures, faster speech, more complex ideas, and **no repeats**. Candidates who aim for Band 7 usually need **14 or more of these 20**.\n\nYour tools are the ones you already know: **predict**, **follow the structure** (speakers, signposts), **write exact words**, **leave missed answers**. Today you practise them **in full-length sections** with time pressure.",
+      "body_bn": "সেকশন ৩ ও ৪ সবচেয়ে কঠিন; ব্যান্ড ৭ চাইলে ২০টির মধ্যে ১৪+ লাগে।"
+    },
+    {
+      "id": "section-3-the-five-checks",
+      "kind": "rule",
+      "title": "Section 3: the five checks",
+      "body_md": "1. **Names and roles** of speakers.\n2. **Type of task**: MCQ, matching (opinions), or notes.\n3. **Opinion vs fact**, and **suggestion vs decision** (Day 43).\n4. **Signal words**: *but, in that case, actually, what I would suggest...*\n5. **Dates and numbers** at the end (deadlines): write them exactly.\n\nThe speakers often **disagree politely**; the answer is the **final** agreed point.",
+      "body_bn": "সেকশন ৩: নাম, প্রস্তাব বনাম সিদ্ধান্ত, শেষে তারিখ।"
+    },
+    {
+      "id": "section-4-the-five-checks",
+      "kind": "rule",
+      "title": "Section 4: the five checks",
+      "body_md": "1. **Title and headings** of the notes: they are the map.\n2. **Signposts** (first, secondly, for example, to sum up).\n3. **Word type of each gap** and the **limit**.\n4. **Spelling** of academic words.\n5. **Staying with the speaker** after a difficult word.\n\nThe **last** two or three questions of Section 4 are often the hardest. Do not let a missed one affect them.",
+      "body_bn": "সেকশন ৪: নোটের শিরোনাম, সাইনপোস্ট, বানান।"
+    },
+    {
+      "id": "stamina-after-20-minutes-of-listening",
+      "kind": "rule",
+      "title": "Stamina: after 20 minutes of listening",
+      "body_md": "Concentration drops between **minute 18 and 25**. Counter it:\n\n- **Sit upright**, relaxed shoulders, **slow breathing** during the pause.\n- **Use the 30-second pause fully**: reading ahead keeps you active.\n- **Practise full 30-minute recordings** once or twice a week, not only short clips.\n- **Do not think about your score** during the test.",
+      "body_bn": "ধৈর্য: সোজা বসুন, বিরতিতে এগিয়ে পড়ুন।"
+    },
+    {
+      "id": "what-goes-wrong",
+      "kind": "mistake",
+      "title": "What goes wrong",
+      "body_md": "- **Falling behind** after one missed answer.\n- **Giving one speaker's view to the other.**\n- **Writing a synonym** instead of the spoken word.\n- **Careless spelling** of known words.\n- **Not checking** the grammar of the gap.",
+      "body_bn": "একটি হারালে আটকে থাকবেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi tackles a full section",
+      "blocks": [
+        {
+          "id": "section-3",
+          "kind": "example",
+          "title": "Section 3",
+          "body_md": "Rafi notes *Daniel: survey problem; tutor: email other departments*. He hears *forty... only managed forty so far* and writes **40**."
+        },
+        {
+          "id": "section-4",
+          "kind": "example",
+          "title": "Section 4",
+          "body_md": "He reads the notes *Forgetting; half within ____; spaced ____; active ____*. As the lecturer begins, he moves along the lines: *one hour*, *intervals*, *recall*."
+        },
+        {
+          "id": "the-finish",
+          "kind": "tip",
+          "title": "The finish",
+          "body_md": "The last gap comes quickly, but he has already predicted a noun after *active*, so he writes **recall** calmly.",
+          "body_bn": "আগে অনুমান করলে শেষ প্রশ্নও সহজ।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Surviving vs controlling",
+      "blocks": [
+        {
+          "id": "surviving",
+          "kind": "mistake",
+          "title": "Surviving",
+          "body_md": "The learner is lost halfway through the lecture, writes down every word they hear and misses the answers while copying."
+        },
+        {
+          "id": "controlling",
+          "kind": "rule",
+          "title": "Controlling",
+          "body_md": "The learner follows headings and signposts, writes only answers, and stays ahead of the speaker.",
+          "body_bn": "কাঠামো ধরে চললে নিয়ন্ত্রণ থাকে।"
+        },
+        {
+          "id": "the-goal",
+          "kind": "rule",
+          "title": "The goal",
+          "body_md": "By Day 70 you should be able to do Sections 3 and 4 and feel **calm**, not just correct."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Complete a full Section 3 and Section 4 with notes and MCQ under time pressure",
+      "Use the five checks for each section",
+      "Keep concentration after 20 minutes of listening"
+    ],
+    "warmup": {
+      "prompt": "Sit upright and take three slow breaths. Then read these gaps and predict their word type: \"Reviewing at spaced ____\" and \"active ____\".",
+      "options": [],
+      "reveal": "Both are nouns: *intervals* and *recall*. Predicting keeps you active and ahead."
+    },
+    "worked_example": {
+      "title": "A Section 3 answer",
+      "task": "Audio: \"Forty is a little low. Could you ask your classmates?\" \"I could, but it might bias the results.\" \"Why not email the other departments?\" \"Good idea.\" What does the tutor suggest, and what does Daniel decide?",
+      "model": "The tutor suggests emailing other departments, and Daniel agrees.",
+      "notes": [
+        "Daniel's worry about bias rejects the classmates idea.",
+        "The tutor's second idea is the suggestion.",
+        "*Good idea* shows acceptance."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "\"I could, but...\" means:",
+        "hint": "Accept or reject?",
+        "answer": "He is rejecting or doubting the idea."
+      },
+      {
+        "prompt": "Notes: \"about half within ____\". What word type and what do you expect?",
+        "hint": "A time expression.",
+        "answer": "A time unit: one hour."
+      },
+      {
+        "prompt": "You hear a date \"the eleventh of March\". Write:",
+        "hint": "Number only.",
+        "answer": "11"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "forgetting curve",
+        "back": "A graph showing how fast we forget new information.",
+        "bn": "ভুলে যাওয়ার বক্ররেখা"
+      },
+      {
+        "front": "spaced review",
+        "back": "Reviewing at increasing time gaps.",
+        "bn": "ব্যবধানে পুনরালোচনা"
+      },
+      {
+        "front": "active recall",
+        "back": "Testing yourself instead of rereading.",
+        "bn": "সক্রিয় স্মরণ"
+      },
+      {
+        "front": "bias",
+        "back": "An unfair influence on results.",
+        "bn": "পক্ষপাত"
+      },
+      {
+        "front": "literature review",
+        "back": "A summary of earlier research.",
+        "bn": "সাহিত্য পর্যালোচনা"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Summarise a talk you listened to (or the lecture in this class) in 40 seconds, using signposts: \"The lecturer began by..., then explained..., finally concluded that...\".",
+      "prep_seconds": 0,
+      "target_seconds": 40,
+      "checklist": [
+        "You used at least three signposts",
+        "You mentioned the main points in order",
+        "You spoke clearly without long pauses"
+      ],
+      "model_answer": "The lecturer began by explaining that people forget about half of new information within an hour. Then she described how reviewing at spaced intervals reduces forgetting. Finally she concluded that testing yourself is more effective than rereading.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Sections 3 and 4: five checks each (speakers and decisions; headings and signposts); write exact spelled words; leave missed answers; keep stamina after 20 minutes with the pause and posture.",
+      "rule_bn": "সেকশন ৩ ও ৪: প্রতিটির জন্য পাঁচটি যাচাই; সঠিক বানান; হারালে এগিয়ে যান।"
+    },
+    "hook": "Tomorrow in Reading: Passages 2 and 3 under the clock, where inference and speed meet."
+  },
+  "question_groups": [
+    {
+      "id": "section3-mcq",
+      "type": "mcq",
+      "skill_tag": "Section 3: discussion",
+      "variants": [
+        {
+          "stem": "What is Daniel's main problem?",
+          "options": [
+            "He has too few survey responses",
+            "He cannot find the tutor",
+            "He has not started the literature review",
+            "The survey is too long"
+          ],
+          "answer": "He has too few survey responses",
+          "explanation": "He has managed only forty of two hundred.",
+          "audio_script": "Tutor: So, Daniel, how is your research project going? Daniel: Well, I have finished the literature review, but I am struggling with the survey. I wanted to ask two hundred students, but I have only managed forty so far. Tutor: Forty is a little low. Could you ask your classmates to share the link? Daniel: I could, but I am worried it might bias the results, because they all study the same subject. Tutor: That is a fair point. Why not email the other departments as well? Daniel: Good idea. And what about the deadline? Tutor: The first draft is due on the eleventh of March, and the final version on the second of April.",
+          "id": "a"
+        },
+        {
+          "stem": "Why is Daniel worried about asking his classmates?",
+          "options": [
+            "The results might be biased",
+            "They are too busy",
+            "They dislike the survey",
+            "They live far away"
+          ],
+          "answer": "The results might be biased",
+          "explanation": "They all study the same subject.",
+          "audio_script": "Tutor: So, Daniel, how is your research project going? Daniel: Well, I have finished the literature review, but I am struggling with the survey. I wanted to ask two hundred students, but I have only managed forty so far. Tutor: Forty is a little low. Could you ask your classmates to share the link? Daniel: I could, but I am worried it might bias the results, because they all study the same subject. Tutor: That is a fair point. Why not email the other departments as well? Daniel: Good idea. And what about the deadline? Tutor: The first draft is due on the eleventh of March, and the final version on the second of April.",
+          "id": "b"
+        },
+        {
+          "stem": "What does the tutor suggest?",
+          "options": [
+            "Emailing other departments",
+            "Cancelling the survey",
+            "Reducing the target to forty",
+            "Interviewing teachers"
+          ],
+          "answer": "Emailing other departments",
+          "explanation": "\"Why not email the other departments as well?\"",
+          "audio_script": "Tutor: So, Daniel, how is your research project going? Daniel: Well, I have finished the literature review, but I am struggling with the survey. I wanted to ask two hundred students, but I have only managed forty so far. Tutor: Forty is a little low. Could you ask your classmates to share the link? Daniel: I could, but I am worried it might bias the results, because they all study the same subject. Tutor: That is a fair point. Why not email the other departments as well? Daniel: Good idea. And what about the deadline? Tutor: The first draft is due on the eleventh of March, and the final version on the second of April.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "section3-notes",
+      "type": "fill",
+      "skill_tag": "Section 3: details",
+      "variants": [
+        {
+          "stem": "Listen. Survey responses so far: ____ (A NUMBER)",
+          "answer": "40",
+          "accepted": [
+            "forty"
+          ],
+          "explanation": "Forty.",
+          "passage": "Project notes\nSurvey responses so far: ____\nFirst draft due: ____ March\nFinal version due: ____ April",
+          "audio_script": "Tutor: So, Daniel, how is your research project going? Daniel: Well, I have finished the literature review, but I am struggling with the survey. I wanted to ask two hundred students, but I have only managed forty so far. Tutor: Forty is a little low. Could you ask your classmates to share the link? Daniel: I could, but I am worried it might bias the results, because they all study the same subject. Tutor: That is a fair point. Why not email the other departments as well? Daniel: Good idea. And what about the deadline? Tutor: The first draft is due on the eleventh of March, and the final version on the second of April.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. First draft due: ____ March (A NUMBER)",
+          "answer": "11",
+          "accepted": [
+            "eleven",
+            "11th",
+            "eleventh"
+          ],
+          "explanation": "The eleventh.",
+          "passage": "Project notes\nSurvey responses so far: ____\nFirst draft due: ____ March\nFinal version due: ____ April",
+          "audio_script": "Tutor: So, Daniel, how is your research project going? Daniel: Well, I have finished the literature review, but I am struggling with the survey. I wanted to ask two hundred students, but I have only managed forty so far. Tutor: Forty is a little low. Could you ask your classmates to share the link? Daniel: I could, but I am worried it might bias the results, because they all study the same subject. Tutor: That is a fair point. Why not email the other departments as well? Daniel: Good idea. And what about the deadline? Tutor: The first draft is due on the eleventh of March, and the final version on the second of April.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Final version due: ____ April (A NUMBER)",
+          "answer": "2",
+          "accepted": [
+            "two",
+            "2nd",
+            "second"
+          ],
+          "explanation": "The second.",
+          "passage": "Project notes\nSurvey responses so far: ____\nFirst draft due: ____ March\nFinal version due: ____ April",
+          "audio_script": "Tutor: So, Daniel, how is your research project going? Daniel: Well, I have finished the literature review, but I am struggling with the survey. I wanted to ask two hundred students, but I have only managed forty so far. Tutor: Forty is a little low. Could you ask your classmates to share the link? Daniel: I could, but I am worried it might bias the results, because they all study the same subject. Tutor: That is a fair point. Why not email the other departments as well? Daniel: Good idea. And what about the deadline? Tutor: The first draft is due on the eleventh of March, and the final version on the second of April.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "section4-notes",
+      "type": "fill",
+      "skill_tag": "Section 4: note completion",
+      "variants": [
+        {
+          "stem": "Listen. People forget about half within ____ of learning (TWO WORDS)",
+          "answer": "one hour",
+          "accepted": [
+            "an hour",
+            "1 hour"
+          ],
+          "explanation": "Within one hour.",
+          "passage": "Lecture notes: Forgetting\n- People forget about half within ____ of learning\n- Reviewing at spaced ____ flattens the curve\n- More effective than rereading: active ____",
+          "audio_script": "Today I want to discuss why we forget. Psychologists describe a forgetting curve: within one hour of learning, people forget about half of what they have been told, and within a week, most of it. The good news is that reviewing at spaced intervals flattens the curve. For example, if a student reviews their notes after one day, one week and one month, retention improves dramatically. A second finding is that active recall, that is, testing yourself rather than simply rereading, is more effective than highlighting a text.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Reviewing at spaced ____ flattens the curve (ONE WORD)",
+          "answer": "intervals",
+          "explanation": "Spaced intervals.",
+          "passage": "Lecture notes: Forgetting\n- People forget about half within ____ of learning\n- Reviewing at spaced ____ flattens the curve\n- More effective than rereading: active ____",
+          "audio_script": "Today I want to discuss why we forget. Psychologists describe a forgetting curve: within one hour of learning, people forget about half of what they have been told, and within a week, most of it. The good news is that reviewing at spaced intervals flattens the curve. For example, if a student reviews their notes after one day, one week and one month, retention improves dramatically. A second finding is that active recall, that is, testing yourself rather than simply rereading, is more effective than highlighting a text.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. More effective than rereading: active ____ (ONE WORD)",
+          "answer": "recall",
+          "explanation": "Active recall.",
+          "passage": "Lecture notes: Forgetting\n- People forget about half within ____ of learning\n- Reviewing at spaced ____ flattens the curve\n- More effective than rereading: active ____",
+          "audio_script": "Today I want to discuss why we forget. Psychologists describe a forgetting curve: within one hour of learning, people forget about half of what they have been told, and within a week, most of it. The good news is that reviewing at spaced intervals flattens the curve. For example, if a student reviews their notes after one day, one week and one month, retention improves dramatically. A second finding is that active recall, that is, testing yourself rather than simply rereading, is more effective than highlighting a text.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "section4-mcq",
+      "type": "mcq",
+      "skill_tag": "Section 4: understanding",
+      "variants": [
+        {
+          "stem": "According to the lecturer, which method is more effective than rereading?",
+          "options": [
+            "Testing yourself",
+            "Highlighting",
+            "Copying notes",
+            "Reading aloud"
+          ],
+          "answer": "Testing yourself",
+          "explanation": "Active recall.",
+          "audio_script": "Today I want to discuss why we forget. Psychologists describe a forgetting curve: within one hour of learning, people forget about half of what they have been told, and within a week, most of it. The good news is that reviewing at spaced intervals flattens the curve. For example, if a student reviews their notes after one day, one week and one month, retention improves dramatically. A second finding is that active recall, that is, testing yourself rather than simply rereading, is more effective than highlighting a text.",
+          "id": "a"
+        },
+        {
+          "stem": "What happens if students review after one day, one week and one month?",
+          "options": [
+            "Retention improves",
+            "Retention falls",
+            "Nothing changes",
+            "Reviewing is unnecessary"
+          ],
+          "answer": "Retention improves",
+          "explanation": "\"retention improves dramatically\".",
+          "audio_script": "Today I want to discuss why we forget. Psychologists describe a forgetting curve: within one hour of learning, people forget about half of what they have been told, and within a week, most of it. The good news is that reviewing at spaced intervals flattens the curve. For example, if a student reviews their notes after one day, one week and one month, retention improves dramatically. A second finding is that active recall, that is, testing yourself rather than simply rereading, is more effective than highlighting a text.",
+          "id": "b"
+        },
+        {
+          "stem": "What does the lecturer call the pattern of forgetting?",
+          "options": [
+            "A forgetting curve",
+            "A memory map",
+            "A recall list",
+            "A study wave"
+          ],
+          "answer": "A forgetting curve",
+          "explanation": "The forgetting curve.",
+          "audio_script": "Today I want to discuss why we forget. Psychologists describe a forgetting curve: within one hour of learning, people forget about half of what they have been told, and within a week, most of it. The good news is that reviewing at spaced intervals flattens the curve. For example, if a student reviews their notes after one day, one week and one month, retention improves dramatically. A second finding is that active recall, that is, testing yourself rather than simply rereading, is more effective than highlighting a text.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "stamina-and-strategy",
+      "type": "mcq",
+      "skill_tag": "staying sharp",
+      "variants": [
+        {
+          "stem": "When does concentration usually drop?",
+          "options": [
+            "after about 18 to 25 minutes",
+            "at the beginning",
+            "never",
+            "only in Section 1"
+          ],
+          "answer": "after about 18 to 25 minutes",
+          "explanation": "Fatigue appears late.",
+          "id": "a"
+        },
+        {
+          "stem": "How can you use the 30-second pause?",
+          "options": [
+            "read the next questions and predict",
+            "rest completely",
+            "rewrite answers",
+            "close your eyes"
+          ],
+          "answer": "read the next questions and predict",
+          "explanation": "Stay active.",
+          "id": "b"
+        },
+        {
+          "stem": "How many of the 20 questions in Sections 3-4 does a Band 7 candidate usually need?",
+          "options": [
+            "about 14 or more",
+            "about 5",
+            "all 20",
+            "none"
+          ],
+          "answer": "about 14 or more",
+          "explanation": "Roughly 14+.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-57-63",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 57: after you miss an answer you should:",
+          "options": [
+            "leave it and focus on the next",
+            "stay on it",
+            "stop writing",
+            "ask for repeat"
+          ],
+          "answer": "leave it and focus on the next",
+          "explanation": "Move on.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 50: a speaker's own view often follows:",
+          "options": [
+            "a counter-argument",
+            "a greeting",
+            "a number",
+            "a date"
+          ],
+          "answer": "a counter-argument",
+          "explanation": "Rebuttal.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 43: \"I could, but...\" means:",
+          "options": [
+            "doubt or rejection",
+            "agreement",
+            "a question",
+            "a date"
+          ],
+          "answer": "doubt or rejection",
+          "explanation": "Reject politely.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

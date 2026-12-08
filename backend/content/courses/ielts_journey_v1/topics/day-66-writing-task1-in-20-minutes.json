@@ -1,0 +1,443 @@
+{
+  "id": "day-66-writing-task1-in-20-minutes",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch10-full-sections",
+  "order": 3,
+  "day": 66,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Writing Task 1: a complete report in 20 minutes",
+  "title_bn": "রাইটিং টাস্ক ১: ২০ মিনিটে পূর্ণ রিপোর্ট",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "the-20-minute-task-1-timeline",
+      "kind": "rule",
+      "title": "The 20-minute Task 1 timeline",
+      "body_md": "You have **20 minutes** and need **at least 150 words** (aim for **170 to 190**). A reliable plan:\n\n| Minutes | Step |\n|---|---|\n| 0 to 2 | **Analyse**: read title, axes, units; find **4 to 6 key features** |\n| 2 to 3 | **Introduction**: paraphrase the title (1 sentence) |\n| 3 to 5 | **Overview**: 2 sentences, **no numbers** |\n| 5 to 10 | **Detail paragraph 1** (main trend or biggest features) |\n| 10 to 15 | **Detail paragraph 2** (other features, comparisons) |\n| 15 to 18 | **Check**: numbers, tenses, prepositions, spelling |\n| 18 to 20 | Buffer / add a sentence |",
+      "body_bn": "২০ মিনিটের পরিকল্পনা: বিশ্লেষণ ২, ভূমিকা ১, ওভারভিউ ২, বিস্তারিত ১০, যাচাই ৩।"
+    },
+    {
+      "id": "selecting-key-features-fast",
+      "kind": "rule",
+      "title": "Selecting key features fast",
+      "body_md": "You cannot describe everything, and you do not need to. Ask five quick questions:\n\n1. **What is the highest and the lowest?**\n2. **What changed most (or least)?**\n3. **Which items are similar?**\n4. **What is the overall direction?**\n5. **Is there a notable exception or turning point?**\n\nUnderline the **answers** on the chart. These are your **key features**. Everything else can be left out.",
+      "body_bn": "পাঁচটি প্রশ্নে মূল বৈশিষ্ট্য খুঁজুন।"
+    },
+    {
+      "id": "a-combined-chart-two-pieces-of-data",
+      "kind": "rule",
+      "title": "A combined chart: two pieces of data",
+      "body_md": "Sometimes you get **two charts** (a line graph and a pie chart, or a table and a bar chart). **Link** them in the overview and use **one paragraph per chart** or group by theme.\n\n*Overall, mobile data use rose steadily every two years, and by 2024 most of it was used for video.*\n\nUse **different language** for each type: trend verbs for the line graph (*rose, climbed*) and proportion words for the pie (*accounted for, made up*).",
+      "body_bn": "দুটি চার্ট থাকলে ওভারভিউতে যুক্ত করুন; প্রতিটির ভাষা আলাদা।"
+    },
+    {
+      "id": "a-template-you-can-adapt",
+      "kind": "rule",
+      "title": "A template you can adapt",
+      "body_md": "**Intro:** *The graph/chart illustrates how... (title paraphrase) between ... and ....*\n**Overview:** *Overall, ... rose/fell... while ... Another notable feature is that ....*\n**Detail 1:** *In 2016, ... stood at ..., and it rose to ... by .... *\n**Detail 2:** *Turning to ..., ... accounted for ...% of ..., compared with ...% for ....*\n\nA template is a **frame**, not a speech: fill it with **this chart's** information.",
+      "body_bn": "টেমপ্লেট কাঠামো; তথ্য আপনার চার্টের।"
+    },
+    {
+      "id": "time-killers-and-score-killers",
+      "kind": "mistake",
+      "title": "Time killers and score killers",
+      "body_md": "- **Writing too long an introduction.**\n- **Describing every number** until 18 minutes have gone.\n- **Spending 8 minutes** thinking before writing.\n- **No overview**: you can write nothing higher than Band 5 for Task Achievement.\n- **Less than 150 words** (penalised).\n- **Rewriting**: choose phrases right the first time.",
+      "body_bn": "ওভারভিউ ছাড়া ব্যান্ড ৫-এর বেশি কঠিন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi races the clock",
+      "blocks": [
+        {
+          "id": "the-first-two-minutes",
+          "kind": "example",
+          "title": "The first two minutes",
+          "body_md": "Rafi reads the mobile data chart: line goes up from 2 to 15 GB; pie shows video 60%. Features: steady rise; 7.5 times growth; video dominates. He underlines them."
+        },
+        {
+          "id": "the-writing",
+          "kind": "example",
+          "title": "The writing",
+          "body_md": "*The line graph shows average monthly mobile data use per person between 2016 and 2024, while the pie chart shows what the data was used for in 2024. Overall, data use rose steadily, and most of it was spent on video.* Then two detail paragraphs."
+        },
+        {
+          "id": "the-finish",
+          "kind": "tip",
+          "title": "The finish",
+          "body_md": "At 15 minutes he checks *from... to*, *by*, and past tense verbs. At 18 he adds a closing comparison sentence. He wrote 182 words.",
+          "body_bn": "১৮২ শব্দ, ২০ মিনিটে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Memorised vs selected",
+      "blocks": [
+        {
+          "id": "memorised",
+          "kind": "mistake",
+          "title": "Memorised",
+          "body_md": "The learner writes a template learnt by heart, filling in numbers without choosing key features. The overview is generic: *The graph shows many changes.*"
+        },
+        {
+          "id": "selected",
+          "kind": "rule",
+          "title": "Selected",
+          "body_md": "The learner chooses features that fit: *steady rise, 7.5 times growth, video dominates.* The overview is specific and the detail paragraphs support it.",
+          "body_bn": "তথ্য বেছে নিয়ে লিখুন।"
+        },
+        {
+          "id": "the-test",
+          "kind": "rule",
+          "title": "The test",
+          "body_md": "After writing, ask: *Could the examiner draw this chart from my text?* If yes, you chose well."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Plan a Task 1 report in two minutes",
+      "Write an introduction, overview and two details in about 20 minutes",
+      "Handle a combined chart with different language for each part"
+    ],
+    "warmup": {
+      "prompt": "Look at the data below. In 60 seconds, name three key features (highest, lowest, trend).",
+      "options": [],
+      "reveal": "For example: data rises steadily from 2 to 15 GB; the biggest rise was between 2018 and 2020 (+4 per year... or +4 GB); video accounts for 60% of use. That is already a good basis for writing."
+    },
+    "worked_example": {
+      "title": "A model within 180 words",
+      "task": "Data: Mobile data use Average monthly use per person (GB): 2016 = 2 | 2018 = 5 | 2020 = 9 | 2022 = 12 | 2024 = 15 Use by activity in 2024 (%): Video = 60 | Social media = 20 | Other = 20. Write the first detail paragraph (about 60 words).",
+      "model": "In 2016, average monthly mobile data use stood at just 2 GB per person. It then rose steadily, reaching 5 GB in 2018 and 9 GB in 2020, before climbing to 15 GB by 2024, which was more than seven times the original figure.",
+      "notes": [
+        "Past tense verbs and from-to style structure.",
+        "*more than seven times* is a calculation.",
+        "Selected points only: 2016, 2018, 2020, 2024."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Write the overview sentence for the mobile data chart.",
+        "hint": "Main trend, no numbers.",
+        "answer": "Overall, mobile data use rose steadily and most of it was used for video."
+      },
+      {
+        "prompt": "How many words are needed at least, and what is your target?",
+        "hint": "Task 1 minimum.",
+        "answer": "At least 150; aim for 170 to 190."
+      },
+      {
+        "prompt": "You have 3 minutes left and no overview. What do you do?",
+        "hint": "Write it first.",
+        "answer": "Write the overview at once."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "key features",
+        "back": "The most important points in the data.",
+        "bn": "মূল বৈশিষ্ট্য"
+      },
+      {
+        "front": "overview",
+        "back": "The summary of the main trends, without numbers.",
+        "bn": "সারসংক্ষেপ"
+      },
+      {
+        "front": "buffer",
+        "back": "Extra time kept for checking.",
+        "bn": "অতিরিক্ত সময়"
+      },
+      {
+        "front": "template",
+        "back": "A frame you adapt for each task.",
+        "bn": "ছাঁচ"
+      },
+      {
+        "front": "dominate",
+        "back": "To be the largest or most important.",
+        "bn": "প্রাধান্য পাওয়া"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Set a 20-minute timer. Write a complete Task 1 report (150 to 190 words) for this data: Mobile data use Average monthly use per person (GB): 2016 = 2 | 2018 = 5 | 2020 = 9 | 2022 = 12 | 2024 = 15 Use by activity in 2024 (%): Video = 60 | Social media = 20 | Other = 20. Include an introduction, an overview and two detail paragraphs.",
+      "min_words": 150,
+      "checklist": [
+        "You finished within 20 minutes",
+        "You wrote at least 150 words",
+        "Your overview has no numbers",
+        "You used trend and proportion language correctly",
+        "You checked tenses and prepositions"
+      ],
+      "model_answer": "The line graph illustrates average monthly mobile data use per person from 2016 to 2024, while the pie chart shows what the data was used for in 2024. Overall, data use rose steadily over the period, and by 2024 the majority of it was spent on video. In 2016, people used just 2 GB each month. This increased to 5 GB in 2018 and 9 GB in 2020, before reaching 12 GB in 2022 and 15 GB in 2024, which is more than seven times the original figure. Turning to the activities in 2024, video accounted for 60% of all data use, making it by far the most popular category. Social media made up 20%, which was the same share as all other activities combined.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Task 1 in 20 minutes: 2 min plan (4-6 key features), intro, overview (no numbers), two detail paragraphs, 3 min check; 170-190 words; link two charts in the overview and use different language for each.",
+      "rule_bn": "টাস্ক ১: ২০ মিনিট; ২ মিনিট পরিকল্পনা; ওভারভিউ; ১৭০-১৯০ শব্দ।"
+    },
+    "hook": "Tomorrow in Speaking: a complete mock of all three parts, in order."
+  },
+  "question_groups": [
+    {
+      "id": "plan-the-minutes",
+      "type": "mcq",
+      "skill_tag": "timing",
+      "variants": [
+        {
+          "stem": "How many minutes should you spend analysing the chart?",
+          "options": [
+            "about 2",
+            "about 10",
+            "0",
+            "about 15"
+          ],
+          "answer": "about 2",
+          "explanation": "A short plan saves time.",
+          "id": "a"
+        },
+        {
+          "stem": "How many words should you aim for in Task 1?",
+          "options": [
+            "170 to 190",
+            "50",
+            "400",
+            "100"
+          ],
+          "answer": "170 to 190",
+          "explanation": "At least 150; 170-190 is comfortable.",
+          "id": "b"
+        },
+        {
+          "stem": "What do you write first if time is nearly gone and you have no overview?",
+          "options": [
+            "the overview",
+            "another number",
+            "a conclusion about opinions",
+            "the title"
+          ],
+          "answer": "the overview",
+          "explanation": "The overview is essential.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "key-features",
+      "type": "mcq",
+      "skill_tag": "selecting key features",
+      "variants": [
+        {
+          "stem": "Which is a key feature of the mobile data chart?",
+          "options": [
+            "Data use rose steadily from 2 to 15 GB",
+            "The colour of the line",
+            "The size of the page",
+            "The title font"
+          ],
+          "answer": "Data use rose steadily from 2 to 15 GB",
+          "explanation": "The main trend.",
+          "passage": "Mobile data use\nAverage monthly use per person (GB): 2016 = 2 | 2018 = 5 | 2020 = 9 | 2022 = 12 | 2024 = 15\nUse by activity in 2024 (%): Video = 60 | Social media = 20 | Other = 20",
+          "id": "a"
+        },
+        {
+          "stem": "Which is a key feature of the 2024 pie chart?",
+          "options": [
+            "Video accounted for 60%",
+            "Other accounted for 5%",
+            "Social media was the largest",
+            "There were four categories"
+          ],
+          "answer": "Video accounted for 60%",
+          "explanation": "60% is the biggest share.",
+          "passage": "Mobile data use\nAverage monthly use per person (GB): 2016 = 2 | 2018 = 5 | 2020 = 9 | 2022 = 12 | 2024 = 15\nUse by activity in 2024 (%): Video = 60 | Social media = 20 | Other = 20",
+          "id": "b"
+        },
+        {
+          "stem": "Which is NOT needed in a good answer?",
+          "options": [
+            "Every single number from the table",
+            "The main trend",
+            "A comparison",
+            "An overview"
+          ],
+          "answer": "Every single number from the table",
+          "explanation": "Selection, not listing.",
+          "passage": "Mobile data use\nAverage monthly use per person (GB): 2016 = 2 | 2018 = 5 | 2020 = 9 | 2022 = 12 | 2024 = 15\nUse by activity in 2024 (%): Video = 60 | Social media = 20 | Other = 20",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "accurate-sentences",
+      "type": "mcq",
+      "skill_tag": "checking sentences against the data",
+      "variants": [
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Data use in 2024 was more than seven times that in 2016.",
+            "Data use fell between 2020 and 2024.",
+            "Social media was the largest activity.",
+            "Data use doubled between 2022 and 2024."
+          ],
+          "answer": "Data use in 2024 was more than seven times that in 2016.",
+          "explanation": "15 / 2 = 7.5.",
+          "passage": "Mobile data use\nAverage monthly use per person (GB): 2016 = 2 | 2018 = 5 | 2020 = 9 | 2022 = 12 | 2024 = 15\nUse by activity in 2024 (%): Video = 60 | Social media = 20 | Other = 20",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Video accounted for three times the share of social media.",
+            "Video and social media had the same share.",
+            "Other activities made up 40%.",
+            "Social media was the smallest category."
+          ],
+          "answer": "Video accounted for three times the share of social media.",
+          "explanation": "60% is three times 20%.",
+          "passage": "Mobile data use\nAverage monthly use per person (GB): 2016 = 2 | 2018 = 5 | 2020 = 9 | 2022 = 12 | 2024 = 15\nUse by activity in 2024 (%): Video = 60 | Social media = 20 | Other = 20",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Use rose by 3 GB between 2016 and 2018.",
+            "Use rose by 8 GB between 2016 and 2018.",
+            "Use fell by 3 GB.",
+            "Use stayed the same."
+          ],
+          "answer": "Use rose by 3 GB between 2016 and 2018.",
+          "explanation": "2 to 5 = +3.",
+          "passage": "Mobile data use\nAverage monthly use per person (GB): 2016 = 2 | 2018 = 5 | 2020 = 9 | 2022 = 12 | 2024 = 15\nUse by activity in 2024 (%): Video = 60 | Social media = 20 | Other = 20",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "good-overview",
+      "type": "mcq",
+      "skill_tag": "the overview",
+      "variants": [
+        {
+          "stem": "Best overview for the combined chart?",
+          "options": [
+            "Overall, data use rose steadily over the period, and most of it was spent on video.",
+            "In 2016 data use was 2 GB.",
+            "Video is the best use of data.",
+            "The chart shows data."
+          ],
+          "answer": "Overall, data use rose steadily over the period, and most of it was spent on video.",
+          "explanation": "Main trend and main feature, no numbers.",
+          "passage": "Mobile data use\nAverage monthly use per person (GB): 2016 = 2 | 2018 = 5 | 2020 = 9 | 2022 = 12 | 2024 = 15\nUse by activity in 2024 (%): Video = 60 | Social media = 20 | Other = 20",
+          "id": "a"
+        },
+        {
+          "stem": "An overview should contain:",
+          "options": [
+            "main trends, no detailed numbers",
+            "all numbers",
+            "your opinion",
+            "the reason for the change"
+          ],
+          "answer": "main trends, no detailed numbers",
+          "explanation": "General picture only.",
+          "id": "b"
+        },
+        {
+          "stem": "Without an overview, Task Achievement is usually limited to about:",
+          "options": [
+            "Band 5",
+            "Band 8",
+            "Band 9",
+            "Band 7"
+          ],
+          "answer": "Band 5",
+          "explanation": "No overview limits the score.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "language-fit",
+      "type": "fill",
+      "skill_tag": "proportion and trend language",
+      "variants": [
+        {
+          "stem": "Video ____ for 60% of all data use. (ONE WORD: verb)",
+          "answer": "accounted",
+          "accepted": [
+            "accounts"
+          ],
+          "explanation": "accounted for.",
+          "id": "a"
+        },
+        {
+          "stem": "Data use rose ____ 2 GB in 2016 to 15 GB in 2024. (ONE WORD)",
+          "answer": "from",
+          "explanation": "from...to.",
+          "id": "b"
+        },
+        {
+          "stem": "Use increased ____ 13 GB over the period. (ONE WORD)",
+          "answer": "by",
+          "explanation": "by shows the amount.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-59-65",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 59: the first sentence of a Task 2 introduction:",
+          "options": [
+            "paraphrases the question",
+            "copies the question",
+            "tells a story",
+            "gives a conclusion"
+          ],
+          "answer": "paraphrases the question",
+          "explanation": "Paraphrase.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 65: in Passage 3, a concession like \"I am not suggesting...\" can give:",
+          "options": [
+            "NO",
+            "YES",
+            "a heading",
+            "a number"
+          ],
+          "answer": "NO",
+          "explanation": "Often a NO answer.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 31: \"make up\" is used for:",
+          "options": [
+            "proportions",
+            "trends over time",
+            "maps",
+            "processes"
+          ],
+          "answer": "proportions",
+          "explanation": "Proportions.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

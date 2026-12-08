@@ -1,0 +1,453 @@
+{
+  "id": "day-67-speaking-full-test",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch10-full-sections",
+  "order": 4,
+  "day": 67,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "Speaking: the full test, all three parts",
+  "title_bn": "স্পিকিং: পূর্ণ পরীক্ষা, তিনটি অংশই",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary",
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "the-whole-test-in-11-to-14-minutes",
+      "kind": "rule",
+      "title": "The whole test in 11 to 14 minutes",
+      "body_md": "The Speaking test is a **face-to-face interview** (or a video call) with one examiner, **recorded**:\n\n- **Introduction and ID check** (1 minute): name, ID.\n- **Part 1** (4 to 5 minutes): familiar topics (home, work, study, hobbies).\n- **Part 2** (3 to 4 minutes): one-minute preparation, 1 to 2 minutes of speaking, 1 to 2 rounding-off questions.\n- **Part 3** (4 to 5 minutes): abstract questions linked to Part 2.\n\nNo mark is given for any single part: the examiner gives **one overall band** for each criterion at the end.",
+      "body_bn": "পুরো পরীক্ষা ১১-১৪ মিনিট; প্রতিটি মানদণ্ডে একটি করে নম্বর।"
+    },
+    {
+      "id": "what-the-four-criteria-mean",
+      "kind": "rule",
+      "title": "What the four criteria mean",
+      "body_md": "| Criterion | Band 6 | Band 7 | Band 8 |\n|---|---|---|---|\n| **Fluency and Coherence** | keeps going, some hesitation | speaks at length without effort; some hesitation to find words | speaks fluently; hesitation only for content |\n| **Lexical Resource** | adequate range, can paraphrase | flexible, some idiomatic language and collocations | wide, precise, natural |\n| **Grammatical Range and Accuracy** | mix of simple and complex, errors | range of complex structures; frequent error-free sentences | wide range, most sentences error-free |\n| **Pronunciation** | generally clear, some mispronunciation | easy to understand; features used effectively | easy to understand; sustained flexible features |\n\nEach criterion is **25%**. Your overall band is the **average**.",
+      "body_bn": "চারটি মানদণ্ড, প্রতিটি ২৫%।"
+    },
+    {
+      "id": "behaving-like-a-band-7-candidate",
+      "kind": "rule",
+      "title": "Behaving like a Band 7 candidate",
+      "body_md": "- **Start answering at once**: no long silence.\n- **Extend answers** in Part 1; **develop ideas** in Part 3; **fill two minutes** in Part 2.\n- **Use a range**: complex sentences, conditionals, modals, collocations.\n- **Stay natural**: no memorised speeches; the examiner asks follow-ups.\n- **Recover** from mistakes with a short correction.\n- **Eye contact and a calm voice**; the examiner is on your side.\n- **Do not ask** the examiner about your performance.",
+      "body_bn": "দ্রুত উত্তর শুরু; বাড়িয়ে বলুন; স্বাভাবিক থাকুন।"
+    },
+    {
+      "id": "how-to-practise-the-full-test",
+      "kind": "rule",
+      "title": "How to practise the full test",
+      "body_md": "1. Use **Practice → Speaking** or **Practice → Mocks** in this app for an **AI-marked estimate**.\n2. Record **all three parts** with your phone; listen and check against the four criteria.\n3. Mark yourself on **one criterion at a time** per listen: first fluency, then vocabulary, then grammar, then pronunciation.\n4. Keep an **error log** of repeated mistakes and fix **two per week**.\n5. Practise with a **friend** acting as the examiner at least once.",
+      "body_bn": "রেকর্ড করুন; একবারে একটি মানদণ্ড যাচাই করুন।"
+    },
+    {
+      "id": "what-costs-marks",
+      "kind": "mistake",
+      "title": "What costs marks",
+      "body_md": "- **Very short answers** in Part 1.\n- **Stopping early** in Part 2.\n- **Repeating the question** instead of answering.\n- **Memorised phrases** used in the wrong place.\n- **Silence** longer than a few seconds.\n- **Fast speech with poor clarity.** Clear is better than fast.",
+      "body_bn": "পরিষ্কার স্পষ্ট বলা দ্রুত বলার চেয়ে ভালো।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania's mock interview",
+      "blocks": [
+        {
+          "id": "part-1",
+          "kind": "example",
+          "title": "Part 1",
+          "body_md": "The examiner asks about her hometown and her work. Tania gives 3-sentence answers with a reason and an example each, and uses *used to* once."
+        },
+        {
+          "id": "parts-2-and-3",
+          "kind": "example",
+          "title": "Parts 2 and 3",
+          "body_md": "In Part 2 she tells a story about her grandmother for 1 minute 55 seconds. In Part 3 she develops answers about family changes with *nowadays* and a conditional."
+        },
+        {
+          "id": "the-feedback",
+          "kind": "tip",
+          "title": "The feedback",
+          "body_md": "The examiner (her friend) says: *natural, but add more idioms and watch the article mistakes.* Tania notes two goals for the week.",
+          "body_bn": "ফিডব্যাক থেকে দুটি লক্ষ্য ঠিক করুন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Rehearsed vs natural",
+      "blocks": [
+        {
+          "id": "rehearsed",
+          "kind": "mistake",
+          "title": "Rehearsed",
+          "body_md": "The learner memorises a perfect answer for *Describe a teacher* and delivers it at speed, regardless of the question. The examiner changes the angle and the learner struggles."
+        },
+        {
+          "id": "natural",
+          "kind": "rule",
+          "title": "Natural",
+          "body_md": "The learner has structures (Day 32: introduce, describe, story, why) and vocabulary chunks, then answers whatever the question is, in a real conversation.",
+          "body_bn": "কাঠামো মুখস্থ রাখুন, বক্তৃতা নয়।"
+        },
+        {
+          "id": "the-balance",
+          "kind": "rule",
+          "title": "The balance",
+          "body_md": "Memorise **frames and chunks**, not whole answers."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Describe the structure of the Speaking test and the four criteria",
+      "Behave like a Band 7 candidate through all three parts",
+      "Review a recording against the criteria"
+    ],
+    "warmup": {
+      "prompt": "Say your name and describe your job or study in two sentences. Then ask yourself: would an examiner hear a reason and a detail?",
+      "options": [],
+      "reveal": "If you gave only facts, add a reason: \"I work as a nurse, which I enjoy because I enjoy helping people.\""
+    },
+    "worked_example": {
+      "title": "Listening to yourself",
+      "task": "You record yourself and notice that you use \"good\" and \"very\" many times. Which criterion is affected and what do you do?",
+      "model": "Lexical Resource. Replace some with precise words (excellent, valuable, extremely) and collocations.",
+      "notes": [
+        "*good* and *very* are weak, general words.",
+        "The fix is to learn two replacements for each.",
+        "Check again in the next recording."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "How many marks does each Speaking criterion carry?",
+        "hint": "Four equal criteria.",
+        "answer": "25% each"
+      },
+      {
+        "prompt": "How long is Part 2 speaking?",
+        "hint": "One to two minutes.",
+        "answer": "1 to 2 minutes, after one minute of preparation."
+      },
+      {
+        "prompt": "You make a grammar slip. What do you do?",
+        "hint": "Self-correct quickly.",
+        "answer": "Correct yourself briefly and continue."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "criterion",
+        "back": "A standard used to judge performance.",
+        "bn": "মানদণ্ড"
+      },
+      {
+        "front": "descriptor",
+        "back": "A written description of what a band looks like.",
+        "bn": "বর্ণনা/ডেসক্রিপ্টর"
+      },
+      {
+        "front": "rounding-off question",
+        "back": "A short question after Part 2.",
+        "bn": "সমাপনী প্রশ্ন"
+      },
+      {
+        "front": "self-assess",
+        "back": "To judge your own performance.",
+        "bn": "নিজেকে মূল্যায়ন"
+      },
+      {
+        "front": "error log",
+        "back": "A list of your repeated mistakes.",
+        "bn": "ভুলের তালিকা"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Do a mini full test in one recording: (1) Part 1: answer \"What do you do?\" and \"Do you like your hometown?\" in 2 to 3 sentences each. (2) Part 2: speak for one minute about \"a place you like to visit\". (3) Part 3: answer \"Why do people travel?\" in four sentences. Then listen and mark yourself on fluency, vocabulary, grammar and pronunciation. For an AI estimate, use Practice, then Speaking.",
+      "prep_seconds": 0,
+      "target_seconds": 120,
+      "checklist": [
+        "You covered all three parts",
+        "You extended every answer",
+        "You used a range of structures and chunks",
+        "You listened and noted two things to fix"
+      ],
+      "model_answer": "Part 1: I work as an engineer, and I enjoy it because every day brings a new problem to solve. My hometown is a quiet place by the river, which I love, though there are few jobs. Part 2: I would like to talk about the riverside park near my house... Part 3: People travel for many reasons. Some want to relax, others want to experience different cultures, and many travel for work. That said, social media has also made travel more fashionable.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Full Speaking test: Part 1 (4-5 min), Part 2 (1 min prep + 1-2 min), Part 3 (4-5 min). Four criteria at 25% each. Extend, develop and fill two minutes; stay natural; record and review one criterion at a time.",
+      "rule_bn": "পূর্ণ স্পিকিং: পার্ট ১, ২, ৩; চার মানদণ্ড; রেকর্ড ও পর্যালোচনা।"
+    },
+    "hook": "Tomorrow in Language: topic words for environment and technology, the last big vocabulary set."
+  },
+  "question_groups": [
+    {
+      "id": "test-structure",
+      "type": "mcq",
+      "skill_tag": "the format",
+      "variants": [
+        {
+          "stem": "Which part has a one-minute preparation time?",
+          "options": [
+            "Part 2",
+            "Part 1",
+            "Part 3",
+            "None"
+          ],
+          "answer": "Part 2",
+          "explanation": "Part 2.",
+          "id": "a"
+        },
+        {
+          "stem": "Part 3 questions are usually:",
+          "options": [
+            "abstract and linked to Part 2",
+            "about your name",
+            "about your hobbies only",
+            "in Bangla"
+          ],
+          "answer": "abstract and linked to Part 2",
+          "explanation": "Abstract discussion.",
+          "id": "b"
+        },
+        {
+          "stem": "How is the Speaking mark decided?",
+          "options": [
+            "four criteria at 25% each",
+            "only by pronunciation",
+            "one mark per part",
+            "by the total words"
+          ],
+          "answer": "four criteria at 25% each",
+          "explanation": "Four criteria averaged.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "criteria",
+      "type": "mcq",
+      "skill_tag": "what each criterion tests",
+      "variants": [
+        {
+          "stem": "\"Speaking at length without noticeable effort\" refers to:",
+          "options": [
+            "Fluency and Coherence",
+            "Pronunciation",
+            "Grammar",
+            "Task Response"
+          ],
+          "answer": "Fluency and Coherence",
+          "explanation": "Fluency and Coherence.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Using collocations and some idiomatic language flexibly\" refers to:",
+          "options": [
+            "Lexical Resource",
+            "Pronunciation",
+            "Fluency",
+            "Grammar"
+          ],
+          "answer": "Lexical Resource",
+          "explanation": "Lexical Resource.",
+          "id": "b"
+        },
+        {
+          "stem": "\"A range of complex structures with frequent error-free sentences\" refers to:",
+          "options": [
+            "Grammatical Range and Accuracy",
+            "Pronunciation",
+            "Lexical Resource",
+            "Coherence"
+          ],
+          "answer": "Grammatical Range and Accuracy",
+          "explanation": "Grammar.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "behaviour",
+      "type": "mcq",
+      "skill_tag": "what Band 7 candidates do",
+      "variants": [
+        {
+          "stem": "In Part 1 a Band 7 candidate usually:",
+          "options": [
+            "extends answers with reasons and examples",
+            "answers with one word",
+            "asks questions",
+            "reads from notes"
+          ],
+          "answer": "extends answers with reasons and examples",
+          "explanation": "Extension.",
+          "id": "a"
+        },
+        {
+          "stem": "When the examiner asks something unexpected you should:",
+          "options": [
+            "answer naturally using your structures",
+            "recite a memorised speech",
+            "stay silent",
+            "change the topic"
+          ],
+          "answer": "answer naturally using your structures",
+          "explanation": "Be flexible.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is better?",
+          "options": [
+            "clear speech at a natural pace",
+            "very fast speech",
+            "whispering",
+            "shouting"
+          ],
+          "answer": "clear speech at a natural pace",
+          "explanation": "Clarity.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "self-assessment",
+      "type": "mcq",
+      "skill_tag": "reviewing your recording",
+      "variants": [
+        {
+          "stem": "The best way to review a recording is to:",
+          "options": [
+            "listen for one criterion at a time",
+            "listen once and forget",
+            "only count words",
+            "delete it"
+          ],
+          "answer": "listen for one criterion at a time",
+          "explanation": "Focus gives better feedback.",
+          "id": "a"
+        },
+        {
+          "stem": "What is an error log?",
+          "options": [
+            "a list of your repeated mistakes",
+            "a diary",
+            "a score sheet",
+            "a timetable"
+          ],
+          "answer": "a list of your repeated mistakes",
+          "explanation": "A record to fix.",
+          "id": "b"
+        },
+        {
+          "stem": "How many repeated errors should you try to fix per week?",
+          "options": [
+            "two or three",
+            "twenty",
+            "zero",
+            "all"
+          ],
+          "answer": "two or three",
+          "explanation": "Manageable goals.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fix-the-mistake",
+      "type": "mcq",
+      "skill_tag": "common slips",
+      "variants": [
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "I have lived here since 2015.",
+            "I live here since 2015.",
+            "I am living here since 2015.",
+            "I lived here since 2015."
+          ],
+          "answer": "I have lived here since 2015.",
+          "explanation": "since + present perfect.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "There are many people in my city.",
+            "There is many people in my city.",
+            "There have many people in my city.",
+            "They are many people in my city."
+          ],
+          "answer": "There are many people in my city.",
+          "explanation": "There are + plural.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "I am interested in music.",
+            "I am interested of music.",
+            "I am interesting in music.",
+            "I interested in music."
+          ],
+          "answer": "I am interested in music.",
+          "explanation": "interested in.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-60-66",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 60: Part 2 includes:",
+          "options": [
+            "one minute of notes and up to two minutes of speaking",
+            "ten minutes of speaking",
+            "no preparation",
+            "a written test"
+          ],
+          "answer": "one minute of notes and up to two minutes of speaking",
+          "explanation": "Prep and talk.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 66: an overview in Task 1 contains:",
+          "options": [
+            "no numbers",
+            "all numbers",
+            "opinions",
+            "reasons"
+          ],
+          "answer": "no numbers",
+          "explanation": "No numbers.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 59: a conclusion has:",
+          "options": [
+            "no new ideas",
+            "new examples",
+            "a story",
+            "a question"
+          ],
+          "answer": "no new ideas",
+          "explanation": "Restate and summarise.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

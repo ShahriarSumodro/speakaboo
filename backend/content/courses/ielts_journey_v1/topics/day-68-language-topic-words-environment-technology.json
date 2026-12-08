@@ -1,0 +1,434 @@
+{
+  "id": "day-68-language-topic-words-environment-technology",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch10-full-sections",
+  "order": 5,
+  "day": 68,
+  "kind": "lesson",
+  "skill": "vocabulary",
+  "title": "Language: topic words for the environment and technology",
+  "title_bn": "ভাষা: পরিবেশ ও প্রযুক্তির বিষয়ভিত্তিক শব্দ",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "the-two-most-modern-ielts-themes",
+      "kind": "rule",
+      "title": "The two most \"modern\" IELTS themes",
+      "body_md": "**Environment** (climate, pollution, energy, wildlife) and **technology** (the internet, artificial intelligence, automation, privacy) appear in Task 2, Speaking Part 3 and Reading texts every year. The ideas are familiar; the **precise vocabulary** is what lifts your band. Today you learn **topic chunks**, **cause-effect structures**, and **collocations** for both.",
+      "body_bn": "পরিবেশ ও প্রযুক্তি — সব পেপারে আসে।"
+    },
+    {
+      "id": "environment-vocabulary",
+      "kind": "rule",
+      "title": "Environment vocabulary",
+      "body_md": "- **climate change, global warming, greenhouse gases, carbon emissions, a carbon footprint, fossil fuels, renewable energy (solar, wind, hydro)**\n- **air / water / plastic pollution, deforestation, biodiversity, endangered species, habitat loss, extinction**\n- **to reduce / cut emissions, to switch to clean energy, to recycle, to conserve, to protect the environment, to take urgent action**\n- **sustainable development, environmentally friendly, eco-friendly, single-use plastic, waste management, a tipping point**\n\n*Burning fossil fuels releases greenhouse gases, which contribute to global warming.*",
+      "body_bn": "পরিবেশ-সম্পর্কিত শব্দগুচ্ছ।"
+    },
+    {
+      "id": "technology-vocabulary",
+      "kind": "rule",
+      "title": "Technology vocabulary",
+      "body_md": "- **artificial intelligence (AI), automation, a smartphone, an app, a digital device, the internet of things, cybersecurity, data protection, privacy**\n- **to be dependent on technology, to keep up with technological developments, to access information, to work remotely, to stream, to surf the internet**\n- **a breakthrough, cutting-edge technology, user-friendly, obsolete, to revolutionise, to be addicted to**\n- **the digital divide (the gap between people who have technology and those who do not)**\n\n*Automation may replace some jobs, but it also creates new ones.*",
+      "body_bn": "প্রযুক্তি-সম্পর্কিত শব্দগুচ্ছ।"
+    },
+    {
+      "id": "cause-effect-and-balance",
+      "kind": "rule",
+      "title": "Cause-effect and balance",
+      "body_md": "**Cause → effect**: *Deforestation leads to habitat loss, which causes species to become extinct.* / *As a result of rising emissions, global temperatures are increasing.*\n**Balance**: *While technology brings convenience, it also raises concerns about privacy.* / *Although renewable energy is expensive at first, it saves money in the long term.*\n**Hedging**: *Technology may widen the digital divide.* / *AI could transform healthcare.*\n**Solutions**: *Governments should introduce stricter regulations / invest in renewable energy / raise awareness.*",
+      "body_bn": "কারণ-ফল, ভারসাম্য ও সমাধান।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- *The pollution is increasing* is fine for a specific case; for general: *Pollution is increasing.*\n- *The technologies are changing life* → *Technology is changing life* (uncountable).\n- *Global warming is caused from cars.* → *caused by*.\n- *We must protect the nature.* → *protect nature* / *the natural environment*.\n- *climate change* is a **countable idea** but takes *no article*: *Climate change is...*\n- *I depend to my phone.* → *depend on*.",
+      "body_bn": "caused by; protect nature (the নয়); depend on।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's green sentences",
+      "blocks": [
+        {
+          "id": "cause-and-effect",
+          "kind": "example",
+          "title": "Cause and effect",
+          "body_md": "Rafi writes: *The burning of fossil fuels releases greenhouse gases, which contribute to global warming.* One sentence, three topic chunks, and a relative clause."
+        },
+        {
+          "id": "balance",
+          "kind": "example",
+          "title": "Balance",
+          "body_md": "He adds: *Although renewable energy requires heavy investment, it reduces emissions and saves money in the long term.*"
+        },
+        {
+          "id": "in-speaking",
+          "kind": "tip",
+          "title": "In Speaking",
+          "body_md": "For *Is technology making our lives better?* he says: *In many ways, yes, because it makes information easy to access, though we may become too dependent on it.*",
+          "body_bn": "বক্তৃতায়ও একই শব্দ।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "General vs precise",
+      "blocks": [
+        {
+          "id": "general",
+          "kind": "mistake",
+          "title": "General",
+          "body_md": "*The air is very bad and the weather is changing because of many things, so we should do something.*"
+        },
+        {
+          "id": "precise",
+          "kind": "rule",
+          "title": "Precise",
+          "body_md": "*Air pollution caused by vehicle emissions is worsening, and climate change is making extreme weather more frequent, so governments should invest in renewable energy.*",
+          "body_bn": "নির্দিষ্ট শব্দ = উচ্চ Lexical Resource।"
+        },
+        {
+          "id": "target",
+          "kind": "rule",
+          "title": "Target",
+          "body_md": "Use **six** of today's chunks in one paragraph."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use twenty environment and technology chunks accurately",
+      "Write cause-effect and balanced sentences about both themes",
+      "Avoid common article and preposition errors"
+    ],
+    "warmup": {
+      "prompt": "Say aloud one cause of pollution and one solution, using \"which\" or \"so\" to link them.",
+      "options": [],
+      "reveal": "For example: \"Cars release exhaust fumes, which pollute the air, so cities should invest in public transport.\""
+    },
+    "worked_example": {
+      "title": "A cause-effect-solution sentence",
+      "task": "Combine: \"Forests are cut down. Animals lose their homes. Governments should protect forests.\"",
+      "model": "Deforestation leads to habitat loss for many species, so governments should introduce stricter laws to protect forests.",
+      "notes": [
+        "*Deforestation leads to habitat loss* is cause and effect.",
+        "*so governments should...* gives a solution.",
+        "Topic chunks and formal verbs raise the band."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Choose: \"Global warming is caused (by / from) greenhouse gases.\"",
+        "hint": "Passive agent.",
+        "answer": "by"
+      },
+      {
+        "prompt": "Fix: \"The technologies are changing our life.\"",
+        "hint": "Uncountable noun.",
+        "answer": "Technology is changing our lives."
+      },
+      {
+        "prompt": "Complete: \"We should switch to ____ energy such as solar and wind.\" (renewable/rare)",
+        "hint": "Clean sources.",
+        "answer": "renewable"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "renewable energy",
+        "back": "Energy from sources that do not run out.",
+        "bn": "নবায়নযোগ্য শক্তি"
+      },
+      {
+        "front": "carbon footprint",
+        "back": "The amount of carbon dioxide a person or company produces.",
+        "bn": "কার্বন পদচিহ্ন"
+      },
+      {
+        "front": "biodiversity",
+        "back": "The variety of plant and animal life.",
+        "bn": "জীববৈচিত্র্য"
+      },
+      {
+        "front": "automation",
+        "back": "Using machines to do work humans did.",
+        "bn": "স্বয়ংক্রিয়করণ"
+      },
+      {
+        "front": "the digital divide",
+        "back": "The gap between those with and without technology.",
+        "bn": "ডিজিটাল বিভাজন"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write four sentences (one on a cause, one on an effect, one balanced with although/while, one with a solution) about either the environment or technology. Use at least six chunks from today.",
+      "min_words": 45,
+      "checklist": [
+        "You wrote cause, effect, a balanced sentence and a solution",
+        "You used six topic chunks",
+        "Your sentences are accurate"
+      ],
+      "model_answer": "Burning fossil fuels releases greenhouse gases, which contribute to global warming. As a result, extreme weather is becoming more frequent in many regions. Although renewable energy requires heavy investment, it reduces emissions and saves money in the long term. Governments should therefore invest in solar and wind power and raise awareness of sustainable living.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Environment and technology: learn chunks (renewable energy, carbon footprint, biodiversity, automation, the digital divide); technology is uncountable; caused by; depend on; cause-effect and balance with although/while.",
+      "rule_bn": "পরিবেশ ও প্রযুক্তি: chunk; technology অগণনীয়; caused by; depend on।"
+    },
+    "hook": "Tomorrow is a Mixed day on the Environment and technology, in all four skills."
+  },
+  "question_groups": [
+    {
+      "id": "environment-meaning",
+      "type": "mcq",
+      "skill_tag": "environment vocabulary",
+      "variants": [
+        {
+          "stem": "\"Biodiversity\" means:",
+          "options": [
+            "the variety of living things",
+            "a type of fuel",
+            "a city",
+            "a law"
+          ],
+          "answer": "the variety of living things",
+          "explanation": "Variety of life.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Renewable energy\" comes from:",
+          "options": [
+            "sources that do not run out",
+            "coal only",
+            "oil only",
+            "a battery"
+          ],
+          "answer": "sources that do not run out",
+          "explanation": "Sun, wind, water.",
+          "id": "b"
+        },
+        {
+          "stem": "\"A carbon footprint\" is:",
+          "options": [
+            "the CO2 a person or company produces",
+            "a mark on the ground",
+            "a type of shoe",
+            "a tax"
+          ],
+          "answer": "the CO2 a person or company produces",
+          "explanation": "Amount of carbon emitted.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "technology-meaning",
+      "type": "mcq",
+      "skill_tag": "technology vocabulary",
+      "variants": [
+        {
+          "stem": "\"Automation\" means:",
+          "options": [
+            "machines doing work humans did",
+            "a type of car",
+            "a keyboard",
+            "a classroom"
+          ],
+          "answer": "machines doing work humans did",
+          "explanation": "Machines replace human tasks.",
+          "id": "a"
+        },
+        {
+          "stem": "\"The digital divide\" is:",
+          "options": [
+            "the gap between people with and without technology",
+            "a type of screen",
+            "a split in code",
+            "a software"
+          ],
+          "answer": "the gap between people with and without technology",
+          "explanation": "Unequal access.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Cutting-edge technology\" is:",
+          "options": [
+            "the most advanced",
+            "old",
+            "cheap",
+            "broken"
+          ],
+          "answer": "the most advanced",
+          "explanation": "At the front of development.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "collocations",
+      "type": "fill",
+      "skill_tag": "environment and technology chunks",
+      "variants": [
+        {
+          "stem": "Governments should invest in ____ energy such as solar and wind. (ONE WORD)",
+          "answer": "renewable",
+          "accepted": [
+            "clean"
+          ],
+          "explanation": "renewable energy.",
+          "id": "a"
+        },
+        {
+          "stem": "Many people are dependent ____ technology. (ONE WORD)",
+          "answer": "on",
+          "explanation": "dependent on.",
+          "id": "b"
+        },
+        {
+          "stem": "Global warming is caused ____ greenhouse gases. (ONE WORD)",
+          "answer": "by",
+          "explanation": "caused by.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "cause-effect-links",
+      "type": "mcq",
+      "skill_tag": "linking cause and effect",
+      "variants": [
+        {
+          "stem": "Which is best? \"Deforestation ____ habitat loss.\"",
+          "options": [
+            "leads to",
+            "leads on",
+            "makes of",
+            "goes to"
+          ],
+          "answer": "leads to",
+          "explanation": "leads to.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is best? \"____ rising emissions, temperatures are increasing.\"",
+          "options": [
+            "As a result of",
+            "In spite",
+            "Because",
+            "Although"
+          ],
+          "answer": "As a result of",
+          "explanation": "As a result of + noun.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is best? \"Renewable energy is expensive at first; ____, it saves money later.\"",
+          "options": [
+            "however",
+            "because",
+            "so",
+            "moreover"
+          ],
+          "answer": "however",
+          "explanation": "Contrast.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "error-correction",
+      "type": "mcq",
+      "skill_tag": "common errors",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Technology is changing our lives.",
+            "The technologies are changing our lives.",
+            "Technologies is changing our life.",
+            "Technology are changing lives."
+          ],
+          "answer": "Technology is changing our lives.",
+          "explanation": "Technology is uncountable.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "We must protect nature.",
+            "We must protect the nature.",
+            "We must protecting nature.",
+            "We must to protect nature."
+          ],
+          "answer": "We must protect nature.",
+          "explanation": "protect nature (no the).",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Climate change is a serious problem.",
+            "The climate change is a serious problem.",
+            "A climate change is serious.",
+            "Climate changes is serious."
+          ],
+          "answer": "Climate change is a serious problem.",
+          "explanation": "No article, singular.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-61-67",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 61: \"homework\" is:",
+          "options": [
+            "uncountable",
+            "countable",
+            "a verb",
+            "plural"
+          ],
+          "answer": "uncountable",
+          "explanation": "No plural.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 67: each Speaking criterion carries:",
+          "options": [
+            "25%",
+            "50%",
+            "10%",
+            "100%"
+          ],
+          "answer": "25%",
+          "explanation": "Four equal criteria.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 66: how many words should Task 1 have at least?",
+          "options": [
+            "150",
+            "250",
+            "100",
+            "400"
+          ],
+          "answer": "150",
+          "explanation": "150.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "id": "day-70-checkpoint-10",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch10-full-sections",
+  "order": 7,
+  "day": 70,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 10: Part 5 (Speed and stamina) complete",
+  "title_bn": "চেকপয়েন্ট ১০: পার্ট ৫ (গতি ও ধৈর্য) সম্পন্ন",
+  "estimated_minutes": 50,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-a-bigger-mini-mock-for-the-end-of-part-5",
+      "kind": "rule",
+      "title": "Today: a bigger mini-mock for the end of Part 5",
+      "body_md": "You have finished **Part 5: Speed and stamina** (Days 57 to 70). This checkpoint is a **longer mini-mock with 10 groups**, covering all four skills, from Chapter 10 and key earlier skills. Do it **with a timer**: aim for **about 40 minutes** in one sitting, as in a real test day. Then record how you felt at the end: **did your attention drop?**\n\nTarget **70%**.",
+      "body_bn": "এটি একটি বড় মিনি-মক; ৪০ মিনিট সময় ধরে করুন।"
+    },
+    {
+      "id": "part-5-in-twelve-lines",
+      "kind": "rule",
+      "title": "Part 5 in twelve lines",
+      "body_md": "1. **Timed Listening**: one routine; aim for 18+ in Sections 1-2; 14+ in Sections 3-4.\n2. **Sections 3-4**: speakers and decisions; headings and signposts; write exact spelled words.\n3. **Timed Reading**: about 20 minutes per passage; skim 3 minutes; easy question types first; 90-second rule.\n4. **Passages 2-3**: separate the writer from others; inference must be supported.\n5. **Task 1 in 20 minutes**: plan 2 min; intro, overview (no numbers), two details; 170-190 words.\n6. **Task 2**: paraphrase + position; restate + summarise; no new ideas.\n7. **Full Speaking test**: four criteria at 25%; extend, develop, fill two minutes.\n8. **Full Part 2**: one minute of keywords; two-minute map.\n9. **Topic words**: education, work, environment, technology; chunks and word families.\n10. **Uncountables**: homework, knowledge, information, technology.\n11. **Balanced language**: although, while, on the one hand.\n12. **Stamina**: sit upright, use the pause, stay precise to the end.",
+      "body_bn": "পার্ট ৫-এর বারোটি মূল সূত্র।"
+    },
+    {
+      "id": "what-comes-next",
+      "kind": "tip",
+      "title": "What comes next",
+      "body_md": "Part 6, **Mastery**, begins on Day 71 with **your weakness week**: the course turns to **your own mistakes**. Day 71 shows you how to analyse your errors. The week ends with a checkpoint, then **From 6 to 7**, then **Exam Week**.",
+      "body_bn": "পার্ট ৬: নিজের ভুল সারানোর সপ্তাহ।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's test-day rehearsal",
+      "blocks": [
+        {
+          "id": "rehearsal",
+          "kind": "example",
+          "title": "Rehearsal",
+          "body_md": "Rafi does the checkpoint in one sitting with a timer. He finishes with five minutes to spare, but notices his handwriting becomes rushed in the last section."
+        },
+        {
+          "id": "what-he-learns",
+          "kind": "tip",
+          "title": "What he learns",
+          "body_md": "He decides to practise **writing neatly under pressure**, because illegible answers can be marked wrong.",
+          "body_bn": "চাপের মধ্যেও পরিষ্কার হাতের লেখা।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Hoping vs rehearsing",
+      "blocks": [
+        {
+          "id": "hoping",
+          "kind": "mistake",
+          "title": "Hoping",
+          "body_md": "A learner studies methods but never sits a full test. On exam day, stamina fades in the last section."
+        },
+        {
+          "id": "rehearsing",
+          "kind": "rule",
+          "title": "Rehearsing",
+          "body_md": "A learner does a full timed sitting, notices the weak point, and fixes it.",
+          "body_bn": "পূর্ণ সময়ে অনুশীলন করে দুর্বলতা চিনুন।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Complete a mixed mini-mock under time conditions",
+      "Notice where your attention drops",
+      "Speak for two minutes about a topic with one minute of notes"
+    ],
+    "warmup": {
+      "prompt": "Before you start, sit upright, take three slow breaths and set a timer for 40 minutes. What is your plan for the first five minutes?",
+      "options": [],
+      "reveal": "Start with Listening-style tasks while your attention is fresh, use pauses to predict, and keep a steady pace."
+    },
+    "worked_example": {
+      "title": "A post-test review",
+      "task": "After the mock you got 7 of 11 groups right. Plan your review.",
+      "model": "Sort the 4 wrong groups by skill, open the matching day for each, redo its guided steps, and retry those groups in 48 hours.",
+      "notes": [
+        "Sorting by skill shows patterns.",
+        "Guided steps rebuild the skill.",
+        "Retrying later uses spaced repetition."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "How long should Reading Passage 1 take?",
+        "hint": "Part of the 60 minutes.",
+        "answer": "17 to 20 minutes"
+      },
+      {
+        "prompt": "What is the first thing to write if time is short in Task 1?",
+        "hint": "Essential element.",
+        "answer": "The overview"
+      },
+      {
+        "prompt": "Where does your concentration usually drop in Listening?",
+        "hint": "Near the end.",
+        "answer": "After about 18 to 25 minutes"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "rehearsal",
+        "back": "A practice run before the real event.",
+        "bn": "মহড়া"
+      },
+      {
+        "front": "mock",
+        "back": "A practice test.",
+        "bn": "অনুশীলন পরীক্ষা"
+      },
+      {
+        "front": "stamina",
+        "back": "The ability to keep going.",
+        "bn": "ধৈর্য"
+      },
+      {
+        "front": "legible",
+        "back": "Clear enough to read.",
+        "bn": "পাঠযোগ্য"
+      },
+      {
+        "front": "mastery",
+        "back": "Great skill in something.",
+        "bn": "দক্ষতা/আয়ত্ত"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part2",
+      "prompt": "Part 2 with one minute of notes. Cue card: \"Describe a time when you had to work hard to achieve something. Say what you did, why it was difficult, how you felt, and explain what you learnt.\" Speak for up to two minutes.",
+      "prep_seconds": 60,
+      "target_seconds": 110,
+      "checklist": [
+        "You made keyword notes first",
+        "You followed the two-minute map",
+        "You told one specific story in the past",
+        "You said what you learnt"
+      ],
+      "model_answer": "I would like to talk about the time I prepared for my university admission test. It was difficult because I had only three months and I was also working part-time. I remember once, when I felt like giving up, my teacher told me to study just one hour at a time. I followed that advice and, in the end, I passed. What I learnt is that steady effort is more powerful than panic.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Part 5 summary: speed and stamina come from routines you have rehearsed under time pressure; practise in full sittings, protect easy marks, and fix the weak point you notice.",
+      "rule_bn": "পার্ট ৫: সময়ের চাপে রুটিন অনুশীলন; পূর্ণ সিটিং; দুর্বল জায়গা সারান।"
+    },
+    "hook": "Part 6, Mastery, begins on Day 71: your weakness week starts with analysing your own mistakes."
+  },
+  "question_groups": [
+    {
+      "id": "mock-section3",
+      "type": "mcq",
+      "skill_tag": "listening: Section 3",
+      "variants": [
+        {
+          "stem": "What does the student change about the presentation topic?",
+          "options": [
+            "From wind to solar",
+            "From solar to wind",
+            "From costs to history",
+            "Nothing"
+          ],
+          "answer": "From wind to solar",
+          "explanation": "He moves to solar.",
+          "audio_script": "Student: Dr Ahmed, I wanted to ask about my presentation. I was going to talk about wind farms, but I think solar power might be easier to explain. Tutor: Solar is a good choice, though a lot of students pick it. Why not compare the two? Student: That would take longer than ten minutes. Tutor: You are right. In that case, focus on solar, and add one slide about costs. Student: All right. Should I send you the slides beforehand? Tutor: Yes, by Thursday the ninth, please.",
+          "id": "a"
+        },
+        {
+          "stem": "Why does the tutor reject comparing the two?",
+          "options": [
+            "It would take too long",
+            "It is too easy",
+            "It is not allowed",
+            "The student refuses"
+          ],
+          "answer": "It would take too long",
+          "explanation": "More than ten minutes.",
+          "audio_script": "Student: Dr Ahmed, I wanted to ask about my presentation. I was going to talk about wind farms, but I think solar power might be easier to explain. Tutor: Solar is a good choice, though a lot of students pick it. Why not compare the two? Student: That would take longer than ten minutes. Tutor: You are right. In that case, focus on solar, and add one slide about costs. Student: All right. Should I send you the slides beforehand? Tutor: Yes, by Thursday the ninth, please.",
+          "id": "b"
+        },
+        {
+          "stem": "What extra slide will the student add?",
+          "options": [
+            "One about costs",
+            "One about wind",
+            "One about history",
+            "One about the tutor"
+          ],
+          "answer": "One about costs",
+          "explanation": "One slide about costs.",
+          "audio_script": "Student: Dr Ahmed, I wanted to ask about my presentation. I was going to talk about wind farms, but I think solar power might be easier to explain. Tutor: Solar is a good choice, though a lot of students pick it. Why not compare the two? Student: That would take longer than ten minutes. Tutor: You are right. In that case, focus on solar, and add one slide about costs. Student: All right. Should I send you the slides beforehand? Tutor: Yes, by Thursday the ninth, please.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-section3-notes",
+      "type": "fill",
+      "skill_tag": "listening: Section 3 details",
+      "variants": [
+        {
+          "stem": "Listen. Topic: ____ power (ONE WORD)",
+          "answer": "solar",
+          "explanation": "The focus is solar.",
+          "passage": "Presentation notes\nTopic: ____ power\nExtra slide about: ____\nSlides to be sent by Thursday the ____",
+          "audio_script": "Student: Dr Ahmed, I wanted to ask about my presentation. I was going to talk about wind farms, but I think solar power might be easier to explain. Tutor: Solar is a good choice, though a lot of students pick it. Why not compare the two? Student: That would take longer than ten minutes. Tutor: You are right. In that case, focus on solar, and add one slide about costs. Student: All right. Should I send you the slides beforehand? Tutor: Yes, by Thursday the ninth, please.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Extra slide about: ____ (ONE WORD)",
+          "answer": "costs",
+          "accepted": [
+            "cost"
+          ],
+          "explanation": "One slide about costs.",
+          "passage": "Presentation notes\nTopic: ____ power\nExtra slide about: ____\nSlides to be sent by Thursday the ____",
+          "audio_script": "Student: Dr Ahmed, I wanted to ask about my presentation. I was going to talk about wind farms, but I think solar power might be easier to explain. Tutor: Solar is a good choice, though a lot of students pick it. Why not compare the two? Student: That would take longer than ten minutes. Tutor: You are right. In that case, focus on solar, and add one slide about costs. Student: All right. Should I send you the slides beforehand? Tutor: Yes, by Thursday the ninth, please.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Slides to be sent by Thursday the ____ (A NUMBER)",
+          "answer": "9",
+          "accepted": [
+            "ninth",
+            "9th",
+            "nine"
+          ],
+          "explanation": "The ninth.",
+          "passage": "Presentation notes\nTopic: ____ power\nExtra slide about: ____\nSlides to be sent by Thursday the ____",
+          "audio_script": "Student: Dr Ahmed, I wanted to ask about my presentation. I was going to talk about wind farms, but I think solar power might be easier to explain. Tutor: Solar is a good choice, though a lot of students pick it. Why not compare the two? Student: That would take longer than ten minutes. Tutor: You are right. In that case, focus on solar, and add one slide about costs. Student: All right. Should I send you the slides beforehand? Tutor: Yes, by Thursday the ninth, please.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-section4",
+      "type": "fill",
+      "skill_tag": "listening: Section 4 notes",
+      "variants": [
+        {
+          "stem": "Listen. Vegetables near homes reduce ____ emissions (ONE WORD)",
+          "answer": "transport",
+          "explanation": "Reduces transport emissions.",
+          "passage": "Lecture notes: Urban gardens\n- Benefit 1: vegetables near homes reduce ____ emissions\n- Benefit 2: gardens help to ____ the air\n- Challenge: city ____ may contain pollution",
+          "audio_script": "Today I want to look at urban gardens. In many cities, residents are turning rooftops and empty plots into small farms. There are three main benefits. First, fresh vegetables are available within walking distance, which reduces transport emissions. Second, gardens cool the surrounding air, so they help to reduce the heat of the city. Third, the gardens bring neighbours together. However, there are challenges: soil in cities may contain pollution, so it must be tested before planting, and many gardens depend on volunteers, who may leave.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Gardens help to ____ the air (ONE WORD)",
+          "answer": "cool",
+          "explanation": "Gardens cool the surrounding air.",
+          "passage": "Lecture notes: Urban gardens\n- Benefit 1: vegetables near homes reduce ____ emissions\n- Benefit 2: gardens help to ____ the air\n- Challenge: city ____ may contain pollution",
+          "audio_script": "Today I want to look at urban gardens. In many cities, residents are turning rooftops and empty plots into small farms. There are three main benefits. First, fresh vegetables are available within walking distance, which reduces transport emissions. Second, gardens cool the surrounding air, so they help to reduce the heat of the city. Third, the gardens bring neighbours together. However, there are challenges: soil in cities may contain pollution, so it must be tested before planting, and many gardens depend on volunteers, who may leave.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. City ____ may contain pollution (ONE WORD)",
+          "answer": "soil",
+          "explanation": "Soil in cities may contain pollution.",
+          "passage": "Lecture notes: Urban gardens\n- Benefit 1: vegetables near homes reduce ____ emissions\n- Benefit 2: gardens help to ____ the air\n- Challenge: city ____ may contain pollution",
+          "audio_script": "Today I want to look at urban gardens. In many cities, residents are turning rooftops and empty plots into small farms. There are three main benefits. First, fresh vegetables are available within walking distance, which reduces transport emissions. Second, gardens cool the surrounding air, so they help to reduce the heat of the city. Third, the gardens bring neighbours together. However, there are challenges: soil in cities may contain pollution, so it must be tested before planting, and many gardens depend on volunteers, who may leave.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-headings",
+      "type": "mcq",
+      "skill_tag": "reading: matching headings",
+      "variants": [
+        {
+          "stem": "Which heading fits Paragraph A?",
+          "options": [
+            "A route that depends on personal knowledge",
+            "The decline of one service and the rise of another",
+            "A new social role for delivery staff",
+            "How email works",
+            "Why people dislike shopping online",
+            "The cost of running a post office"
+          ],
+          "answer": "A route that depends on personal knowledge",
+          "explanation": "A postman who knows every resident.",
+          "passage": "The Last Letter Carriers\n\nParagraph A. In the village of Hartley, the postman still walks his rounds with a leather bag, delivering letters that few people send. His route covers twelve kilometres, and he knows every resident by name.\n\nParagraph B. Postal services around the world have seen a steep fall in letters over the past two decades, as email and messaging apps have replaced them. Yet parcel deliveries, driven by online shopping, have grown rapidly.\n\nParagraph C. Some postal workers have adapted by offering new services, such as checking on elderly residents who live alone. A pilot scheme in one region found that people who received these visits felt less lonely.\n\nHeadings: i A route that depends on personal knowledge; ii The decline of one service and the rise of another; iii A new social role for delivery staff; iv How email works; v Why people dislike shopping online; vi The cost of running a post office.",
+          "id": "a"
+        },
+        {
+          "stem": "Which heading fits Paragraph B?",
+          "options": [
+            "A route that depends on personal knowledge",
+            "The decline of one service and the rise of another",
+            "A new social role for delivery staff",
+            "How email works",
+            "Why people dislike shopping online",
+            "The cost of running a post office"
+          ],
+          "answer": "The decline of one service and the rise of another",
+          "explanation": "Letters fall, parcels grow.",
+          "passage": "The Last Letter Carriers\n\nParagraph A. In the village of Hartley, the postman still walks his rounds with a leather bag, delivering letters that few people send. His route covers twelve kilometres, and he knows every resident by name.\n\nParagraph B. Postal services around the world have seen a steep fall in letters over the past two decades, as email and messaging apps have replaced them. Yet parcel deliveries, driven by online shopping, have grown rapidly.\n\nParagraph C. Some postal workers have adapted by offering new services, such as checking on elderly residents who live alone. A pilot scheme in one region found that people who received these visits felt less lonely.\n\nHeadings: i A route that depends on personal knowledge; ii The decline of one service and the rise of another; iii A new social role for delivery staff; iv How email works; v Why people dislike shopping online; vi The cost of running a post office.",
+          "id": "b"
+        },
+        {
+          "stem": "Which heading fits Paragraph C?",
+          "options": [
+            "A route that depends on personal knowledge",
+            "The decline of one service and the rise of another",
+            "A new social role for delivery staff",
+            "How email works",
+            "Why people dislike shopping online",
+            "The cost of running a post office"
+          ],
+          "answer": "A new social role for delivery staff",
+          "explanation": "Visiting lonely elderly residents.",
+          "passage": "The Last Letter Carriers\n\nParagraph A. In the village of Hartley, the postman still walks his rounds with a leather bag, delivering letters that few people send. His route covers twelve kilometres, and he knows every resident by name.\n\nParagraph B. Postal services around the world have seen a steep fall in letters over the past two decades, as email and messaging apps have replaced them. Yet parcel deliveries, driven by online shopping, have grown rapidly.\n\nParagraph C. Some postal workers have adapted by offering new services, such as checking on elderly residents who live alone. A pilot scheme in one region found that people who received these visits felt less lonely.\n\nHeadings: i A route that depends on personal knowledge; ii The decline of one service and the rise of another; iii A new social role for delivery staff; iv How email works; v Why people dislike shopping online; vi The cost of running a post office.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-reading-time",
+      "type": "mcq",
+      "skill_tag": "reading: time and method",
+      "variants": [
+        {
+          "stem": "How long should one Reading passage take?",
+          "options": [
+            "about 20 minutes",
+            "45 minutes",
+            "5 minutes",
+            "30 minutes"
+          ],
+          "answer": "about 20 minutes",
+          "explanation": "About a third of the hour.",
+          "id": "a"
+        },
+        {
+          "stem": "A question takes more than 90 seconds. You:",
+          "options": [
+            "mark it and move on",
+            "stay until you find it",
+            "stop the test",
+            "skip the passage"
+          ],
+          "answer": "mark it and move on",
+          "explanation": "Protect time.",
+          "id": "b"
+        },
+        {
+          "stem": "In the last minutes of Reading you:",
+          "options": [
+            "fill every blank",
+            "stop writing",
+            "start again",
+            "check nothing"
+          ],
+          "answer": "fill every blank",
+          "explanation": "No penalty.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-task1",
+      "type": "mcq",
+      "skill_tag": "writing: Task 1",
+      "variants": [
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Steps fell as age increased.",
+            "Steps rose as age increased.",
+            "The 40-49 group walked most.",
+            "The 60+ group walked 8 thousand."
+          ],
+          "answer": "Steps fell as age increased.",
+          "explanation": "9, 8, 6, 5, 4: a steady fall.",
+          "passage": "Average daily steps (thousands)\nAge 20-29 = 9 | Age 30-39 = 8 | Age 40-49 = 6 | Age 50-59 = 5 | Age 60+ = 4",
+          "id": "a"
+        },
+        {
+          "stem": "Best overview?",
+          "options": [
+            "Overall, daily steps fell steadily with age, with the youngest group walking over twice as much as the oldest.",
+            "People walk.",
+            "Age 20-29 walked 9 thousand.",
+            "The table shows steps."
+          ],
+          "answer": "Overall, daily steps fell steadily with age, with the youngest group walking over twice as much as the oldest.",
+          "explanation": "Trend and comparison, no detail numbers.",
+          "passage": "Average daily steps (thousands)\nAge 20-29 = 9 | Age 30-39 = 8 | Age 40-49 = 6 | Age 50-59 = 5 | Age 60+ = 4",
+          "id": "b"
+        },
+        {
+          "stem": "How many words minimum for Task 1?",
+          "options": [
+            "150",
+            "250",
+            "100",
+            "300"
+          ],
+          "answer": "150",
+          "explanation": "150.",
+          "passage": "Average daily steps (thousands)\nAge 20-29 = 9 | Age 30-39 = 8 | Age 40-49 = 6 | Age 50-59 = 5 | Age 60+ = 4",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-task2",
+      "type": "mcq",
+      "skill_tag": "writing: Task 2",
+      "variants": [
+        {
+          "stem": "A good introduction has:",
+          "options": [
+            "a paraphrase and a position",
+            "a story",
+            "a conclusion",
+            "a quotation only"
+          ],
+          "answer": "a paraphrase and a position",
+          "explanation": "Two sentences.",
+          "id": "a"
+        },
+        {
+          "stem": "A conclusion should:",
+          "options": [
+            "restate and summarise with no new ideas",
+            "add a new example",
+            "ask a question",
+            "be omitted"
+          ],
+          "answer": "restate and summarise with no new ideas",
+          "explanation": "No new ideas.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Discuss both views and give your opinion\" needs:",
+          "options": [
+            "both views and your own opinion",
+            "only your opinion",
+            "only one view",
+            "a list"
+          ],
+          "answer": "both views and your own opinion",
+          "explanation": "All parts.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-speaking",
+      "type": "mcq",
+      "skill_tag": "speaking: full test",
+      "variants": [
+        {
+          "stem": "How many criteria are marked in Speaking?",
+          "options": [
+            "four",
+            "two",
+            "six",
+            "one"
+          ],
+          "answer": "four",
+          "explanation": "Four.",
+          "id": "a"
+        },
+        {
+          "stem": "Part 2 has:",
+          "options": [
+            "one minute of preparation and up to two minutes of speaking",
+            "no preparation",
+            "ten minutes",
+            "a written test"
+          ],
+          "answer": "one minute of preparation and up to two minutes of speaking",
+          "explanation": "Prep and talk.",
+          "id": "b"
+        },
+        {
+          "stem": "In Part 3 you should:",
+          "options": [
+            "develop ideas with reasons and examples",
+            "answer in one word",
+            "ask the examiner",
+            "repeat the question"
+          ],
+          "answer": "develop ideas with reasons and examples",
+          "explanation": "Develop.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-vocabulary",
+      "type": "mcq",
+      "skill_tag": "vocabulary: four themes",
+      "variants": [
+        {
+          "stem": "\"Renewable energy\" comes from:",
+          "options": [
+            "sources that do not run out",
+            "coal",
+            "oil",
+            "gas only"
+          ],
+          "answer": "sources that do not run out",
+          "explanation": "Sun, wind, water.",
+          "id": "a"
+        },
+        {
+          "stem": "\"A stable income\" is:",
+          "options": [
+            "regular and reliable earnings",
+            "a very big salary",
+            "free money",
+            "a debt"
+          ],
+          "answer": "regular and reliable earnings",
+          "explanation": "Reliable.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Automation\" is:",
+          "options": [
+            "machines doing work humans did",
+            "a type of car",
+            "a classroom",
+            "a hobby"
+          ],
+          "answer": "machines doing work humans did",
+          "explanation": "Machines replace tasks.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-grammar",
+      "type": "mcq",
+      "skill_tag": "grammar: uncountables and agreement",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "The information is useful.",
+            "The informations are useful.",
+            "The information are useful.",
+            "The informations is useful."
+          ],
+          "answer": "The information is useful.",
+          "explanation": "Singular uncountable.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "The number of students is rising.",
+            "The number of students are rising.",
+            "The numbers of student is rising.",
+            "The number student is rising."
+          ],
+          "answer": "The number of students is rising.",
+          "explanation": "The number = singular.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Technology is changing our lives.",
+            "The technologies are changing our life.",
+            "Technologies is changing lives.",
+            "Technology are changing."
+          ],
+          "answer": "Technology is changing our lives.",
+          "explanation": "Technology = uncountable.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}
