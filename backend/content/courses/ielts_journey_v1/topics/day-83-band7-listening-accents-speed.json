@@ -1,0 +1,440 @@
+{
+  "id": "day-83-band7-listening-accents-speed",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch12-from-6-to-7",
+  "order": 6,
+  "day": 83,
+  "kind": "lesson",
+  "skill": "listening",
+  "title": "From 6 to 7: Listening at speed, accents and complex tasks",
+  "title_bn": "৬ থেকে ৭: দ্রুত গতি, উচ্চারণভঙ্গি ও জটিল কাজে লিসেনিং",
+  "estimated_minutes": 50,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "what-the-last-mark-in-listening-needs",
+      "kind": "rule",
+      "title": "What the last mark in Listening needs",
+      "body_md": "Band 6 Listening is about **23 to 25** correct of 40; Band 7 needs **30 to 32**. The extra marks come from:\n\n1. **Fast speakers** and **different accents**.\n2. **Complex tasks**: plan/map labelling, flow-charts, matching.\n3. **Distractors in Sections 3 and 4**.\n4. **Numbers and spelling** under speed.\n5. **Concentration** over 30 minutes.\n\nBand 7 comes from **exposure and routine**, not from tricks.",
+      "body_bn": "ব্যান্ড ৭: ৩০-৩২ নম্বর; গতি, উচ্চারণভঙ্গি ও জটিল কাজ।"
+    },
+    {
+      "id": "accents-and-speed",
+      "kind": "rule",
+      "title": "Accents and speed",
+      "body_md": "IELTS recordings use speakers with **British, Australian, New Zealand, American and Canadian** accents. The most common differences:\n\n- **Vowels**: *bath* and *dance* (a long vowel in British English, a short one in American); **t** in *water*, *better* sounds like **d** in American English.\n- **Linking**: *what do you* → *whaddya*; *going to* → *gonna*.\n- **Australian**: *day* sounds like *die*; *no* like *now*; rising intonation at the end of statements.\n\nTraining: **listen daily to varied speakers** (podcasts, news, lectures) for 20 minutes, with **subtitles off** after a first listen. Use **dictation** of 30 seconds a day.",
+      "body_bn": "প্রতিদিন বিভিন্ন উচ্চারণভঙ্গির বক্তা শুনুন।"
+    },
+    {
+      "id": "plan-flow-chart-and-matching-tasks",
+      "kind": "rule",
+      "title": "Plan, flow-chart and matching tasks",
+      "body_md": "- **Plan / map**: orient first, follow the route (Day 22), note **corrections**.\n- **Flow-chart**: it is a **process in order**; predict the **word type** for each box; listen for the **sequence words** (*first, next, then, finally*).\n- **Matching**: the options are used in the order of the questions; **write the letter** straight away.\n- **Multiple choice with two answers**: both are mentioned; **tick** as you hear.",
+      "body_bn": "মানচিত্র, প্রবাহচিত্র ও মিলানো কাজের কৌশল।"
+    },
+    {
+      "id": "numbers-spelling-and-shorthand-under-speed",
+      "kind": "rule",
+      "title": "Numbers, spelling and shorthand under speed",
+      "body_md": "- Practise **big numbers**: *forty-five thousand six hundred* = 45,600; years: *nineteen ninety-eight* = 1998; decimals: *two point five* = 2.5; fractions: *three-quarters*.\n- **Write digits** as you hear; **do not convert** until the end.\n- **Use abbreviations**: *Wed, 9.30, £, %, Rd*.\n- Keep **one pen movement**: no re-writing; cross out cleanly.\n- **Spell** from letters you hear; **double** letters are said as *double*.",
+      "body_bn": "সংখ্যা সরাসরি লিখুন; সংক্ষেপ ব্যবহার করুন।"
+    },
+    {
+      "id": "common-errors-at-this-level",
+      "kind": "mistake",
+      "title": "Common errors at this level",
+      "body_md": "- **Panic at a fast speaker** and losing three answers.\n- **Looking only at the current question** instead of the next.\n- **Confusing similar numbers** (*fifteen/fifty*).\n- **Assuming one accent** and being surprised.\n- **Not practising whole sections** in one sitting.",
+      "body_bn": "দ্রুত বক্তায় আতঙ্কিত হবেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi trains his ear",
+      "blocks": [
+        {
+          "id": "daily-routine",
+          "kind": "example",
+          "title": "Daily routine",
+          "body_md": "Rafi listens to 20 minutes of a podcast with an Australian host. At first he catches 60%; after two weeks, 85%."
+        },
+        {
+          "id": "the-exam",
+          "kind": "example",
+          "title": "The exam",
+          "body_md": "In the campus map task he hears *across from the lecture hall, the sports hall, not the canteen*. He writes **6** because *not the canteen* removes the distractor."
+        },
+        {
+          "id": "why-it-works",
+          "kind": "tip",
+          "title": "Why it works",
+          "body_md": "Exposure plus a routine made the fast speaker feel normal.",
+          "body_bn": "নিয়মিত শোনা + রুটিন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Surprise vs preparation",
+      "blocks": [
+        {
+          "id": "surprise",
+          "kind": "mistake",
+          "title": "Surprise",
+          "body_md": "The learner only listens to slow, clear practice audio and is surprised by a fast Australian speaker in the exam."
+        },
+        {
+          "id": "preparation",
+          "kind": "rule",
+          "title": "Preparation",
+          "body_md": "The learner listens daily to varied accents and speeds, so the real test feels familiar.",
+          "body_bn": "পরিচিত হলে ভয় থাকে না।"
+        },
+        {
+          "id": "resources",
+          "kind": "rule",
+          "title": "Resources",
+          "body_md": "News, interviews, TED-style talks, university lectures with different accents."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Follow a fast speaker using prediction and routine",
+      "Complete a map and a flow-chart under speed",
+      "Write large numbers and years quickly and correctly"
+    ],
+    "warmup": {
+      "prompt": "Say aloud: \"nineteen ninety-eight\", \"two point five\", \"forty-five thousand six hundred\". Now write them as numbers.",
+      "options": [],
+      "reveal": "1998, 2.5, 45,600. Saying numbers aloud trains your ear for the exam."
+    },
+    "worked_example": {
+      "title": "A map under pressure",
+      "task": "Audio: \"Across the path from the lecture hall you will see the sports hall, not the canteen, which is opposite the library.\" Where is the canteen?",
+      "model": "The canteen is 5.",
+      "notes": [
+        "*not the canteen* is a correction pattern.",
+        "The canteen is opposite the library, which is number 2, so 5.",
+        "The sports hall is opposite the lecture hall (6)."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "The speaker says \"gonna\". What does it mean?",
+        "hint": "Connected speech.",
+        "answer": "\"going to\""
+      },
+      {
+        "prompt": "The flow chart gap needs a verb in -ed form. What word type?",
+        "hint": "Past participle.",
+        "answer": "A verb: washed"
+      },
+      {
+        "prompt": "You miss one answer. What do you do?",
+        "hint": "Focus.",
+        "answer": "Move on to the next question immediately."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "accent",
+        "back": "A way of pronouncing a language that shows where you are from.",
+        "bn": "উচ্চারণভঙ্গি"
+      },
+      {
+        "front": "connected speech",
+        "back": "Words joined together in fast speech.",
+        "bn": "যুক্ত উচ্চারণ"
+      },
+      {
+        "front": "dictation",
+        "back": "Writing down what you hear.",
+        "bn": "শ্রুতিলিখন"
+      },
+      {
+        "front": "furnace",
+        "back": "A very hot oven for melting.",
+        "bn": "চুল্লি"
+      },
+      {
+        "front": "mould",
+        "back": "A container shaped to form a product.",
+        "bn": "ছাঁচ"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Record yourself reading these numbers aloud clearly and quickly: 45,600; 1998; 2.5; three-quarters; 17 and 70; 13 and 30. Then listen to a news clip (2 minutes) and say its three main points aloud.",
+      "prep_seconds": 0,
+      "target_seconds": 45,
+      "checklist": [
+        "You read the numbers correctly and clearly",
+        "You distinguished -teen and -ty numbers",
+        "You summarised a listening clip in three points"
+      ],
+      "model_answer": "Forty-five thousand six hundred. Nineteen ninety-eight. Two point five. Three-quarters. Seventeen and seventy. Thirteen and thirty. The clip said first that ..., second that ..., and third that ...",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Band 7 Listening: listen daily to varied accents; predict word types; follow maps and flow-charts in order; write digits fast; keep calm with fast speakers; practise whole sections.",
+      "rule_bn": "ব্যান্ড ৭ লিসেনিং: প্রতিদিন বিভিন্ন উচ্চারণভঙ্গি; প্রবাহচিত্র ক্রমে; সংখ্যা দ্রুত লিখুন।"
+    },
+    "hook": "Tomorrow is Checkpoint 12, the end of Part 6 before Exam Week: a mini-mock of Band 7 skills."
+  },
+  "question_groups": [
+    {
+      "id": "campus-map",
+      "type": "mcq",
+      "skill_tag": "plan labelling at speed",
+      "variants": [
+        {
+          "stem": "Where is the canteen?",
+          "options": [
+            "5",
+            "2",
+            "4",
+            "6"
+          ],
+          "answer": "5",
+          "explanation": "Opposite the library.",
+          "passage": "Campus plan\nThe main gate is at the SOUTH end. A path runs NORTH.\nWEST side, from the gate: 1 Admissions, 2 Library, 3 Lecture hall.\nEAST side, from the gate: 4 Bookshop, 5 Canteen, 6 Sports hall. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)\nAt the north end of the path: 7 Science block.",
+          "audio_script": "From the main gate, walk up the path. Admissions is on your left, just inside the gate. The library is further along on the left, past admissions, and the lecture hall is the last building on the left. Across the path from the lecture hall you will see the sports hall, not the canteen, which is opposite the library. The bookshop is opposite admissions. And right at the end of the path, behind the lecture hall, is the Science block.",
+          "id": "a"
+        },
+        {
+          "stem": "Where is the sports hall?",
+          "options": [
+            "6",
+            "5",
+            "3",
+            "4"
+          ],
+          "answer": "6",
+          "explanation": "Across from the lecture hall.",
+          "passage": "Campus plan\nThe main gate is at the SOUTH end. A path runs NORTH.\nWEST side, from the gate: 1 Admissions, 2 Library, 3 Lecture hall.\nEAST side, from the gate: 4 Bookshop, 5 Canteen, 6 Sports hall. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)\nAt the north end of the path: 7 Science block.",
+          "audio_script": "From the main gate, walk up the path. Admissions is on your left, just inside the gate. The library is further along on the left, past admissions, and the lecture hall is the last building on the left. Across the path from the lecture hall you will see the sports hall, not the canteen, which is opposite the library. The bookshop is opposite admissions. And right at the end of the path, behind the lecture hall, is the Science block.",
+          "id": "b"
+        },
+        {
+          "stem": "Where is the Science block?",
+          "options": [
+            "7",
+            "3",
+            "6",
+            "1"
+          ],
+          "answer": "7",
+          "explanation": "At the end of the path.",
+          "passage": "Campus plan\nThe main gate is at the SOUTH end. A path runs NORTH.\nWEST side, from the gate: 1 Admissions, 2 Library, 3 Lecture hall.\nEAST side, from the gate: 4 Bookshop, 5 Canteen, 6 Sports hall. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)\nAt the north end of the path: 7 Science block.",
+          "audio_script": "From the main gate, walk up the path. Admissions is on your left, just inside the gate. The library is further along on the left, past admissions, and the lecture hall is the last building on the left. Across the path from the lecture hall you will see the sports hall, not the canteen, which is opposite the library. The bookshop is opposite admissions. And right at the end of the path, behind the lecture hall, is the Science block.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "flow-chart-glass",
+      "type": "fill",
+      "skill_tag": "flow-chart completion",
+      "variants": [
+        {
+          "stem": "Listen. Sorted by ____ (ONE WORD)",
+          "answer": "colour",
+          "accepted": [
+            "color"
+          ],
+          "explanation": "Sorted by colour.",
+          "passage": "Flow chart: Recycling glass\nBottles collected in bins -> sorted by (1) ____ -> crushed and (2) ____ -> melted in a (3) ____ -> poured into moulds",
+          "audio_script": "Recycling glass begins when bottles are collected in special bins. The glass is taken to a plant, where it is sorted by colour. Next it is crushed into small pieces and washed to remove labels. The pieces are then melted in a furnace at very high temperatures. Finally, the liquid glass is poured into moulds to make new bottles.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Crushed and ____ (ONE WORD)",
+          "answer": "washed",
+          "explanation": "Crushed and washed.",
+          "passage": "Flow chart: Recycling glass\nBottles collected in bins -> sorted by (1) ____ -> crushed and (2) ____ -> melted in a (3) ____ -> poured into moulds",
+          "audio_script": "Recycling glass begins when bottles are collected in special bins. The glass is taken to a plant, where it is sorted by colour. Next it is crushed into small pieces and washed to remove labels. The pieces are then melted in a furnace at very high temperatures. Finally, the liquid glass is poured into moulds to make new bottles.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Melted in a ____ (ONE WORD)",
+          "answer": "furnace",
+          "explanation": "Melted in a furnace.",
+          "passage": "Flow chart: Recycling glass\nBottles collected in bins -> sorted by (1) ____ -> crushed and (2) ____ -> melted in a (3) ____ -> poured into moulds",
+          "audio_script": "Recycling glass begins when bottles are collected in special bins. The glass is taken to a plant, where it is sorted by colour. Next it is crushed into small pieces and washed to remove labels. The pieces are then melted in a furnace at very high temperatures. Finally, the liquid glass is poured into moulds to make new bottles.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "numbers-at-speed",
+      "type": "fill",
+      "skill_tag": "numbers and years",
+      "variants": [
+        {
+          "stem": "Listen. The stadium holds ____ people (A NUMBER)",
+          "answer": "45,600",
+          "accepted": [
+            "45600"
+          ],
+          "explanation": "Forty-five thousand six hundred.",
+          "audio_script": "The new stadium holds forty-five thousand six hundred people.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. The company was founded in ____ (a year)",
+          "answer": "1998",
+          "explanation": "Nineteen ninety-eight.",
+          "audio_script": "The company was founded in nineteen ninety-eight.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. The call costs ____ pence a minute (A NUMBER)",
+          "answer": "2.5",
+          "accepted": [
+            "2.50",
+            "two point five"
+          ],
+          "explanation": "Two point five.",
+          "audio_script": "The call costs two point five pence a minute.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "accents-and-speed",
+      "type": "mcq",
+      "skill_tag": "strategies",
+      "variants": [
+        {
+          "stem": "What helps most with unfamiliar accents?",
+          "options": [
+            "daily listening to varied speakers",
+            "reading only",
+            "slow audio only",
+            "avoiding practice"
+          ],
+          "answer": "daily listening to varied speakers",
+          "explanation": "Exposure.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Gonna\" in fast speech means:",
+          "options": [
+            "going to",
+            "gone to",
+            "got to",
+            "go no"
+          ],
+          "answer": "going to",
+          "explanation": "Connected speech.",
+          "id": "b"
+        },
+        {
+          "stem": "A speaker is very fast. You should:",
+          "options": [
+            "keep to your routine and write answers only",
+            "stop writing",
+            "write everything",
+            "panic"
+          ],
+          "answer": "keep to your routine and write answers only",
+          "explanation": "Routine under speed.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "number-pairs",
+      "type": "mcq",
+      "skill_tag": "similar numbers",
+      "variants": [
+        {
+          "stem": "You hear \"fifteen\". Which is it?",
+          "options": [
+            "15",
+            "50",
+            "5",
+            "51"
+          ],
+          "answer": "15",
+          "explanation": "-teen is stressed at the end.",
+          "id": "a"
+        },
+        {
+          "stem": "You hear \"SEVenty\". Which is it?",
+          "options": [
+            "70",
+            "17",
+            "7",
+            "71"
+          ],
+          "answer": "70",
+          "explanation": "-ty stress on the first syllable.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Double five two\" is:",
+          "options": [
+            "552",
+            "52",
+            "5.52",
+            "25"
+          ],
+          "answer": "552",
+          "explanation": "Double five = 55, then 2.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-76-82",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 82: in matching features, you match by:",
+          "options": [
+            "idea",
+            "only exact words",
+            "length",
+            "order only"
+          ],
+          "answer": "idea",
+          "explanation": "Idea.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 76: /v/ is made with:",
+          "options": [
+            "upper teeth on the lower lip",
+            "both lips round",
+            "tongue between teeth",
+            "throat"
+          ],
+          "answer": "upper teeth on the lower lip",
+          "explanation": "Teeth and lip.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 64: concentration drops at about:",
+          "options": [
+            "18 to 25 minutes",
+            "minute 1",
+            "minute 5",
+            "never"
+          ],
+          "answer": "18 to 25 minutes",
+          "explanation": "Late in the test.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

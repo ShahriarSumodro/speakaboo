@@ -1,0 +1,443 @@
+{
+  "id": "day-81-band7-natural-speech",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch12-from-6-to-7",
+  "order": 4,
+  "day": 81,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "From 6 to 7: natural, flexible speech",
+  "title_bn": "৬ থেকে ৭: স্বাভাবিক ও নমনীয় বক্তৃতা",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary",
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "what-band-7-speech-sounds-like",
+      "kind": "rule",
+      "title": "What Band 7 speech sounds like",
+      "body_md": "Band 7 speakers **speak at length without noticeable effort**, use **a variety of linking and discourse markers**, **less common vocabulary and some idiomatic language**, and **a mix of complex structures with frequent error-free sentences**. In short, they sound **natural, flexible and thoughtful**.\n\nBand 6 speakers are **understandable and willing to speak at length**, but with noticeable hesitation, repeated simple structures and general vocabulary.\n\nThe jump is about **naturalness**: *how you say it* as much as *what you say*.",
+      "body_bn": "ব্যান্ড ৭: সহজ, বিস্তৃত ও স্বাভাবিক বলার ক্ষমতা।"
+    },
+    {
+      "id": "discourse-markers-that-show-thought",
+      "kind": "rule",
+      "title": "Discourse markers that show thought",
+      "body_md": "- **Giving an opinion**: *Personally, I would say..., As far as I am concerned..., It seems to me that...*\n- **Adding**: *On top of that, ..., Besides, ..., Not to mention...*\n- **Contrast**: *That said, ..., Having said that, ..., Mind you, ...*\n- **Clarifying**: *What I mean is..., In other words...*\n- **Hedging**: *I would imagine..., It is probably..., kind of, sort of, to some extent.*\n- **Conceding**: *Admittedly..., I take your point, but...*\n- **Summing up**: *All in all..., At the end of the day...*",
+      "body_bn": "ডিসকোর্স মার্কার চিন্তাশীল শোনায়।"
+    },
+    {
+      "id": "idioms-and-phrasal-verbs-used-lightly",
+      "kind": "rule",
+      "title": "Idioms and phrasal verbs, used lightly",
+      "body_md": "Use **a few** natural expressions where they fit:\n\n- **Idioms**: *a piece of cake, under the weather, hit the nail on the head, from scratch, the last straw, a blessing in disguise, get the ball rolling*.\n- **Phrasal verbs**: *look into, put up with, come across, turn out, carry on, set up, take up, give up, cut down on*.\n- **Collocations**: *keep in touch, make an effort, take it for granted*.\n\nUse **one idiom per answer at most**. Forced idioms sound strange.",
+      "body_bn": "প্রতি উত্তরে একটির বেশি idiom নয়।"
+    },
+    {
+      "id": "fluency-with-rhythm-and-variety",
+      "kind": "rule",
+      "title": "Fluency with rhythm and variety",
+      "body_md": "- **Vary sentence length**: short for emphasis, long for explanation.\n- **Vary the start**: not every sentence with *I*.\n- **Use intonation** to show attitude (Day 25).\n- **Self-correct naturally**: *I mean..., sorry, what I meant was...*\n- **React and elaborate**: *That is a tricky question. I suppose...*\n- **Tell mini-stories** to support points.",
+      "body_bn": "বাক্যের দৈর্ঘ্য ও শুরু বদলান।"
+    },
+    {
+      "id": "what-keeps-speakers-at-6",
+      "kind": "mistake",
+      "title": "What keeps speakers at 6",
+      "body_md": "- **Memorised idioms** used in the wrong context.\n- **Over-using** *you know, like, actually*.\n- **Only simple connectors** (*and, but, because*).\n- **Flat intonation** with no emphasis.\n- **Short answers** in Part 3 without developing the idea.\n- **Speaking like a written essay**: too formal and stiff.",
+      "body_bn": "লিখিত রচনার মতো কঠিন করে বলবেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania speaks like herself, only better",
+      "blocks": [
+        {
+          "id": "band-6-version",
+          "kind": "example",
+          "title": "Band 6 version",
+          "body_md": "Q: *Do you think social media is good?* A: *Yes, it is good because we can talk with friends and it is fast. But it is also bad because we waste time.*"
+        },
+        {
+          "id": "band-7-version",
+          "kind": "example",
+          "title": "Band 7 version",
+          "body_md": "*Honestly, it is a mixed blessing. On the one hand, it helps me stay in touch with friends who live abroad; on top of that, it is a great source of news. That said, I do find myself scrolling for hours, which is a real waste of time. All in all, I would say the benefits outweigh the drawbacks, as long as you keep it under control.*"
+        },
+        {
+          "id": "what-changed",
+          "kind": "tip",
+          "title": "What changed",
+          "body_md": "Same ideas. The Band 7 answer adds discourse markers (*honestly, on top of that, that said, all in all*), a collocation (*stay in touch*), an idiom (*a mixed blessing*) and a complex structure (*as long as...*).",
+          "body_bn": "ডিসকোর্স মার্কার, collocation ও জটিল গঠন যোগ হয়েছে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Robotic vs natural",
+      "blocks": [
+        {
+          "id": "robotic",
+          "kind": "mistake",
+          "title": "Robotic",
+          "body_md": "*Firstly, I think it is good. Secondly, it is useful. Thirdly, it is cheap. In conclusion, it is good.* A written list, spoken."
+        },
+        {
+          "id": "natural",
+          "kind": "rule",
+          "title": "Natural",
+          "body_md": "*I would say it is generally good, mainly because it is so affordable. Mind you, there is a catch: you have to know how to use it properly.*",
+          "body_bn": "বলার ঢঙে স্বাভাবিকভাবে।"
+        },
+        {
+          "id": "test",
+          "kind": "rule",
+          "title": "Test",
+          "body_md": "Record yourself and ask: **does this sound like a person talking or like an essay read aloud?**"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use discourse markers to organise and soften ideas",
+      "Use a few natural idioms and phrasal verbs",
+      "Vary sentence length and start for natural rhythm"
+    ],
+    "warmup": {
+      "prompt": "Answer in one sentence with a marker: \"Is online learning better than classroom learning?\" Start with \"Honestly,\" or \"Personally,\".",
+      "options": [],
+      "reveal": "For example: \"Personally, I think it depends on the subject. Practical subjects are hard to learn online.\" A marker makes your answer sound thoughtful."
+    },
+    "worked_example": {
+      "title": "Upgrading an answer",
+      "task": "Upgrade: \"I like cooking. It is fun. It is cheap.\"",
+      "model": "I really enjoy cooking, mainly because it is such a great way to relax. On top of that, it is a lot cheaper than eating out, so it is a win-win.",
+      "notes": [
+        "*mainly because* adds a reason.",
+        "*On top of that* adds a point.",
+        "*a win-win* is a light idiom.",
+        "The rhythm is varied."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Which marker adds a contrast: \"That said,\" or \"On top of that,\"?",
+        "hint": "Contrast.",
+        "answer": "That said"
+      },
+      {
+        "prompt": "Replace \"I think\" with a more natural phrase.",
+        "hint": "Opinion marker.",
+        "answer": "Personally, I would say... / It seems to me that..."
+      },
+      {
+        "prompt": "Complete: \"It was the last ____ for me.\" (idiom)",
+        "hint": "The last...",
+        "answer": "straw"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "discourse marker",
+        "back": "A word or phrase that organises speech.",
+        "bn": "কথা সাজানোর শব্দ"
+      },
+      {
+        "front": "mind you",
+        "back": "A phrase that adds a contrasting thought.",
+        "bn": "তবে মনে রাখবেন"
+      },
+      {
+        "front": "on top of that",
+        "back": "In addition.",
+        "bn": "তার ওপর"
+      },
+      {
+        "front": "a mixed blessing",
+        "back": "Something with good and bad sides.",
+        "bn": "ভালো-মন্দ মেশানো"
+      },
+      {
+        "front": "all in all",
+        "back": "Considering everything.",
+        "bn": "সব মিলিয়ে"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Part 3. Answer aloud for about one minute: \"Do you think people today are happier than in the past?\" Use at least three discourse markers (honestly, on top of that, that said, all in all), one idiom or phrasal verb, and a balanced view.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You used three discourse markers",
+        "You included one natural idiom or phrasal verb",
+        "You gave a balanced view with a conclusion",
+        "Your speech sounded natural, not read"
+      ],
+      "model_answer": "Honestly, I think it is a mixed picture. On the one hand, people today have better healthcare and more opportunities, and on top of that they can stay in touch with family easily. That said, life is so fast that many people feel under pressure and rarely switch off. All in all, I would say we are better off in many ways, but we should not take it for granted.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Natural speech: use discourse markers (honestly, on top of that, that said, all in all), a few idioms and phrasal verbs, varied sentences and intonation; sound like a person, not an essay.",
+      "rule_bn": "স্বাভাবিক বক্তৃতা: ডিসকোর্স মার্কার, দু-একটি idiom, বৈচিত্র্য।"
+    },
+    "hook": "Tomorrow in Reading: Band 7 techniques for the hardest question types."
+  },
+  "question_groups": [
+    {
+      "id": "discourse-markers",
+      "type": "mcq",
+      "skill_tag": "purpose of the marker",
+      "variants": [
+        {
+          "stem": "\"That said, ...\" introduces:",
+          "options": [
+            "a contrast",
+            "an example",
+            "a conclusion",
+            "a question"
+          ],
+          "answer": "a contrast",
+          "explanation": "Contrast.",
+          "id": "a"
+        },
+        {
+          "stem": "\"On top of that, ...\" introduces:",
+          "options": [
+            "an additional point",
+            "a conclusion",
+            "a contrast",
+            "a question"
+          ],
+          "answer": "an additional point",
+          "explanation": "Addition.",
+          "id": "b"
+        },
+        {
+          "stem": "\"All in all, ...\" introduces:",
+          "options": [
+            "a summary",
+            "a new topic",
+            "an example",
+            "a greeting"
+          ],
+          "answer": "a summary",
+          "explanation": "Summary.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "idioms-and-phrasals",
+      "type": "mcq",
+      "skill_tag": "meanings",
+      "variants": [
+        {
+          "stem": "\"A piece of cake\" means:",
+          "options": [
+            "very easy",
+            "a sweet dessert",
+            "very difficult",
+            "a gift"
+          ],
+          "answer": "very easy",
+          "explanation": "Easy.",
+          "id": "a"
+        },
+        {
+          "stem": "\"To look into\" something means:",
+          "options": [
+            "to investigate it",
+            "to look inside",
+            "to ignore it",
+            "to buy it"
+          ],
+          "answer": "to investigate it",
+          "explanation": "Investigate.",
+          "id": "b"
+        },
+        {
+          "stem": "\"The last straw\" means:",
+          "options": [
+            "the final problem that makes you lose patience",
+            "a drinking tool",
+            "the first mistake",
+            "a lucky moment"
+          ],
+          "answer": "the final problem that makes you lose patience",
+          "explanation": "The final problem.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "natural-vs-robotic",
+      "type": "mcq",
+      "skill_tag": "which sounds natural?",
+      "variants": [
+        {
+          "stem": "Which sounds most natural for Speaking?",
+          "options": [
+            "Honestly, it depends. On the one hand it is convenient, but mind you, it can be expensive.",
+            "Firstly, it is convenient. Secondly, it is expensive. In conclusion, it depends.",
+            "It. Convenient. Expensive.",
+            "Convenient expensive depends."
+          ],
+          "answer": "Honestly, it depends. On the one hand it is convenient, but mind you, it can be expensive.",
+          "explanation": "Spoken markers and flow.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is better in Part 3?",
+          "options": [
+            "developed ideas with markers",
+            "one-word answers",
+            "memorised speeches",
+            "long silences"
+          ],
+          "answer": "developed ideas with markers",
+          "explanation": "Developed.",
+          "id": "b"
+        },
+        {
+          "stem": "Too many \"you know\" and \"like\" make speech:",
+          "options": [
+            "sound less fluent",
+            "sound more native",
+            "higher band",
+            "more formal"
+          ],
+          "answer": "sound less fluent",
+          "explanation": "Overuse distracts.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fill-the-marker",
+      "type": "fill",
+      "skill_tag": "completing",
+      "variants": [
+        {
+          "stem": "____, it is a mixed blessing. (ONE WORD: opinion marker)",
+          "answer": "Honestly",
+          "accepted": [
+            "Personally",
+            "Frankly"
+          ],
+          "explanation": "Honestly,...",
+          "id": "a"
+        },
+        {
+          "stem": "Having ____ that, it is still worth trying. (ONE WORD)",
+          "answer": "said",
+          "explanation": "Having said that.",
+          "id": "b"
+        },
+        {
+          "stem": "____ in all, I think the benefits outweigh the drawbacks. (ONE WORD)",
+          "answer": "All",
+          "accepted": [
+            "all"
+          ],
+          "explanation": "All in all.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "rhythm-and-variety",
+      "type": "mcq",
+      "skill_tag": "sentence variety",
+      "variants": [
+        {
+          "stem": "To vary your speech you should:",
+          "options": [
+            "mix short and long sentences",
+            "start every sentence with I",
+            "use only short sentences",
+            "use only long sentences"
+          ],
+          "answer": "mix short and long sentences",
+          "explanation": "Variety.",
+          "id": "a"
+        },
+        {
+          "stem": "Self-correcting naturally sounds like:",
+          "options": [
+            "\"I mean..., sorry, what I meant was...\"",
+            "\"Stop.\"",
+            "\"No.\"",
+            "silence"
+          ],
+          "answer": "\"I mean..., sorry, what I meant was...\"",
+          "explanation": "Natural repairs.",
+          "id": "b"
+        },
+        {
+          "stem": "A forced idiom is:",
+          "options": [
+            "used where it does not fit",
+            "always good",
+            "required",
+            "a conclusion"
+          ],
+          "answer": "used where it does not fit",
+          "explanation": "Fit matters.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-74-80",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 80: a deep idea includes:",
+          "options": [
+            "cause, effect and wider consequence",
+            "only a claim",
+            "only an example",
+            "a story"
+          ],
+          "answer": "cause, effect and wider consequence",
+          "explanation": "Level 3 idea.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 79: \"Having finished the exam, she felt relieved\" is a:",
+          "options": [
+            "participle clause",
+            "conditional",
+            "question",
+            "fragment"
+          ],
+          "answer": "participle clause",
+          "explanation": "Participle clause.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 76: \"worked\" ends with:",
+          "options": [
+            "/t/",
+            "/d/",
+            "/ɪd/",
+            "nothing"
+          ],
+          "answer": "/t/",
+          "explanation": "/t/.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

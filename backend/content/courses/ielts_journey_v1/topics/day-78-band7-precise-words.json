@@ -1,0 +1,439 @@
+{
+  "id": "day-78-band7-precise-words",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch12-from-6-to-7",
+  "order": 1,
+  "day": 78,
+  "kind": "lesson",
+  "skill": "vocabulary",
+  "title": "From 6 to 7: precise and flexible vocabulary",
+  "title_bn": "৬ থেকে ৭: নির্দিষ্ট ও নমনীয় শব্দভান্ডার",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "what-band-7-lexical-resource-looks-like",
+      "kind": "rule",
+      "title": "What Band 7 Lexical Resource looks like",
+      "body_md": "The **descriptors** change at Band 7:\n\n- **Band 6**: *adequate range*, some errors in word choice, can paraphrase.\n- **Band 7**: *sufficient range to discuss topics at length and in some detail*, **less common vocabulary** with **awareness of style and collocation**, **occasional** errors.\n- **Band 8**: *wide range, skilful use of uncommon items*, rare errors.\n\nThe jump from 6 to 7 comes from **precision** (the right word, not just a word), **collocation** (natural partners) and **flexibility** (saying one idea in several ways), **not** from using rare words.",
+      "body_bn": "ব্যান্ড ৭: সঠিক শব্দ, স্বাভাবিক জুটি, বিভিন্নভাবে বলার ক্ষমতা।"
+    },
+    {
+      "id": "move-from-general-to-specific",
+      "kind": "rule",
+      "title": "Move from general to specific",
+      "body_md": "Each time you write a general word, ask: **what is the more precise word?**\n\n| General | Precise (Band 7) |\n|---|---|\n| big problem | a pressing / major / widespread issue |\n| change | transformation, shift, development |\n| help | assist, support, contribute to, alleviate |\n| make worse | exacerbate, aggravate |\n| get better | improve, enhance, flourish |\n| important | significant, vital, fundamental |\n| people who ... | individuals, citizens, consumers, commuters (be specific) |\n| show | illustrate, reveal, demonstrate, highlight |",
+      "body_bn": "সাধারণ শব্দ → নির্দিষ্ট শব্দ।"
+    },
+    {
+      "id": "collocations-and-word-partnerships-at-band-7",
+      "kind": "rule",
+      "title": "Collocations and word partnerships at Band 7",
+      "body_md": "- **verb + noun**: *tackle a problem, raise awareness, impose a ban, bridge the gap, reap the benefits, pose a threat*\n- **adjective + noun**: *a growing concern, a widespread belief, sound advice, a viable alternative, a hectic lifestyle*\n- **adverb + adjective**: *deeply rooted, increasingly popular, highly effective, hugely beneficial*\n- **noun phrases**: *a wide range of, the vast majority of, a substantial proportion of, to a large extent*\n\nLearn **three new partnerships a day** from your own reading.",
+      "body_bn": "verb + noun, adjective + noun জুটি শিখুন।"
+    },
+    {
+      "id": "idiomatic-and-less-common-language-use-with-care",
+      "kind": "rule",
+      "title": "Idiomatic and less common language: use with care",
+      "body_md": "A few **natural idioms** raise the score in Speaking: *a blessing in disguise, in the long run, on the other hand, at the end of the day, give it a go, go the extra mile, the tip of the iceberg*.\n\nIn Writing use **formal equivalents**: *in the long term, ultimately, undertake, mitigate*.\n\n**Warning:** a rare word used **wrongly** (*I am very nostalgic about the future*) costs marks. **Use words you are sure of**, in the right context.",
+      "body_bn": "বিরল শব্দ ভুল ব্যবহার করলে নম্বর কাটে।"
+    },
+    {
+      "id": "what-keeps-learners-at-band-6",
+      "kind": "mistake",
+      "title": "What keeps learners at Band 6",
+      "body_md": "- **Memorised lists** of \"high-level words\" used in the wrong context.\n- **Repeating** the same advanced word.\n- **Wrong collocations** *(make research, do a decision)*.\n- **Ignoring register** (formal in Speaking, slang in Writing).\n- **No flexibility**: saying every idea one way.",
+      "body_bn": "মুখস্থ কঠিন শব্দ ভুল জায়গায় বসালে নম্বর কমে।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi upgrades one sentence three ways",
+      "blocks": [
+        {
+          "id": "plain",
+          "kind": "example",
+          "title": "Plain",
+          "body_md": "*Pollution is a big problem and makes people sick.*"
+        },
+        {
+          "id": "band-6",
+          "kind": "example",
+          "title": "Band 6",
+          "body_md": "*Pollution is a serious problem and causes health problems.*"
+        },
+        {
+          "id": "band-7",
+          "kind": "example",
+          "title": "Band 7",
+          "body_md": "*Pollution poses a significant threat to public health and exacerbates respiratory conditions such as asthma.* *poses a threat*, *exacerbates*, and *respiratory conditions* are precise, accurate and natural."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Showy vs precise",
+      "blocks": [
+        {
+          "id": "showy",
+          "kind": "mistake",
+          "title": "Showy",
+          "body_md": "*The pollution is a monumental catastrophe that perturbs humans.* Rare words, wrong collocations, unnatural."
+        },
+        {
+          "id": "precise",
+          "kind": "rule",
+          "title": "Precise",
+          "body_md": "*Pollution is a major environmental concern that affects the health of millions.* Simple but exact and natural.",
+          "body_bn": "সহজ কিন্তু সঠিক ও স্বাভাবিক।"
+        },
+        {
+          "id": "the-test",
+          "kind": "rule",
+          "title": "The test",
+          "body_md": "Say the sentence to yourself: would an educated native speaker say it? If yes, keep it."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Replace general words with precise ones accurately",
+      "Use Band 7 collocations naturally",
+      "Paraphrase one idea in several ways"
+    ],
+    "warmup": {
+      "prompt": "Say one sentence about a problem in your city. Then say it again with a more precise word for \"problem\" and \"bad\".",
+      "options": [],
+      "reveal": "For example: \"Traffic is a problem\" → \"Traffic congestion is a pressing issue that damages productivity.\" Precision comes from specific nouns and collocations."
+    },
+    "worked_example": {
+      "title": "Paraphrase flexibility",
+      "task": "Say \"Many young people use social media\" in two different ways.",
+      "model": "A large proportion of young people use social media. / Social media has become increasingly popular among the younger generation.",
+      "notes": [
+        "Different structures and word choices.",
+        "Collocations: *a large proportion of*, *increasingly popular*.",
+        "Meaning unchanged."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Replace \"make worse\": \"Traffic ____ the pollution problem.\"",
+        "hint": "A verb meaning worsen.",
+        "answer": "exacerbates"
+      },
+      {
+        "prompt": "Complete the collocation: \"tackle / do a problem\".",
+        "hint": "Which verb?",
+        "answer": "tackle"
+      },
+      {
+        "prompt": "Replace \"a lot of\": \"A lot of students struggle with fees.\"",
+        "hint": "Formal quantity.",
+        "answer": "A large number of students struggle with fees."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "exacerbate",
+        "back": "To make a problem worse.",
+        "bn": "আরও খারাপ করা"
+      },
+      {
+        "front": "tackle",
+        "back": "To try to deal with a problem.",
+        "bn": "মোকাবিলা করা"
+      },
+      {
+        "front": "widespread",
+        "back": "Found in many places.",
+        "bn": "বহুল-বিস্তৃত"
+      },
+      {
+        "front": "in the long run",
+        "back": "Over a long time.",
+        "bn": "দীর্ঘমেয়াদে"
+      },
+      {
+        "front": "a blessing in disguise",
+        "back": "Something that seems bad but has a good result.",
+        "bn": "ছদ্মবেশে আশীর্বাদ"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Rewrite this passage with precise, natural Band 7 vocabulary (60 to 80 words): \"Cars are a big problem in cities. They make the air bad and cause lots of accidents. The government should do something to help people use other transport.\"",
+      "min_words": 60,
+      "checklist": [
+        "You replaced general words with precise ones",
+        "Your collocations are natural",
+        "You kept the meaning",
+        "You did not use rare words wrongly"
+      ],
+      "model_answer": "Private cars pose a significant threat to urban life. They contribute to severe air pollution and a large number of road accidents each year. To tackle this problem, the government should invest in reliable public transport and encourage commuters to use cycling and walking as viable alternatives.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Band 7 vocabulary: precision (right word), collocation (natural partners), flexibility (paraphrase); replace general words with specific ones; avoid rare words used wrongly; learn three partnerships a day.",
+      "rule_bn": "ব্যান্ড ৭ শব্দ: সঠিকতা, জুটি, নমনীয়তা।"
+    },
+    "hook": "Tomorrow: accurate complex grammar, the structures that most separate Band 6 from Band 7."
+  },
+  "question_groups": [
+    {
+      "id": "choose-the-precise-word",
+      "type": "mcq",
+      "skill_tag": "precise word choice",
+      "variants": [
+        {
+          "stem": "Choose the best: \"Traffic ____ the pollution problem.\"",
+          "options": [
+            "exacerbates",
+            "does",
+            "makes of",
+            "goes"
+          ],
+          "answer": "exacerbates",
+          "explanation": "exacerbates = makes worse.",
+          "id": "a"
+        },
+        {
+          "stem": "Choose the best: \"The government should ____ the problem.\"",
+          "options": [
+            "tackle",
+            "do",
+            "make",
+            "put"
+          ],
+          "answer": "tackle",
+          "explanation": "tackle a problem.",
+          "id": "b"
+        },
+        {
+          "stem": "Choose the best: \"A ____ number of students struggle.\"",
+          "options": [
+            "large",
+            "tall",
+            "long",
+            "thick"
+          ],
+          "answer": "large",
+          "explanation": "a large number of.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "collocations-band7",
+      "type": "fill",
+      "skill_tag": "collocations",
+      "variants": [
+        {
+          "stem": "Governments should ____ awareness of the issue. (ONE WORD)",
+          "answer": "raise",
+          "explanation": "raise awareness.",
+          "id": "a"
+        },
+        {
+          "stem": "Cycling is a ____ alternative to driving. (ONE WORD)",
+          "answer": "viable",
+          "accepted": [
+            "practical",
+            "sensible"
+          ],
+          "explanation": "a viable alternative.",
+          "id": "b"
+        },
+        {
+          "stem": "The new law could ____ the gap between rich and poor. (ONE WORD)",
+          "answer": "bridge",
+          "accepted": [
+            "narrow",
+            "close"
+          ],
+          "explanation": "bridge the gap.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-flexibility",
+      "type": "mcq",
+      "skill_tag": "saying it differently",
+      "variants": [
+        {
+          "stem": "Best paraphrase of \"Many people use phones\":",
+          "options": [
+            "A large proportion of people use mobile devices.",
+            "People phones many.",
+            "Many phones people.",
+            "Phone is good."
+          ],
+          "answer": "A large proportion of people use mobile devices.",
+          "explanation": "New structure and vocabulary.",
+          "id": "a"
+        },
+        {
+          "stem": "Best paraphrase of \"Cars cause pollution\":",
+          "options": [
+            "Vehicles are a major source of air pollution.",
+            "Pollution car.",
+            "Cars are pollution.",
+            "Car is dirty."
+          ],
+          "answer": "Vehicles are a major source of air pollution.",
+          "explanation": "Precise noun and collocation.",
+          "id": "b"
+        },
+        {
+          "stem": "Best paraphrase of \"It is getting worse\":",
+          "options": [
+            "The situation is deteriorating.",
+            "It gets bad.",
+            "Worse is it.",
+            "It is worse worse."
+          ],
+          "answer": "The situation is deteriorating.",
+          "explanation": "Deteriorating = getting worse.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "idioms-and-register",
+      "type": "mcq",
+      "skill_tag": "natural language",
+      "variants": [
+        {
+          "stem": "\"A blessing in disguise\" means:",
+          "options": [
+            "something that seems bad but turns out good",
+            "a religious ceremony",
+            "a secret",
+            "a mistake"
+          ],
+          "answer": "something that seems bad but turns out good",
+          "explanation": "Hidden benefit.",
+          "id": "a"
+        },
+        {
+          "stem": "\"In the long run\" means:",
+          "options": [
+            "over a long period",
+            "during a race",
+            "by the end of the day",
+            "very quickly"
+          ],
+          "answer": "over a long period",
+          "explanation": "Long term.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is more suitable for formal writing?",
+          "options": [
+            "undertake",
+            "give it a go",
+            "a bit",
+            "stuff"
+          ],
+          "answer": "undertake",
+          "explanation": "Formal verb.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "avoid-showy-errors",
+      "type": "mcq",
+      "skill_tag": "natural vs forced",
+      "variants": [
+        {
+          "stem": "Which is the most natural?",
+          "options": [
+            "Pollution affects the health of millions.",
+            "Pollution perturbs humans monumentally.",
+            "Pollution catastrophes the world.",
+            "Pollution is monumentality."
+          ],
+          "answer": "Pollution affects the health of millions.",
+          "explanation": "Simple and exact.",
+          "id": "a"
+        },
+        {
+          "stem": "A rare word used wrongly will:",
+          "options": [
+            "lower the score",
+            "raise the score",
+            "be ignored",
+            "be required"
+          ],
+          "answer": "lower the score",
+          "explanation": "Accuracy matters.",
+          "id": "b"
+        },
+        {
+          "stem": "The best way to learn vocabulary for Band 7 is:",
+          "options": [
+            "in collocations and context",
+            "in long lists",
+            "by reading a dictionary",
+            "by avoiding it"
+          ],
+          "answer": "in collocations and context",
+          "explanation": "Chunks and context.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-71-77",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 73: \"very important\" can be replaced by:",
+          "options": [
+            "crucial",
+            "nice",
+            "big thing",
+            "good"
+          ],
+          "answer": "crucial",
+          "explanation": "Precise.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 71: the first step in repairing errors is to:",
+          "options": [
+            "count them by type",
+            "ignore them",
+            "read corrections once",
+            "write more"
+          ],
+          "answer": "count them by type",
+          "explanation": "Diagnose.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 76: for /θ/ the tongue is:",
+          "options": [
+            "between the teeth",
+            "behind the lips",
+            "at the throat",
+            "under the tongue"
+          ],
+          "answer": "between the teeth",
+          "explanation": "Between the teeth.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

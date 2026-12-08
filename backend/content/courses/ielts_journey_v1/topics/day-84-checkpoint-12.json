@@ -1,0 +1,546 @@
+{
+  "id": "day-84-checkpoint-12",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch12-from-6-to-7",
+  "order": 7,
+  "day": 84,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 12: From 6 to 7 complete",
+  "title_bn": "চেকপয়েন্ট ১২: ৬ থেকে ৭ সম্পন্ন",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-a-band-7-mini-mock-before-exam-week",
+      "kind": "rule",
+      "title": "Today: a Band 7 mini-mock before Exam Week",
+      "body_md": "This is the **last checkpoint** before **Exam Week**. It has **10 groups** from Chapter 12, **From 6 to 7**, with the key skills of Band 7: precise vocabulary, accurate complex grammar, deeper ideas, natural speech, hard Reading types and fast Listening. Target **75%**. Do it **with a timer** and **in one sitting**.",
+      "body_bn": "এটি পরীক্ষা-সপ্তাহের আগের শেষ চেকপয়েন্ট।"
+    },
+    {
+      "id": "part-6-mastery-in-twelve-lines",
+      "kind": "rule",
+      "title": "Part 6: Mastery in twelve lines",
+      "body_md": "1. **Diagnose** errors; **rank** and repair the top three.\n2. **Grammar repair**: ten commonest errors.\n3. **Vocabulary repair**: precise words, no repetition, formal register.\n4. **GT letters**: tone, opening, closing, three bullets.\n5. **Coherence and task**: position, plan, one idea per paragraph.\n6. **Pronunciation**: th, v/w/b, -ed, -s, clusters.\n7. **Band 7 vocabulary**: precision, collocation, flexibility.\n8. **Band 7 grammar**: participles, cleft, inversion, modal passives.\n9. **Deeper ideas**: three levels, counter-argument and rebuttal.\n10. **Natural speech**: discourse markers, idioms, rhythm.\n11. **Hard Reading**: matching features, flow-charts, speed.\n12. **Fast Listening**: accents, maps, flow-charts, numbers.",
+      "body_bn": "পার্ট ৬-এর বারোটি মূল সূত্র।"
+    },
+    {
+      "id": "what-comes-next",
+      "kind": "tip",
+      "title": "What comes next",
+      "body_md": "**Exam Week** begins on Day 85: a **mock** for Listening and Reading, a **mock** for Writing and Speaking, a day to **fix** what the mocks show, the **exam-day plan**, a light **notebook review**, and on Day 90 you **complete the book**.",
+      "body_bn": "পরের ছয় দিন পরীক্ষা-সপ্তাহ।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania before Exam Week",
+      "blocks": [
+        {
+          "id": "the-last-checkpoint",
+          "kind": "example",
+          "title": "The last checkpoint",
+          "body_md": "Tania sits the checkpoint like an exam: no notes, a timer, one sitting. She scores 8 of 10 groups, with one weak group on hard Reading types."
+        },
+        {
+          "id": "the-plan",
+          "kind": "tip",
+          "title": "The plan",
+          "body_md": "She will revise matching features on Day 87, the day for fixing mock mistakes.",
+          "body_bn": "দুর্বল জায়গা ৮৭ নম্বর দিনে সারান।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Hope vs evidence",
+      "blocks": [
+        {
+          "id": "hope",
+          "kind": "mistake",
+          "title": "Hope",
+          "body_md": "\"I think I am ready.\" A feeling is not a measure."
+        },
+        {
+          "id": "evidence",
+          "kind": "rule",
+          "title": "Evidence",
+          "body_md": "\"I score 75% on timed checkpoints, and I have fixed my top error.\" A measurement gives confidence.",
+          "body_bn": "প্রমাণ থেকে আত্মবিশ্বাস।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Show Band 7 skills across all four papers under time",
+      "Choose the last items to fix before Exam Week",
+      "Speak with discourse markers and balance in Part 3"
+    ],
+    "warmup": {
+      "prompt": "Without notes, say three differences between a Band 6 and a Band 7 answer.",
+      "options": [],
+      "reveal": "Band 7: precise collocations, a range of complex structures with accuracy, ideas developed to consequences, natural markers, hard question types handled."
+    },
+    "worked_example": {
+      "title": "Planning the last week",
+      "task": "You scored 8 of 10 groups. Which two areas do you review before Exam Week?",
+      "model": "The two weakest groups, using the matching day's guided steps, then retry them in 48 hours.",
+      "notes": [
+        "Evidence guides the review.",
+        "Guided steps rebuild the skill.",
+        "Retry uses spaced repetition."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Which structure needs inversion: \"Not only ... but also\"?",
+        "hint": "After Not only.",
+        "answer": "Not only does technology save time..."
+      },
+      {
+        "prompt": "Which counter-argument phrase can start a concession?",
+        "hint": "Fair statement.",
+        "answer": "It could be argued that..."
+      },
+      {
+        "prompt": "What do you scan for in matching features?",
+        "hint": "Names.",
+        "answer": "Names and then match by idea."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "mastery",
+        "back": "Great skill in something.",
+        "bn": "দক্ষতা"
+      },
+      {
+        "front": "mini-mock",
+        "back": "A short practice test.",
+        "bn": "ছোট মক"
+      },
+      {
+        "front": "evidence",
+        "back": "Facts that show something is true.",
+        "bn": "প্রমাণ"
+      },
+      {
+        "front": "confidence",
+        "back": "Belief in your ability.",
+        "bn": "আত্মবিশ্বাস"
+      },
+      {
+        "front": "final push",
+        "back": "The last big effort.",
+        "bn": "শেষ প্রচেষ্টা"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Part 3. Answer aloud for about one minute: \"Do you think learning a foreign language is more difficult for adults than for children?\" Use discourse markers, a balanced view, at least one precise collocation and one complex structure.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You used three discourse markers",
+        "You gave a balanced view",
+        "You used a precise collocation and a complex structure",
+        "You spoke naturally, not read"
+      ],
+      "model_answer": "Honestly, I think it depends on what you mean by difficult. On the one hand, children tend to develop better pronunciation, since their brains are more flexible with sounds. That said, adults can often learn grammar rules faster because they understand explanations, and they are able to study in a more focused way. All in all, I would say that regular practice matters more than age.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Band 7 summary: precise words and collocations, accurate complex structures, ideas developed to consequences with a counter-argument, natural speech with markers, hard question types, fast listening; measure with timed mocks.",
+      "rule_bn": "ব্যান্ড ৭: নির্দিষ্ট শব্দ, জটিল গঠন, গভীর ধারণা, স্বাভাবিক বক্তৃতা, সময়ে মক।"
+    },
+    "hook": "Exam Week begins on Day 85: a full mock for Listening and Reading."
+  },
+  "question_groups": [
+    {
+      "id": "mock-lecture",
+      "type": "fill",
+      "skill_tag": "listening: Section 4 notes",
+      "variants": [
+        {
+          "stem": "Listen. Adults learn grammar rules ____ than children (ONE WORD)",
+          "answer": "faster",
+          "explanation": "Adults learn grammar faster.",
+          "passage": "Lecture notes: Learning languages as an adult\n- Adults learn grammar rules ____ than children\n- Children usually have better ____\n- Key factor for adults: regular ____",
+          "audio_script": "Today I want to consider how adults learn languages. A common belief is that adults are poor learners, but research suggests the picture is more complicated. Adults tend to learn grammar rules faster than children, because they can understand explanations. Children, on the other hand, usually develop better pronunciation, since their brains are more flexible with sounds. The key factor for adults is not age but regular practice: those who study a little every day make more progress than those who study for long periods once a week.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Children usually have better ____ (ONE WORD)",
+          "answer": "pronunciation",
+          "explanation": "Children develop better pronunciation.",
+          "passage": "Lecture notes: Learning languages as an adult\n- Adults learn grammar rules ____ than children\n- Children usually have better ____\n- Key factor for adults: regular ____",
+          "audio_script": "Today I want to consider how adults learn languages. A common belief is that adults are poor learners, but research suggests the picture is more complicated. Adults tend to learn grammar rules faster than children, because they can understand explanations. Children, on the other hand, usually develop better pronunciation, since their brains are more flexible with sounds. The key factor for adults is not age but regular practice: those who study a little every day make more progress than those who study for long periods once a week.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Key factor for adults: regular ____ (ONE WORD)",
+          "answer": "practice",
+          "accepted": [
+            "practise"
+          ],
+          "explanation": "The key factor is regular practice.",
+          "passage": "Lecture notes: Learning languages as an adult\n- Adults learn grammar rules ____ than children\n- Children usually have better ____\n- Key factor for adults: regular ____",
+          "audio_script": "Today I want to consider how adults learn languages. A common belief is that adults are poor learners, but research suggests the picture is more complicated. Adults tend to learn grammar rules faster than children, because they can understand explanations. Children, on the other hand, usually develop better pronunciation, since their brains are more flexible with sounds. The key factor for adults is not age but regular practice: those who study a little every day make more progress than those who study for long periods once a week.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-matching-features",
+      "type": "mcq",
+      "skill_tag": "reading: matching features",
+      "variants": [
+        {
+          "stem": "Who supports the idea mainly for health reasons?",
+          "options": [
+            "Dr Chen",
+            "Mr Ortega",
+            "Ms Patel"
+          ],
+          "answer": "Mr Ortega",
+          "explanation": "Ortega: burnout.",
+          "passage": "Three Views on Four-Day Weeks\n\nEconomist Dr Chen believes a four-day week would raise productivity, because rested workers make fewer mistakes. Union leader Mr Ortega supports the idea mainly for health reasons, arguing that long hours lead to burnout. Business owner Ms Patel is cautious: she accepts the benefits but worries that small firms could not afford to pay full salaries for fewer hours.",
+          "id": "a"
+        },
+        {
+          "stem": "Who believes rested workers make fewer mistakes?",
+          "options": [
+            "Dr Chen",
+            "Mr Ortega",
+            "Ms Patel"
+          ],
+          "answer": "Dr Chen",
+          "explanation": "Chen: productivity.",
+          "passage": "Three Views on Four-Day Weeks\n\nEconomist Dr Chen believes a four-day week would raise productivity, because rested workers make fewer mistakes. Union leader Mr Ortega supports the idea mainly for health reasons, arguing that long hours lead to burnout. Business owner Ms Patel is cautious: she accepts the benefits but worries that small firms could not afford to pay full salaries for fewer hours.",
+          "id": "b"
+        },
+        {
+          "stem": "Who worries that small firms could not afford it?",
+          "options": [
+            "Dr Chen",
+            "Mr Ortega",
+            "Ms Patel"
+          ],
+          "answer": "Ms Patel",
+          "explanation": "Patel: cost for small firms.",
+          "passage": "Three Views on Four-Day Weeks\n\nEconomist Dr Chen believes a four-day week would raise productivity, because rested workers make fewer mistakes. Union leader Mr Ortega supports the idea mainly for health reasons, arguing that long hours lead to burnout. Business owner Ms Patel is cautious: she accepts the benefits but worries that small firms could not afford to pay full salaries for fewer hours.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-reading-speed",
+      "type": "mcq",
+      "skill_tag": "reading: speed and method",
+      "variants": [
+        {
+          "stem": "Margin notes beside names help you to:",
+          "options": [
+            "match by idea quickly",
+            "translate",
+            "skip the passage",
+            "copy sentences"
+          ],
+          "answer": "match by idea quickly",
+          "explanation": "Idea notes.",
+          "id": "a"
+        },
+        {
+          "stem": "The hard limit per passage is about:",
+          "options": [
+            "20 minutes",
+            "45 minutes",
+            "5 minutes",
+            "30 minutes"
+          ],
+          "answer": "20 minutes",
+          "explanation": "About 20.",
+          "id": "b"
+        },
+        {
+          "stem": "In the last minutes you should:",
+          "options": [
+            "fill every blank",
+            "stop writing",
+            "erase answers",
+            "start again"
+          ],
+          "answer": "fill every blank",
+          "explanation": "No penalty.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-vocabulary",
+      "type": "mcq",
+      "skill_tag": "Band 7 vocabulary",
+      "variants": [
+        {
+          "stem": "Best collocation:",
+          "options": [
+            "tackle a problem",
+            "do a problem",
+            "make a problem",
+            "put a problem"
+          ],
+          "answer": "tackle a problem",
+          "explanation": "tackle.",
+          "id": "a"
+        },
+        {
+          "stem": "Best replacement for \"very important\":",
+          "options": [
+            "crucial",
+            "nice",
+            "thing",
+            "good"
+          ],
+          "answer": "crucial",
+          "explanation": "Precise.",
+          "id": "b"
+        },
+        {
+          "stem": "\"A mixed blessing\" is:",
+          "options": [
+            "something with good and bad sides",
+            "a religious event",
+            "a mistake",
+            "a gift"
+          ],
+          "answer": "something with good and bad sides",
+          "explanation": "Both sides.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-grammar",
+      "type": "mcq",
+      "skill_tag": "Band 7 grammar",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Not only does technology save time, but it also reduces costs.",
+            "Not only technology saves time, but it also reduces costs.",
+            "Not only does technology saves time.",
+            "Not only technology does save time."
+          ],
+          "answer": "Not only does technology save time, but it also reduces costs.",
+          "explanation": "Inversion.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Walking home, I noticed the rain.",
+            "Walking home, the rain started.",
+            "Walked home, I noticed rain.",
+            "Walk home, the rain noticed."
+          ],
+          "answer": "Walking home, I noticed the rain.",
+          "explanation": "Same subject.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "More money should be invested in schools.",
+            "More money should invested in schools.",
+            "More money should be invest in schools.",
+            "More money should be investing in schools."
+          ],
+          "answer": "More money should be invested in schools.",
+          "explanation": "should be + V3.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-ideas",
+      "type": "mcq",
+      "skill_tag": "deeper ideas",
+      "variants": [
+        {
+          "stem": "Which is the deepest idea?",
+          "options": [
+            "Advertising shapes children's habits, which can lead to obesity and higher healthcare costs for society.",
+            "Advertising is bad.",
+            "Children see adverts.",
+            "Adverts exist."
+          ],
+          "answer": "Advertising shapes children's habits, which can lead to obesity and higher healthcare costs for society.",
+          "explanation": "Cause, effect and consequence.",
+          "id": "a"
+        },
+        {
+          "stem": "A fair counter-argument starts with:",
+          "options": [
+            "It could be argued that...",
+            "Everyone is wrong...",
+            "No one thinks...",
+            "Obviously..."
+          ],
+          "answer": "It could be argued that...",
+          "explanation": "Fair concession.",
+          "id": "b"
+        },
+        {
+          "stem": "A rebuttal begins with:",
+          "options": [
+            "However,",
+            "For example,",
+            "Firstly,",
+            "In addition,"
+          ],
+          "answer": "However,",
+          "explanation": "However.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-speech",
+      "type": "mcq",
+      "skill_tag": "natural speech",
+      "variants": [
+        {
+          "stem": "\"That said, ...\" introduces:",
+          "options": [
+            "a contrast",
+            "an example",
+            "a conclusion",
+            "a question"
+          ],
+          "answer": "a contrast",
+          "explanation": "Contrast.",
+          "id": "a"
+        },
+        {
+          "stem": "\"All in all, ...\" introduces:",
+          "options": [
+            "a summary",
+            "a new topic",
+            "an example",
+            "a greeting"
+          ],
+          "answer": "a summary",
+          "explanation": "Summary.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sounds natural?",
+          "options": [
+            "Honestly, it depends. On the one hand it helps, but mind you it has costs.",
+            "Firstly it helps. Secondly it costs. Thirdly done.",
+            "It. Helps. Costs.",
+            "Depends helps."
+          ],
+          "answer": "Honestly, it depends. On the one hand it helps, but mind you it has costs.",
+          "explanation": "Natural markers.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-listening-skills",
+      "type": "mcq",
+      "skill_tag": "listening at speed",
+      "variants": [
+        {
+          "stem": "You hear \"fifteen\". It is:",
+          "options": [
+            "15",
+            "50",
+            "5",
+            "51"
+          ],
+          "answer": "15",
+          "explanation": "-teen stress at the end.",
+          "id": "a"
+        },
+        {
+          "stem": "In a flow chart the answers come:",
+          "options": [
+            "in order",
+            "in reverse",
+            "at random",
+            "only at the end"
+          ],
+          "answer": "in order",
+          "explanation": "In order.",
+          "id": "b"
+        },
+        {
+          "stem": "What helps with accents?",
+          "options": [
+            "daily listening to varied speakers",
+            "slow audio only",
+            "reading only",
+            "avoiding practice"
+          ],
+          "answer": "daily listening to varied speakers",
+          "explanation": "Exposure.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-test-habits",
+      "type": "mcq",
+      "skill_tag": "test habits",
+      "variants": [
+        {
+          "stem": "After you miss an answer you should:",
+          "options": [
+            "move on at once",
+            "stay on it",
+            "stop writing",
+            "ask for a repeat"
+          ],
+          "answer": "move on at once",
+          "explanation": "Protect the next ones.",
+          "id": "a"
+        },
+        {
+          "stem": "Task 2 needs at least:",
+          "options": [
+            "250 words",
+            "150 words",
+            "100 words",
+            "400 words"
+          ],
+          "answer": "250 words",
+          "explanation": "250.",
+          "id": "b"
+        },
+        {
+          "stem": "The best way to measure progress is:",
+          "options": [
+            "timed practice with scores",
+            "feeling",
+            "reading rules",
+            "avoiding tests"
+          ],
+          "answer": "timed practice with scores",
+          "explanation": "Evidence.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

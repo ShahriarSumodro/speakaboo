@@ -1,0 +1,449 @@
+{
+  "id": "day-80-band7-deeper-task-2-ideas",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch12-from-6-to-7",
+  "order": 3,
+  "day": 80,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "From 6 to 7: deeper ideas and arguments in Task 2",
+  "title_bn": "৬ থেকে ৭: টাস্ক ২-এ গভীর ধারণা ও যুক্তি",
+  "estimated_minutes": 50,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "why-ideas-decide-band-7-in-task-response",
+      "kind": "rule",
+      "title": "Why ideas decide Band 7 in Task Response",
+      "body_md": "At **Band 6** a writer presents **relevant** ideas that are only **partly developed**. At **Band 7** ideas are **extended and supported**, the position is **clear throughout**, and the writer sometimes **anticipates objections**. This is about **thinking**, not language.\n\nA good idea answers four questions: **So what? Who is affected? Why does it happen? What is the limit?**\n\nMost learners have **enough ideas** but state them at **surface level**: *Advertising is bad because it influences children.* The skill is going **one or two steps deeper**.",
+      "body_bn": "ব্যান্ড ৭: ধারণা বিস্তৃত ও প্রমাণসহ; আগে আসে চিন্তা, তারপর ভাষা।"
+    },
+    {
+      "id": "the-three-levels-of-an-idea",
+      "kind": "rule",
+      "title": "The three levels of an idea",
+      "body_md": "**Level 1 (surface):** *Fast-food advertising is harmful to children.*\n**Level 2 (explained):** *Children are easily influenced, so adverts for sugary food encourage them to demand unhealthy snacks.*\n**Level 3 (deep):** *This habit, formed early, can lead to obesity and long-term health problems, which place a burden on public health systems; therefore, advertising to children is a public issue, not a private one.*\n\nLevel 3 adds **cause → effect → wider consequence → conclusion**. Aim for **Level 3** once per body paragraph.",
+      "body_bn": "স্তর ১ → ২ → ৩: কারণ, ফল, বৃহত্তর ফল।"
+    },
+    {
+      "id": "idea-frameworks-you-can-use-in-30-seconds",
+      "kind": "rule",
+      "title": "Idea frameworks you can use in 30 seconds",
+      "body_md": "**Perspectives**: *individual, family, community, government, world.*\n**Types of impact**: *economic, social, health, environmental, educational, cultural.*\n**Time**: *short term / long term; now / in future.*\n**For and against**: the **strongest** reason for, the **strongest** against, and **your verdict**.\n\nOn *Should university education be free?*: **individual** (access), **government** (cost), **economy** (skills), **long term** (innovation).",
+      "body_bn": "দৃষ্টিকোণ, প্রভাবের ধরন ও সময় — এই ফ্রেমওয়ার্ক ব্যবহার করুন।"
+    },
+    {
+      "id": "counter-argument-and-rebuttal",
+      "kind": "rule",
+      "title": "Counter-argument and rebuttal",
+      "body_md": "Examiners reward writers who **see the other side** and respond. Use the **concession–rebuttal** pattern:\n\n*It could be argued that banning adverts would limit business freedom. **However**, children are not yet able to evaluate such messages critically, and protecting them outweighs commercial interests.*\n\nSteps: **state the objection fairly** (*It could be argued that...*), then **answer it** (*However..., Nevertheless...*). One counter-argument per essay is enough.",
+      "body_bn": "প্রতিপক্ষের যুক্তি স্বীকার করে উত্তর দিন।"
+    },
+    {
+      "id": "why-ideas-stay-shallow",
+      "kind": "mistake",
+      "title": "Why ideas stay shallow",
+      "body_md": "- **Slogans** instead of reasons: *Money is the root of everything.*\n- **Absolute claims**: *Everyone*, *always*, *never*.\n- **Examples** that are too personal or irrelevant.\n- **Repeating** the same idea with new words.\n- **No \"so what\"**: the idea ends before the consequence.\n- **Memorised ideas** that do not fit the question.",
+      "body_bn": "স্লোগান নয়, কারণ ও ফল।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi deepens an idea",
+      "blocks": [
+        {
+          "id": "surface",
+          "kind": "example",
+          "title": "Surface",
+          "body_md": "Prompt: *Should children be allowed to use phones at school?* Rafi's first idea: *Phones distract students.*"
+        },
+        {
+          "id": "deep",
+          "kind": "example",
+          "title": "Deep",
+          "body_md": "He asks *So what? Who is affected?* and writes: *Phones distract students from lessons, and frequent interruptions can reduce concentration over time, which may lower exam results and widen the gap between disciplined and distracted learners.* Then a counter-argument: *Admittedly, phones can be educational tools; however, this benefit depends on teacher supervision.*"
+        },
+        {
+          "id": "the-result",
+          "kind": "tip",
+          "title": "The result",
+          "body_md": "One paragraph now has cause, effect, wider consequence and a counter-argument. This is Band 7 Task Response.",
+          "body_bn": "একটি অনুচ্ছেদে কারণ, ফল ও প্রতিযুক্তি।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Shallow vs developed",
+      "blocks": [
+        {
+          "id": "shallow",
+          "kind": "mistake",
+          "title": "Shallow",
+          "body_md": "*Pollution is bad. It harms people. We must stop it. Pollution is very harmful.*"
+        },
+        {
+          "id": "developed",
+          "kind": "rule",
+          "title": "Developed",
+          "body_md": "*Air pollution harms children most, because their lungs are still developing; over time this can lead to chronic illness and higher healthcare costs, so cleaner transport is both a health measure and an economic one.*",
+          "body_bn": "কারণ-ফল-বৃহত্তর প্রভাব।"
+        },
+        {
+          "id": "the-question-to-ask",
+          "kind": "rule",
+          "title": "The question to ask",
+          "body_md": "After every idea ask: **And then what?** Keep answering until the idea reaches a **consequence a reader cares about**."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Take a surface idea to a developed idea in three steps",
+      "Use perspectives, types of impact and time to generate ideas fast",
+      "Write a counter-argument and a rebuttal"
+    ],
+    "warmup": {
+      "prompt": "Take the idea \"Public transport is useful.\" Ask \"So what?\" twice and say your answer aloud.",
+      "options": [],
+      "reveal": "For example: \"It reduces the number of cars, so traffic and pollution fall, which improves public health and saves money on healthcare.\""
+    },
+    "worked_example": {
+      "title": "Idea in three levels",
+      "task": "Prompt: \"Should governments ban plastic bags?\" Write Level 1, 2 and 3 of one idea.",
+      "model": "L1: Plastic bags harm the environment. L2: They take hundreds of years to break down, so they pollute land and water. L3: Marine animals swallow plastic and enter the food chain, which means pollution eventually affects human health, so a ban protects both nature and people.",
+      "notes": [
+        "L1 is a plain claim.",
+        "L2 gives a reason.",
+        "L3 shows a wider consequence and a conclusion."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Add the \"so what\": \"Many students drop out because of fees.\"",
+        "hint": "The consequence.",
+        "answer": "...so talented students from poorer families lose opportunities, and the country loses skilled workers."
+      },
+      {
+        "prompt": "State a fair counter-argument to \"Cars should be banned in cities\".",
+        "hint": "It could be argued...",
+        "answer": "It could be argued that banning cars would harm businesses that rely on deliveries."
+      },
+      {
+        "prompt": "Rebut it.",
+        "hint": "However...",
+        "answer": "However, deliveries could use limited hours and electric vehicles, so the benefits for health outweigh the disadvantages."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "develop",
+        "back": "To explain and extend an idea.",
+        "bn": "বিস্তৃত করা"
+      },
+      {
+        "front": "counter-argument",
+        "back": "An argument against your view.",
+        "bn": "প্রতিযুক্তি"
+      },
+      {
+        "front": "rebuttal",
+        "back": "A reply that shows the counter-argument is weaker.",
+        "bn": "খণ্ডন"
+      },
+      {
+        "front": "consequence",
+        "back": "A result of an action.",
+        "bn": "ফলাফল"
+      },
+      {
+        "front": "perspective",
+        "back": "A point of view.",
+        "bn": "দৃষ্টিকোণ"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "For the prompt \"Some people think that governments should ban advertising aimed at children. To what extent do you agree?\", write a brainstorm in 50 to 80 words: your position, two Level-3 ideas (cause, effect, wider consequence), one counter-argument and a rebuttal.",
+      "min_words": 50,
+      "checklist": [
+        "You stated a clear position",
+        "You gave two ideas that go to a wider consequence",
+        "You wrote a counter-argument and a rebuttal"
+      ],
+      "model_answer": "Position: agree. Idea 1: Children cannot judge adverts critically, so unhealthy products shape their habits, leading to obesity and health costs for society. Idea 2: Advertising creates pressure on families, since parents face constant demands for expensive items, which can strain household budgets. Counter-argument: it limits business freedom. Rebuttal: protecting children outweighs commercial interests.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Deeper ideas: take each idea to Level 3 (reason, effect, wider consequence); use perspectives, impact types and time to generate ideas; include one counter-argument with a rebuttal; ask \"so what?\" until the idea matters.",
+      "rule_bn": "গভীর ধারণা: স্তর ৩ পর্যন্ত; দৃষ্টিকোণ ও প্রভাবের ধরন; প্রতিযুক্তি ও খণ্ডন।"
+    },
+    "hook": "Tomorrow in Speaking: natural, flexible speech at Band 7, with idioms, hedging and discourse markers."
+  },
+  "question_groups": [
+    {
+      "id": "which-is-deeper",
+      "type": "mcq",
+      "skill_tag": "surface or developed?",
+      "variants": [
+        {
+          "stem": "Which idea is the deepest?",
+          "options": [
+            "Advertising harms children because it shapes habits that can lead to obesity, increasing healthcare costs for society.",
+            "Advertising is bad.",
+            "Advertising is harmful.",
+            "Children see adverts."
+          ],
+          "answer": "Advertising harms children because it shapes habits that can lead to obesity, increasing healthcare costs for society.",
+          "explanation": "Cause, effect, wider consequence.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is the deepest?",
+          "options": [
+            "Free tuition widens access, which produces more skilled workers and strengthens the economy over time.",
+            "Free education is good.",
+            "Students like free things.",
+            "Education matters."
+          ],
+          "answer": "Free tuition widens access, which produces more skilled workers and strengthens the economy over time.",
+          "explanation": "Chain of consequences.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is the deepest?",
+          "options": [
+            "Plastic enters the food chain, so a ban protects both wildlife and human health.",
+            "Plastic is bad.",
+            "We should stop plastic.",
+            "Plastic exists."
+          ],
+          "answer": "Plastic enters the food chain, so a ban protects both wildlife and human health.",
+          "explanation": "Wider consequence.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "add-the-so-what",
+      "type": "mcq",
+      "skill_tag": "completing the chain",
+      "variants": [
+        {
+          "stem": "\"Traffic congestion wastes time.\" Best next clause?",
+          "options": [
+            "which reduces productivity and increases stress for workers",
+            "which is the thing",
+            "because it is bad",
+            "and so on"
+          ],
+          "answer": "which reduces productivity and increases stress for workers",
+          "explanation": "Effect and consequence.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Many students cannot afford fees.\" Best next clause?",
+          "options": [
+            "so talented individuals may be denied higher education",
+            "which is fees",
+            "because of money",
+            "and that is all"
+          ],
+          "answer": "so talented individuals may be denied higher education",
+          "explanation": "Consequence.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Plastic takes centuries to decompose.\" Best next clause?",
+          "options": [
+            "so it accumulates in oceans and harms marine life",
+            "which is plastic",
+            "because plastic",
+            "and it is"
+          ],
+          "answer": "so it accumulates in oceans and harms marine life",
+          "explanation": "Effect.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "counter-and-rebuttal",
+      "type": "mcq",
+      "skill_tag": "concession and reply",
+      "variants": [
+        {
+          "stem": "Which is a fair counter-argument?",
+          "options": [
+            "It could be argued that banning adverts limits business freedom.",
+            "Everyone who disagrees is wrong.",
+            "Business is bad.",
+            "No one thinks that."
+          ],
+          "answer": "It could be argued that banning adverts limits business freedom.",
+          "explanation": "States the objection fairly.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is a good rebuttal?",
+          "options": [
+            "However, protecting children outweighs commercial interests.",
+            "Therefore, I am right.",
+            "That is silly.",
+            "Moreover, business."
+          ],
+          "answer": "However, protecting children outweighs commercial interests.",
+          "explanation": "Responds with reasoning.",
+          "id": "b"
+        },
+        {
+          "stem": "Which linking phrase introduces a rebuttal?",
+          "options": [
+            "However,",
+            "For example,",
+            "Firstly,",
+            "In addition,"
+          ],
+          "answer": "However,",
+          "explanation": "However contrasts.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "frameworks",
+      "type": "mcq",
+      "skill_tag": "generating ideas quickly",
+      "variants": [
+        {
+          "stem": "Which is a \"type of impact\"?",
+          "options": [
+            "economic",
+            "blue",
+            "quickly",
+            "tomorrow"
+          ],
+          "answer": "economic",
+          "explanation": "Economic is an impact type.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is a \"perspective\"?",
+          "options": [
+            "government",
+            "yellow",
+            "slowly",
+            "last"
+          ],
+          "answer": "government",
+          "explanation": "Government is a stakeholder.",
+          "id": "b"
+        },
+        {
+          "stem": "The question \"And then what?\" helps you:",
+          "options": [
+            "reach consequences",
+            "copy the prompt",
+            "shorten the essay",
+            "avoid examples"
+          ],
+          "answer": "reach consequences",
+          "explanation": "It deepens ideas.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "realistic-examples",
+      "type": "mcq",
+      "skill_tag": "honest examples",
+      "variants": [
+        {
+          "stem": "Which example is realistic and safe?",
+          "options": [
+            "A parent who buys a snack every time a child sees an advert.",
+            "A 2023 study proved 98.7% of children obey adverts.",
+            "Everyone knows adverts control minds.",
+            "Scientists agree completely."
+          ],
+          "answer": "A parent who buys a snack every time a child sees an advert.",
+          "explanation": "A typical situation, no invented statistics.",
+          "id": "a"
+        },
+        {
+          "stem": "Why avoid invented statistics?",
+          "options": [
+            "They can reduce credibility and add nothing real",
+            "They are required",
+            "They lengthen the essay",
+            "They improve cohesion"
+          ],
+          "answer": "They can reduce credibility and add nothing real",
+          "explanation": "Examiners value relevance and credibility.",
+          "id": "b"
+        },
+        {
+          "stem": "A strong example is usually:",
+          "options": [
+            "specific and relevant to the idea",
+            "long and personal",
+            "about a different topic",
+            "a joke"
+          ],
+          "answer": "specific and relevant to the idea",
+          "explanation": "Relevant and specific.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-73-79",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 79: \"Not only ... but also\" needs:",
+          "options": [
+            "inversion after Not only",
+            "no change",
+            "a question mark",
+            "the future"
+          ],
+          "answer": "inversion after Not only",
+          "explanation": "Not only does...",
+          "id": "a"
+        },
+        {
+          "stem": "Day 75: a good body paragraph has:",
+          "options": [
+            "one developed idea",
+            "many half ideas",
+            "only a story",
+            "no example"
+          ],
+          "answer": "one developed idea",
+          "explanation": "One developed idea.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 78: \"bridge the gap\" is a:",
+          "options": [
+            "collocation",
+            "tense",
+            "article",
+            "conjunction"
+          ],
+          "answer": "collocation",
+          "explanation": "Natural partnership.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

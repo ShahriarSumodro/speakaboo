@@ -1,0 +1,431 @@
+{
+  "id": "day-79-band7-accurate-complex-grammar",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch12-from-6-to-7",
+  "order": 2,
+  "day": 79,
+  "kind": "lesson",
+  "skill": "grammar",
+  "title": "From 6 to 7: accurate complex grammar",
+  "title_bn": "৬ থেকে ৭: নির্ভুল জটিল ব্যাকরণ",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "range-and-accuracy-together",
+      "kind": "rule",
+      "title": "Range and accuracy together",
+      "body_md": "Band 7 Grammar requires **a variety of complex structures** and **frequent error-free sentences**. Many Band 6 candidates **attempt** complex sentences but **make errors in them**, so they avoid them or lose marks. Today you learn **six structures** you can use **accurately**, and a rule for using them: **write each one correctly first, in a safe sentence, then repeat it with your own ideas.**",
+      "body_bn": "ব্যান্ড ৭: জটিল গঠন + নির্ভুলতা।"
+    },
+    {
+      "id": "participle-and-reduced-clauses",
+      "kind": "rule",
+      "title": "Participle and reduced clauses",
+      "body_md": "**-ing / -ed clauses** make sentences compact:\n\n- *Many students travel by bus, **causing** traffic jams.* (result)\n- ***Having studied** abroad, she found it easy to adapt.* (earlier action)\n- ***Built** in 1950, the bridge is now unsafe.* (passive participle)\n- *Cities **facing** serious pollution should act quickly.* (reduced relative: *which face*)\n\nRule: the **subject** of the participle must be the **subject of the main clause**: *Walking down the street, **I** saw a fire.* (not *a fire was seen*).",
+      "body_bn": "Participle ক্লজের কর্তা ও মূল ক্লজের কর্তা একই হতে হবে।"
+    },
+    {
+      "id": "cleft-and-emphatic-structures",
+      "kind": "rule",
+      "title": "Cleft and emphatic structures",
+      "body_md": "These **focus** the reader's attention:\n\n- ***What** matters most **is** the quality of teaching.*\n- ***It is** the lack of funding **that** causes the problem.*\n- ***The main reason** for this **is that** ...*\n- ***Not only** does technology save time, **but** it **also** reduces costs.* (inversion after *not only*)\n- ***Rarely** do governments act quickly.*\n\nUse **one or two** in an essay, not in every sentence.",
+      "body_bn": "What matters is..., It is ... that..., Not only ... but also."
+    },
+    {
+      "id": "passives-modal-forms-and-noun-clauses",
+      "kind": "rule",
+      "title": "Passives, modal forms and noun clauses",
+      "body_md": "- **Modal passive**: *More money **should be invested** in schools.* / *Pollution **can be reduced**.*\n- **It-passive** (formal): *It is widely believed that ...*, *It has been suggested that ...*\n- **Noun clauses**: *It is clear **that** governments must act.* / *The question is **whether** this is realistic.*\n- **Wish and unreal past**: *If only governments had acted sooner.*\n- **Subjunctive after demand verbs**: *It is essential that every child **have** access to books.* (also *has*)",
+      "body_bn": "It is widely believed that...; should be invested।"
+    },
+    {
+      "id": "accuracy-traps",
+      "kind": "mistake",
+      "title": "Accuracy traps",
+      "body_md": "- **Dangling participles**: *Walking home, the rain started.* ✗ → *Walking home, I noticed the rain.*\n- ***Not only* without inversion**: *Not only technology saves time...* ✗ → *Not only does technology save time...*\n- **Passive without *be***: *More schools should built.* ✗ → *should be built.*\n- **Overloading** a sentence with four structures.\n- **Copying** advanced structures from memorised templates that do not fit.",
+      "body_bn": "Dangling participle ও not only-এর পরে inversion ভুলবেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania makes one sentence rich and accurate",
+      "blocks": [
+        {
+          "id": "start",
+          "kind": "example",
+          "title": "Start",
+          "body_md": "*Technology saves time. Technology reduces costs.*"
+        },
+        {
+          "id": "upgrade",
+          "kind": "example",
+          "title": "Upgrade",
+          "body_md": "*Not only does technology save time, but it also reduces costs, making it attractive to businesses.* Inversion, *not only... but also*, and a participle clause (*making*), all accurate."
+        },
+        {
+          "id": "the-rule",
+          "kind": "tip",
+          "title": "The rule",
+          "body_md": "Tania writes the rich sentence only once or twice per paragraph, so the rest of the writing stays accurate.",
+          "body_bn": "প্রতি অনুচ্ছেদে একটি-দুটি জটিল বাক্য যথেষ্ট।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Complex and wrong vs complex and right",
+      "blocks": [
+        {
+          "id": "complex-and-wrong",
+          "kind": "mistake",
+          "title": "Complex and wrong",
+          "body_md": "*Not only people use phones but also they are addicted. Using phones, the problem is growing.* The inversion is missing and the participle is dangling."
+        },
+        {
+          "id": "complex-and-right",
+          "kind": "rule",
+          "title": "Complex and right",
+          "body_md": "*Not only do people use phones constantly, but many are also addicted to them. Increasing yearly, this addiction is a growing concern.*",
+          "body_bn": "নির্ভুল ও জটিল।"
+        },
+        {
+          "id": "check",
+          "kind": "rule",
+          "title": "Check",
+          "body_md": "After a complex sentence, ask: **Does the subject match? Is the verb form correct? Is the meaning clear?**"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use participle clauses, cleft sentences and inversion accurately",
+      "Use modal passives and It-passives",
+      "Avoid dangling participles and missing inversion"
+    ],
+    "warmup": {
+      "prompt": "Combine with a participle: \"Many students travel by bus. This causes traffic jams.\"",
+      "options": [],
+      "reveal": "\"Many students travel by bus, causing traffic jams.\" The participle shows result and the subject is the same idea."
+    },
+    "worked_example": {
+      "title": "Building a rich sentence",
+      "task": "Combine into one accurate sentence: \"Public transport is cheaper. It is cleaner. It reduces traffic.\"",
+      "model": "Not only is public transport cheaper and cleaner, but it also reduces traffic.",
+      "notes": [
+        "*Not only is...* uses inversion.",
+        "*but it also* completes the pair.",
+        "Three ideas in one balanced structure."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Fix: \"Walking home, the rain started.\"",
+        "hint": "Dangling participle.",
+        "answer": "Walking home, I noticed the rain. (or: As I was walking home, the rain started.)"
+      },
+      {
+        "prompt": "Fix: \"More schools should built.\"",
+        "hint": "Modal passive.",
+        "answer": "More schools should be built."
+      },
+      {
+        "prompt": "Rewrite with \"What\": \"The quality of teaching matters most.\"",
+        "hint": "Cleft.",
+        "answer": "What matters most is the quality of teaching."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "participle clause",
+        "back": "A clause with -ing or -ed instead of a full verb.",
+        "bn": "পার্টিসিপল ক্লজ"
+      },
+      {
+        "front": "inversion",
+        "back": "Verb before subject: Not only does...",
+        "bn": "শব্দক্রম উল্টানো"
+      },
+      {
+        "front": "cleft sentence",
+        "back": "A sentence that emphasises one part.",
+        "bn": "জোর-দেওয়া বাক্য"
+      },
+      {
+        "front": "dangling participle",
+        "back": "A participle with the wrong subject.",
+        "bn": "ভুল কর্তার পার্টিসিপল"
+      },
+      {
+        "front": "it is widely believed that",
+        "back": "A formal impersonal phrase.",
+        "bn": "এটি ব্যাপকভাবে বিশ্বাস করা হয়"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write four sentences about a social issue using: (1) a participle clause, (2) a cleft sentence (What... is...), (3) \"Not only... but also\" with inversion, (4) a modal passive. Check each for accuracy.",
+      "min_words": 45,
+      "checklist": [
+        "You used all four structures",
+        "Each structure is accurate (subject, inversion, be + V3)",
+        "The sentences make sense about one topic"
+      ],
+      "model_answer": "Many young people use social media for hours a day, spending less time on face-to-face conversations. What worries parents most is the effect on sleep. Not only does constant scrolling reduce concentration, but it also increases anxiety. More attention should be paid to digital habits in schools.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Band 7 grammar: use participle clauses (same subject), cleft sentences (What matters is...), inversion (Not only does...), modal passives (should be built); accuracy first, one or two per paragraph; avoid dangling participles.",
+      "rule_bn": "ব্যান্ড ৭: পার্টিসিপল, cleft, inversion, modal passive; নির্ভুলতা আগে।"
+    },
+    "hook": "Tomorrow: deeper ideas for Task 2, how to say something worth reading."
+  },
+  "question_groups": [
+    {
+      "id": "participles",
+      "type": "mcq",
+      "skill_tag": "participle clauses",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Walking home, I noticed the rain.",
+            "Walking home, the rain started.",
+            "Walking home, it rained me.",
+            "Walked home, I noticed rain."
+          ],
+          "answer": "Walking home, I noticed the rain.",
+          "explanation": "The participle subject must match.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Having finished the exam, she felt relieved.",
+            "Having finished the exam, the relief came.",
+            "After finished the exam, she relieved.",
+            "Finished the exam, relief she felt."
+          ],
+          "answer": "Having finished the exam, she felt relieved.",
+          "explanation": "Having + V3, same subject.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Built in 1950, the bridge is unsafe.",
+            "Building in 1950, the bridge is unsafe.",
+            "Built in 1950, unsafe is the bridge.",
+            "Build in 1950, the bridge unsafe."
+          ],
+          "answer": "Built in 1950, the bridge is unsafe.",
+          "explanation": "Passive participle.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "inversion-and-cleft",
+      "type": "mcq",
+      "skill_tag": "emphasis",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Not only does technology save time, but it also reduces costs.",
+            "Not only technology saves time, but it also reduces costs.",
+            "Not only does technology saves time, but also costs.",
+            "Not only technology does save time."
+          ],
+          "answer": "Not only does technology save time, but it also reduces costs.",
+          "explanation": "Inversion after not only.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "What matters most is the quality of teaching.",
+            "What matters most the quality of teaching is.",
+            "What is matter most quality of teaching.",
+            "Matters most what is the quality."
+          ],
+          "answer": "What matters most is the quality of teaching.",
+          "explanation": "What + clause + is.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Rarely do governments act quickly.",
+            "Rarely governments do act quickly.",
+            "Rarely governments act do quickly.",
+            "Rarely act governments quickly."
+          ],
+          "answer": "Rarely do governments act quickly.",
+          "explanation": "Inversion after rarely.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "passives-and-noun-clauses",
+      "type": "mcq",
+      "skill_tag": "formal forms",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "More money should be invested in schools.",
+            "More money should invested in schools.",
+            "More money should be invest in schools.",
+            "More money should be investing in schools."
+          ],
+          "answer": "More money should be invested in schools.",
+          "explanation": "should be + V3.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "It is widely believed that exercise improves health.",
+            "It is widely believing that exercise improves health.",
+            "It widely believes that exercise improves health.",
+            "Widely believed it is exercise."
+          ],
+          "answer": "It is widely believed that exercise improves health.",
+          "explanation": "It is + V3 + that.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "The question is whether this is realistic.",
+            "The question is that whether this is realistic.",
+            "The question whether is realistic this.",
+            "The question is if whether realistic."
+          ],
+          "answer": "The question is whether this is realistic.",
+          "explanation": "Noun clause with whether.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fill-the-structure",
+      "type": "fill",
+      "skill_tag": "completing",
+      "variants": [
+        {
+          "stem": "Not only ____ technology save time, but it also reduces costs. (ONE WORD)",
+          "answer": "does",
+          "explanation": "Inversion: does technology save.",
+          "id": "a"
+        },
+        {
+          "stem": "____ matters most is the quality of teaching. (ONE WORD)",
+          "answer": "What",
+          "explanation": "What matters most is...",
+          "id": "b"
+        },
+        {
+          "stem": "More schools should ____ built in rural areas. (ONE WORD)",
+          "answer": "be",
+          "explanation": "should be built.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "accuracy-traps",
+      "type": "mcq",
+      "skill_tag": "which is a mistake?",
+      "variants": [
+        {
+          "stem": "Which sentence has a dangling participle?",
+          "options": [
+            "Walking home, the rain started.",
+            "Walking home, I saw a fire.",
+            "Having finished, she left.",
+            "Built in 1950, the bridge is old."
+          ],
+          "answer": "Walking home, the rain started.",
+          "explanation": "The rain was not walking.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is missing inversion?",
+          "options": [
+            "Not only people use phones, but also they are addicted.",
+            "Not only do people use phones, but they are also addicted.",
+            "Rarely do people stop.",
+            "Never have I seen it."
+          ],
+          "answer": "Not only people use phones, but also they are addicted.",
+          "explanation": "Needs Not only do people.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is overloaded?",
+          "options": [
+            "Having studied abroad, which is what matters, not only does she speak English but also French, being a teacher, which...",
+            "She speaks two languages.",
+            "Having studied abroad, she is fluent.",
+            "What matters is her fluency."
+          ],
+          "answer": "Having studied abroad, which is what matters, not only does she speak English but also French, being a teacher, which...",
+          "explanation": "Too many structures at once.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-72-78",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 78: \"tackle\" collocates with:",
+          "options": [
+            "a problem",
+            "a table",
+            "a colour",
+            "a time"
+          ],
+          "answer": "a problem",
+          "explanation": "tackle a problem.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 72: since 2015 needs:",
+          "options": [
+            "present perfect",
+            "past simple",
+            "future",
+            "conditional"
+          ],
+          "answer": "present perfect",
+          "explanation": "Present perfect.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 40: \"Although..., but\" is:",
+          "options": [
+            "wrong",
+            "correct",
+            "formal",
+            "required"
+          ],
+          "answer": "wrong",
+          "explanation": "Never both.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

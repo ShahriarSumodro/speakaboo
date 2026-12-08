@@ -1,0 +1,422 @@
+{
+  "id": "day-82-band7-reading-hard-question-types",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch12-from-6-to-7",
+  "order": 5,
+  "day": 82,
+  "kind": "lesson",
+  "skill": "reading",
+  "title": "From 6 to 7: hard Reading question types and speed",
+  "title_bn": "৬ থেকে ৭: কঠিন রিডিং প্রশ্ন ও গতি",
+  "estimated_minutes": 50,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "where-band-6-candidates-lose-marks",
+      "kind": "rule",
+      "title": "Where Band 6 candidates lose marks",
+      "body_md": "Band 6 Reading is about **23 to 26** correct answers of 40; Band 7 needs **30 to 32**. The extra 6 or 7 marks come from the **hardest question types** and from **finishing on time**:\n\n1. **Matching features** (match statements to people, theories, places).\n2. **Yes/No/Not Given** (Day 44).\n3. **Matching headings** with close distractors (Day 23).\n4. **Flow-chart / diagram / table completion** (following a process).\n5. **Multiple choice with two correct answers**.\n6. **Time**: finishing Passage 3 with enough minutes.",
+      "body_bn": "ব্যান্ড ৭ চাইলে ৩০-৩২টি সঠিক লাগে।"
+    },
+    {
+      "id": "matching-features",
+      "kind": "rule",
+      "title": "Matching features",
+      "body_md": "You get a **list of features** (researchers, theories, countries) and **statements**. You match each statement to **the feature that holds it**.\n\nMethod:\n\n1. **Underline the names** in the passage (they are easy to scan for) and **note** each person's main idea in 3 words.\n2. **Read each statement** and decide the **idea**, not the exact words (paraphrase).\n3. **Match to the person** who holds that idea.\n4. A feature can be used **more than once** (unless the instructions say otherwise).\n\nTraps: **two people mentioned together**, **a person quoted** by another, **opposite opinions**.",
+      "body_bn": "নাম আন্ডারলাইন করুন; প্রতিটির ধারণা ৩ শব্দে লিখুন।"
+    },
+    {
+      "id": "flow-chart-diagram-and-table-completion",
+      "kind": "rule",
+      "title": "Flow-chart, diagram and table completion",
+      "body_md": "These follow a **process or structure** in the passage:\n\n- **Skim the passage** for the **sequence words** (*first, next, then, finally*).\n- **Read the chart** to see what **type of word** each gap needs.\n- Answers appear **in order**.\n- **Copy exactly** from the passage and obey the **word limit**.\n- For a **diagram**, identify the **labels** and find the matching text.",
+      "body_bn": "ক্রম শব্দ খুঁজুন; উত্তর ক্রমে; হুবহু কপি করুন।"
+    },
+    {
+      "id": "speed-techniques-for-band-7",
+      "kind": "rule",
+      "title": "Speed techniques for Band 7",
+      "body_md": "- **Skim for structure in 2 minutes**; notes in the margin.\n- **Scan** for proper nouns, numbers, and rare words.\n- **Read first and last sentences** of paragraphs.\n- **Do the easy question types first**.\n- **Do not re-read** the whole passage for each question.\n- **Guess meaning from context**: prefixes, suffixes, nearby words.\n- Practise **one timed passage a day** for a week.\n- Keep **20 minutes** as the hard limit per passage.",
+      "body_bn": "দ্রুত স্ক্যান; সহজ ধরন আগে; প্রতি প্যাসেজ ২০ মিনিট।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- Matching by **word**, not by **idea**.\n- **Mixing researchers**: the one who argues vs the one being quoted.\n- **Not using order** in flow-charts.\n- **Spending 6 minutes** on one matching task.\n- **Writing more words than the limit.**\n- **Leaving blanks.**",
+      "body_bn": "ধারণা মেলান, শব্দ নয়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi matches three theories",
+      "blocks": [
+        {
+          "id": "margin-notes",
+          "kind": "example",
+          "title": "Margin notes",
+          "body_md": "Rafi underlines the three names and writes: *Moore: sorting memories; Khan: no purpose; Silva: practise danger.* This takes 30 seconds."
+        },
+        {
+          "id": "matching",
+          "kind": "example",
+          "title": "Matching",
+          "body_md": "Statement: *Dreams may help us practise responding to danger.* He recognises the idea: **Silva**. *Dreams have no purpose*: **Khan**. *Dreams help the brain organise memories*: **Moore**."
+        },
+        {
+          "id": "the-speed",
+          "kind": "tip",
+          "title": "The speed",
+          "body_md": "All three took under two minutes because the margin notes made the passage a map.",
+          "body_bn": "মার্জিন নোট থাকলে পাসেজ মানচিত্র হয়ে যায়।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Searching words vs matching ideas",
+      "blocks": [
+        {
+          "id": "searching-words",
+          "kind": "mistake",
+          "title": "Searching words",
+          "body_md": "The learner searches for \"danger\" and finds nothing, because the passage says *threats* and *survival*. They give up."
+        },
+        {
+          "id": "matching-ideas",
+          "kind": "rule",
+          "title": "Matching ideas",
+          "body_md": "The learner recalls the three-word note *Silva: practise danger* and matches immediately.",
+          "body_bn": "ধারণার স্মৃতি-নোট বেশি কাজে লাগে।"
+        },
+        {
+          "id": "the-habit",
+          "kind": "rule",
+          "title": "The habit",
+          "body_md": "Always write **three-word idea notes** next to names, theories and places."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Match statements to people or theories by idea",
+      "Complete a flow chart following the order of the passage",
+      "Apply speed techniques to finish a passage in 20 minutes"
+    ],
+    "warmup": {
+      "prompt": "Look at the passage in the practice section for 30 seconds. Name each researcher and their main idea in three words.",
+      "options": [],
+      "reveal": "Moore: sorting memories. Khan: no purpose. Silva: practise danger."
+    },
+    "worked_example": {
+      "title": "Matching in practice",
+      "task": "Which researcher says dreams may prepare us for danger? Use the Dreams passage.",
+      "model": "Dr Ana Silva.",
+      "notes": [
+        "Margin note: Silva: rehearsal for threats.",
+        "The statement paraphrases *rehearsal for threats* as *practise responding to danger*.",
+        "The other two researchers do not mention danger."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Which type of question gives names to match with statements?",
+        "hint": "Features.",
+        "answer": "Matching features"
+      },
+      {
+        "prompt": "For a flow chart, which words do you scan for?",
+        "hint": "Sequence.",
+        "answer": "first, next, then, finally"
+      },
+      {
+        "prompt": "You have spent 22 minutes on a passage. What do you do?",
+        "hint": "Time.",
+        "answer": "Fill the remaining blanks with guesses and move on."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "matching features",
+        "back": "Matching statements with people, theories or places.",
+        "bn": "বৈশিষ্ট্য মেলানো"
+      },
+      {
+        "front": "flow chart",
+        "back": "A diagram of steps in order.",
+        "bn": "প্রবাহচিত্র"
+      },
+      {
+        "front": "by-product",
+        "back": "A secondary result of something.",
+        "bn": "উপজাত"
+      },
+      {
+        "front": "conclusively proved",
+        "back": "Shown to be true beyond doubt.",
+        "bn": "নিশ্চিতভাবে প্রমাণিত"
+      },
+      {
+        "front": "rehearsal",
+        "back": "Practice before the real event.",
+        "bn": "মহড়া"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write three-word idea notes for each researcher below, then match: \"Dr Okafor says traffic noise damages sleep. Professor Lindqvist claims plants reduce noise. Dr Rahman argues that speed limits are the most effective solution.\" Statement: \"Lowering speed is the best answer to noise.\" Who holds this view?",
+      "min_words": 10,
+      "checklist": [
+        "You wrote three-word notes for each person",
+        "You matched the statement by idea",
+        "You did not rely on exact words"
+      ],
+      "model_answer": "Okafor: noise damages sleep. Lindqvist: plants reduce noise. Rahman: speed limits best. The statement matches Dr Rahman.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Hard reading: matching features by idea (three-word notes beside names); flow-charts follow order and sequence words; fill all blanks; practise one timed passage a day; 20-minute limit.",
+      "rule_bn": "কঠিন রিডিং: নামের পাশে ৩-শব্দের নোট; flow chart ক্রমে; ২০ মিনিটের সীমা।"
+    },
+    "hook": "Tomorrow in Listening: Band 7 techniques for accents, speed and complex tasks."
+  },
+  "question_groups": [
+    {
+      "id": "matching-features",
+      "type": "mcq",
+      "skill_tag": "who holds the view?",
+      "variants": [
+        {
+          "stem": "Dreams may help us practise responding to danger.",
+          "options": [
+            "Dr Moore",
+            "Professor Khan",
+            "Dr Silva"
+          ],
+          "answer": "Dr Silva",
+          "explanation": "Silva: rehearsal for threats.",
+          "passage": "Why Do We Dream?\n\nThree researchers have proposed different explanations. Dr Lena Moore believes dreams help the brain sort the day's memories, keeping useful information and discarding the rest. In her experiments, volunteers who slept after learning a list of words remembered more of them than those who stayed awake. Professor Ibrahim Khan, however, argues that dreams are simply by-products of random brain activity, with no function at all; the stories we tell about our dreams, he says, are invented after waking. A third view comes from Dr Ana Silva, who suggests that dreams are a kind of rehearsal for threats. She points out that common dreams, such as being chased or falling, involve situations in which quick reactions would help survival. None of the three theories has been conclusively proved, and all three researchers agree that more research is needed.",
+          "id": "a"
+        },
+        {
+          "stem": "Dreams have no function.",
+          "options": [
+            "Dr Moore",
+            "Professor Khan",
+            "Dr Silva"
+          ],
+          "answer": "Professor Khan",
+          "explanation": "Khan: by-products of random activity.",
+          "passage": "Why Do We Dream?\n\nThree researchers have proposed different explanations. Dr Lena Moore believes dreams help the brain sort the day's memories, keeping useful information and discarding the rest. In her experiments, volunteers who slept after learning a list of words remembered more of them than those who stayed awake. Professor Ibrahim Khan, however, argues that dreams are simply by-products of random brain activity, with no function at all; the stories we tell about our dreams, he says, are invented after waking. A third view comes from Dr Ana Silva, who suggests that dreams are a kind of rehearsal for threats. She points out that common dreams, such as being chased or falling, involve situations in which quick reactions would help survival. None of the three theories has been conclusively proved, and all three researchers agree that more research is needed.",
+          "id": "b"
+        },
+        {
+          "stem": "Dreams help the brain organise memories.",
+          "options": [
+            "Dr Moore",
+            "Professor Khan",
+            "Dr Silva"
+          ],
+          "answer": "Dr Moore",
+          "explanation": "Moore: sorting memories.",
+          "passage": "Why Do We Dream?\n\nThree researchers have proposed different explanations. Dr Lena Moore believes dreams help the brain sort the day's memories, keeping useful information and discarding the rest. In her experiments, volunteers who slept after learning a list of words remembered more of them than those who stayed awake. Professor Ibrahim Khan, however, argues that dreams are simply by-products of random brain activity, with no function at all; the stories we tell about our dreams, he says, are invented after waking. A third view comes from Dr Ana Silva, who suggests that dreams are a kind of rehearsal for threats. She points out that common dreams, such as being chased or falling, involve situations in which quick reactions would help survival. None of the three theories has been conclusively proved, and all three researchers agree that more research is needed.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "short-answer-dreams",
+      "type": "fill",
+      "skill_tag": "short answers",
+      "variants": [
+        {
+          "stem": "Moore's volunteers learned a list of ____. (ONE WORD)",
+          "answer": "words",
+          "explanation": "Paragraph: \"a list of words\".",
+          "passage": "Why Do We Dream?\n\nThree researchers have proposed different explanations. Dr Lena Moore believes dreams help the brain sort the day's memories, keeping useful information and discarding the rest. In her experiments, volunteers who slept after learning a list of words remembered more of them than those who stayed awake. Professor Ibrahim Khan, however, argues that dreams are simply by-products of random brain activity, with no function at all; the stories we tell about our dreams, he says, are invented after waking. A third view comes from Dr Ana Silva, who suggests that dreams are a kind of rehearsal for threats. She points out that common dreams, such as being chased or falling, involve situations in which quick reactions would help survival. None of the three theories has been conclusively proved, and all three researchers agree that more research is needed.",
+          "id": "a"
+        },
+        {
+          "stem": "Khan says the stories about dreams are invented ____ waking. (ONE WORD)",
+          "answer": "after",
+          "explanation": "\"invented after waking\".",
+          "passage": "Why Do We Dream?\n\nThree researchers have proposed different explanations. Dr Lena Moore believes dreams help the brain sort the day's memories, keeping useful information and discarding the rest. In her experiments, volunteers who slept after learning a list of words remembered more of them than those who stayed awake. Professor Ibrahim Khan, however, argues that dreams are simply by-products of random brain activity, with no function at all; the stories we tell about our dreams, he says, are invented after waking. A third view comes from Dr Ana Silva, who suggests that dreams are a kind of rehearsal for threats. She points out that common dreams, such as being chased or falling, involve situations in which quick reactions would help survival. None of the three theories has been conclusively proved, and all three researchers agree that more research is needed.",
+          "id": "b"
+        },
+        {
+          "stem": "Silva gives being ____ as a common dream. (ONE WORD)",
+          "answer": "chased",
+          "accepted": [
+            "falling"
+          ],
+          "explanation": "\"being chased or falling\".",
+          "passage": "Why Do We Dream?\n\nThree researchers have proposed different explanations. Dr Lena Moore believes dreams help the brain sort the day's memories, keeping useful information and discarding the rest. In her experiments, volunteers who slept after learning a list of words remembered more of them than those who stayed awake. Professor Ibrahim Khan, however, argues that dreams are simply by-products of random brain activity, with no function at all; the stories we tell about our dreams, he says, are invented after waking. A third view comes from Dr Ana Silva, who suggests that dreams are a kind of rehearsal for threats. She points out that common dreams, such as being chased or falling, involve situations in which quick reactions would help survival. None of the three theories has been conclusively proved, and all three researchers agree that more research is needed.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "flow-chart-law",
+      "type": "fill",
+      "skill_tag": "flow chart completion",
+      "variants": [
+        {
+          "stem": "Flow chart (1): examined by a ____ (ONE WORD)",
+          "answer": "committee",
+          "explanation": "The proposal is examined by a committee.",
+          "passage": "How a Law Is Made\n\nA new law begins as a proposal written by a government department. The proposal is then examined by a committee, which may change it. Next, it is debated by the full parliament, and members vote. If the majority agrees, the proposal is sent to the president, who signs it. Finally, the law is published in the official journal.\n\nFlow chart: Proposal written by a government department -> examined by a (1) ____ -> debated and voted on by parliament -> signed by the (2) ____ -> published in the (3) ____",
+          "id": "a"
+        },
+        {
+          "stem": "Flow chart (2): signed by the ____ (ONE WORD)",
+          "answer": "president",
+          "explanation": "Sent to the president, who signs it.",
+          "passage": "How a Law Is Made\n\nA new law begins as a proposal written by a government department. The proposal is then examined by a committee, which may change it. Next, it is debated by the full parliament, and members vote. If the majority agrees, the proposal is sent to the president, who signs it. Finally, the law is published in the official journal.\n\nFlow chart: Proposal written by a government department -> examined by a (1) ____ -> debated and voted on by parliament -> signed by the (2) ____ -> published in the (3) ____",
+          "id": "b"
+        },
+        {
+          "stem": "Flow chart (3): published in the ____ (TWO WORDS)",
+          "answer": "official journal",
+          "explanation": "Published in the official journal.",
+          "passage": "How a Law Is Made\n\nA new law begins as a proposal written by a government department. The proposal is then examined by a committee, which may change it. Next, it is debated by the full parliament, and members vote. If the majority agrees, the proposal is sent to the president, who signs it. Finally, the law is published in the official journal.\n\nFlow chart: Proposal written by a government department -> examined by a (1) ____ -> debated and voted on by parliament -> signed by the (2) ____ -> published in the (3) ____",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "strategy-hard-types",
+      "type": "mcq",
+      "skill_tag": "method",
+      "variants": [
+        {
+          "stem": "In matching features, what should you note beside each name?",
+          "options": [
+            "a three-word summary of the idea",
+            "the page number",
+            "the longest sentence",
+            "nothing"
+          ],
+          "answer": "a three-word summary of the idea",
+          "explanation": "Idea notes.",
+          "id": "a"
+        },
+        {
+          "stem": "Answers in a flow chart usually appear:",
+          "options": [
+            "in the order of the passage",
+            "in reverse order",
+            "in random order",
+            "only in the last paragraph"
+          ],
+          "answer": "in the order of the passage",
+          "explanation": "Order helps.",
+          "id": "b"
+        },
+        {
+          "stem": "Matching by single words often fails because:",
+          "options": [
+            "the passage paraphrases",
+            "the passage is short",
+            "the names are long",
+            "it is too easy"
+          ],
+          "answer": "the passage paraphrases",
+          "explanation": "Paraphrase hides the words.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "timing-and-guessing",
+      "type": "mcq",
+      "skill_tag": "time control",
+      "variants": [
+        {
+          "stem": "The hard limit per passage is about:",
+          "options": [
+            "20 minutes",
+            "35 minutes",
+            "5 minutes",
+            "60 minutes"
+          ],
+          "answer": "20 minutes",
+          "explanation": "About 20.",
+          "id": "a"
+        },
+        {
+          "stem": "At the end of Reading you should:",
+          "options": [
+            "fill every blank",
+            "leave blanks",
+            "start Passage 1 again",
+            "rewrite answers"
+          ],
+          "answer": "fill every blank",
+          "explanation": "No penalty.",
+          "id": "b"
+        },
+        {
+          "stem": "A word you do not know is best handled by:",
+          "options": [
+            "guessing from context",
+            "stopping and translating",
+            "skipping the passage",
+            "rereading five times"
+          ],
+          "answer": "guessing from context",
+          "explanation": "Context.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-75-81",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 81: \"That said, ...\" introduces:",
+          "options": [
+            "a contrast",
+            "an example",
+            "a conclusion",
+            "a greeting"
+          ],
+          "answer": "a contrast",
+          "explanation": "Contrast.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 80: a counter-argument is followed by:",
+          "options": [
+            "a rebuttal",
+            "a greeting",
+            "a number",
+            "a heading"
+          ],
+          "answer": "a rebuttal",
+          "explanation": "A reply.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 44: Yes/No/Not Given tests:",
+          "options": [
+            "the writer's views",
+            "any fact",
+            "headings",
+            "spelling"
+          ],
+          "answer": "the writer's views",
+          "explanation": "Views.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}
