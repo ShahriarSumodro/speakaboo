@@ -1,0 +1,438 @@
+{
+  "id": "day-59-writing-task2-intro-conclusion-in-time",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch09-against-the-clock",
+  "order": 3,
+  "day": 59,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Writing Task 2: introductions and conclusions, written fast",
+  "title_bn": "রাইটিং টাস্ক ২: দ্রুত ভূমিকা ও উপসংহার",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task",
+    "coherence"
+  ],
+  "blocks": [
+    {
+      "id": "why-these-two-paragraphs-matter",
+      "kind": "rule",
+      "title": "Why these two paragraphs matter",
+      "body_md": "The **introduction** is the first thing the examiner reads and the **conclusion** is the last. Together they take about **60 to 80 words** and **8 minutes**, yet they shape the **impression of control** and secure **Task Response** (a clear position) and **Coherence** (a frame for the essay).\n\nTime plan for a 40-minute Task 2: **5 min plan, 4 min introduction, 20 min two body paragraphs, 3 min conclusion, 5 min check, 3 min spare.**",
+      "body_bn": "ভূমিকা ও উপসংহার ৬০-৮০ শব্দ; মোট ৮ মিনিট।"
+    },
+    {
+      "id": "the-two-sentence-introduction",
+      "kind": "rule",
+      "title": "The two-sentence introduction",
+      "body_md": "**Sentence 1: paraphrase the question** (Day 3): change vocabulary and structure, keep meaning.\n**Sentence 2: state your position (thesis)** and, if you like, **preview** your main points.\n\nPrompt: *Some people think that the government should spend money on public transport rather than roads. To what extent do you agree?*\n\n*It is sometimes argued that public funds should be invested in buses and trains instead of road building. **I largely agree**, because public transport reduces congestion and is more accessible to people on low incomes.*",
+      "body_bn": "প্রথম বাক্য: প্রশ্নের অন্য ভাষায় পুনর্লিখন; দ্বিতীয় বাক্য: আপনার অবস্থান।"
+    },
+    {
+      "id": "position-phrases-by-essay-type",
+      "kind": "rule",
+      "title": "Position phrases by essay type",
+      "body_md": "- **Opinion**: *I strongly agree that... / I partly agree... / I disagree because...*\n- **Discussion**: *This essay will discuss both views before giving my own opinion that...*\n- **Advantages/disadvantages**: *Although there are drawbacks, I believe the advantages outweigh them.*\n- **Problem/solution**: *This essay will outline the main problems and suggest practical solutions.*\n- **Two-part**: *There are several reasons for this, and I believe it is a mainly positive/negative development.*",
+      "body_bn": "অবস্থান বোঝানোর বাক্যাংশ প্রশ্নের ধরন অনুযায়ী।"
+    },
+    {
+      "id": "the-conclusion-restate-summarise-finish",
+      "kind": "rule",
+      "title": "The conclusion: restate, summarise, finish",
+      "body_md": "**Sentence 1**: *In conclusion / To sum up / Overall,* restate your **position** in **different words** from the introduction.\n**Sentence 2**: **summarise** the **main reasons** in a few words, or give a **final balanced thought** (*recommendation*, *prediction*).\n\n*Overall, investing in public transport is a more sustainable and fairer use of public money, since it eases traffic and serves a wider range of people.*\n\n**No new ideas** and **no new examples** in the conclusion. If you have a new idea, put it in a body paragraph.",
+      "body_bn": "উপসংহারে নতুন ধারণা নয়।"
+    },
+    {
+      "id": "common-mistakes",
+      "kind": "mistake",
+      "title": "Common mistakes",
+      "body_md": "- **Copying the question word for word** in the introduction (no credit for that part).\n- **Long introductions** with background (\"Since ancient times...\").\n- **No position** in the introduction or a different position in the conclusion.\n- **Introducing new ideas** in the conclusion.\n- **Over-memorised templates** that do not match the prompt.\n- **No conclusion** because time ran out. Write it **before** extra detail in the body.",
+      "body_bn": "প্রশ্ন হুবহু কপি করবেন না; উপসংহার বাদ দেবেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi writes both in eight minutes",
+      "blocks": [
+        {
+          "id": "introduction-in-4-minutes",
+          "kind": "example",
+          "title": "Introduction in 4 minutes",
+          "body_md": "Prompt: *Some people think online education is better than classroom teaching. Do you agree?* Rafi paraphrases: *Many people believe that studying over the internet is superior to attending lessons in person.* Then the position: *I partly agree, as online learning is flexible, but classroom teaching offers more interaction.*"
+        },
+        {
+          "id": "conclusion-in-3-minutes",
+          "kind": "example",
+          "title": "Conclusion in 3 minutes",
+          "body_md": "*In conclusion, although internet-based study is convenient and adaptable, I believe face-to-face lessons remain important for discussion and motivation.* The position is restated with new words and the two reasons are summarised."
+        },
+        {
+          "id": "the-timing-trick",
+          "kind": "tip",
+          "title": "The timing trick",
+          "body_md": "Rafi writes the introduction and conclusion first in his plan as bullet notes, so in the exam he only has to turn notes into sentences.",
+          "body_bn": "পরিকল্পনায় ভূমিকা ও উপসংহারের নোট লিখে রাখুন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Copied vs paraphrased",
+      "blocks": [
+        {
+          "id": "copied",
+          "kind": "mistake",
+          "title": "Copied",
+          "body_md": "*Some people think the government should spend money on public transport rather than roads. I agree.* The first sentence is the question, so it shows no language and no marks."
+        },
+        {
+          "id": "paraphrased",
+          "kind": "rule",
+          "title": "Paraphrased",
+          "body_md": "*It is sometimes argued that public money would be better used on buses and trains than on road building. I largely agree, because...* New words (*sometimes argued, public money, buses and trains*) and a clear position.",
+          "body_bn": "নিজের ভাষায় লিখুন।"
+        },
+        {
+          "id": "paraphrase-tools",
+          "kind": "rule",
+          "title": "Paraphrase tools",
+          "body_md": "Change **vocabulary** (*government → authorities*), **word class** (*spend → expenditure*), and **structure** (*should spend A rather than B → B should not take priority over A*)."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Write a paraphrase plus thesis introduction in four minutes",
+      "Write a conclusion that restates the position without new ideas",
+      "Match the position phrase to the type of question"
+    ],
+    "warmup": {
+      "prompt": "Paraphrase aloud: \"Children spend too much time on screens.\" Say it in a different way in 10 seconds.",
+      "options": [],
+      "reveal": "For example: \"Young people use electronic devices for too long each day.\" Same meaning, new vocabulary and structure."
+    },
+    "worked_example": {
+      "title": "A full intro and conclusion",
+      "task": "Prompt: \"Many people believe the government should provide free university education. To what extent do you agree?\" Write both paragraphs.",
+      "model": "Introduction: It is often argued that higher education should be paid for by the state. I strongly agree, since free universities widen access and benefit society. Conclusion: To sum up, public funding of universities is a fair and productive policy, as it gives every capable student an opportunity and strengthens the economy.",
+      "notes": [
+        "Sentence 1 paraphrases; sentence 2 gives the position and reasons.",
+        "The conclusion restates the position with new words and summarises the reasons.",
+        "No new idea is added at the end."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Paraphrase: \"Pollution is a major problem in cities.\"",
+        "hint": "Change words and structure.",
+        "answer": "Cities face serious environmental damage caused by pollution."
+      },
+      {
+        "prompt": "Add a position for a discussion essay.",
+        "hint": "This essay will discuss...",
+        "answer": "This essay will discuss both views before giving my own opinion."
+      },
+      {
+        "prompt": "Is \"In addition, tourism also helps the economy\" suitable in a conclusion?",
+        "hint": "New idea?",
+        "answer": "No: it adds a new idea; move it to a body paragraph."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "paraphrase",
+        "back": "To say the same thing in different words.",
+        "bn": "অন্য ভাষায় বলা"
+      },
+      {
+        "front": "thesis",
+        "back": "Your main position in the essay.",
+        "bn": "মূল অবস্থান"
+      },
+      {
+        "front": "restate",
+        "back": "To say again in different words.",
+        "bn": "আবার বলা"
+      },
+      {
+        "front": "to sum up",
+        "back": "A phrase to begin a conclusion.",
+        "bn": "সংক্ষেপে"
+      },
+      {
+        "front": "largely agree",
+        "back": "To agree mostly, not completely.",
+        "bn": "বেশিরভাগ একমত"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Set a timer for 7 minutes. For the prompt \"Some people think that all children should learn to cook at school. To what extent do you agree?\" write an introduction (2 sentences) and a conclusion (2 sentences).",
+      "min_words": 50,
+      "checklist": [
+        "The introduction paraphrases and states a position",
+        "The conclusion restates the position in new words",
+        "There are no new ideas in the conclusion",
+        "You finished within seven minutes"
+      ],
+      "model_answer": "Introduction: It is sometimes suggested that cookery should be a compulsory school subject. I largely agree, because cooking is a practical skill that supports health and independence. Conclusion: In conclusion, teaching children to cook at school is a valuable idea, since it promotes healthy eating and prepares them for adult life.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Task 2 intro and conclusion: intro = paraphrase + position; conclusion = restate + summary; no new ideas; about 30 to 40 words each; plan them first so you never skip the conclusion.",
+      "rule_bn": "টাস্ক ২: ভূমিকা = প্যারাফ্রেজ + অবস্থান; উপসংহার = পুনরায় বলা + সারাংশ; নতুন ধারণা নয়।"
+    },
+    "hook": "Tomorrow in Speaking: a full Part 2 with one minute of preparation, as in the exam."
+  },
+  "question_groups": [
+    {
+      "id": "paraphrase-the-prompt",
+      "type": "mcq",
+      "skill_tag": "best paraphrase",
+      "variants": [
+        {
+          "stem": "Prompt: \"Children spend too much time on screens.\" Best paraphrase?",
+          "options": [
+            "Young people use electronic devices for too long each day.",
+            "Children spend too much time on screens.",
+            "Children screen time.",
+            "Screens children too much."
+          ],
+          "answer": "Young people use electronic devices for too long each day.",
+          "explanation": "New words, same meaning.",
+          "id": "a"
+        },
+        {
+          "stem": "Prompt: \"Governments should invest more in public transport.\" Best paraphrase?",
+          "options": [
+            "Authorities ought to spend more public money on buses and trains.",
+            "Governments should invest more in public transport.",
+            "Public transport government.",
+            "Money transport."
+          ],
+          "answer": "Authorities ought to spend more public money on buses and trains.",
+          "explanation": "Different vocabulary and structure.",
+          "id": "b"
+        },
+        {
+          "stem": "Prompt: \"Many people prefer to shop online.\" Best paraphrase?",
+          "options": [
+            "A large number of consumers favour internet shopping.",
+            "Many people prefer to shop online.",
+            "People shop.",
+            "Online prefer many."
+          ],
+          "answer": "A large number of consumers favour internet shopping.",
+          "explanation": "Synonyms and word-class change.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "best-thesis",
+      "type": "mcq",
+      "skill_tag": "clear position",
+      "variants": [
+        {
+          "stem": "Prompt: \"To what extent do you agree?\" Best second sentence?",
+          "options": [
+            "I largely agree, because it widens access and benefits society.",
+            "This is a big topic.",
+            "Many people think many things.",
+            "I will write now."
+          ],
+          "answer": "I largely agree, because it widens access and benefits society.",
+          "explanation": "A clear position with reasons.",
+          "id": "a"
+        },
+        {
+          "stem": "Prompt (discussion): Best second sentence?",
+          "options": [
+            "This essay will discuss both views before giving my own opinion.",
+            "Both are good.",
+            "I do not know.",
+            "It is complicated."
+          ],
+          "answer": "This essay will discuss both views before giving my own opinion.",
+          "explanation": "Signals the structure.",
+          "id": "b"
+        },
+        {
+          "stem": "Prompt (outweigh): Best second sentence?",
+          "options": [
+            "Although there are drawbacks, I believe the advantages outweigh them.",
+            "There are advantages.",
+            "Disadvantages exist.",
+            "Advantages and disadvantages."
+          ],
+          "answer": "Although there are drawbacks, I believe the advantages outweigh them.",
+          "explanation": "A verdict.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "good-conclusions",
+      "type": "mcq",
+      "skill_tag": "restate and summarise",
+      "variants": [
+        {
+          "stem": "Which is the best conclusion?",
+          "options": [
+            "In conclusion, teaching cookery at school is valuable, since it promotes health and independence.",
+            "In conclusion, I think many other things are also important, such as sport and music.",
+            "In conclusion, thank you.",
+            "The end."
+          ],
+          "answer": "In conclusion, teaching cookery at school is valuable, since it promotes health and independence.",
+          "explanation": "Restates and summarises; no new ideas.",
+          "id": "a"
+        },
+        {
+          "stem": "Which conclusion adds a NEW idea (a mistake)?",
+          "options": [
+            "In conclusion, tourism also helps farming, which I did not mention before.",
+            "To sum up, free education benefits society.",
+            "Overall, I agree because of cost and fairness.",
+            "In short, public transport is better."
+          ],
+          "answer": "In conclusion, tourism also helps farming, which I did not mention before.",
+          "explanation": "New ideas do not belong in the conclusion.",
+          "id": "b"
+        },
+        {
+          "stem": "The conclusion should:",
+          "options": [
+            "restate your position in new words",
+            "repeat the introduction exactly",
+            "start a new argument",
+            "ask a question"
+          ],
+          "answer": "restate your position in new words",
+          "explanation": "Restate with variety.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fill-the-phrase",
+      "type": "fill",
+      "skill_tag": "frames",
+      "variants": [
+        {
+          "stem": "It is often ____ that higher education should be free. (ONE WORD: said by some)",
+          "answer": "argued",
+          "accepted": [
+            "said",
+            "claimed",
+            "suggested"
+          ],
+          "explanation": "It is often argued that...",
+          "id": "a"
+        },
+        {
+          "stem": "____ conclusion, public funding of universities is a fair policy. (ONE WORD)",
+          "answer": "In",
+          "explanation": "In conclusion.",
+          "id": "b"
+        },
+        {
+          "stem": "Although there are drawbacks, I believe the advantages ____ them. (ONE WORD)",
+          "answer": "outweigh",
+          "explanation": "outweigh.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "time-plan",
+      "type": "mcq",
+      "skill_tag": "the 40-minute plan",
+      "variants": [
+        {
+          "stem": "How long should you plan before writing?",
+          "options": [
+            "about 5 minutes",
+            "0 minutes",
+            "20 minutes",
+            "35 minutes"
+          ],
+          "answer": "about 5 minutes",
+          "explanation": "A short plan protects the whole essay.",
+          "id": "a"
+        },
+        {
+          "stem": "How many words are typical for introduction + conclusion together?",
+          "options": [
+            "60 to 80",
+            "10",
+            "300",
+            "150"
+          ],
+          "answer": "60 to 80",
+          "explanation": "Short but important.",
+          "id": "b"
+        },
+        {
+          "stem": "If time is short, which should you NOT skip?",
+          "options": [
+            "the conclusion",
+            "the title",
+            "the second example",
+            "extra adjectives"
+          ],
+          "answer": "the conclusion",
+          "explanation": "A conclusion shows control.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-52-58",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 52: PEEL stands for:",
+          "options": [
+            "Point, Explanation, Example, Link",
+            "Plan, Edit, End, Learn",
+            "Paragraph, Essay, End, Line",
+            "Position, Evidence, Excuse, Lesson"
+          ],
+          "answer": "Point, Explanation, Example, Link",
+          "explanation": "PEEL.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 58: how long should Passage 1 take?",
+          "options": [
+            "17 to 20 minutes",
+            "40 minutes",
+            "5 minutes",
+            "30 minutes"
+          ],
+          "answer": "17 to 20 minutes",
+          "explanation": "About a third of the hour.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 54: a natural linking method is:",
+          "options": [
+            "inside sentences",
+            "a linker in every sentence",
+            "no linking",
+            "linkers only at the end"
+          ],
+          "answer": "inside sentences",
+          "explanation": "Natural cohesion.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

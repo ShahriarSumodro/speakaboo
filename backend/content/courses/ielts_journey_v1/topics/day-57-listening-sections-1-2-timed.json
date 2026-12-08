@@ -1,0 +1,452 @@
+{
+  "id": "day-57-listening-sections-1-2-timed",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch09-against-the-clock",
+  "order": 1,
+  "day": 57,
+  "kind": "lesson",
+  "skill": "listening",
+  "title": "Listening: Sections 1 and 2 under time pressure",
+  "title_bn": "লিসেনিং: সময়ের চাপে সেকশন ১ ও ২",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "the-real-clock-of-the-listening-test",
+      "kind": "rule",
+      "title": "The real clock of the Listening test",
+      "body_md": "The Listening test has **4 sections, 40 questions, about 30 minutes** of audio, **played once**. On paper you get **10 extra minutes** to copy answers; on computer you get **2 minutes** to check. You cannot pause or replay.\n\nTime pressure is not only about speed: it is about **attention**. After 25 minutes of listening, many candidates lose focus in **Section 4**, the hardest part. So the goal of Part 5 is **stamina**: to stay precise from first to last second.",
+      "body_bn": "অডিও একবারই বাজে; শেষ সেকশনে মনোযোগ ধরে রাখাই আসল চ্যালেঞ্জ।"
+    },
+    {
+      "id": "sections-1-and-2-protect-your-marks",
+      "kind": "rule",
+      "title": "Sections 1 and 2: protect your marks",
+      "body_md": "**Section 1** (conversation, form completion) and **Section 2** (monologue, often with a map or multiple choice) are the **easiest 20 questions**. Aim for **18 or more** correct, so that your total is not decided by Section 4.\n\nBudget: about **30 seconds** to read before each section, and **about 40 seconds** per answer window. If you are **late**, jump to the next question as the speaker moves on.",
+      "body_bn": "সেকশন ১ ও ২-এ অন্তত ১৮টি সঠিক রাখুন।"
+    },
+    {
+      "id": "a-repeatable-routine-under-pressure",
+      "kind": "rule",
+      "title": "A repeatable routine under pressure",
+      "body_md": "Use the same routine for every section:\n\n1. **Read** the questions in the pause: underline the **gap type** and **word limit**.\n2. **Predict** an answer type (number, name, noun).\n3. **Listen** and write **immediately**; use **abbreviations** (*Wed*, *St*, *£*), and never write full sentences.\n4. **If you miss one, leave it** and prepare for the next.\n5. In the closing seconds, **check spelling and plurals**.\n\nA routine does the thinking for you, so your attention stays on the audio.",
+      "body_bn": "প্রতিটি সেকশনে একই নিয়ম অনুসরণ করুন।"
+    },
+    {
+      "id": "smart-shorthand-and-the-transfer",
+      "kind": "rule",
+      "title": "Smart shorthand and the transfer",
+      "body_md": "Write **short**: *9.30*, *Thu*, *£12*, *Rd*. On **paper**, copy to the answer sheet with care: a perfect answer in the wrong box scores 0. Check **number order**, **capital letters** (not required), **plural s**, and **hyphens** (*well-known* counts as one word).\n\nOn **computer**, type answers directly; use the 2 minutes to check **spelling** and **singular/plural**.",
+      "body_bn": "সংক্ষেপে লিখুন; উত্তরপত্রে সঠিক বাক্সে কপি করুন।"
+    },
+    {
+      "id": "what-goes-wrong-under-time-pressure",
+      "kind": "mistake",
+      "title": "What goes wrong under time pressure",
+      "body_md": "- **Panic after one miss**: three more answers are lost.\n- **Writing too much**: you fall behind.\n- **Changing a correct answer** at the last moment.\n- **Not reading ahead** so you are surprised.\n- **Wrong spelling** of words you understood.",
+      "body_bn": "একটি হারালে আতঙ্কিত হবেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's timed practice",
+      "blocks": [
+        {
+          "id": "the-routine",
+          "kind": "example",
+          "title": "The routine",
+          "body_md": "Rafi starts a 30-second pause: *Name: ____, level: ____, start date: ____, fee: ____*. He predicts a surname (spelled), a word, a date, and a number."
+        },
+        {
+          "id": "the-audio",
+          "kind": "example",
+          "title": "The audio",
+          "body_md": "He hears *K, A, R, I, M*, then *intermediate... in that case I would recommend pre-intermediate*. He waits and writes **pre-intermediate**. *Twelfth of September* gives **12**, and *eight thousand five hundred* gives **8,500**."
+        },
+        {
+          "id": "the-feeling",
+          "kind": "tip",
+          "title": "The feeling",
+          "body_md": "He has missed nothing, because he did not think about the first answer while the second was being spoken. Routine kept him calm.",
+          "body_bn": "রুটিন মানলে মাথা ঠান্ডা থাকে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Panic vs routine",
+      "blocks": [
+        {
+          "id": "panic",
+          "kind": "mistake",
+          "title": "Panic",
+          "body_md": "The learner misses the surname spelling, stays on it, and loses the course level and the date as well. Three marks gone from one stumble."
+        },
+        {
+          "id": "routine",
+          "kind": "rule",
+          "title": "Routine",
+          "body_md": "The learner writes a quick guess for the surname, hears *intermediate*, and moves on. One mark lost, nine saved.",
+          "body_bn": "একটি ভুলের জন্য বাকিগুলো নষ্ট করবেন না।"
+        },
+        {
+          "id": "time-budget",
+          "kind": "rule",
+          "title": "Time budget",
+          "body_md": "Practise with the **recording played once** and a pen. Only replay when you review."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use a fixed routine for each Listening section",
+      "Write fast and short without losing accuracy",
+      "Recover from a missed answer"
+    ],
+    "warmup": {
+      "prompt": "Count to thirty slowly, reading this instruction line: \"NO MORE THAN TWO WORDS AND/OR A NUMBER.\" What can you predict about the answers in thirty seconds?",
+      "options": [],
+      "reveal": "Thirty seconds is enough to read the questions, predict the type of each answer (name, number, noun), and underline the key words. It is a short but powerful pause."
+    },
+    "worked_example": {
+      "title": "Applying the routine",
+      "task": "Form: Fee: ____ taka. Audio: \"the fee is eight thousand five hundred taka for the term.\" What do you write?",
+      "model": "The fee is 8,500 taka.",
+      "notes": [
+        "Predict: a number.",
+        "Listen: *eight thousand five hundred*.",
+        "Write: 8,500 (shorthand).",
+        "The unit *taka* is already printed."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "You miss answer 4. What do you do?",
+        "hint": "Think of answer 5.",
+        "answer": "Leave it, and listen for answer 5 immediately."
+      },
+      {
+        "prompt": "You hear \"twelfth of September\". What do you write in a \"Start date: ___ September\" gap?",
+        "hint": "Shorthand.",
+        "answer": "12"
+      },
+      {
+        "prompt": "A perfect answer is copied into the wrong box. What is the result?",
+        "hint": "Marks.",
+        "answer": "It scores 0, so check numbering when you transfer."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "stamina",
+        "back": "The ability to keep concentrating for a long time.",
+        "bn": "ধৈর্য"
+      },
+      {
+        "front": "transfer",
+        "back": "To copy your answers to the answer sheet.",
+        "bn": "উত্তর স্থানান্তর"
+      },
+      {
+        "front": "shorthand",
+        "back": "Quick abbreviated writing.",
+        "bn": "সংক্ষিপ্ত লেখা"
+      },
+      {
+        "front": "routine",
+        "back": "A fixed series of steps you repeat.",
+        "bn": "নিয়মিত পদ্ধতি"
+      },
+      {
+        "front": "pace",
+        "back": "The speed at which you do something.",
+        "bn": "গতি"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Role-play a short phone call: you are booking a course. Give your name and spell the surname, say a level, a start date and a fee. Practise saying numbers and dates clearly and a little fast, like in the exam.",
+      "prep_seconds": 0,
+      "target_seconds": 40,
+      "checklist": [
+        "You spelled your surname letter by letter",
+        "You said a date and a fee clearly",
+        "You spoke at a steady pace without long pauses"
+      ],
+      "model_answer": "Hello, I would like to book the evening English course. My name is Hasina Karim, that is K, A, R, I, M. I think the intermediate level. It starts on the twelfth of September, and the fee is eight thousand five hundred taka.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Timed Listening: same routine every section (read, predict, write at once, leave missed ones, check spelling); aim for 18+ in Sections 1 and 2; write short; transfer carefully; stamina protects Section 4.",
+      "rule_bn": "সময়ে লিসেনিং: নিয়ম ধরে চলুন; সংক্ষেপে লিখুন; একটি হারালে এগিয়ে যান; ১ ও ২-এ ১৮+।"
+    },
+    "hook": "Tomorrow in Reading: Passage 1 under the clock, 20 minutes, and how to finish with a minute spare."
+  },
+  "question_groups": [
+    {
+      "id": "section1-booking-form",
+      "type": "fill",
+      "skill_tag": "Section 1 form (timed)",
+      "variants": [
+        {
+          "stem": "Listen. Name: Hasina ____ (ONE WORD)",
+          "answer": "Karim",
+          "accepted": [
+            "karim"
+          ],
+          "explanation": "Spelled K, A, R, I, M.",
+          "passage": "Booking form: Evening English course\nName: Hasina ____\nCourse level: ____\nStart date: ____ September\nFee: ____ taka",
+          "audio_script": "Good morning, Riverside Language Centre. Hello, I would like to book the evening English course. Certainly. Can I take your name? It is Hasina Karim, that is K, A, R, I, M. And which level are you? I think intermediate, but I have not studied for a while. In that case I would recommend the pre-intermediate group, and you can move up later. All right, pre-intermediate then. It starts on the twelfth of September, and the fee is eight thousand five hundred taka for the term. That is fine, thank you.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Course level: ____ (ONE WORD)",
+          "answer": "pre-intermediate",
+          "accepted": [
+            "pre intermediate",
+            "preintermediate"
+          ],
+          "explanation": "The speaker changes from intermediate to pre-intermediate.",
+          "passage": "Booking form: Evening English course\nName: Hasina ____\nCourse level: ____\nStart date: ____ September\nFee: ____ taka",
+          "audio_script": "Good morning, Riverside Language Centre. Hello, I would like to book the evening English course. Certainly. Can I take your name? It is Hasina Karim, that is K, A, R, I, M. And which level are you? I think intermediate, but I have not studied for a while. In that case I would recommend the pre-intermediate group, and you can move up later. All right, pre-intermediate then. It starts on the twelfth of September, and the fee is eight thousand five hundred taka for the term. That is fine, thank you.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Fee: ____ taka (A NUMBER)",
+          "answer": "8,500",
+          "accepted": [
+            "8500",
+            "eight thousand five hundred"
+          ],
+          "explanation": "Eight thousand five hundred.",
+          "passage": "Booking form: Evening English course\nName: Hasina ____\nCourse level: ____\nStart date: ____ September\nFee: ____ taka",
+          "audio_script": "Good morning, Riverside Language Centre. Hello, I would like to book the evening English course. Certainly. Can I take your name? It is Hasina Karim, that is K, A, R, I, M. And which level are you? I think intermediate, but I have not studied for a while. In that case I would recommend the pre-intermediate group, and you can move up later. All right, pre-intermediate then. It starts on the twelfth of September, and the fee is eight thousand five hundred taka for the term. That is fine, thank you.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "section2-leisure-centre",
+      "type": "fill",
+      "skill_tag": "Section 2 information (timed)",
+      "variants": [
+        {
+          "stem": "Listen. The centre opens at ____ (a time)",
+          "answer": "6",
+          "accepted": [
+            "6.00",
+            "6 am",
+            "six",
+            "06.00"
+          ],
+          "explanation": "From six in the morning.",
+          "passage": "Visitor information: Hillside Leisure Centre\nOpens at: ____\nSwimming pool is on the ____ floor\nLockers cost: ____ taka",
+          "audio_script": "Welcome to Hillside Leisure Centre. The centre is open every day from six in the morning until ten at night. As you come in, reception is straight ahead. The swimming pool is on the second floor, not the first as shown in the old brochure, and the gym is on the ground floor beside the cafe. You will need a locker for your things; these cost twenty taka, and you get the coin back when you open the locker. Please shower before using the pool.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. The swimming pool is on the ____ floor (ONE WORD)",
+          "answer": "second",
+          "accepted": [
+            "2nd",
+            "two"
+          ],
+          "explanation": "Second floor, not the first.",
+          "passage": "Visitor information: Hillside Leisure Centre\nOpens at: ____\nSwimming pool is on the ____ floor\nLockers cost: ____ taka",
+          "audio_script": "Welcome to Hillside Leisure Centre. The centre is open every day from six in the morning until ten at night. As you come in, reception is straight ahead. The swimming pool is on the second floor, not the first as shown in the old brochure, and the gym is on the ground floor beside the cafe. You will need a locker for your things; these cost twenty taka, and you get the coin back when you open the locker. Please shower before using the pool.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Lockers cost ____ taka (A NUMBER)",
+          "answer": "20",
+          "accepted": [
+            "twenty"
+          ],
+          "explanation": "Twenty taka.",
+          "passage": "Visitor information: Hillside Leisure Centre\nOpens at: ____\nSwimming pool is on the ____ floor\nLockers cost: ____ taka",
+          "audio_script": "Welcome to Hillside Leisure Centre. The centre is open every day from six in the morning until ten at night. As you come in, reception is straight ahead. The swimming pool is on the second floor, not the first as shown in the old brochure, and the gym is on the ground floor beside the cafe. You will need a locker for your things; these cost twenty taka, and you get the coin back when you open the locker. Please shower before using the pool.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "time-budget",
+      "type": "mcq",
+      "skill_tag": "time and attention",
+      "variants": [
+        {
+          "stem": "How many times is the Listening audio played?",
+          "options": [
+            "once",
+            "twice",
+            "three times",
+            "as many as you like"
+          ],
+          "answer": "once",
+          "explanation": "Once only.",
+          "id": "a"
+        },
+        {
+          "stem": "How long do you usually get to read the questions before a section?",
+          "options": [
+            "about 30 seconds",
+            "5 minutes",
+            "none",
+            "10 seconds"
+          ],
+          "answer": "about 30 seconds",
+          "explanation": "A short reading pause.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sections should you protect most to keep your score safe?",
+          "options": [
+            "Sections 1 and 2",
+            "Section 4 only",
+            "None",
+            "The instructions"
+          ],
+          "answer": "Sections 1 and 2",
+          "explanation": "The easiest marks are there.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "type": "mcq",
+      "skill_tag": "what to do when you miss one",
+      "variants": [
+        {
+          "stem": "You miss answer 4. Best action?",
+          "options": [
+            "Leave it and focus on answer 5",
+            "Stay on it and think",
+            "Stop the test",
+            "Write the whole sentence"
+          ],
+          "answer": "Leave it and focus on answer 5",
+          "explanation": "Protect the next answers.",
+          "id": "a"
+        },
+        {
+          "stem": "You are unsure between two spellings. Best action?",
+          "options": [
+            "Write your best guess and move on",
+            "Leave blank",
+            "Write both",
+            "Cross out everything"
+          ],
+          "answer": "Write your best guess and move on",
+          "explanation": "A guess costs nothing.",
+          "id": "b"
+        },
+        {
+          "stem": "You realise at the end that answer 2 might be wrong. You should:",
+          "options": [
+            "change it only if you have a clear reason",
+            "always change it",
+            "never check",
+            "erase all"
+          ],
+          "answer": "change it only if you have a clear reason",
+          "explanation": "First instincts are often right.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "shorthand-and-transfer",
+      "type": "mcq",
+      "skill_tag": "writing fast and clean",
+      "variants": [
+        {
+          "stem": "Which is the best quick note for \"half past nine on Thursday\"?",
+          "options": [
+            "9.30 Thu",
+            "The time is half past nine on Thursday",
+            "Half nine day",
+            "Nine"
+          ],
+          "answer": "9.30 Thu",
+          "explanation": "Short and complete.",
+          "id": "a"
+        },
+        {
+          "stem": "When transferring on paper, what must you check?",
+          "options": [
+            "that each answer is in the right numbered box",
+            "that the pen is blue",
+            "that it is long",
+            "that it has capitals"
+          ],
+          "answer": "that each answer is in the right numbered box",
+          "explanation": "A misplaced answer scores 0.",
+          "id": "b"
+        },
+        {
+          "stem": "A hyphenated word like \"pre-intermediate\" counts as:",
+          "options": [
+            "one word",
+            "two words",
+            "three words",
+            "no word"
+          ],
+          "answer": "one word",
+          "explanation": "Hyphenated = one word.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-50-56",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 50: the speaker's own view often comes after:",
+          "options": [
+            "a counter-argument",
+            "a greeting",
+            "a number",
+            "a map"
+          ],
+          "answer": "a counter-argument",
+          "explanation": "The rebuttal.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 15: after a correction, the answer is:",
+          "options": [
+            "the last version",
+            "the first version",
+            "both",
+            "neither"
+          ],
+          "answer": "the last version",
+          "explanation": "The new version.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 9: \"thirTEEN\" is:",
+          "options": [
+            "13",
+            "30",
+            "3",
+            "31"
+          ],
+          "answer": "13",
+          "explanation": "Stress at the end.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

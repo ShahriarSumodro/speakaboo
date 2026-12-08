@@ -1,0 +1,426 @@
+{
+  "id": "day-58-reading-passage-1-timed",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch09-against-the-clock",
+  "order": 2,
+  "day": 58,
+  "kind": "lesson",
+  "skill": "reading",
+  "title": "Reading: Passage 1 under the clock",
+  "title_bn": "রিডিং: প্যাসেজ ১, সময় ধরে",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "the-reading-clock",
+      "kind": "rule",
+      "title": "The Reading clock",
+      "body_md": "The Reading test has **3 passages, 40 questions, 60 minutes**, and **no extra time** to copy answers. The passages get **harder**: Passage 1 is the easiest, Passage 3 the hardest and longest.\n\nA good budget:\n\n- **Passage 1: 17 to 20 minutes** (13 questions)\n- **Passage 2: 20 minutes** (13 questions)\n- **Passage 3: 20 minutes** (14 questions)\n\nIf you spend 30 minutes on Passage 1, you will never recover. **Time is the real examiner** in Reading.",
+      "body_bn": "পড়ার পরীক্ষায় ৬০ মিনিট; প্যাসেজ ১-এ ২০ মিনিটের বেশি নয়।"
+    },
+    {
+      "id": "a-fast-routine-for-passage-1",
+      "kind": "rule",
+      "title": "A fast routine for Passage 1",
+      "body_md": "1. **Spend 2 to 3 minutes skimming**: title, first lines of each paragraph, last line: get the topic and structure.\n2. **Read the question instructions** and the **question types** (TFNG, completion, matching).\n3. **Answer in order**, because most question types follow the order of the passage.\n4. **Limit each question to 1 to 1.5 minutes**. If you cannot find it, **mark it and move on**.\n5. **Write answers on the answer sheet as you go**, not at the end.\n6. In the **last 2 minutes**, fill every blank: a guess has no penalty.",
+      "body_bn": "আগে স্কিম; ক্রমে উত্তর; প্রশ্নে ১-১.৫ মিনিট; শেষে সব ফাঁকা পূরণ।"
+    },
+    {
+      "id": "reading-faster-without-losing-accuracy",
+      "kind": "rule",
+      "title": "Reading faster without losing accuracy",
+      "body_md": "- **Do not read every word** for details you do not need. Use **keywords** and **scan**.\n- **Do not translate** in your head. Read in **phrases**, not word by word.\n- **Do not re-read** a sentence three times: if you are stuck on a word, **guess its meaning** from context and move on.\n- **Finger or pen** along the line is fine if it speeds you up.\n- Practise with **timed passages three times a week**: speed improves with repetition.",
+      "body_bn": "শব্দ ধরে ধরে নয়, বাক্যাংশে পড়ুন।"
+    },
+    {
+      "id": "hard-questions-the-90-second-rule",
+      "kind": "rule",
+      "title": "Hard questions: the 90-second rule",
+      "body_md": "If a question takes **more than 90 seconds**, mark it with a question mark and move on. Return **if there is time**. The easy questions are worth the same as the hard ones. This **protects your score** in every passage.",
+      "body_bn": "৯০ সেকেন্ডের বেশি লাগলে চিহ্ন দিয়ে এগিয়ে যান।"
+    },
+    {
+      "id": "what-costs-time",
+      "kind": "mistake",
+      "title": "What costs time",
+      "body_md": "- Reading **the whole passage word by word** before looking at the questions.\n- **Perfectionism**: waiting until you are 100% sure.\n- **Panic** when a passage looks hard.\n- **Doing questions in the wrong order**: the hardest first.\n- **Leaving blanks**.",
+      "body_bn": "সবকিছু শব্দে শব্দে পড়বেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania's 20-minute passage",
+      "blocks": [
+        {
+          "id": "the-first-three-minutes",
+          "kind": "example",
+          "title": "The first three minutes",
+          "body_md": "Tania looks at the title *Urban Foxes*, reads the first sentence of each paragraph and the last, and notes: *1: history and habits; 2: survey of residents; 3: council solutions.* She sees three question types: TFNG, completion, matching."
+        },
+        {
+          "id": "the-questions",
+          "kind": "example",
+          "title": "The questions",
+          "body_md": "For *Urban foxes are larger than rural foxes* she finds *tend to be smaller*: FALSE. For *more active at ____* she finds *at night*. Each takes about a minute."
+        },
+        {
+          "id": "finishing",
+          "kind": "tip",
+          "title": "Finishing",
+          "body_md": "She finishes in 18 minutes and uses two minutes to check one doubtful answer and fill any blank.",
+          "body_bn": "শেষে দুই মিনিট রেখে ফাঁকা পূরণ করুন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Slow perfection vs steady pace",
+      "blocks": [
+        {
+          "id": "slow-perfection",
+          "kind": "mistake",
+          "title": "Slow perfection",
+          "body_md": "The learner reads every sentence carefully, takes 25 minutes on Passage 1, and has only 35 minutes for the two harder passages."
+        },
+        {
+          "id": "steady-pace",
+          "kind": "rule",
+          "title": "Steady pace",
+          "body_md": "The learner skims, answers in order, moves on from hard questions, and finishes Passage 1 in 19 minutes with all answers filled.",
+          "body_bn": "ধীরে ধীরে নিখুঁত হওয়ার চেয়ে স্থির গতি ভালো।"
+        },
+        {
+          "id": "the-target",
+          "kind": "rule",
+          "title": "The target",
+          "body_md": "In practice, aim to finish Passage 1 in **17 minutes**. Then the real test feels spacious."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Split 60 minutes sensibly across three passages",
+      "Skim a passage in under three minutes",
+      "Mark and skip a hard question instead of losing time"
+    ],
+    "warmup": {
+      "prompt": "Set a timer for 1 minute and skim this passage heading and its first lines (below the questions). What is the topic and structure?",
+      "options": [],
+      "reveal": "Topic: urban foxes. Structure: history and habits, a survey of residents, and solutions for councils. This is enough to start."
+    },
+    "worked_example": {
+      "title": "A timed run in your head",
+      "task": "You have 20 minutes for 13 questions. Plan your minutes.",
+      "model": "3 minutes skimming, 15 minutes for questions (about 1 minute each), 2 minutes to check and fill blanks.",
+      "notes": [
+        "Skimming is an investment, not a waste.",
+        "About a minute per question fits 13 questions into 15 minutes.",
+        "The last minutes are reserved for blanks."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "A question takes you 2 minutes and you still cannot find it. What do you do?",
+        "hint": "90-second rule.",
+        "answer": "Mark it, move on, and return only if there is time."
+      },
+      {
+        "prompt": "Which questions do you answer first: easy or hard?",
+        "hint": "Order and speed.",
+        "answer": "In order, skipping any hard one for later."
+      },
+      {
+        "prompt": "You have 30 seconds left and 3 blanks. What do you do?",
+        "hint": "Guess.",
+        "answer": "Fill all three; there is no penalty."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "skim",
+        "back": "To read quickly to get the main idea.",
+        "bn": "দ্রুত চোখ বুলানো"
+      },
+      {
+        "front": "pace",
+        "back": "The speed of your work.",
+        "bn": "গতি"
+      },
+      {
+        "front": "mark and move on",
+        "back": "Leave a hard question and return later.",
+        "bn": "চিহ্ন দিয়ে এগোনো"
+      },
+      {
+        "front": "territory",
+        "back": "An area that an animal defends.",
+        "bn": "এলাকা"
+      },
+      {
+        "front": "adapt",
+        "back": "To change to fit new conditions.",
+        "bn": "খাপ খাওয়ানো"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write a personal timing plan (3 to 4 sentences) for the Reading test: how long you will spend on each passage, what you do first, when you mark and move on, and what you do in the last two minutes.",
+      "min_words": 30,
+      "checklist": [
+        "You gave a time for each passage",
+        "You described a routine (skim, answer in order)",
+        "You included a rule for skipping and for blanks"
+      ],
+      "model_answer": "I will spend about 18 minutes on Passage 1, 20 on Passage 2 and 20 on Passage 3. I will skim for three minutes and answer in order. If a question takes more than 90 seconds, I will mark it and move on. In the last two minutes I will fill every blank.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Timed Reading: 60 minutes for 3 passages (about 20 each); skim 2-3 minutes; answer in order; 90 seconds per question at most; write answers as you go; fill every blank at the end.",
+      "rule_bn": "সময়ে রিডিং: ৬০ মিনিট, ৩টি প্যাসেজ; স্কিম, ক্রমে উত্তর, ৯০ সেকেন্ডের নিয়ম।"
+    },
+    "hook": "Tomorrow in Writing: Task 2 introductions and conclusions, written fast and well."
+  },
+  "question_groups": [
+    {
+      "id": "urban-foxes-tfng",
+      "type": "tfng",
+      "skill_tag": "timed: True / False / Not Given",
+      "variants": [
+        {
+          "stem": "Foxes first began to live in British towns in the 1930s.",
+          "answer": "TRUE",
+          "explanation": "Paragraph 1.",
+          "passage": "Urban Foxes\n\nFoxes began to move into British towns in the 1930s, when new suburbs with large gardens offered both shelter and food. Since then, their numbers in cities have grown steadily, and they have adapted to city life in surprising ways. Urban foxes tend to be smaller than their rural cousins, perhaps because they do not need to hunt over long distances, and they are more active at night, when the streets are quiet.\n\nA survey of 800 households in one city found that 70 per cent had seen a fox in their garden at least once a month. Residents were divided in their reactions: roughly half welcomed the visitors, while a quarter complained about noise and damage to flower beds. The remaining quarter said they had no strong feelings either way.\n\nCity councils face a difficult choice. Some have tried to reduce fox numbers, but experts doubt that this is effective, because when one fox is removed, another soon moves into the empty territory. A more promising approach, they suggest, is to reduce the food available, by covering rubbish bins and discouraging people from leaving out scraps.",
+          "id": "a"
+        },
+        {
+          "stem": "Urban foxes tend to be larger than rural foxes.",
+          "answer": "FALSE",
+          "explanation": "\"tend to be smaller\".",
+          "passage": "Urban Foxes\n\nFoxes began to move into British towns in the 1930s, when new suburbs with large gardens offered both shelter and food. Since then, their numbers in cities have grown steadily, and they have adapted to city life in surprising ways. Urban foxes tend to be smaller than their rural cousins, perhaps because they do not need to hunt over long distances, and they are more active at night, when the streets are quiet.\n\nA survey of 800 households in one city found that 70 per cent had seen a fox in their garden at least once a month. Residents were divided in their reactions: roughly half welcomed the visitors, while a quarter complained about noise and damage to flower beds. The remaining quarter said they had no strong feelings either way.\n\nCity councils face a difficult choice. Some have tried to reduce fox numbers, but experts doubt that this is effective, because when one fox is removed, another soon moves into the empty territory. A more promising approach, they suggest, is to reduce the food available, by covering rubbish bins and discouraging people from leaving out scraps.",
+          "id": "b"
+        },
+        {
+          "stem": "Foxes cause more damage than any other urban animal.",
+          "answer": "NOT GIVEN",
+          "explanation": "No comparison with other animals is made.",
+          "passage": "Urban Foxes\n\nFoxes began to move into British towns in the 1930s, when new suburbs with large gardens offered both shelter and food. Since then, their numbers in cities have grown steadily, and they have adapted to city life in surprising ways. Urban foxes tend to be smaller than their rural cousins, perhaps because they do not need to hunt over long distances, and they are more active at night, when the streets are quiet.\n\nA survey of 800 households in one city found that 70 per cent had seen a fox in their garden at least once a month. Residents were divided in their reactions: roughly half welcomed the visitors, while a quarter complained about noise and damage to flower beds. The remaining quarter said they had no strong feelings either way.\n\nCity councils face a difficult choice. Some have tried to reduce fox numbers, but experts doubt that this is effective, because when one fox is removed, another soon moves into the empty territory. A more promising approach, they suggest, is to reduce the food available, by covering rubbish bins and discouraging people from leaving out scraps.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "urban-foxes-completion",
+      "type": "fill",
+      "skill_tag": "timed: sentence completion",
+      "variants": [
+        {
+          "stem": "Urban foxes are more active at ____. (ONE WORD)",
+          "answer": "night",
+          "explanation": "Paragraph 1: \"more active at night\".",
+          "passage": "Urban Foxes\n\nFoxes began to move into British towns in the 1930s, when new suburbs with large gardens offered both shelter and food. Since then, their numbers in cities have grown steadily, and they have adapted to city life in surprising ways. Urban foxes tend to be smaller than their rural cousins, perhaps because they do not need to hunt over long distances, and they are more active at night, when the streets are quiet.\n\nA survey of 800 households in one city found that 70 per cent had seen a fox in their garden at least once a month. Residents were divided in their reactions: roughly half welcomed the visitors, while a quarter complained about noise and damage to flower beds. The remaining quarter said they had no strong feelings either way.\n\nCity councils face a difficult choice. Some have tried to reduce fox numbers, but experts doubt that this is effective, because when one fox is removed, another soon moves into the empty territory. A more promising approach, they suggest, is to reduce the food available, by covering rubbish bins and discouraging people from leaving out scraps.",
+          "id": "a"
+        },
+        {
+          "stem": "A quarter of residents complained about noise and damage to ____. (TWO WORDS)",
+          "answer": "flower beds",
+          "accepted": [
+            "flowerbeds",
+            "flower bed"
+          ],
+          "explanation": "Paragraph 2.",
+          "passage": "Urban Foxes\n\nFoxes began to move into British towns in the 1930s, when new suburbs with large gardens offered both shelter and food. Since then, their numbers in cities have grown steadily, and they have adapted to city life in surprising ways. Urban foxes tend to be smaller than their rural cousins, perhaps because they do not need to hunt over long distances, and they are more active at night, when the streets are quiet.\n\nA survey of 800 households in one city found that 70 per cent had seen a fox in their garden at least once a month. Residents were divided in their reactions: roughly half welcomed the visitors, while a quarter complained about noise and damage to flower beds. The remaining quarter said they had no strong feelings either way.\n\nCity councils face a difficult choice. Some have tried to reduce fox numbers, but experts doubt that this is effective, because when one fox is removed, another soon moves into the empty territory. A more promising approach, they suggest, is to reduce the food available, by covering rubbish bins and discouraging people from leaving out scraps.",
+          "id": "b"
+        },
+        {
+          "stem": "Experts suggest reducing the ____ available to foxes. (ONE WORD)",
+          "answer": "food",
+          "explanation": "Paragraph 3: \"reduce the food available\".",
+          "passage": "Urban Foxes\n\nFoxes began to move into British towns in the 1930s, when new suburbs with large gardens offered both shelter and food. Since then, their numbers in cities have grown steadily, and they have adapted to city life in surprising ways. Urban foxes tend to be smaller than their rural cousins, perhaps because they do not need to hunt over long distances, and they are more active at night, when the streets are quiet.\n\nA survey of 800 households in one city found that 70 per cent had seen a fox in their garden at least once a month. Residents were divided in their reactions: roughly half welcomed the visitors, while a quarter complained about noise and damage to flower beds. The remaining quarter said they had no strong feelings either way.\n\nCity councils face a difficult choice. Some have tried to reduce fox numbers, but experts doubt that this is effective, because when one fox is removed, another soon moves into the empty territory. A more promising approach, they suggest, is to reduce the food available, by covering rubbish bins and discouraging people from leaving out scraps.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "urban-foxes-main-idea",
+      "type": "mcq",
+      "skill_tag": "timed: main idea of paragraphs",
+      "variants": [
+        {
+          "stem": "What is the main idea of paragraph 2?",
+          "options": [
+            "Residents have mixed feelings about foxes",
+            "Foxes live in suburbs",
+            "Councils are unhelpful",
+            "Foxes are smaller"
+          ],
+          "answer": "Residents have mixed feelings about foxes",
+          "explanation": "The survey shows divided reactions.",
+          "passage": "Urban Foxes\n\nFoxes began to move into British towns in the 1930s, when new suburbs with large gardens offered both shelter and food. Since then, their numbers in cities have grown steadily, and they have adapted to city life in surprising ways. Urban foxes tend to be smaller than their rural cousins, perhaps because they do not need to hunt over long distances, and they are more active at night, when the streets are quiet.\n\nA survey of 800 households in one city found that 70 per cent had seen a fox in their garden at least once a month. Residents were divided in their reactions: roughly half welcomed the visitors, while a quarter complained about noise and damage to flower beds. The remaining quarter said they had no strong feelings either way.\n\nCity councils face a difficult choice. Some have tried to reduce fox numbers, but experts doubt that this is effective, because when one fox is removed, another soon moves into the empty territory. A more promising approach, they suggest, is to reduce the food available, by covering rubbish bins and discouraging people from leaving out scraps.",
+          "id": "a"
+        },
+        {
+          "stem": "What is the main idea of paragraph 3?",
+          "options": [
+            "Councils should reduce food rather than remove foxes",
+            "Foxes should be moved",
+            "Foxes are dangerous",
+            "Councils are rich"
+          ],
+          "answer": "Councils should reduce food rather than remove foxes",
+          "explanation": "The experts suggest an alternative approach.",
+          "passage": "Urban Foxes\n\nFoxes began to move into British towns in the 1930s, when new suburbs with large gardens offered both shelter and food. Since then, their numbers in cities have grown steadily, and they have adapted to city life in surprising ways. Urban foxes tend to be smaller than their rural cousins, perhaps because they do not need to hunt over long distances, and they are more active at night, when the streets are quiet.\n\nA survey of 800 households in one city found that 70 per cent had seen a fox in their garden at least once a month. Residents were divided in their reactions: roughly half welcomed the visitors, while a quarter complained about noise and damage to flower beds. The remaining quarter said they had no strong feelings either way.\n\nCity councils face a difficult choice. Some have tried to reduce fox numbers, but experts doubt that this is effective, because when one fox is removed, another soon moves into the empty territory. A more promising approach, they suggest, is to reduce the food available, by covering rubbish bins and discouraging people from leaving out scraps.",
+          "id": "b"
+        },
+        {
+          "stem": "What is the main idea of paragraph 1?",
+          "options": [
+            "How foxes came to live in towns and adapted",
+            "How councils respond",
+            "What residents think",
+            "How to feed foxes"
+          ],
+          "answer": "How foxes came to live in towns and adapted",
+          "explanation": "History and adaptation.",
+          "passage": "Urban Foxes\n\nFoxes began to move into British towns in the 1930s, when new suburbs with large gardens offered both shelter and food. Since then, their numbers in cities have grown steadily, and they have adapted to city life in surprising ways. Urban foxes tend to be smaller than their rural cousins, perhaps because they do not need to hunt over long distances, and they are more active at night, when the streets are quiet.\n\nA survey of 800 households in one city found that 70 per cent had seen a fox in their garden at least once a month. Residents were divided in their reactions: roughly half welcomed the visitors, while a quarter complained about noise and damage to flower beds. The remaining quarter said they had no strong feelings either way.\n\nCity councils face a difficult choice. Some have tried to reduce fox numbers, but experts doubt that this is effective, because when one fox is removed, another soon moves into the empty territory. A more promising approach, they suggest, is to reduce the food available, by covering rubbish bins and discouraging people from leaving out scraps.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "time-plan",
+      "type": "mcq",
+      "skill_tag": "pacing the 60 minutes",
+      "variants": [
+        {
+          "stem": "How long should Passage 1 take?",
+          "options": [
+            "about 17 to 20 minutes",
+            "40 minutes",
+            "5 minutes",
+            "30 minutes"
+          ],
+          "answer": "about 17 to 20 minutes",
+          "explanation": "Leave time for the harder passages.",
+          "id": "a"
+        },
+        {
+          "stem": "How much extra time do you get at the end of Reading to transfer answers?",
+          "options": [
+            "none",
+            "10 minutes",
+            "5 minutes",
+            "30 minutes"
+          ],
+          "answer": "none",
+          "explanation": "None; write on the answer sheet as you go.",
+          "id": "b"
+        },
+        {
+          "stem": "A question takes more than 90 seconds. You should:",
+          "options": [
+            "mark it and move on",
+            "stay until you find it",
+            "stop the test",
+            "skip the whole passage"
+          ],
+          "answer": "mark it and move on",
+          "explanation": "Protect your time.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "smart-reading",
+      "type": "mcq",
+      "skill_tag": "reading efficiently",
+      "variants": [
+        {
+          "stem": "Which habit saves the most time?",
+          "options": [
+            "skimming first and answering in order",
+            "reading every word slowly",
+            "translating each sentence",
+            "starting with the hardest question"
+          ],
+          "answer": "skimming first and answering in order",
+          "explanation": "Efficient method.",
+          "id": "a"
+        },
+        {
+          "stem": "You do not know a word in the passage. You should:",
+          "options": [
+            "guess from context and move on",
+            "stop and translate it",
+            "leave the passage",
+            "read it five times"
+          ],
+          "answer": "guess from context and move on",
+          "explanation": "Context is enough.",
+          "id": "b"
+        },
+        {
+          "stem": "In the last two minutes you should:",
+          "options": [
+            "fill every blank",
+            "stop writing",
+            "start Passage 1 again",
+            "erase everything"
+          ],
+          "answer": "fill every blank",
+          "explanation": "No penalty for wrong answers.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-51-57",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 51: in summary completion you first:",
+          "options": [
+            "read the whole summary",
+            "guess",
+            "copy the passage",
+            "skip"
+          ],
+          "answer": "read the whole summary",
+          "explanation": "Understand it first.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 57: how many times is Listening audio played?",
+          "options": [
+            "once",
+            "twice",
+            "three times",
+            "on demand"
+          ],
+          "answer": "once",
+          "explanation": "Once.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 44: Yes/No/Not Given tests:",
+          "options": [
+            "the writer's views",
+            "any fact",
+            "headings",
+            "spelling"
+          ],
+          "answer": "the writer's views",
+          "explanation": "Views.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

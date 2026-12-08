@@ -1,0 +1,427 @@
+{
+  "id": "day-62-mixed-education-work",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch09-against-the-clock",
+  "order": 6,
+  "day": 62,
+  "kind": "mixed",
+  "skill": "vocabulary",
+  "title": "Mixed day: Education and work, across all four skills",
+  "title_bn": "মিক্সড ডে: শিক্ষা ও কাজ, চার দক্ষতায়",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "one-theme-four-skills",
+      "kind": "rule",
+      "title": "One theme, four skills",
+      "body_md": "Today you use the **education and work** words from Day 61 in **all four skills**. This is how vocabulary becomes permanent: **meet** it, **use** it, **review** it. You will hear a workshop announcement, read about apprenticeships, write cause-effect sentences and answer a Part 3 question about education and employment.",
+      "body_bn": "শব্দ চার দক্ষতায় ব্যবহার করুন।"
+    },
+    {
+      "id": "high-frequency-task-2-prompts-on-this-theme",
+      "kind": "rule",
+      "title": "High-frequency Task 2 prompts on this theme",
+      "body_md": "- *Should university education be free?*\n- *Is it better to study at home or abroad?*\n- *Should children learn practical skills at school rather than academic subjects?*\n- *Do older workers have more to offer than younger ones?*\n- *Is a stable job more important than a high salary?*\n\nFor each, prepare **two reasons** and **one realistic example**. Using ideas from your own country makes them natural and credible.",
+      "body_bn": "প্রতিটি প্রশ্নের জন্য দুটি কারণ ও একটি উদাহরণ প্রস্তুত রাখুন।"
+    },
+    {
+      "id": "useful-sentence-patterns",
+      "kind": "rule",
+      "title": "Useful sentence patterns",
+      "body_md": "- *One of the main benefits of vocational training is that graduates quickly find employment.*\n- *Although a degree opens doors, practical experience is equally valuable.*\n- *If more schools offered career guidance, students would make better choices.* (Day 47)\n- *The number of students who drop out has increased, which suggests that...* (Days 19 and 54)\n- *This may explain why...* (hedging)",
+      "body_bn": "আগের ব্যাকরণ আবার কাজে লাগান।"
+    },
+    {
+      "id": "listening-and-reading-cues",
+      "kind": "rule",
+      "title": "Listening and reading cues",
+      "body_md": "**Listening**: announcements give **dates, rooms, times** (Days 9, 15). **Reading**: for statements about *most*, *more likely*, *lower*, compare **exactly** what the text says; a **study result** is not a universal rule. In Yes/No/Not Given watch **who** holds the view: *critics argue* is not the writer.",
+      "body_bn": "ঘোষণায় তারিখ ও রুম; পাঠ্যে \"বেশি সম্ভাবনা\" ≠ \"সবসময়\"।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- *Education is the most important thing in the life.* → *in life*.\n- *Students must study hardly.* → *study hard*.\n- *Nowadays peoples want good jobs.* → *people want*.\n- *Graduates have good chance for work.* → *a good chance of finding work*.\n- *The number of unemployed people are rising.* → *is rising*.",
+      "body_bn": "study hard (hardly নয়); the number of ... is।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania's careers workshop",
+      "blocks": [
+        {
+          "id": "listening",
+          "kind": "example",
+          "title": "Listening",
+          "body_md": "Tania hears the announcement: *Wednesday the fourth of October, room twelve, two thirty to four.* She writes **4 October**, **12**, **2.30**."
+        },
+        {
+          "id": "reading",
+          "kind": "example",
+          "title": "Reading",
+          "body_md": "In the apprenticeship article she meets *more likely to be employed after one year*. The statement *Apprentices earn higher salaries than graduates in the first five years* is **FALSE**: the text says their salaries were **lower**."
+        },
+        {
+          "id": "speaking",
+          "kind": "example",
+          "title": "Speaking",
+          "body_md": "Part 3: *Do you think university is necessary for a good career?* Tania says: *Not always. Vocational training can lead to stable employment, although a degree may offer higher long-term earnings.*",
+          "body_bn": "দুই দিক দেখানো।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Vague vs precise",
+      "blocks": [
+        {
+          "id": "vague",
+          "kind": "mistake",
+          "title": "Vague",
+          "body_md": "*Education is good because it gives a good job and a good life.*"
+        },
+        {
+          "id": "precise",
+          "kind": "rule",
+          "title": "Precise",
+          "body_md": "*Education equips people with the skills to find stable employment, which in turn improves their standard of living and job satisfaction.*",
+          "body_bn": "নির্দিষ্ট শব্দ ও কারণ-ফল।"
+        },
+        {
+          "id": "check",
+          "kind": "rule",
+          "title": "Check",
+          "body_md": "Underline the vague words in your writing (*good, bad, a lot, thing*) and replace three with specific chunks."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use education and work chunks across all four skills",
+      "Read a study-based passage and avoid over-generalising",
+      "Give a balanced Part 3 answer about education and employment"
+    ],
+    "warmup": {
+      "prompt": "Say aloud one reason why people go to university and one reason why some choose apprenticeships instead.",
+      "options": [],
+      "reveal": "For example: \"to gain a degree for higher-paid jobs\" and \"to earn while learning practical skills\". These are two sides of one argument."
+    },
+    "worked_example": {
+      "title": "A balanced sentence",
+      "task": "Write one balanced sentence on university vs apprenticeship using \"although\" and one topic chunk.",
+      "model": "Although a degree can lead to higher long-term earnings, apprenticeships offer a stable income and valuable practical experience from the start.",
+      "notes": [
+        "*Although* creates a balanced structure.",
+        "*a stable income* and *practical experience* are chunks.",
+        "The sentence gives both sides."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Fix: \"Students must study hardly.\"",
+        "hint": "Adverb form.",
+        "answer": "Students must study hard."
+      },
+      {
+        "prompt": "Choose: \"The number of unemployed people (is / are) rising.\"",
+        "hint": "The number of = singular.",
+        "answer": "is"
+      },
+      {
+        "prompt": "Complete: \"If more schools ____ career advice, students would choose better.\" (offered/offer)",
+        "hint": "Second conditional.",
+        "answer": "offered"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "apprenticeship",
+        "back": "A system where a young person earns while learning a trade.",
+        "bn": "শিক্ষানবিশি"
+      },
+      {
+        "front": "trainee",
+        "back": "A person who is being trained.",
+        "bn": "প্রশিক্ষণার্থী"
+      },
+      {
+        "front": "career guidance",
+        "back": "Advice about choosing a career.",
+        "bn": "ক্যারিয়ার পরামর্শ"
+      },
+      {
+        "front": "job satisfaction",
+        "back": "How happy you are with your job.",
+        "bn": "কাজের তৃপ্তি"
+      },
+      {
+        "front": "long-term",
+        "back": "Over a long period.",
+        "bn": "দীর্ঘমেয়াদি"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Talk for about one minute: \"Is a university degree necessary for a successful career? Give reasons for your view.\" Use at least three education or work chunks, a balanced structure (although/while), and one example.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You used three topic chunks",
+        "You gave both sides (although/while)",
+        "You gave an example",
+        "You reached a clear conclusion"
+      ],
+      "model_answer": "I think a degree is useful, but not always necessary. Although a university qualification can lead to higher long-term earnings, vocational training gives people practical skills and a stable income quickly. For example, my cousin completed an apprenticeship and found a job straight away. So overall, I believe it depends on the career a person wants.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Education and work: use chunks across skills; balance claims with although/while; study results are not universal rules; study hard (not hardly); the number of ... is.",
+      "rule_bn": "শিক্ষা ও কাজ: চার দক্ষতায় chunk; although দিয়ে ভারসাম্য; study hard।"
+    },
+    "hook": "Tomorrow is Checkpoint 9, the end of Chapter 9 and a timed review of Days 57 to 62."
+  },
+  "question_groups": [
+    {
+      "id": "education-work-vocabulary",
+      "type": "mcq",
+      "skill_tag": "topic vocabulary",
+      "variants": [
+        {
+          "stem": "An \"apprenticeship\" is:",
+          "options": [
+            "learning a trade while earning",
+            "a university degree only",
+            "a holiday",
+            "a type of exam"
+          ],
+          "answer": "learning a trade while earning",
+          "explanation": "Earn and learn.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Career guidance\" is:",
+          "options": [
+            "advice about choosing a career",
+            "a map",
+            "a type of job",
+            "a punishment"
+          ],
+          "answer": "advice about choosing a career",
+          "explanation": "Advice.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Job satisfaction\" means:",
+          "options": [
+            "how happy you are in your job",
+            "your salary",
+            "your hours",
+            "your boss"
+          ],
+          "answer": "how happy you are in your job",
+          "explanation": "Happiness at work.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "listen-workshop",
+      "type": "fill",
+      "skill_tag": "listening: announcement",
+      "variants": [
+        {
+          "stem": "Listen. The workshop is on ____ October (A NUMBER)",
+          "answer": "4",
+          "accepted": [
+            "fourth",
+            "4th",
+            "four"
+          ],
+          "explanation": "The fourth of October.",
+          "audio_script": "Hello, this is a message for all new students. Your careers workshop will take place on Wednesday the fourth of October, in room twelve of the library building. It will start at two thirty and finish at four. Please bring a copy of your CV and one question you would like to ask an employer. The speaker is Mrs Farida Haque, and she will talk about interview skills.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Room number: ____ (A NUMBER)",
+          "answer": "12",
+          "accepted": [
+            "twelve"
+          ],
+          "explanation": "Room twelve.",
+          "audio_script": "Hello, this is a message for all new students. Your careers workshop will take place on Wednesday the fourth of October, in room twelve of the library building. It will start at two thirty and finish at four. Please bring a copy of your CV and one question you would like to ask an employer. The speaker is Mrs Farida Haque, and she will talk about interview skills.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. The workshop starts at ____ (a time)",
+          "answer": "2.30",
+          "accepted": [
+            "2:30",
+            "230",
+            "two thirty",
+            "half past two",
+            "14.30"
+          ],
+          "explanation": "Two thirty.",
+          "audio_script": "Hello, this is a message for all new students. Your careers workshop will take place on Wednesday the fourth of October, in room twelve of the library building. It will start at two thirty and finish at four. Please bring a copy of your CV and one question you would like to ask an employer. The speaker is Mrs Farida Haque, and she will talk about interview skills.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "read-learning-on-the-job",
+      "type": "tfng",
+      "skill_tag": "reading: true / false / not given",
+      "variants": [
+        {
+          "stem": "Apprenticeship graduates were more likely to be employed after one year than university graduates.",
+          "answer": "TRUE",
+          "explanation": "\"more likely to be employed after one year\".",
+          "passage": "Learning on the Job\n\nApprenticeships, in which young people earn a wage while training for a skilled trade, have long been popular in Germany and Switzerland. In many other countries, they have been treated as a second choice for students who cannot get into university. That attitude is now changing. A recent study of 5,000 graduates in one country found that those who had completed an apprenticeship were more likely to be employed after one year than university graduates in the same period, though their average salaries were lower in the first five years. Employers say the main advantage is that trainees learn the real demands of a workplace. However, critics argue that apprenticeships can limit career choices, since training is often specific to one industry.",
+          "id": "a"
+        },
+        {
+          "stem": "Apprentices earned higher salaries than graduates in the first five years.",
+          "answer": "FALSE",
+          "explanation": "Their average salaries were lower.",
+          "passage": "Learning on the Job\n\nApprenticeships, in which young people earn a wage while training for a skilled trade, have long been popular in Germany and Switzerland. In many other countries, they have been treated as a second choice for students who cannot get into university. That attitude is now changing. A recent study of 5,000 graduates in one country found that those who had completed an apprenticeship were more likely to be employed after one year than university graduates in the same period, though their average salaries were lower in the first five years. Employers say the main advantage is that trainees learn the real demands of a workplace. However, critics argue that apprenticeships can limit career choices, since training is often specific to one industry.",
+          "id": "b"
+        },
+        {
+          "stem": "Apprenticeships are cheaper for governments than university education.",
+          "answer": "NOT GIVEN",
+          "explanation": "Costs to governments are not discussed.",
+          "passage": "Learning on the Job\n\nApprenticeships, in which young people earn a wage while training for a skilled trade, have long been popular in Germany and Switzerland. In many other countries, they have been treated as a second choice for students who cannot get into university. That attitude is now changing. A recent study of 5,000 graduates in one country found that those who had completed an apprenticeship were more likely to be employed after one year than university graduates in the same period, though their average salaries were lower in the first five years. Employers say the main advantage is that trainees learn the real demands of a workplace. However, critics argue that apprenticeships can limit career choices, since training is often specific to one industry.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "write-education-sentences",
+      "type": "fill",
+      "skill_tag": "writing: structures",
+      "variants": [
+        {
+          "stem": "____ a degree can lead to higher earnings, apprenticeships offer a stable income. (ONE WORD)",
+          "answer": "Although",
+          "accepted": [
+            "While",
+            "Whereas"
+          ],
+          "explanation": "Although = contrast.",
+          "id": "a"
+        },
+        {
+          "stem": "If more schools ____ career advice, students would choose better. (ONE WORD)",
+          "answer": "offered",
+          "accepted": [
+            "provided",
+            "gave"
+          ],
+          "explanation": "Second conditional.",
+          "id": "b"
+        },
+        {
+          "stem": "The number of dropouts ____ increased. (ONE WORD)",
+          "answer": "has",
+          "explanation": "The number = singular.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "speak-balanced",
+      "type": "mcq",
+      "skill_tag": "speaking: balanced answers",
+      "variants": [
+        {
+          "stem": "Which Part 3 answer is the most balanced?",
+          "options": [
+            "I think a degree is useful, but not always necessary, because vocational training also leads to good jobs.",
+            "Degrees are always best.",
+            "Degrees are always useless.",
+            "I do not know."
+          ],
+          "answer": "I think a degree is useful, but not always necessary, because vocational training also leads to good jobs.",
+          "explanation": "Two sides with reasons.",
+          "id": "a"
+        },
+        {
+          "stem": "Which phrase gives a contrast?",
+          "options": [
+            "Although..., ...",
+            "First of all, ...",
+            "Because of this, ...",
+            "For example, ..."
+          ],
+          "answer": "Although..., ...",
+          "explanation": "Although contrasts.",
+          "id": "b"
+        },
+        {
+          "stem": "Which shows caution?",
+          "options": [
+            "It may depend on the career.",
+            "It is always like that.",
+            "Everyone agrees.",
+            "Never."
+          ],
+          "answer": "It may depend on the career.",
+          "explanation": "Hedging.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-55-61",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 61: \"homework\" is:",
+          "options": [
+            "uncountable",
+            "countable: homeworks",
+            "a verb",
+            "plural only"
+          ],
+          "answer": "uncountable",
+          "explanation": "No plural.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 59: an introduction has:",
+          "options": [
+            "a paraphrase and a position",
+            "no position",
+            "background history",
+            "only a quote"
+          ],
+          "answer": "a paraphrase and a position",
+          "explanation": "Paraphrase and thesis.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 57: how many times is Listening played?",
+          "options": [
+            "once",
+            "twice",
+            "three times",
+            "unlimited"
+          ],
+          "answer": "once",
+          "explanation": "Once.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

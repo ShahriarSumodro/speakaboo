@@ -1,0 +1,437 @@
+{
+  "id": "day-60-speaking-full-part2-with-prep",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch09-against-the-clock",
+  "order": 4,
+  "day": 60,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "Speaking: a full Part 2, with one minute to prepare",
+  "title_bn": "স্পিকিং: এক মিনিট প্রস্তুতি নিয়ে পূর্ণ পার্ট ২",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "part-2-under-real-conditions",
+      "kind": "rule",
+      "title": "Part 2 under real conditions",
+      "body_md": "In the exam you get the **cue card**, **one minute** and a pencil, then you speak for **up to two minutes**. The examiner will not interrupt until two minutes; then asks **one or two rounding-off questions**.\n\nThe challenge is **sustaining** two minutes without silence and without memorising. Examiners do not need two full minutes, but a **speech that stops at 50 seconds** cannot show Band 7 fluency or range.\n\nToday you practise the **complete routine**: read, note, speak, round off.",
+      "body_bn": "এক মিনিট প্রস্তুতি, দুই মিনিট বলা; থামবেন না।"
+    },
+    {
+      "id": "the-60-second-preparation-routine",
+      "kind": "rule",
+      "title": "The 60-second preparation routine",
+      "body_md": "- **0 to 10 s**: read the **topic and all four bullets**; decide what you will talk about (choose a **real, simple** example you can describe in detail).\n- **10 to 45 s**: write **keywords** in order (no sentences): *topic | where/when | description | story | feelings/why*.\n- **45 to 60 s**: choose your **one specific story** and your **closing line**.\n\nUse the **same four-part skeleton** (Day 32) for any topic: **person, place, object, event, experience, habit**.",
+      "body_bn": "পড়ুন, কিওয়ার্ড লিখুন, গল্প বেছে নিন।"
+    },
+    {
+      "id": "the-two-minute-map",
+      "kind": "rule",
+      "title": "The two-minute map",
+      "body_md": "| Time | What you say |\n|---|---|\n| 0:00 to 0:20 | **Introduce**: what, who, when, where |\n| 0:20 to 0:55 | **Describe**: looks, features, details |\n| 0:55 to 1:35 | **One specific story**: *I remember once when...* (past tenses) |\n| 1:35 to 2:00 | **Why it matters** and a **closing line** |\n\nIf you run out of things to say early, **add feelings**, **a comparison**, or **what you will do in future**.",
+      "body_bn": "দুই মিনিটের মানচিত্র: ভূমিকা, বর্ণনা, গল্প, কারণ।"
+    },
+    {
+      "id": "keep-going-the-filler-of-ideas",
+      "kind": "rule",
+      "title": "Keep going: the filler of ideas",
+      "body_md": "When you feel the ideas run out:\n\n- **Add a sense**: *it smelled..., it sounded..., it felt...*\n- **Add a comparison**: *it was bigger than..., it reminds me of...*\n- **Add a reason**: *the reason why it matters is...*\n- **Add the future**: *I hope to... again.*\n- **Link back to a bullet** you skipped.\n\nAvoid *um, you know, like* more than twice. Use **a short phrase** such as *let me add that...*.",
+      "body_bn": "ধারণা ফুরোলে অনুভূতি, তুলনা, ভবিষ্যৎ যোগ করুন।"
+    },
+    {
+      "id": "what-goes-wrong",
+      "kind": "mistake",
+      "title": "What goes wrong",
+      "body_md": "- **Stopping at one minute** after the bullets.\n- **Choosing an impressive but difficult topic** instead of a simple one you can describe.\n- **Memorised speeches** that do not fit the cue card.\n- **Reading your notes sentence by sentence.**\n- **Not using the bullet points** at all.\n- **Panic when the examiner says Thank you** at two minutes. Simply stop and answer the rounding-off question.",
+      "body_bn": "সহজ, বাস্তব বিষয় বেছে নিন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania's two minutes",
+      "blocks": [
+        {
+          "id": "the-card",
+          "kind": "example",
+          "title": "The card",
+          "body_md": "Cue card: *Describe an event you attended that you enjoyed.* Tania chooses her cousin's wedding. Notes: *wedding | last winter, Sylhet | decorations, food | dancing story | family together.*"
+        },
+        {
+          "id": "the-speech",
+          "kind": "example",
+          "title": "The speech",
+          "body_md": "Intro: *I would like to talk about my cousin's wedding last winter in Sylhet.* Description: *The hall was decorated with yellow flowers and lights, and there was a huge buffet.* Story: *I remember once when my grandmother started dancing and everyone clapped.* Why: *It was the first time the whole family was together in five years.*"
+        },
+        {
+          "id": "the-timing",
+          "kind": "tip",
+          "title": "The timing",
+          "body_md": "The whole speech took 1 minute 55 seconds. She did not memorise; she followed her four keywords.",
+          "body_bn": "চারটি কিওয়ার্ড অনুসরণ করুন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "One minute wasted vs one minute used",
+      "blocks": [
+        {
+          "id": "wasted",
+          "kind": "mistake",
+          "title": "Wasted",
+          "body_md": "The learner stares at the card, thinks of a perfect topic for 50 seconds and starts speaking with no notes. After 40 seconds they stop."
+        },
+        {
+          "id": "used",
+          "kind": "rule",
+          "title": "Used",
+          "body_md": "The learner chooses an easy topic in 10 seconds, writes five keywords, plans the story, and speaks for almost two minutes without stopping.",
+          "body_bn": "প্রস্তুতির এক মিনিট ব্যবহার করুন।"
+        },
+        {
+          "id": "training",
+          "kind": "rule",
+          "title": "Training",
+          "body_md": "Practise with a **phone timer**: record yourself, listen, and note where you stopped or hesitated."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Make useful notes in one minute",
+      "Structure two minutes with a clear timeline",
+      "Keep going with senses, comparisons and reasons"
+    ],
+    "warmup": {
+      "prompt": "Cue card: \"Describe a gift you gave to someone.\" Set a timer and write five keywords in 40 seconds.",
+      "options": [],
+      "reveal": "For example: gift: book | for: my sister, birthday | description: red cover, poems | story: she cried | why: she loves reading. Five keywords are enough."
+    },
+    "worked_example": {
+      "title": "Mapping a speech",
+      "task": "Cue card: \"Describe a useful object you own.\" Map your two minutes using the four-part timeline.",
+      "model": "0:00 introduce: my phone. 0:20 describe: size, features, camera. 0:55 story: used it to find my way when I was lost in Chattogram. 1:35 why: it keeps me in touch with my family.",
+      "notes": [
+        "The topic is simple and real.",
+        "The story has a clear event.",
+        "The closing line explains why it matters."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Write keywords for: \"Describe a place you visited on holiday.\"",
+        "hint": "Place, where/when, details, story, why.",
+        "answer": "Cox's Bazar | last summer | long beach, waves | lost my sandal | felt relaxed"
+      },
+      {
+        "prompt": "You run out of ideas at 1 minute 15. What do you add?",
+        "hint": "Senses, comparison, reason.",
+        "answer": "The smell and sounds, a comparison with another place, or why it was special."
+      },
+      {
+        "prompt": "The examiner says \"Thank you\" at two minutes. What do you do?",
+        "hint": "Stop and listen.",
+        "answer": "Stop speaking and answer the follow-up question."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "rounding-off question",
+        "back": "A short question after Part 2.",
+        "bn": "সমাপনী প্রশ্ন"
+      },
+      {
+        "front": "keywords",
+        "back": "Single words that remind you of your ideas.",
+        "bn": "চাবি শব্দ"
+      },
+      {
+        "front": "sustain",
+        "back": "To continue for a long time.",
+        "bn": "ধরে রাখা"
+      },
+      {
+        "front": "vivid",
+        "back": "Clear and detailed.",
+        "bn": "সজীব/স্পষ্ট"
+      },
+      {
+        "front": "sense of occasion",
+        "back": "The special feeling of an event.",
+        "bn": "উপলক্ষের অনুভূতি"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part2",
+      "prompt": "Set a one-minute timer to make notes, then speak for about two minutes. Cue card: \"Describe an event you attended that you enjoyed. Say what the event was, when and where it happened, what you did there, and explain why you enjoyed it.\"",
+      "prep_seconds": 60,
+      "target_seconds": 110,
+      "checklist": [
+        "You made keyword notes in about a minute",
+        "You followed the four-part timeline",
+        "You told one specific story in the past tense",
+        "You spoke for close to two minutes"
+      ],
+      "model_answer": "I would like to talk about my cousin's wedding, which took place last winter in Sylhet. The hall was decorated with yellow flowers and lights, and there was a huge buffet with my favourite dishes. I remember once, when my grandmother started to dance, everyone clapped and the whole room felt warm. I enjoyed it so much because it was the first time my whole family had been together in five years.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Full Part 2: one minute of keyword notes, then a two-minute map (introduce, describe, one story, why it matters). Choose a simple real topic; add senses, comparisons and reasons if ideas run out; answer the rounding-off question.",
+      "rule_bn": "পার্ট ২: এক মিনিট নোট; ভূমিকা, বর্ণনা, গল্প, কারণ; ফুরিয়ে গেলে অনুভূতি ও তুলনা।"
+    },
+    "hook": "Tomorrow in Language: topic words for education and work, learned in chunks."
+  },
+  "question_groups": [
+    {
+      "id": "timeline",
+      "type": "mcq",
+      "skill_tag": "the two-minute map",
+      "variants": [
+        {
+          "stem": "Which part comes after the description in a two-minute talk?",
+          "options": [
+            "one specific story",
+            "a goodbye",
+            "a question to the examiner",
+            "a list of facts"
+          ],
+          "answer": "one specific story",
+          "explanation": "The story fills the middle.",
+          "id": "a"
+        },
+        {
+          "stem": "What should the last 20 to 25 seconds contain?",
+          "options": [
+            "why it matters and a closing line",
+            "a new topic",
+            "silence",
+            "an apology"
+          ],
+          "answer": "why it matters and a closing line",
+          "explanation": "Reason and close.",
+          "id": "b"
+        },
+        {
+          "stem": "How long can you speak in Part 2?",
+          "options": [
+            "up to two minutes",
+            "ten minutes",
+            "ten seconds",
+            "exactly four minutes"
+          ],
+          "answer": "up to two minutes",
+          "explanation": "The examiner stops you at two minutes.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "notes-in-a-minute",
+      "type": "mcq",
+      "skill_tag": "preparing well",
+      "variants": [
+        {
+          "stem": "Which notes are best for \"Describe a teacher\"?",
+          "options": [
+            "Mr Rahman | school | patient, funny | algebra games | loved maths",
+            "A long paragraph about teachers",
+            "Nothing",
+            "Copy the cue card"
+          ],
+          "answer": "Mr Rahman | school | patient, funny | algebra games | loved maths",
+          "explanation": "Short keywords in speaking order.",
+          "id": "a"
+        },
+        {
+          "stem": "How do you choose a topic quickly?",
+          "options": [
+            "a simple real example you can describe in detail",
+            "the most impressive story",
+            "something you have never done",
+            "a memorised speech"
+          ],
+          "answer": "a simple real example you can describe in detail",
+          "explanation": "Real and simple.",
+          "id": "b"
+        },
+        {
+          "stem": "When should you choose your story?",
+          "options": [
+            "in the preparation minute",
+            "while speaking",
+            "after the test",
+            "never"
+          ],
+          "answer": "in the preparation minute",
+          "explanation": "Decide the story before you start.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "keep-going",
+      "type": "mcq",
+      "skill_tag": "filling two minutes",
+      "variants": [
+        {
+          "stem": "You run out of ideas. Best action?",
+          "options": [
+            "add a sense, a comparison, or a reason",
+            "stop",
+            "repeat the first sentence",
+            "ask the examiner"
+          ],
+          "answer": "add a sense, a comparison, or a reason",
+          "explanation": "These add detail.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence adds a sense?",
+          "options": [
+            "The air smelled of spices and rain.",
+            "It was good.",
+            "I went there.",
+            "Thanks."
+          ],
+          "answer": "The air smelled of spices and rain.",
+          "explanation": "Senses add vividness.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence links to a bullet you skipped?",
+          "options": [
+            "I should also mention why I enjoyed it so much.",
+            "End.",
+            "Nothing.",
+            "Finish."
+          ],
+          "answer": "I should also mention why I enjoyed it so much.",
+          "explanation": "Returning to a bullet extends the talk.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "story-tenses",
+      "type": "fill",
+      "skill_tag": "past tenses for the story",
+      "variants": [
+        {
+          "stem": "I ____ once, when I was ten, getting lost at a fair. (ONE WORD)",
+          "answer": "remember",
+          "explanation": "\"I remember once\".",
+          "id": "a"
+        },
+        {
+          "stem": "While we ____ (walk) along the beach, it started to rain. (past continuous)",
+          "answer": "were walking",
+          "explanation": "Background action: were walking.",
+          "id": "b"
+        },
+        {
+          "stem": "She ____ (start) to dance and everyone clapped. (past simple)",
+          "answer": "started",
+          "accepted": [
+            "began"
+          ],
+          "explanation": "Past simple.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "rounding-off",
+      "type": "mcq",
+      "skill_tag": "after the two minutes",
+      "variants": [
+        {
+          "stem": "The examiner says \"Thank you.\" What should you do?",
+          "options": [
+            "stop and answer the next question",
+            "continue speaking",
+            "leave",
+            "ask for more time"
+          ],
+          "answer": "stop and answer the next question",
+          "explanation": "Stop and follow the examiner.",
+          "id": "a"
+        },
+        {
+          "stem": "The rounding-off question is usually:",
+          "options": [
+            "short and linked to your talk",
+            "long and unrelated",
+            "a grammar test",
+            "in another language"
+          ],
+          "answer": "short and linked to your talk",
+          "explanation": "Short.",
+          "id": "b"
+        },
+        {
+          "stem": "You should answer it:",
+          "options": [
+            "briefly, in one or two sentences",
+            "with silence",
+            "with a one-minute speech",
+            "with \"I do not know\""
+          ],
+          "answer": "briefly, in one or two sentences",
+          "explanation": "Short answers.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-53-59",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 32: a good Part 2 includes:",
+          "options": [
+            "one specific story",
+            "a list of facts",
+            "a memorised text",
+            "no feelings"
+          ],
+          "answer": "one specific story",
+          "explanation": "A story.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 59: a conclusion contains:",
+          "options": [
+            "no new ideas",
+            "a new example",
+            "a new argument",
+            "only a greeting"
+          ],
+          "answer": "no new ideas",
+          "explanation": "Restate and summarise.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 53: \"used to\" is followed by:",
+          "options": [
+            "a base verb",
+            "an -ing form",
+            "a past participle",
+            "a noun"
+          ],
+          "answer": "a base verb",
+          "explanation": "used to + base.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

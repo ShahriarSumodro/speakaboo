@@ -1,0 +1,544 @@
+{
+  "id": "day-63-checkpoint-9",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch09-against-the-clock",
+  "order": 7,
+  "day": 63,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 9: Chapter 9 review (timed)",
+  "title_bn": "চেকপয়েন্ট ৯: অধ্যায় ৯ রিভিউ (সময় ধরে)",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-a-timed-mini-mock-for-days-57-to-62",
+      "kind": "rule",
+      "title": "Today: a timed mini mock for Days 57 to 62",
+      "body_md": "This checkpoint has **9 groups** from Chapter 9, **Against the clock**. It is meant to be done **with a timer**: aim for **about 30 minutes** in total. The goal is not only accuracy but **accuracy under time pressure**.\n\nTarget **70%** within the time. If you run out of time, note which section took longest.",
+      "body_bn": "এই চেকপয়েন্ট সময় ধরে করুন।"
+    },
+    {
+      "id": "chapter-9-in-ten-lines",
+      "kind": "rule",
+      "title": "Chapter 9 in ten lines",
+      "body_md": "1. **Timed Listening**: one routine (read, predict, write, leave missed answers, check); aim for 18+ in Sections 1 and 2.\n2. **Timed Reading**: 60 minutes for three passages; Passage 1 in 17 to 20 minutes; the 90-second rule.\n3. **Introduction**: paraphrase + position; **conclusion**: restate + summarise, no new ideas.\n4. **Full Part 2**: one minute of notes; the two-minute map; add senses and reasons.\n5. **Topic words**: education and work chunks and word families.\n6. **Uncountables**: homework, knowledge, information, advice.\n7. **Study results** are not universal rules in Reading.\n8. **Balanced answers**: although, while.\n9. **Write short, transfer carefully** on paper.\n10. **Stamina**: stay precise from the first to the last second.",
+      "body_bn": "অধ্যায় ৯-এর দশটি মূল সূত্র।"
+    },
+    {
+      "id": "what-comes-next",
+      "kind": "tip",
+      "title": "What comes next",
+      "body_md": "Chapter 10, **Full sections**, starts tomorrow. You will meet **Sections 3 and 4** timed, **Passages 2 and 3** timed, a **Task 1 in 20 minutes**, and a **full Speaking test**. Part 5 ends with a bigger mini-mock on Day 70.",
+      "body_bn": "আগামীকাল থেকে অধ্যায় ১০।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's timer",
+      "blocks": [
+        {
+          "id": "using-the-clock",
+          "kind": "example",
+          "title": "Using the clock",
+          "body_md": "Rafi does the checkpoint with a phone timer. He finishes Listening in 8 minutes, Reading in 12 and the rest in 10. He notes that Reading took longer than planned."
+        },
+        {
+          "id": "the-use-of-timing-data",
+          "kind": "tip",
+          "title": "The use of timing data",
+          "body_md": "Timing tells him where to practise: shorter passages with a 15-minute limit.",
+          "body_bn": "সময়ের তথ্য থেকে অনুশীলনের পরিকল্পনা।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Untimed vs timed",
+      "blocks": [
+        {
+          "id": "untimed",
+          "kind": "mistake",
+          "title": "Untimed",
+          "body_md": "A learner always practises without a clock and then feels shocked by exam speed."
+        },
+        {
+          "id": "timed",
+          "kind": "rule",
+          "title": "Timed",
+          "body_md": "A learner practises with a clock two or three times a week and learns how long each task really takes.",
+          "body_bn": "সময় ধরে অনুশীলন করুন।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Show what you remember from Chapter 9 under time pressure",
+      "Find the section that takes you longest",
+      "Write an introduction and conclusion in minutes"
+    ],
+    "warmup": {
+      "prompt": "Set a one-minute timer. List everything you remember about the Reading time budget.",
+      "options": [],
+      "reveal": "60 minutes, three passages, about 20 each, skim first, 90-second rule, fill every blank, no extra transfer time."
+    },
+    "worked_example": {
+      "title": "Reading your timing",
+      "task": "You finished Listening in 8 minutes, Reading in 15, and Writing in 9. Which area needs speed practice?",
+      "model": "Reading, because it took the most time relative to the budget. Practise shorter timed passages.",
+      "notes": [
+        "Compare with the plan.",
+        "Identify the longest section.",
+        "Choose a specific practice for it."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "How long should Passage 1 take?",
+        "hint": "About a third of the hour.",
+        "answer": "17 to 20 minutes"
+      },
+      {
+        "prompt": "What do you do with a question that takes more than 90 seconds?",
+        "hint": "Move on.",
+        "answer": "Mark it and return if there is time."
+      },
+      {
+        "prompt": "Does a conclusion include new ideas?",
+        "hint": "No.",
+        "answer": "No, only a restatement and summary."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "time budget",
+        "back": "A plan for how long each task takes.",
+        "bn": "সময়ের হিসাব"
+      },
+      {
+        "front": "pace",
+        "back": "Speed.",
+        "bn": "গতি"
+      },
+      {
+        "front": "stamina",
+        "back": "Ability to keep going.",
+        "bn": "ধৈর্য"
+      },
+      {
+        "front": "timed",
+        "back": "Done with a clock.",
+        "bn": "সময়সহ"
+      },
+      {
+        "front": "accuracy under pressure",
+        "back": "Staying correct when time is short.",
+        "bn": "চাপে নির্ভুলতা"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part2",
+      "prompt": "Part 2 with a one-minute timer for notes. Cue card: \"Describe a job you would like to have in the future. Say what the job is, why you want it, what skills you need, and explain how you plan to prepare.\" Speak for up to two minutes.",
+      "prep_seconds": 60,
+      "target_seconds": 110,
+      "checklist": [
+        "You used the minute to make keyword notes",
+        "You followed the two-minute map",
+        "You used education or work chunks",
+        "You said how you plan to prepare"
+      ],
+      "model_answer": "I would like to talk about the job I want in the future, which is to be an engineer. I want it because I enjoy solving problems and building things. The skills I need include maths, teamwork and good communication. I plan to prepare by completing my degree, gaining experience through an internship, and improving my English. I remember once, when I repaired my uncle's fan, I felt proud, and that is when I decided to become an engineer.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Chapter 9 summary: practise with a clock; use one routine for Listening, the 20-minute rule for Reading, two-sentence introductions and conclusions, and a full two-minute Part 2.",
+      "rule_bn": "অধ্যায় ৯: সময় ধরে অনুশীলন; একটি রুটিন; ২০ মিনিটের নিয়ম; পুরো পার্ট ২।"
+    },
+    "hook": "Chapter 10, Full sections, begins on Day 64 with timed Sections 3 and 4."
+  },
+  "question_groups": [
+    {
+      "id": "mock-section1",
+      "type": "fill",
+      "skill_tag": "listening: Section 1 form (timed)",
+      "variants": [
+        {
+          "stem": "Listen. Surname: Imran ____ (ONE WORD)",
+          "answer": "Siddique",
+          "accepted": [
+            "siddique"
+          ],
+          "explanation": "Spelled S, I, D, D, I, Q, U, E.",
+          "passage": "Booking form: Community choir\nName: Imran ____\nPractice day: ____\nStarts at: ____\nMonthly fee: ____ taka",
+          "audio_script": "Hello, I would like to join the community choir. Certainly, can I take your name? Imran Siddique, that is S, I, D, D, I, Q, U, E. When does the choir practise? Practice is on Tuesdays, though it used to be on Mondays. It starts at seven in the evening. And is there a fee? Yes, it is three hundred and fifty taka a month, but the first month is free. That sounds good, thank you.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Practice day: ____ (ONE WORD)",
+          "answer": "Tuesday",
+          "accepted": [
+            "tuesdays"
+          ],
+          "explanation": "Tuesdays; Monday was the old day.",
+          "passage": "Booking form: Community choir\nName: Imran ____\nPractice day: ____\nStarts at: ____\nMonthly fee: ____ taka",
+          "audio_script": "Hello, I would like to join the community choir. Certainly, can I take your name? Imran Siddique, that is S, I, D, D, I, Q, U, E. When does the choir practise? Practice is on Tuesdays, though it used to be on Mondays. It starts at seven in the evening. And is there a fee? Yes, it is three hundred and fifty taka a month, but the first month is free. That sounds good, thank you.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Monthly fee: ____ taka (A NUMBER)",
+          "answer": "350",
+          "accepted": [
+            "three hundred and fifty"
+          ],
+          "explanation": "Three hundred and fifty.",
+          "passage": "Booking form: Community choir\nName: Imran ____\nPractice day: ____\nStarts at: ____\nMonthly fee: ____ taka",
+          "audio_script": "Hello, I would like to join the community choir. Certainly, can I take your name? Imran Siddique, that is S, I, D, D, I, Q, U, E. When does the choir practise? Practice is on Tuesdays, though it used to be on Mondays. It starts at seven in the evening. And is there a fee? Yes, it is three hundred and fifty taka a month, but the first month is free. That sounds good, thank you.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-section1-extra",
+      "type": "fill",
+      "skill_tag": "listening: another detail",
+      "variants": [
+        {
+          "stem": "Listen. The choir starts at ____ (a time)",
+          "answer": "7",
+          "accepted": [
+            "7.00",
+            "7 pm",
+            "seven",
+            "19.00",
+            "7:00"
+          ],
+          "explanation": "Seven in the evening.",
+          "passage": "Booking form: Community choir\nName: Imran ____\nPractice day: ____\nStarts at: ____\nMonthly fee: ____ taka",
+          "audio_script": "Hello, I would like to join the community choir. Certainly, can I take your name? Imran Siddique, that is S, I, D, D, I, Q, U, E. When does the choir practise? Practice is on Tuesdays, though it used to be on Mondays. It starts at seven in the evening. And is there a fee? Yes, it is three hundred and fifty taka a month, but the first month is free. That sounds good, thank you.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. The first month is ____ (ONE WORD)",
+          "answer": "free",
+          "explanation": "The first month is free.",
+          "passage": "Booking form: Community choir\nName: Imran ____\nPractice day: ____\nStarts at: ____\nMonthly fee: ____ taka",
+          "audio_script": "Hello, I would like to join the community choir. Certainly, can I take your name? Imran Siddique, that is S, I, D, D, I, Q, U, E. When does the choir practise? Practice is on Tuesdays, though it used to be on Mondays. It starts at seven in the evening. And is there a fee? Yes, it is three hundred and fifty taka a month, but the first month is free. That sounds good, thank you.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. The practice day used to be ____ (ONE WORD)",
+          "answer": "Monday",
+          "accepted": [
+            "mondays"
+          ],
+          "explanation": "It used to be on Mondays.",
+          "passage": "Booking form: Community choir\nName: Imran ____\nPractice day: ____\nStarts at: ____\nMonthly fee: ____ taka",
+          "audio_script": "Hello, I would like to join the community choir. Certainly, can I take your name? Imran Siddique, that is S, I, D, D, I, Q, U, E. When does the choir practise? Practice is on Tuesdays, though it used to be on Mondays. It starts at seven in the evening. And is there a fee? Yes, it is three hundred and fifty taka a month, but the first month is free. That sounds good, thank you.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-matching-information",
+      "type": "mcq",
+      "skill_tag": "reading: matching information",
+      "variants": [
+        {
+          "stem": "Which paragraph mentions a worry of shopkeepers?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "C",
+          "explanation": "C: shopkeepers worry about customers.",
+          "passage": "A Walk to Remember\n\nParagraph A. The old tram line in the city centre closed in 1962, and for decades its tracks lay hidden beneath the road. Local historians believed little remained of it.\n\nParagraph B. In 2019, a group of volunteers began to uncover the track. Over three summers they removed more than two kilometres of asphalt and found the rails in surprisingly good condition.\n\nParagraph C. The council has agreed to convert the route into a walking path, but some shopkeepers worry that closing the road to cars will reduce their customers.\n\nParagraph D. Supporters point to cities where similar projects increased footfall. Opponents say the results depend on how many shops are close to the path.",
+          "id": "a"
+        },
+        {
+          "stem": "Which paragraph describes the volunteers' work?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "B: volunteers uncovered the track.",
+          "passage": "A Walk to Remember\n\nParagraph A. The old tram line in the city centre closed in 1962, and for decades its tracks lay hidden beneath the road. Local historians believed little remained of it.\n\nParagraph B. In 2019, a group of volunteers began to uncover the track. Over three summers they removed more than two kilometres of asphalt and found the rails in surprisingly good condition.\n\nParagraph C. The council has agreed to convert the route into a walking path, but some shopkeepers worry that closing the road to cars will reduce their customers.\n\nParagraph D. Supporters point to cities where similar projects increased footfall. Opponents say the results depend on how many shops are close to the path.",
+          "id": "b"
+        },
+        {
+          "stem": "Which paragraph states when the tram line closed?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "A",
+          "explanation": "A: closed in 1962.",
+          "passage": "A Walk to Remember\n\nParagraph A. The old tram line in the city centre closed in 1962, and for decades its tracks lay hidden beneath the road. Local historians believed little remained of it.\n\nParagraph B. In 2019, a group of volunteers began to uncover the track. Over three summers they removed more than two kilometres of asphalt and found the rails in surprisingly good condition.\n\nParagraph C. The council has agreed to convert the route into a walking path, but some shopkeepers worry that closing the road to cars will reduce their customers.\n\nParagraph D. Supporters point to cities where similar projects increased footfall. Opponents say the results depend on how many shops are close to the path.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-reading-completion",
+      "type": "fill",
+      "skill_tag": "reading: sentence completion",
+      "variants": [
+        {
+          "stem": "The volunteers removed more than ____ kilometres of asphalt. (A NUMBER)",
+          "answer": "two",
+          "accepted": [
+            "2"
+          ],
+          "explanation": "Paragraph B: \"more than two kilometres\".",
+          "passage": "A Walk to Remember\n\nParagraph A. The old tram line in the city centre closed in 1962, and for decades its tracks lay hidden beneath the road. Local historians believed little remained of it.\n\nParagraph B. In 2019, a group of volunteers began to uncover the track. Over three summers they removed more than two kilometres of asphalt and found the rails in surprisingly good condition.\n\nParagraph C. The council has agreed to convert the route into a walking path, but some shopkeepers worry that closing the road to cars will reduce their customers.\n\nParagraph D. Supporters point to cities where similar projects increased footfall. Opponents say the results depend on how many shops are close to the path.",
+          "id": "a"
+        },
+        {
+          "stem": "The council will convert the route into a ____. (TWO WORDS)",
+          "answer": "walking path",
+          "accepted": [
+            "walking-path"
+          ],
+          "explanation": "Paragraph C.",
+          "passage": "A Walk to Remember\n\nParagraph A. The old tram line in the city centre closed in 1962, and for decades its tracks lay hidden beneath the road. Local historians believed little remained of it.\n\nParagraph B. In 2019, a group of volunteers began to uncover the track. Over three summers they removed more than two kilometres of asphalt and found the rails in surprisingly good condition.\n\nParagraph C. The council has agreed to convert the route into a walking path, but some shopkeepers worry that closing the road to cars will reduce their customers.\n\nParagraph D. Supporters point to cities where similar projects increased footfall. Opponents say the results depend on how many shops are close to the path.",
+          "id": "b"
+        },
+        {
+          "stem": "Opponents say results depend on how many ____ are close to the path. (ONE WORD)",
+          "answer": "shops",
+          "explanation": "Paragraph D.",
+          "passage": "A Walk to Remember\n\nParagraph A. The old tram line in the city centre closed in 1962, and for decades its tracks lay hidden beneath the road. Local historians believed little remained of it.\n\nParagraph B. In 2019, a group of volunteers began to uncover the track. Over three summers they removed more than two kilometres of asphalt and found the rails in surprisingly good condition.\n\nParagraph C. The council has agreed to convert the route into a walking path, but some shopkeepers worry that closing the road to cars will reduce their customers.\n\nParagraph D. Supporters point to cities where similar projects increased footfall. Opponents say the results depend on how many shops are close to the path.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-intro-conclusion",
+      "type": "mcq",
+      "skill_tag": "writing: intro and conclusion",
+      "variants": [
+        {
+          "stem": "The first sentence of an introduction should:",
+          "options": [
+            "paraphrase the question",
+            "copy the question",
+            "give a story",
+            "be a conclusion"
+          ],
+          "answer": "paraphrase the question",
+          "explanation": "Paraphrase.",
+          "id": "a"
+        },
+        {
+          "stem": "A conclusion should:",
+          "options": [
+            "restate the position and summarise",
+            "add a new example",
+            "ask a question",
+            "be a long story"
+          ],
+          "answer": "restate the position and summarise",
+          "explanation": "No new ideas.",
+          "id": "b"
+        },
+        {
+          "stem": "Best paraphrase of \"Children spend too long on screens\":",
+          "options": [
+            "Young people use electronic devices for too many hours.",
+            "Children spend too long on screens.",
+            "Screens children.",
+            "Children long."
+          ],
+          "answer": "Young people use electronic devices for too many hours.",
+          "explanation": "New words, same meaning.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-topic-words",
+      "type": "mcq",
+      "skill_tag": "vocabulary: education and work",
+      "variants": [
+        {
+          "stem": "\"To drop out\" of university means to:",
+          "options": [
+            "leave before finishing",
+            "start early",
+            "win a prize",
+            "change course"
+          ],
+          "answer": "leave before finishing",
+          "explanation": "Leave without completing.",
+          "id": "a"
+        },
+        {
+          "stem": "\"A stable income\" is:",
+          "options": [
+            "regular and reliable earnings",
+            "a very high salary",
+            "an old table",
+            "free money"
+          ],
+          "answer": "regular and reliable earnings",
+          "explanation": "Reliable.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Burn out\" is:",
+          "options": [
+            "become exhausted from overwork",
+            "start a fire",
+            "finish early",
+            "resign"
+          ],
+          "answer": "become exhausted from overwork",
+          "explanation": "Exhausted.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-uncountables",
+      "type": "mcq",
+      "skill_tag": "grammar: uncountable nouns",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "The teacher gave us a lot of homework.",
+            "The teacher gave us many homeworks.",
+            "The teacher gave us a homeworks.",
+            "The teacher gave us many homework."
+          ],
+          "answer": "The teacher gave us a lot of homework.",
+          "explanation": "Homework is uncountable.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "She has good knowledge of law.",
+            "She has a good knowledges of law.",
+            "She has many knowledges.",
+            "She have knowledge good."
+          ],
+          "answer": "She has good knowledge of law.",
+          "explanation": "Knowledge is uncountable.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "The information is useful.",
+            "The informations are useful.",
+            "The information are useful.",
+            "The informations is useful."
+          ],
+          "answer": "The information is useful.",
+          "explanation": "Information is singular.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-part2",
+      "type": "mcq",
+      "skill_tag": "speaking: Part 2 routine",
+      "variants": [
+        {
+          "stem": "How should you use the one minute?",
+          "options": [
+            "write keywords in speaking order",
+            "write full sentences",
+            "stay silent",
+            "read the card twice"
+          ],
+          "answer": "write keywords in speaking order",
+          "explanation": "Keywords.",
+          "id": "a"
+        },
+        {
+          "stem": "The two-minute map includes:",
+          "options": [
+            "introduce, describe, one story, why it matters",
+            "only facts",
+            "a memorised speech",
+            "questions to the examiner"
+          ],
+          "answer": "introduce, describe, one story, why it matters",
+          "explanation": "A four-part timeline.",
+          "id": "b"
+        },
+        {
+          "stem": "If you run out of ideas, add:",
+          "options": [
+            "a sense, a comparison or a reason",
+            "silence",
+            "a new topic",
+            "goodbye"
+          ],
+          "answer": "a sense, a comparison or a reason",
+          "explanation": "These extend the talk.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-time-skills",
+      "type": "mcq",
+      "skill_tag": "time skills",
+      "variants": [
+        {
+          "stem": "How long should Reading Passage 1 take?",
+          "options": [
+            "17 to 20 minutes",
+            "45 minutes",
+            "5 minutes",
+            "30 minutes"
+          ],
+          "answer": "17 to 20 minutes",
+          "explanation": "About a third of the hour.",
+          "id": "a"
+        },
+        {
+          "stem": "Listening Sections 1 and 2 should aim for:",
+          "options": [
+            "18 or more correct answers",
+            "5 correct",
+            "12 correct",
+            "any"
+          ],
+          "answer": "18 or more correct answers",
+          "explanation": "Protect the easy marks.",
+          "id": "b"
+        },
+        {
+          "stem": "In the last minutes of Reading you should:",
+          "options": [
+            "fill every blank",
+            "stop writing",
+            "erase",
+            "start again"
+          ],
+          "answer": "fill every blank",
+          "explanation": "No penalty.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "id": "day-61-language-topic-words-education-work",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch09-against-the-clock",
+  "order": 5,
+  "day": 61,
+  "kind": "lesson",
+  "skill": "vocabulary",
+  "title": "Language: topic words for education and work",
+  "title_bn": "ভাষা: শিক্ষা ও কাজের বিষয়ভিত্তিক শব্দ",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "education-and-work-the-two-biggest-ielts-themes",
+      "kind": "rule",
+      "title": "Education and work: the two biggest IELTS themes",
+      "body_md": "**Education** and **work** appear in all four papers every year: *Should university be free? Is online learning effective? Do people work too hard? Should the retirement age rise?* A candidate who owns **precise topic vocabulary** can write and speak without searching for words, which raises **Lexical Resource** and saves time.\n\nToday you learn about **60 words in chunks and word families**.",
+      "body_bn": "শিক্ষা ও কাজ — সব পেপারে আসে।"
+    },
+    {
+      "id": "education-vocabulary",
+      "kind": "rule",
+      "title": "Education vocabulary",
+      "body_md": "- **the curriculum, compulsory education, higher education, vocational training, tuition fees, a scholarship, a degree, a graduate**\n- **academic achievement / performance, to drop out, to pass / fail an exam, to revise, to cheat, rote learning (memorising without understanding)**\n- **distance / online learning, lifelong learning, a mentor, peer pressure, a role model**\n- **to acquire knowledge / skills, to broaden your horizons, to develop critical thinking, to be well-rounded**\n\n*Rote learning discourages critical thinking.* / *A scholarship allows talented students to study without financial pressure.*",
+      "body_bn": "শিক্ষা-সম্পর্কিত শব্দগুচ্ছ।"
+    },
+    {
+      "id": "work-vocabulary",
+      "kind": "rule",
+      "title": "Work vocabulary",
+      "body_md": "- **the workforce, unemployment, a stable income, a salary / wages, a promotion, a career path, job satisfaction, work-life balance**\n- **to apply for a job, to gain experience, to be made redundant (lose a job because it is no longer needed), to resign, to retire**\n- **flexible hours, a permanent / temporary contract, a self-employed person, an entrepreneur, a colleague, a manager**\n- **to meet a deadline, to work overtime, to be under pressure, to burn out (become exhausted from overwork)**\n\n*Flexible hours improve work-life balance.* / *Many graduates struggle to find stable employment.*",
+      "body_bn": "কাজ-সম্পর্কিত শব্দগুচ্ছ।"
+    },
+    {
+      "id": "word-families-give-you-flexibility",
+      "kind": "rule",
+      "title": "Word families give you flexibility",
+      "body_md": "| Noun | Verb | Adjective | Person |\n|---|---|---|---|\n| education | educate | educational | educator |\n| employment | employ | employed / unemployed | employer, employee |\n| competition | compete | competitive | competitor |\n| qualification | qualify | qualified | |\n| training | train | trained | trainer, trainee |\n\nUse the family to **paraphrase**: *Education is important* → *It is important to educate children.* *Unemployment is rising* → *More people are unemployed.*",
+      "body_bn": "একই শব্দ পরিবার দিয়ে প্যারাফ্রেজ করুন।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- *Many people are unemployed in my country* is correct; *unemployments* ✗ (uncountable).\n- *I have a good knowledge* → *I have good knowledge / a good understanding.*\n- *The teachers gave us many homeworks.* → *a lot of homework* (uncountable).\n- *I want to be graduated.* → *I want to graduate.*\n- *work-life balance* is a noun phrase: *a healthy work-life balance*.\n- *to make a career / build a career*, not *do a career*.",
+      "body_bn": "homework ও knowledge অগণনীয়; graduate একটি ক্রিয়া।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi builds his word bank",
+      "blocks": [
+        {
+          "id": "the-word-bank",
+          "kind": "example",
+          "title": "The word bank",
+          "body_md": "Rafi keeps a page titled *Education & Work* with chunks like *vocational training*, *to drop out*, *a stable income* and *work-life balance*. Each has a Bangla note and one example sentence about his own life."
+        },
+        {
+          "id": "the-use",
+          "kind": "example",
+          "title": "The use",
+          "body_md": "In a Part 3 answer he says: *Many young people drop out of university because of high tuition fees, so scholarships can make a real difference.* Three chunks in one sentence."
+        },
+        {
+          "id": "why-it-works",
+          "kind": "tip",
+          "title": "Why it works",
+          "body_md": "Words learned as chunks come back automatically when needed. Single words do not.",
+          "body_bn": "শব্দ জুটিতে শিখলে মনে থাকে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "General vs precise",
+      "blocks": [
+        {
+          "id": "general",
+          "kind": "mistake",
+          "title": "General",
+          "body_md": "*Some people do not have jobs, so they are poor, and children do not go to school for a long time.*"
+        },
+        {
+          "id": "precise",
+          "kind": "rule",
+          "title": "Precise",
+          "body_md": "*High unemployment forces many families into poverty, and children from poor households are more likely to drop out of school.*",
+          "body_bn": "নির্দিষ্ট শব্দ = উচ্চ ব্যান্ড।"
+        },
+        {
+          "id": "your-target",
+          "kind": "rule",
+          "title": "Your target",
+          "body_md": "Use **five** new words in speech or writing within 24 hours of learning them."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use twenty education and work chunks accurately",
+      "Use word families to paraphrase",
+      "Avoid common errors with uncountable nouns"
+    ],
+    "warmup": {
+      "prompt": "Without looking, name three words related to \"education\" and three related to \"work\". How many were chunks (more than one word)?",
+      "options": [],
+      "reveal": "Chunks such as *higher education*, *tuition fees*, *job satisfaction* are more useful than single words."
+    },
+    "worked_example": {
+      "title": "Paraphrasing with word families",
+      "task": "Paraphrase: \"Unemployment is a serious problem.\"",
+      "model": "A large number of people are unemployed, which creates serious social problems.",
+      "notes": [
+        "*unemployed* (adjective) replaces *unemployment* (noun).",
+        "A new clause adds a consequence.",
+        "The meaning is the same with new structure."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Choose: \"Many students ____ out of university because of fees.\" (drop/fall)",
+        "hint": "Natural chunk.",
+        "answer": "drop"
+      },
+      {
+        "prompt": "Choose: \"She hopes to get a ____ at her company.\" (promotion / education)",
+        "hint": "Moving up at work.",
+        "answer": "promotion"
+      },
+      {
+        "prompt": "Fix: \"The teacher gave us many homeworks.\"",
+        "hint": "Uncountable.",
+        "answer": "The teacher gave us a lot of homework."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "vocational training",
+        "back": "Education that teaches a practical job skill.",
+        "bn": "বৃত্তিমূলক প্রশিক্ষণ"
+      },
+      {
+        "front": "rote learning",
+        "back": "Memorising without understanding.",
+        "bn": "মুখস্থ বিদ্যা"
+      },
+      {
+        "front": "work-life balance",
+        "back": "The right amount of time for work and personal life.",
+        "bn": "কাজ ও জীবনের ভারসাম্য"
+      },
+      {
+        "front": "to burn out",
+        "back": "To become exhausted from overwork.",
+        "bn": "অতিরিক্ত কাজে নিঃশেষ হওয়া"
+      },
+      {
+        "front": "redundant",
+        "back": "Without a job because the job is no longer needed.",
+        "bn": "ছাঁটাই হওয়া"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write four sentences about your education or work using at least six words or chunks from today. Underline them.",
+      "min_words": 40,
+      "checklist": [
+        "You used six topic words or chunks",
+        "The chunks are natural",
+        "Each sentence is about your own situation or country"
+      ],
+      "model_answer": "I am studying for a degree in business, and I hope to gain experience through an internship. Many graduates in my country struggle to find stable employment, so vocational training is becoming more popular. I would like a good work-life balance and a career with real job satisfaction.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Education and work: learn chunks (vocational training, tuition fees, drop out, work-life balance, stable income, burn out) and word families (educate/educational, employ/employment/unemployed); homework and knowledge are uncountable.",
+      "rule_bn": "শিক্ষা ও কাজ: chunk ও word family; homework, knowledge অগণনীয়।"
+    },
+    "hook": "Tomorrow is a Mixed day on Education and work, using these words in all four skills."
+  },
+  "question_groups": [
+    {
+      "id": "meaning-check",
+      "type": "mcq",
+      "skill_tag": "what the words mean",
+      "variants": [
+        {
+          "stem": "\"Vocational training\" is education that:",
+          "options": [
+            "teaches a practical job skill",
+            "is only for children",
+            "is online",
+            "is free"
+          ],
+          "answer": "teaches a practical job skill",
+          "explanation": "Vocational = job skills.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Rote learning\" is:",
+          "options": [
+            "memorising without understanding",
+            "learning by doing",
+            "learning online",
+            "learning abroad"
+          ],
+          "answer": "memorising without understanding",
+          "explanation": "Rote = repetition.",
+          "id": "b"
+        },
+        {
+          "stem": "\"To be made redundant\" means:",
+          "options": [
+            "to lose a job that is no longer needed",
+            "to retire",
+            "to get promoted",
+            "to quit"
+          ],
+          "answer": "to lose a job that is no longer needed",
+          "explanation": "Redundant = no longer needed.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "word-families",
+      "type": "fill",
+      "skill_tag": "changing the word class",
+      "variants": [
+        {
+          "stem": "A large number of people are ____. (adjective of employment: without a job)",
+          "answer": "unemployed",
+          "explanation": "unemployed (adjective).",
+          "id": "a"
+        },
+        {
+          "stem": "The ____ of young people is a priority. (noun from educate)",
+          "answer": "education",
+          "explanation": "education (noun).",
+          "id": "b"
+        },
+        {
+          "stem": "A ____ candidate has the right qualifications. (adjective)",
+          "answer": "qualified",
+          "explanation": "qualified (adjective).",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "collocations",
+      "type": "fill",
+      "skill_tag": "chunks with the right verb",
+      "variants": [
+        {
+          "stem": "Many students ____ out of university because of fees. (ONE WORD)",
+          "answer": "drop",
+          "explanation": "drop out.",
+          "id": "a"
+        },
+        {
+          "stem": "Graduates need to ____ experience to find a job. (ONE WORD)",
+          "answer": "gain",
+          "accepted": [
+            "get",
+            "acquire"
+          ],
+          "explanation": "gain experience.",
+          "id": "b"
+        },
+        {
+          "stem": "Employees should meet a ____ on time. (ONE WORD)",
+          "answer": "deadline",
+          "explanation": "meet a deadline.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-pairs",
+      "type": "mcq",
+      "skill_tag": "saying it another way",
+      "variants": [
+        {
+          "stem": "Best paraphrase of \"Unemployment is rising\":",
+          "options": [
+            "More people are losing their jobs.",
+            "Employment is a word.",
+            "Workers are many.",
+            "Jobs are beautiful."
+          ],
+          "answer": "More people are losing their jobs.",
+          "explanation": "Same idea in different words.",
+          "id": "a"
+        },
+        {
+          "stem": "Best paraphrase of \"Students should work hard\":",
+          "options": [
+            "Learners ought to make a real effort.",
+            "Students must be hard.",
+            "Work is hard for students.",
+            "Students and hard."
+          ],
+          "answer": "Learners ought to make a real effort.",
+          "explanation": "Synonyms and structure.",
+          "id": "b"
+        },
+        {
+          "stem": "Best paraphrase of \"a stable income\":",
+          "options": [
+            "a regular and reliable salary",
+            "a table income",
+            "much money",
+            "a fixed table"
+          ],
+          "answer": "a regular and reliable salary",
+          "explanation": "Stable = reliable.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "uncountable-errors",
+      "type": "mcq",
+      "skill_tag": "common errors",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "The teacher gave us a lot of homework.",
+            "The teacher gave us many homeworks.",
+            "The teacher gave us a homeworks.",
+            "The teacher gave us many homework."
+          ],
+          "answer": "The teacher gave us a lot of homework.",
+          "explanation": "Homework is uncountable.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "She has good knowledge of economics.",
+            "She has a good knowledges of economics.",
+            "She has many knowledges of economics.",
+            "She have good knowledge economics."
+          ],
+          "answer": "She has good knowledge of economics.",
+          "explanation": "Knowledge is uncountable.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "I want to graduate next year.",
+            "I want to be graduated next year.",
+            "I want to graduating next year.",
+            "I want graduate next year."
+          ],
+          "answer": "I want to graduate next year.",
+          "explanation": "To graduate is an intransitive verb.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-54-60",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 60: Part 2 lasts up to:",
+          "options": [
+            "two minutes",
+            "ten minutes",
+            "ten seconds",
+            "five minutes"
+          ],
+          "answer": "two minutes",
+          "explanation": "Two minutes.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 59: an introduction contains:",
+          "options": [
+            "a paraphrase and a position",
+            "only background",
+            "no position",
+            "a conclusion"
+          ],
+          "answer": "a paraphrase and a position",
+          "explanation": "Paraphrase plus thesis.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 54: natural cohesion means linking:",
+          "options": [
+            "inside sentences",
+            "only at the start",
+            "never",
+            "only in conclusions"
+          ],
+          "answer": "inside sentences",
+          "explanation": "Inside sentences.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}
