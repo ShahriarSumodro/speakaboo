@@ -32,7 +32,7 @@ export function daysUntil(examDate: string): number | null {
 }
 
 /** How a day looks on the path. Classes are taken in order, so most future days are "upcoming" (not openable yet). */
-export type DayState = 'done' | 'current' | 'upcoming' | 'pass' | 'soon';
+export type DayState = 'done' | 'current' | 'upcoming' | 'open' | 'pass' | 'soon';
 export interface PathDay {
   day: number;
   state: DayState;
@@ -48,7 +48,7 @@ export function dayState(d: JourneyDay | undefined, j: Pick<Journey, 'next_day'>
   if (d.done) return 'done';
   if (d.upcoming) return 'upcoming';
   if (d.locked) return 'pass';
-  return d.day === j.next_day ? 'current' : 'upcoming';
+  return d.day === j.next_day ? 'current' : 'open'; // 'open' = server allows it (review mode)
 }
 
 /** All days of the book, written or not, in order, with the state each one shows. */

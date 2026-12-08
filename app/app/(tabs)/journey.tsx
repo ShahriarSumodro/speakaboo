@@ -28,7 +28,7 @@ export default function JourneyTab() {
     (d: PathDay) => {
       if (!j) return;
       if (d.state === 'pass') return router.push('/paywall');
-      if ((d.state === 'done' || d.state === 'current') && d.topicId) return router.push(`/class/${d.topicId}`);
+      if ((d.state === 'done' || d.state === 'current' || d.state === 'open') && d.topicId) return router.push(`/class/${d.topicId}`);
       setToast(tapMessage(d, j));
     },
     [j, router],

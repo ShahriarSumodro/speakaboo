@@ -41,6 +41,7 @@ describe('the path', () => {
     expect(dayState(j.days[1], j)).toBe('current');
     expect(dayState(j.days[2], j)).toBe('upcoming');
     expect(dayState(undefined, j)).toBe('soon');
+    expect(dayState(day(9, { upcoming: false }), j)).toBe('open'); // the server opened it (review mode)
   });
   it('shows a pass lock only when the day is next in order', () => {
     expect(dayState({ ...day(15), locked: true }, { next_day: 15 })).toBe('pass');
