@@ -1,0 +1,227 @@
+{
+  "id": "day-01-how-ielts-works",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch01-know-the-exam",
+  "order": 1,
+  "day": 1,
+  "kind": "lesson",
+  "skill": "strategy",
+  "title": "How IELTS works: the map of the exam",
+  "title_bn": "IELTS কীভাবে চলে: পরীক্ষার মানচিত্র",
+  "estimated_minutes": 35,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": ["task"],
+  "blocks": [
+    {
+      "id": "two-versions",
+      "kind": "rule",
+      "title": "One exam, two versions",
+      "body_md": "IELTS comes in two versions:\n\n- **Academic**: for university study and some professional registrations (for example, doctors and nurses).\n- **General Training**: for work, migration and some school or training courses.\n\n**Listening** and **Speaking** are exactly the same in both versions. Only **Reading** and **Writing** are different.\n\nBefore you book, check what your university, employer or visa office asks for. Choosing the wrong version means taking the test again.",
+      "body_bn": "IELTS-এর দুটি সংস্করণ: বিশ্ববিদ্যালয়ের জন্য Academic, কাজ বা অভিবাসনের জন্য General Training। লিসেনিং ও স্পিকিং দুটোতেই একই।"
+    },
+    {
+      "id": "four-papers",
+      "kind": "rule",
+      "title": "The four papers, in order",
+      "body_md": "1. **Listening**: about 30 minutes, 4 parts, 40 questions. You hear each recording **only once**.\n2. **Reading**: 60 minutes, 3 texts, 40 questions. No extra time to copy answers.\n3. **Writing**: 60 minutes, 2 tasks. Task 1 needs at least **150 words**; Task 2 needs at least **250 words**. Task 2 is worth **twice as much** as Task 1.\n4. **Speaking**: 11 to 14 minutes, a conversation with a trained examiner, in 3 parts.\n\nListening, Reading and Writing happen in **one sitting** with no break between them (about 2 hours 40 minutes). Speaking is on the same day or up to a week before or after.",
+      "body_bn": "লিসেনিং, রিডিং, রাইটিং একটানা প্রায় ২ ঘণ্টা ৪০ মিনিট; স্পিকিং ১১–১৪ মিনিট, একই দিনে বা এক সপ্তাহের মধ্যে।"
+    },
+    {
+      "id": "test-day",
+      "kind": "example",
+      "title": "What test day looks like",
+      "body_md": "- Arrive early with the **same passport (or ID)** you used to book.\n- Staff check your ID and take your photo. Phones and bags go into storage.\n- **Listening** starts. Then **Reading**, then **Writing**, straight after each other.\n- Your **Speaking** interview has its own time, shown in your confirmation email.\n- Results: usually a few days later for the computer test, and about two weeks later for the paper test."
+    },
+    {
+      "id": "computer-or-paper",
+      "kind": "tip",
+      "title": "Computer or paper? Same exam",
+      "body_md": "Both have the same questions, the same timing and the same scoring.\n\n- **Computer**: you type your essays and see a word count; Listening gives you about 2 minutes at the end to check.\n- **Paper**: you write by hand; Listening gives you 10 minutes at the end to copy answers onto the answer sheet.\n\nChoose the one you are faster and more comfortable with. If you type slowly, practise typing before you choose computer."
+    },
+    {
+      "id": "first-mistakes",
+      "kind": "mistake",
+      "title": "Three first-week mistakes",
+      "body_md": "- **Booking the wrong version.** Always check Academic or General Training first.\n- **Ignoring time.** Many learners know the answers but run out of time in Reading and Writing. From today, we practise with the clock.\n- **Thinking you can listen again.** You hear Listening once. Reading the questions before each part begins is a skill we will train."
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's exam day, from breakfast to results",
+      "blocks": [
+        {
+          "id": "rafi-morning",
+          "kind": "example",
+          "title": "8:00 am: Rafi arrives",
+          "body_md": "Rafi wants to study for a master's degree in the UK, so he booked **IELTS Academic**. He reaches the test centre in Dhaka at 8:00 with the passport he used to book. Staff check it, take his photo and put his phone in a locker. He only takes a pencil, an eraser and a water bottle with no label into the room."
+        },
+        {
+          "id": "rafi-sitting",
+          "kind": "rule",
+          "title": "9:00 am to 11:40 am: the long sitting",
+          "body_md": "At 9:00 **Listening** starts: four recordings, played **once**. Rafi reads the next questions in the short pauses. Right after, **Reading**: three long texts in 60 minutes. Then **Writing**: he spends about 20 minutes on Task 1 (a chart) and 40 minutes on Task 2 (an essay), because Task 2 counts twice as much. No breaks in between.",
+          "body_bn": "লিসেনিং, রিডিং ও রাইটিং একটানা, মাঝে কোনো বিরতি নেই।"
+        },
+        {
+          "id": "rafi-speaking",
+          "kind": "tip",
+          "title": "Two days later: Speaking with Examiner Tariq",
+          "body_md": "Rafi's Speaking test is two days later. Examiner Tariq asks easy questions about his home and studies (Part 1), gives him a card to talk about for up to 2 minutes after 1 minute to prepare (Part 2), then discusses bigger ideas (Part 3). It takes 13 minutes. A few days later, Rafi gets four band scores and one overall band."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Myths and facts about the exam",
+      "blocks": [
+        {
+          "id": "myth-versions",
+          "kind": "mistake",
+          "title": "Myth: Academic and General Training are completely different exams",
+          "body_md": "**Fact:** Listening and Speaking are identical. Only Reading and Writing change. So everything you learn this week for Listening and Speaking works for both versions."
+        },
+        {
+          "id": "myth-replay",
+          "kind": "mistake",
+          "title": "Myth: if I miss something, I can hear it again",
+          "body_md": "**Fact:** each Listening recording plays **once**. That is why you read the questions first and predict the answer type. We start training this on Day 4."
+        },
+        {
+          "id": "myth-time",
+          "kind": "rule",
+          "title": "Myth: Writing has two tasks, so give each 30 minutes",
+          "body_md": "**Fact:** Task 2 is worth twice as much as Task 1. Give Task 1 about **20 minutes** and Task 2 about **40 minutes**.",
+          "body_bn": "রাইটিং টাস্ক ২-এর মূল্য টাস্ক ১-এর দ্বিগুণ, তাই টাস্ক ২-কে বেশি সময় দিন।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Name the four papers, in order, with their timing",
+      "Choose between Academic and General Training",
+      "Describe what happens on test day, from arrival to results"
+    ],
+    "warmup": {
+      "prompt": "Guess before you start: how long is the whole IELTS test, all four papers together?",
+      "options": ["About 1 hour", "About 3 hours", "About 5 hours"],
+      "reveal": "About 3 hours. Listening, Reading and Writing take about 2 hours 40 minutes in one sitting, and Speaking adds 11 to 14 minutes, sometimes on a different day."
+    },
+    "worked_example": {
+      "title": "Reading a test confirmation email",
+      "task": "Sadia's email says: 'Written tests: Saturday 10 May, arrive 8:15, Listening begins 9:00. Speaking: Thursday 8 May, 3:15 pm.' What happens on each day?",
+      "model": "Thursday 8 May at 3:15 pm: Sadia's Speaking interview, about 11 to 14 minutes. Saturday 10 May: she arrives by 8:15 with her passport, then sits Listening, Reading and Writing one after another from 9:00, for about 2 hours 40 minutes with no break between papers.",
+      "notes": [
+        "Speaking can come before the written papers. Here it is two days earlier.",
+        "'Written tests' means Listening, Reading and Writing together.",
+        "There is no break between the three written papers, so she should eat breakfast and bring water."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Mitu wants a master's degree in Australia. Which version should she take?",
+        "hint": "Is she going to study at a university, or to work?",
+        "answer": "Academic. Universities ask for Academic. She should still check her university's English requirement page."
+      },
+      {
+        "prompt": "How many times will you hear each Listening recording?",
+        "hint": "Think of an announcement at a railway station: can you rewind it?",
+        "answer": "Once. That is why you read the questions before each part starts."
+      },
+      {
+        "prompt": "You have 60 minutes for Writing. How would you split your time?",
+        "hint": "One task is worth twice as much as the other.",
+        "answer": "About 20 minutes for Task 1 and about 40 minutes for Task 2."
+      }
+    ],
+    "flashcards": [
+      {"front": "Academic", "back": "The IELTS version for university study and some professional registrations.", "bn": "বিশ্ববিদ্যালয়ে পড়ার জন্য IELTS"},
+      {"front": "General Training", "back": "The IELTS version for work, migration and some training courses.", "bn": "কাজ বা অভিবাসনের জন্য IELTS"},
+      {"front": "one sitting", "back": "One continuous session. Listening, Reading and Writing are taken in one sitting.", "bn": "একটানা এক বৈঠকে"},
+      {"front": "cue card", "back": "The card the examiner gives you in Speaking Part 2, with a topic and points to talk about.", "bn": "স্পিকিং পার্ট ২-এর বিষয় লেখা কার্ড"},
+      {"front": "band score", "back": "Your result on a 0 to 9 scale, for each paper and overall.", "bn": "০ থেকে ৯ স্কেলে ফলাফল"}
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part1",
+      "prompt": "Why are you taking IELTS, and which version will you take?",
+      "target_seconds": 45,
+      "checklist": [
+        "Say which version you are taking (Academic or General Training)",
+        "Give one clear reason",
+        "Add one detail about what you will do after the exam"
+      ],
+      "model_answer": "I'm taking the Academic version because I want to do a master's in public health in the UK. My university asks for an overall band of 6.5. After the exam, I'm planning to apply for a scholarship, so a good score really matters to me.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "IELTS = Listening, Reading, Writing in one sitting (about 2h 40m) + Speaking (11-14 min). Academic for university; General Training for work and migration.",
+      "rule_bn": "লিসেনিং, রিডিং, রাইটিং একটানা; স্পিকিং আলাদা। বিশ্ববিদ্যালয়ের জন্য Academic, কাজ বা অভিবাসনের জন্য General Training।"
+    },
+    "hook": "Tomorrow: how examiners turn your answers into a band score, and what your target band really means."
+  },
+  "question_groups": [
+    {
+      "id": "paper-facts",
+      "type": "mcq",
+      "skill_tag": "exam format",
+      "variants": [
+        {"id": "a", "stem": "How many questions are in the Listening paper?", "options": ["20", "30", "40", "60"], "answer": "40", "explanation": "Listening has 4 parts and 40 questions in total."},
+        {"id": "b", "stem": "How many questions are in the Reading paper?", "options": ["20", "30", "40", "60"], "answer": "40", "explanation": "Reading has 3 texts and 40 questions in total, the same number as Listening."},
+        {"id": "c", "stem": "How many parts does the Listening paper have?", "options": ["2", "3", "4", "5"], "answer": "4", "explanation": "Listening has 4 parts, with 10 questions in each."}
+      ]
+    },
+    {
+      "id": "which-version",
+      "type": "mcq",
+      "skill_tag": "choosing a version",
+      "variants": [
+        {"id": "a", "stem": "Rumana will study engineering at a university in Canada. Which IELTS version does she most likely need?", "options": ["Academic", "General Training", "Either one; universities do not mind", "Speaking only"], "answer": "Academic", "explanation": "Universities ask for IELTS Academic."},
+        {"id": "b", "stem": "Kamal wants to move to Canada as a skilled worker through Express Entry. Which version does he need?", "options": ["Academic", "General Training", "Either one", "Listening only"], "answer": "General Training", "explanation": "Canada's economic immigration programmes ask for IELTS General Training."},
+        {"id": "c", "stem": "Which two papers are exactly the same in Academic and General Training?", "options": ["Listening and Speaking", "Reading and Writing", "Writing and Speaking", "All four papers"], "answer": "Listening and Speaking", "explanation": "Only Reading and Writing differ between the two versions."}
+      ]
+    },
+    {
+      "id": "test-day-email",
+      "type": "tfng",
+      "skill_tag": "test day",
+      "variants": [
+        {"id": "a", "passage": "Nabil's email: 'Please arrive at 8:15 with the passport you used to register. Listening starts at 9:00. Reading and Writing follow straight after, with no break between papers. Your Speaking test is on Monday 14 April at 2:40 pm.'", "stem": "Nabil can take a short break between Reading and Writing.", "answer": "FALSE", "explanation": "The email says 'no break between papers', which is the opposite."},
+        {"id": "b", "passage": "Nabil's email: 'Please arrive at 8:15 with the passport you used to register. Listening starts at 9:00. Reading and Writing follow straight after, with no break between papers. Your Speaking test is on Monday 14 April at 2:40 pm.'", "stem": "Nabil's Speaking test has its own date and time.", "answer": "TRUE", "explanation": "The email gives Speaking a separate time: Monday 14 April at 2:40 pm."},
+        {"id": "c", "passage": "Nabil's email: 'Please arrive at 8:15 with the passport you used to register. Listening starts at 9:00. Reading and Writing follow straight after, with no break between papers. Your Speaking test is on Monday 14 April at 2:40 pm.'", "stem": "Nabil will take the test on a computer.", "answer": "NOT GIVEN", "explanation": "The email does not say whether the test is on computer or on paper."}
+      ]
+    },
+    {
+      "id": "writing-numbers",
+      "type": "fill",
+      "skill_tag": "writing format",
+      "variants": [
+        {"id": "a", "stem": "Writing: you have ___ minutes for both tasks together. (Write a number.)", "answer": "60", "accepted": ["sixty"], "explanation": "Writing is 60 minutes for both tasks."},
+        {"id": "b", "stem": "Writing Task 1 needs at least ___ words. (Write a number.)", "answer": "150", "accepted": ["one hundred and fifty", "one hundred fifty"], "explanation": "Task 1 needs at least 150 words."},
+        {"id": "c", "stem": "Writing Task 2 needs at least ___ words. (Write a number.)", "answer": "250", "accepted": ["two hundred and fifty", "two hundred fifty"], "explanation": "Task 2 needs at least 250 words."}
+      ]
+    },
+    {
+      "id": "speaking-format",
+      "type": "mcq",
+      "skill_tag": "speaking format",
+      "variants": [
+        {"id": "a", "stem": "How long is the Speaking test?", "options": ["5 to 7 minutes", "11 to 14 minutes", "25 to 30 minutes", "About 1 hour"], "answer": "11 to 14 minutes", "explanation": "The Speaking test lasts 11 to 14 minutes in three parts."},
+        {"id": "b", "stem": "In Speaking Part 2, how long do you get to prepare before you talk?", "options": ["No time", "30 seconds", "1 minute", "5 minutes"], "answer": "1 minute", "explanation": "You get 1 minute to prepare and can make notes, then you talk for up to 2 minutes."},
+        {"id": "c", "stem": "Who do you talk to in the Speaking test?", "options": ["A computer that records you", "A trained examiner", "Another candidate", "A recorded voice"], "answer": "A trained examiner", "explanation": "Speaking is a real conversation with a trained examiner, and it is recorded."}
+      ]
+    },
+    {
+      "id": "writing-time-split",
+      "type": "mcq",
+      "skill_tag": "time management",
+      "variants": [
+        {"id": "a", "stem": "Which Writing task should get more of your 60 minutes?", "options": ["Task 1, because it comes first", "Task 2, because it is worth twice as much", "Both get exactly 30 minutes", "It does not matter"], "answer": "Task 2, because it is worth twice as much", "explanation": "Task 2 counts twice as much as Task 1, so give it about 40 minutes."},
+        {"id": "b", "stem": "About how long should you spend on Writing Task 1?", "options": ["5 minutes", "20 minutes", "40 minutes", "60 minutes"], "answer": "20 minutes", "explanation": "About 20 minutes for Task 1 leaves about 40 minutes for Task 2."},
+        {"id": "c", "stem": "On the paper test, what are the extra 10 minutes at the end of Listening for?", "options": ["Hearing the recording again", "Copying your answers onto the answer sheet", "Starting Reading early", "Talking to the examiner"], "answer": "Copying your answers onto the answer sheet", "explanation": "On paper you get 10 minutes to transfer your answers. On computer you get about 2 minutes to check."}
+      ]
+    }
+  ]
+}

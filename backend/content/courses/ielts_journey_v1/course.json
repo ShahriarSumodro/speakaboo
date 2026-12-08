@@ -1,0 +1,55 @@
+{
+  "id": "ielts_journey_v1",
+  "title": "Your IELTS Journey",
+  "title_bn": "আপনার IELTS যাত্রা",
+  "exam_type": "ielts",
+  "level": "all",
+  "description": "A 90-day IELTS course you read like a book: one class a day, from how the exam works to exam week. Written by Speakaboo.",
+  "license_note": "Original Speakaboo content. No third-party book text.",
+  "chapters": [
+    {"id": "ch01-know-the-exam", "title": "Chapter 1: Know the exam", "title_bn": "অধ্যায় ১: পরীক্ষাকে চিনুন", "order": 1},
+    {"id": "ch02-accuracy-basics", "title": "Chapter 2: Accuracy basics", "title_bn": "অধ্যায় ২: নির্ভুলতার ভিত্তি", "order": 2},
+    {"id": "ch03-details-that-score", "title": "Chapter 3: Details that score", "order": 3},
+    {"id": "ch04-seeing-the-shape", "title": "Chapter 4: Seeing the shape", "order": 4},
+    {"id": "ch05-saying-more", "title": "Chapter 5: Saying more", "order": 5},
+    {"id": "ch06-structure-and-flow", "title": "Chapter 6: Structure and flow", "order": 6},
+    {"id": "ch07-having-an-opinion", "title": "Chapter 7: Having an opinion", "order": 7},
+    {"id": "ch08-building-an-argument", "title": "Chapter 8: Building an argument", "order": 8},
+    {"id": "ch09-against-the-clock", "title": "Chapter 9: Against the clock", "order": 9},
+    {"id": "ch10-full-sections", "title": "Chapter 10: Full sections", "order": 10},
+    {"id": "ch11-your-weakness-week", "title": "Chapter 11: Your weakness week", "order": 11},
+    {"id": "ch12-from-6-to-7", "title": "Chapter 12: From 6 to 7", "order": 12},
+    {"id": "ch13-exam-week", "title": "Exam Week", "order": 13}
+  ],
+  "journey": {
+    "total_days": 90,
+    "free_days": 14,
+    "parts": [
+      {"number": 1, "title": "Foundations", "chapters": [
+        {"id": "ch01-know-the-exam", "title": "Know the exam", "first_day": 1, "last_day": 7},
+        {"id": "ch02-accuracy-basics", "title": "Accuracy basics", "first_day": 8, "last_day": 14}
+      ]},
+      {"number": 2, "title": "Accuracy", "chapters": [
+        {"id": "ch03-details-that-score", "title": "Details that score", "first_day": 15, "last_day": 21},
+        {"id": "ch04-seeing-the-shape", "title": "Seeing the shape", "first_day": 22, "last_day": 28}
+      ]},
+      {"number": 3, "title": "Range", "chapters": [
+        {"id": "ch05-saying-more", "title": "Saying more", "first_day": 29, "last_day": 35},
+        {"id": "ch06-structure-and-flow", "title": "Structure and flow", "first_day": 36, "last_day": 42}
+      ]},
+      {"number": 4, "title": "Ideas and argument", "chapters": [
+        {"id": "ch07-having-an-opinion", "title": "Having an opinion", "first_day": 43, "last_day": 49},
+        {"id": "ch08-building-an-argument", "title": "Building an argument", "first_day": 50, "last_day": 56}
+      ]},
+      {"number": 5, "title": "Speed and stamina", "chapters": [
+        {"id": "ch09-against-the-clock", "title": "Against the clock", "first_day": 57, "last_day": 63},
+        {"id": "ch10-full-sections", "title": "Full sections", "first_day": 64, "last_day": 70}
+      ]},
+      {"number": 6, "title": "Mastery", "chapters": [
+        {"id": "ch11-your-weakness-week", "title": "Your weakness week", "first_day": 71, "last_day": 77},
+        {"id": "ch12-from-6-to-7", "title": "From 6 to 7", "first_day": 78, "last_day": 84},
+        {"id": "ch13-exam-week", "title": "Exam Week", "first_day": 85, "last_day": 90}
+      ]}
+    ]
+  }
+}

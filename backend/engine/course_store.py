@@ -49,6 +49,92 @@ class Block(BaseModel):
     v_id = field_validator("id")(_slug)
 
 
+# Teaching styles: the SAME rule taught three different ways. Written once, offline (pipeline/generate.py).
+#   rule     - plain rule, steps, one worked example (this is also the default `blocks`)
+#   scenario - taught through a real-life situation a learner knows
+#   contrast - a wrong version next to the right one, and why the mistake happens
+ExplainStyle = Literal["rule", "scenario", "contrast"]
+EXPLAIN_STYLES = ("rule", "scenario", "contrast")
+
+
+class Explanation(BaseModel):
+    """One complete way of teaching a topic. Same rule as every other explanation, different route."""
+
+    style: ExplainStyle
+    title: str = Field(min_length=3, max_length=160)
+    blocks: list[Block] = Field(min_length=1)
+
+
+# ---- Journey classes: one day of the 90-day IELTS journey, taught like an offline class ----
+# A class runs: Warm-up -> Lesson (3 styles) -> Worked example -> Guided practice -> Key words -> Practice
+# -> Your turn -> Recap. Everything is written once; serving it costs no AI calls.
+
+
+class Warmup(BaseModel):
+    """A think-first question before the lesson. The reveal is shown after the learner has a go."""
+
+    prompt: str = Field(min_length=5)
+    options: list[str] = Field(default_factory=list)  # optional quick choices; no marking
+    reveal: str = Field(min_length=5)
+
+
+class WorkedExample(BaseModel):
+    title: str = Field(min_length=3, max_length=160)
+    task: str = Field(min_length=5)
+    model: str = Field(min_length=5)
+    notes: list[str] = Field(min_length=1)  # why the model works, step by step
+
+
+class GuidedStep(BaseModel):
+    """Half-done practice: try, then open the hint, then check the answer."""
+
+    prompt: str = Field(min_length=5)
+    hint: str = Field(min_length=3)
+    answer: str = Field(min_length=1)
+
+
+class Flashcard(BaseModel):
+    front: str = Field(min_length=1, max_length=120)
+    back: str = Field(min_length=2)
+    bn: str = ""
+
+
+class ProduceTask(BaseModel):
+    """'Your turn': the learner speaks or writes. Speaking Part 1/2 can be AI-marked; short writing is self-checked."""
+
+    mode: Literal["speak", "write"]
+    part: Literal["", "part1", "part2", "part3"] = ""
+    prompt: str = Field(min_length=5)
+    prep_seconds: int = Field(default=0, ge=0, le=120)
+    target_seconds: int = Field(default=0, ge=0, le=180)  # speaking length to aim for
+    min_words: int = Field(default=0, ge=0, le=400)  # writing length to aim for
+    checklist: list[str] = Field(min_length=2)
+    model_answer: str = Field(min_length=10)
+    ai_mark: bool = False  # True only for full speaking answers (Part 1/2), never for partial writing
+
+    @model_validator(mode="after")
+    def _check(self) -> "ProduceTask":
+        if self.ai_mark and not (self.mode == "speak" and self.part in ("part1", "part2", "part3")):
+            raise ValueError("ai_mark is only allowed for speaking Part 1/2/3 answers")
+        return self
+
+
+class NotebookCard(BaseModel):
+    rule: str = Field(min_length=5, max_length=280)
+    rule_bn: str = ""
+
+
+class ClassPlan(BaseModel):
+    can_do: list[str] = Field(min_length=1, max_length=5)
+    warmup: Optional[Warmup] = None
+    worked_example: Optional[WorkedExample] = None
+    guided: list[GuidedStep] = Field(default_factory=list)
+    flashcards: list[Flashcard] = Field(default_factory=list)
+    produce: Optional[ProduceTask] = None
+    notebook: NotebookCard
+    hook: str = ""  # one line about the next class
+
+
 class Variant(BaseModel):
     id: str
     stem: str = Field(min_length=3)
@@ -58,6 +144,7 @@ class Variant(BaseModel):
     accepted: list[str] = Field(default_factory=list)  # extra accepted answers for `fill`
     explanation: str = ""
     task_prompt: str = ""  # for speak / write
+    audio_script: str = ""  # listening: the app plays this aloud and hides the text until answered
 
     v_id = field_validator("id")(_slug)
 
@@ -109,9 +196,14 @@ class Topic(BaseModel):
     estimated_minutes: int = Field(default=10, ge=1, le=90)
     review_status: ReviewStatus = "draft"
     source_ref: str = ""  # e.g. "book 1, pp. 34-41" (never shown as a quote of the book)
-    # What weakness this lesson fixes: any of grammar | vocabulary | coherence | task (see engine/learner_focus.py)
+    # What weakness this lesson fixes: any of grammar | vocabulary | coherence | task (tagging only)
     focus: list[Literal["grammar", "vocabulary", "coherence", "task"]] = Field(default_factory=list)
-    blocks: list[Block] = Field(min_length=1)
+    blocks: list[Block] = Field(min_length=1)  # the default "rule" explanation, kept for older content
+    explanations: list[Explanation] = Field(default_factory=list)  # optional extra styles (scenario, contrast)
+    # Journey courses only: which day of the journey this is, what kind of class, and the class plan.
+    day: Optional[int] = Field(default=None, ge=1, le=90)
+    kind: Literal["lesson", "mixed", "checkpoint"] = "lesson"
+    class_plan: Optional[ClassPlan] = None
     question_groups: list[QuestionGroup] = Field(default_factory=list)
 
     v_ids = field_validator("id", "course_id", "chapter_id")(_slug)
@@ -121,10 +213,17 @@ class Topic(BaseModel):
         for label, ids in (
             ("block", [b.id for b in self.blocks]),
             ("question group", [g.id for g in self.question_groups]),
+            ("explanation style", [e.style for e in self.explanations]),
         ):
             if len(set(ids)) != len(ids):
                 raise ValueError(f"topic {self.id}: duplicate {label} ids")
         return self
+
+    def all_explanations(self) -> list[Explanation]:
+        """Every teaching style available for this topic. The rule style is always present (from `blocks`)."""
+        if any(e.style == "rule" for e in self.explanations):
+            return list(self.explanations)
+        return [Explanation(style="rule", title=self.title, blocks=self.blocks), *self.explanations]
 
 
 class Chapter(BaseModel):
@@ -136,6 +235,27 @@ class Chapter(BaseModel):
     v_id = field_validator("id")(_slug)
 
 
+class JourneyChapter(BaseModel):
+    id: str
+    title: str
+    first_day: int = Field(ge=1, le=90)
+    last_day: int = Field(ge=1, le=90)
+
+
+class JourneyPart(BaseModel):
+    number: int = Field(ge=1, le=7)
+    title: str
+    chapters: list[JourneyChapter] = Field(min_length=1)
+
+
+class JourneyMeta(BaseModel):
+    """Makes a course a day-by-day journey (a 'book'): the full outline, even for days not written yet."""
+
+    total_days: int = Field(default=90, ge=1, le=90)
+    free_days: int = Field(default=14, ge=0, le=90)
+    parts: list[JourneyPart] = Field(min_length=1)
+
+
 class Course(BaseModel):
     id: str
     title: str
@@ -145,6 +265,7 @@ class Course(BaseModel):
     description: str = ""
     license_note: str = ""
     chapters: list[Chapter] = Field(min_length=1)
+    journey: Optional[JourneyMeta] = None
 
     v_id = field_validator("id")(_slug)
 
@@ -205,8 +326,38 @@ class CourseStore:
                 except Exception as exc:
                     self.errors.append(f"{tfile}: {exc}")
                     logger.error("Invalid topic file %s: %s", tfile, exc)
+            if course.journey is not None:
+                topics = self._check_journey(course, topics)
             self._courses[course.id] = course
             self._topics[course.id] = topics
+
+    def _check_journey(self, course: Course, topics: dict[str, Topic]) -> dict[str, Topic]:
+        """Journey days must be numbered, unique, inside the outline, and have a class plan. Bad days are dropped."""
+        meta = course.journey
+        assert meta is not None
+        seen: dict[int, str] = {}
+        kept: dict[str, Topic] = {}
+        for tid, t in topics.items():
+            problem = None
+            if t.day is None:
+                problem = "journey topic needs a 'day'"
+            elif t.day > meta.total_days:
+                problem = f"day {t.day} is past total_days {meta.total_days}"
+            elif t.day in seen:
+                problem = f"day {t.day} is used twice ({seen[t.day]} and {tid})"
+            elif t.class_plan is None:
+                problem = "journey topic needs a 'class_plan'"
+            if problem:
+                self.errors.append(f"{course.id}/{tid}: {problem}")
+                logger.error("Invalid journey day %s/%s: %s", course.id, tid, problem)
+                continue
+            seen[t.day] = tid
+            kept[tid] = t
+        return kept
+
+    def journey_days(self, course_id: str) -> list[Topic]:
+        """The written days of a journey course, in day order."""
+        return sorted((t for t in self._topics.get(course_id, {}).values() if t.day is not None), key=lambda t: t.day)
 
     # ---- queries -------------------------------------------------------
     def list_courses(self) -> list[Course]:

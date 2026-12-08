@@ -1,0 +1,434 @@
+{
+  "id": "day-05-reading-skim-scan",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch01-know-the-exam",
+  "order": 5,
+  "day": 5,
+  "kind": "lesson",
+  "skill": "reading",
+  "title": "Reading: skim first, then scan",
+  "title_bn": "রিডিং: আগে স্কিম, তারপর স্ক্যান",
+  "estimated_minutes": 40,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "two-speeds",
+      "kind": "rule",
+      "title": "Two reading speeds",
+      "body_md": "In IELTS Reading you have about **20 minutes per text**. Reading every word slowly is the fastest way to run out of time. Instead, use two speeds:\n\n- **Skim**: read fast for the **main idea**. What is this text, and each paragraph, about?\n- **Scan**: move your eyes quickly to **find one thing**: a name, a date, a number, a key word.\n\nYou skim once at the start (2 to 3 minutes), then scan for each question.",
+      "body_bn": "স্কিম: দ্রুত পড়ে মূল ভাব বোঝা। স্ক্যান: নির্দিষ্ট একটি তথ্য (নাম, তারিখ, সংখ্যা) খুঁজে বের করা।"
+    },
+    {
+      "id": "how-to-skim",
+      "kind": "rule",
+      "title": "How to skim",
+      "body_md": "1. Read the **title** and any subheading.\n2. Read the **first sentence or two** of each paragraph. This is usually the topic sentence.\n3. Glance at the **last sentence** of the text.\n4. In your head, give each paragraph a 2-to-3-word label: *A = how it started*, *B = how borrowing works*.\n\nNow you have a map of the text."
+    },
+    {
+      "id": "how-to-scan",
+      "kind": "rule",
+      "title": "How to scan",
+      "body_md": "1. Decide what you are looking for: a number? a capital letter (a name)? a year?\n2. Use your paragraph map to go to the right part.\n3. Move your eyes down the text looking only for that shape: **digits**, **Capital Letters**, the key word or its synonym.\n4. When you find it, **slow down** and read the whole sentence carefully before you answer."
+    },
+    {
+      "id": "slow-down",
+      "kind": "mistake",
+      "title": "Scanning is fast, answering is slow",
+      "body_md": "Many learners find the right number but write the wrong one, because the sentence has two numbers. *'The bus cost 300,000 taka and carries 1,200 books.'* If the question asks about books, the answer is 1,200. **Find fast, then read the sentence slowly.**"
+    },
+    {
+      "id": "time-plan",
+      "kind": "tip",
+      "title": "A time plan for one text",
+      "body_md": "- 2 to 3 minutes: skim and label paragraphs\n- 15 minutes: scan and answer\n- 2 minutes: check, and guess any blanks (there is no penalty for a wrong answer)"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Finding your result on a crowded notice board",
+      "blocks": [
+        {
+          "id": "board",
+          "kind": "example",
+          "title": "The notice board",
+          "body_md": "Exam results are pinned on the university notice board: twenty pages of names and numbers. You do not read every line. First you **skim**: *this page is Physics, this one is Economics, here is Year 2*. Then you **scan** your page for one shape: your roll number. When you see it, you slow down and read the whole line carefully."
+        },
+        {
+          "id": "board-ielts",
+          "kind": "rule",
+          "title": "IELTS Reading is the same",
+          "body_md": "Skim the text to know which paragraph is about what. Then scan the right paragraph for the name, number or key word in the question. Then read that sentence slowly.",
+          "body_bn": "প্রথমে পুরো পাঠ্যের মানচিত্র, তারপর নির্দিষ্ট তথ্য খোঁজা, তারপর ধীরে পড়ে উত্তর।"
+        },
+        {
+          "id": "board-trap",
+          "kind": "mistake",
+          "title": "The trap",
+          "body_md": "Your friend's roll number is next to yours. If you stop at the first number that looks right, you read the wrong result. In Reading, a sentence often has two numbers; check you have the right one."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Reading every word vs skim, then scan",
+      "blocks": [
+        {
+          "id": "slow-reader",
+          "kind": "mistake",
+          "title": "Wrong: start at word one and read to the end",
+          "body_md": "You understand everything in paragraph A, but by paragraph D you have used 15 minutes, and you still have 13 questions left. You guess the rest."
+        },
+        {
+          "id": "smart-reader",
+          "kind": "rule",
+          "title": "Right: map first, then hunt",
+          "body_md": "2 minutes to skim and label the paragraphs. Then each question takes you straight to the right paragraph, and you read only the sentences you need.",
+          "body_bn": "আগে মানচিত্র, তারপর লক্ষ্যভিত্তিক খোঁজ।"
+        },
+        {
+          "id": "careless-scanner",
+          "kind": "mistake",
+          "title": "Wrong: grab the first number you see",
+          "body_md": "Scanning finds the place. Answering needs care. Read the full sentence before you write, especially when it contains more than one number or name."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Skim a text and say what each paragraph is about",
+      "Scan quickly for names, dates and numbers",
+      "Read the found sentence carefully before answering"
+    ],
+    "warmup": {
+      "prompt": "Without reading the whole text, how could you find someone's phone number on a long web page in five seconds?",
+      "options": [],
+      "reveal": "You would let your eyes jump to anything that looks like a phone number: a long row of digits. That is scanning. You already do it every day; today you learn to use it in the exam."
+    },
+    "worked_example": {
+      "title": "Skim, label, scan: the Book Bus",
+      "task": "Read the Book Bus text in the practice section. Question: 'In what year did a company pay for solar panels?'",
+      "model": "Skim labels: A = how it started; B = visits and borrowing rules; C = money and equipment; D = who runs it. Money and equipment is paragraph C. Scan C for a year (four digits): '2021'. Read the sentence: 'In 2021, a local electronics company ... paid for solar panels.' Answer: 2021.",
+      "notes": [
+        "The question has a year, so you scan for four digits.",
+        "Your skim label sent you straight to paragraph C.",
+        "Paragraph A also has a year (2016), but that is when the bus was bought. Reading the sentence avoids the trap."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Skim the Book Bus text. Give paragraph B a 2-to-3-word label.",
+        "hint": "Read its first two sentences only.",
+        "answer": "Something like 'visits and borrowing' or 'how borrowing works'."
+      },
+      {
+        "prompt": "Question: 'How much did the minibus cost?' What shape are you scanning for, and in which paragraph?",
+        "hint": "It is an amount of money. Which paragraph is about how the bus started?",
+        "answer": "A number followed by 'taka', in paragraph A: 300,000 taka."
+      },
+      {
+        "prompt": "Question: 'Who drives the bus?' What do you scan for?",
+        "hint": "The answer is a person.",
+        "answer": "A capital letter (a name) or the word 'drives'. Paragraph D: Shirin still drives the bus herself."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "skim",
+        "back": "Read fast for the main idea, not the details.",
+        "bn": "দ্রুত পড়ে মূল ভাব বোঝা"
+      },
+      {
+        "front": "scan",
+        "back": "Search quickly for one specific thing: a name, number, date or key word.",
+        "bn": "নির্দিষ্ট তথ্য খোঁজা"
+      },
+      {
+        "front": "topic sentence",
+        "back": "The sentence (usually the first) that says what a paragraph is about.",
+        "bn": "অনুচ্ছেদের মূল বাক্য"
+      },
+      {
+        "front": "main idea",
+        "back": "What a whole text or paragraph is mostly about.",
+        "bn": "মূল ভাব"
+      },
+      {
+        "front": "volunteer",
+        "back": "Someone who works without being paid.",
+        "bn": "স্বেচ্ছাসেবক"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write the main idea of the Book Bus text in ONE sentence (no more than 25 words).",
+      "min_words": 10,
+      "checklist": [
+        "It covers the whole text, not just one detail",
+        "It is one sentence of 25 words or fewer",
+        "It uses your own words, not a copied sentence"
+      ],
+      "model_answer": "A retired teacher turned an old minibus into a mobile library that now brings books to village children every week with the help of volunteers.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Reading: skim first (title, first sentence of each paragraph, label them), then scan for names, dates and numbers. Find fast, then read the sentence slowly.",
+      "rule_bn": "আগে স্কিম করে অনুচ্ছেদের মানচিত্র, তারপর স্ক্যান; খুঁজে পেলে বাক্যটি ধীরে পড়ুন।"
+    },
+    "hook": "Tomorrow in Speaking: how to turn 'Yes, I like it' into an answer the examiner enjoys listening to."
+  },
+  "question_groups": [
+    {
+      "id": "main-idea",
+      "type": "mcq",
+      "skill_tag": "skimming",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Skim the text. What is it mainly about?",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "A teacher who created a library on a bus",
+          "explanation": "Every paragraph is about the Book Bus: how it started, how it works, who pays and who runs it.",
+          "options": [
+            "A teacher who created a library on a bus",
+            "How to repair an old minibus",
+            "Why children in Rajshahi do not read",
+            "A company that sells solar panels"
+          ]
+        },
+        {
+          "id": "b",
+          "stem": "Skim the text. Which title fits it best?",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "Books on Wheels: A Village Library",
+          "explanation": "The text describes a mobile library for villages. The other titles focus on small details.",
+          "options": [
+            "Books on Wheels: A Village Library",
+            "Solar Power in Bangladesh",
+            "University Students Find Jobs",
+            "Life After Retirement"
+          ]
+        },
+        {
+          "id": "c",
+          "stem": "Skim the text. What is the writer mainly doing?",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "Describing a community project",
+          "explanation": "The writer explains how the project started and how it works today.",
+          "options": [
+            "Describing a community project",
+            "Arguing that children should read more",
+            "Advertising a company",
+            "Comparing two libraries"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scan-numbers",
+      "type": "fill",
+      "skill_tag": "scanning for numbers",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Scan. About how many books does the bus carry? (Write a number.)",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "1200",
+          "explanation": "Paragraph B: 'It carries about 1,200 books'.",
+          "accepted": [
+            "1,200",
+            "one thousand two hundred"
+          ]
+        },
+        {
+          "id": "b",
+          "stem": "Scan. Children can borrow up to ____ books at a time. (Write a number.)",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "3",
+          "explanation": "Paragraph B: 'up to three books at a time'.",
+          "accepted": [
+            "three"
+          ]
+        },
+        {
+          "id": "c",
+          "stem": "Scan. In what year did a company pay for solar panels?",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "2021",
+          "explanation": "Paragraph C: 'In 2021, a local electronics company ... paid for solar panels'. 2016 is when the bus was bought."
+        }
+      ]
+    },
+    {
+      "id": "scan-details",
+      "type": "fill",
+      "skill_tag": "scanning for details",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Scan. The bus visits the villages every ____. (ONE WORD)",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "Saturday",
+          "explanation": "Paragraph B: 'Every Saturday, the Book Bus visits four villages'.",
+          "accepted": [
+            "saturdays"
+          ]
+        },
+        {
+          "id": "b",
+          "stem": "Scan. In what year did Shirin buy the minibus?",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "2016",
+          "explanation": "Paragraph A: 'In 2016, Shirin Akter ... bought an old minibus'."
+        },
+        {
+          "id": "c",
+          "stem": "Scan. Most of the volunteers are ____ students. (ONE WORD)",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "university",
+          "explanation": "Paragraph D: 'most of them university students'."
+        }
+      ]
+    },
+    {
+      "id": "which-paragraph",
+      "type": "mcq",
+      "skill_tag": "paragraph map",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Which paragraph explains the rules for borrowing books?",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "B",
+          "explanation": "B says children can borrow three books for two weeks, and adults cannot borrow books.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "b",
+          "stem": "Which paragraph explains who paid for things?",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "C",
+          "explanation": "C covers Shirin's pension and the company that paid for solar panels.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "c",
+          "stem": "Which paragraph describes the people who run the project today?",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "D",
+          "explanation": "D describes the fifteen volunteers and Shirin.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "careful-reading",
+      "type": "mcq",
+      "skill_tag": "reading the found sentence",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "What can adults borrow from the Book Bus?",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "Newspapers and magazines",
+          "explanation": "Paragraph B: 'Adults may borrow newspapers and magazines, but not books.'",
+          "options": [
+            "Newspapers and magazines",
+            "Up to three books",
+            "Tablets",
+            "Nothing at all"
+          ]
+        },
+        {
+          "id": "b",
+          "stem": "What did the solar panels make possible?",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "Lights, a fan and tablets on the bus",
+          "explanation": "Paragraph C: 'The bus now has lights inside, a small fan and two tablets'.",
+          "options": [
+            "Lights, a fan and tablets on the bus",
+            "A bigger engine",
+            "Free fuel for the bus",
+            "A second bus"
+          ]
+        },
+        {
+          "id": "c",
+          "stem": "How often does each volunteer usually help?",
+          "passage": "A  In 2016, Shirin Akter, a retired schoolteacher from Rajshahi, bought an old minibus for 300,000 taka. She removed most of the seats, fitted wooden shelves and turned it into a library on wheels. She called it the Book Bus.\n\nB  Every Saturday, the Book Bus visits four villages outside the city. It carries about 1,200 books in Bangla and English, from picture books to science guides. Children can borrow up to three books at a time and keep them for two weeks. Adults may borrow newspapers and magazines, but not books.\n\nC  At first, Shirin paid for fuel and repairs from her own pension. In 2021, a local electronics company offered to help and paid for solar panels on the roof. The bus now has lights inside, a small fan and two tablets for reading e-books.\n\nD  Today the project is run by fifteen volunteers, most of them university students who give up one Saturday a month. Shirin still drives the bus herself. 'The children are waiting at the roadside before we even arrive,' she says. 'That is my salary.'",
+          "answer": "One Saturday a month",
+          "explanation": "Paragraph D: volunteers 'give up one Saturday a month'. The bus itself goes out every Saturday.",
+          "options": [
+            "One Saturday a month",
+            "Every Saturday",
+            "Every day",
+            "Twice a week"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "type": "mcq",
+      "skill_tag": "reading strategy",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "You need to find a date in a long text. What is the best way?",
+          "options": [
+            "Read every word from the start",
+            "Move your eyes quickly, looking for numbers",
+            "Read only the last paragraph",
+            "Guess without looking"
+          ],
+          "answer": "Move your eyes quickly, looking for numbers",
+          "explanation": "That is scanning: search for the shape of the answer."
+        },
+        {
+          "id": "b",
+          "stem": "What does skimming mean?",
+          "options": [
+            "Reading quickly for the main idea",
+            "Reading slowly, word by word",
+            "Looking for one name only",
+            "Reading only the title"
+          ],
+          "answer": "Reading quickly for the main idea",
+          "explanation": "Skimming gives you the main idea and a map of the text."
+        },
+        {
+          "id": "c",
+          "stem": "Where do you usually find what a paragraph is about?",
+          "options": [
+            "In its first sentence or two",
+            "In its last word",
+            "In the numbers",
+            "In the brackets"
+          ],
+          "answer": "In its first sentence or two",
+          "explanation": "The topic sentence is usually at the start of the paragraph."
+        }
+      ]
+    }
+  ]
+}

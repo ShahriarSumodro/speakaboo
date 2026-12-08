@@ -1,313 +1,18 @@
 """
-Speakaboo "Book" Engine:
-1. Full 7-step Lessons for every IELTS skill & question type
-   (lesson, strategy, worked_example, weak_vs_strong, guided_practice, timed_test, review).
-2. Error-linked Grammar Path generated from the learner's own real `mistake_logs`.
-3. 5-Word Vocabulary Loop (meaning, collocations, bilingual story, quiz, speaking/writing reuse check, SRS).
-4. 6-step Pronunciation Ladder (hear difference -> word -> phrase -> stress -> sentence -> talk).
+Vocabulary & grammar drills (the Practice tab). Lessons live in the IELTS journey (`content/courses/ielts_journey_v1`).
+1. Error-linked Grammar Path generated from the learner's own real `mistake_logs`.
+2. 5-Word Vocabulary Loop (meaning, collocations, bilingual story, quiz, speaking/writing reuse check, SRS).
+3. 6-step Pronunciation Ladder (hear difference -> word -> phrase -> stress -> sentence -> talk).
 """
 
 import re
-from typing import Any, Optional
+from typing import Any
 
 from backend.models.user import MistakeLog
 
 
 # ---------------------------------------------------------------------------
-# 1. Book Lessons across all 4 Skills & Official Question Types
-# ---------------------------------------------------------------------------
-BOOK_LESSONS: list[dict[str, Any]] = [
-    {
-        "id": "book_read_tfng",
-        "skill": "reading",
-        "question_type": "True / False / Not Given & Yes / No / Not Given",
-        "title": "Distinguishing FALSE vs. NOT GIVEN Without Guessing",
-        "bangla_summary": "তথ্য সরাসরি বিপরীত হলে FALSE/NO, আর প্যাসেজে অনুপস্থিত থাকলে NOT GIVEN বাছাই করার কৌশল।",
-        "review_status": "ai_checked",
-        "lesson": (
-            "TRUE means the passage explicitly agrees with every claim in the statement. "
-            "FALSE (or NO for writer opinion) means a proving sentence directly contradicts the statement. "
-            "NOT GIVEN means the passage lacks enough evidence to confirm or contradict the exact comparison or claim."
-        ),
-        "strategy": [
-            "Underline qualifying words first: 'all', 'only', 'cheaper', 'before 2015'.",
-            "Locate keywords in order through the passage.",
-            "Write down the opposite of the statement — if the passage matches that opposite, choose FALSE/NO; if nothing addresses the detail, choose NOT GIVEN.",
-        ],
-        "worked_example": {
-            "passage_snippet": "Municipal buses run every ten minutes on weekdays, though Sunday schedules start an hour later at 7:00 AM.",
-            "statement": "Sunday buses follow the exact same timetable as weekday services.",
-            "answer": "FALSE",
-            "explanation": "Weekday and Sunday timetables differ because Sunday starts an hour later.",
-        },
-        "weak_vs_strong": {
-            "weak": "Answering NOT GIVEN whenever words look paraphrased, or choosing FALSE simply because a word looks unfamiliar.",
-            "strong": "Checking whether the passage states the direct opposite (FALSE) vs. stays silent on that exact comparison (NOT GIVEN).",
-            "why_better": "Prevents falling into common Band 6 synonym traps.",
-        },
-        "guided_practice": {
-            "passage": "Solar lanterns cut kerosene smoke in 80% of surveyed riverside homes, yet school attendance stayed unchanged.",
-            "question": "Solar lanterns doubled secondary school attendance across the river district.",
-            "options": ["TRUE", "FALSE", "NOT GIVEN"],
-            "answer": "FALSE",
-            "hint": "Look closely at the word 'unchanged' vs. 'doubled'.",
-            "explanation": "Attendance 'stayed unchanged', directly contradicting 'doubled'.",
-        },
-        "timed_test": {
-            "time_limit_seconds": 90,
-            "questions": [
-                {
-                    "id": "tf_1",
-                    "prompt": "Passage: 'Entry passes cost 100 Taka for residents; weekend music concerts inside require separate wristbands.' Statement: Residents enter weekend concerts free with an ordinary entry pass.",
-                    "options": ["TRUE", "FALSE", "NOT GIVEN"],
-                    "answer": "FALSE",
-                    "explanation": "Concerts require separate wristbands, so ordinary entry passes do not cover them.",
-                },
-                {
-                    "id": "tf_2",
-                    "prompt": "Passage: 'Entry passes cost 100 Taka for residents.' Statement: Over half of residents buy annual family memberships instead.",
-                    "options": ["TRUE", "FALSE", "NOT GIVEN"],
-                    "answer": "NOT GIVEN",
-                    "explanation": "Annual family memberships are never mentioned.",
-                },
-            ],
-        },
-        "review_checklist": [
-            "Did I check quantifier traps ('all', 'more', 'never')?",
-            "Can I underline one proving sentence for every FALSE answer?",
-        ],
-    },
-    {
-        "id": "book_read_headings_matching",
-        "skill": "reading",
-        "question_type": "Matching Headings, Information, Features & Sentence Endings",
-        "title": "Finding Main Purpose vs. Specific Details Quickly",
-        "bangla_summary": "প্যারাগ্রাফের মূল ভাব (Heading) এবং নির্দিষ্ট তথ্য বা ব্যক্তির বৈশিষ্ট্য দ্রুত মেলানোর পদ্ধতি।",
-        "review_status": "ai_checked",
-        "lesson": (
-            "Matching Headings tests the overall paragraph purpose — read first and last sentences plus contrast transitions ('However', 'Yet'). "
-            "Matching Information & Features asks where one specific detail, number, or researcher opinion sits. "
-            "Matching Sentence Endings must match BOTH grammar and meaning."
-        ),
-        "strategy": [
-            "Skim a paragraph in 30 seconds and summarize its point in 4 words before looking at headings.",
-            "Cross out used headings as you go, and watch out for vivid words in headings that only match one minor detail inside a paragraph.",
-        ],
-        "worked_example": {
-            "passage_snippet": "Paragraph B: Although concrete seawalls hold high waves back initially, rising repair bills each cyclone prompted engineers to test living mangrove belts along outer mudflats.",
-            "statement": "Choose best heading for Paragraph B:",
-            "answer": "Why escalating upkeep pushed a shift toward natural barriers",
-            "explanation": "Rising seawall repair bills drove the shift to mangrove belts.",
-        },
-        "weak_vs_strong": {
-            "weak": "Picking a heading just because it shares one eye-catching noun ('cyclone' or 'mudflats').",
-            "strong": "Confirming the heading covers the paragraph's controlling verb and overall direction.",
-            "why_better": "Avoids distractor headings copied from a single minor clause.",
-        },
-        "guided_practice": {
-            "passage": "Dr. Alam doubted glass recycling would pay back truck fuel until crushed bottle sand replaced expensive imported river quartz in tile factories.",
-            "question": "What flipped the economics of glass recycling?",
-            "options": [
-                "Factory bottle sand replaced imported quartz",
-                "Fuel prices dropped to zero",
-                "Export bans raised jar costs",
-            ],
-            "answer": "Factory bottle sand replaced imported quartz",
-            "hint": "Look after the contrast marker 'until'.",
-            "explanation": "Crushed bottle sand replaced expensive imported quartz.",
-        },
-        "timed_test": {
-            "time_limit_seconds": 90,
-            "questions": [
-                {
-                    "id": "mh_1",
-                    "prompt": "Complete sentence grammatically & logically: 'Urban bike lanes fail to lift ridership unless...'",
-                    "options": [
-                        "painted strips remain shielded by physical curbs",
-                        "bicycle bells cost extra",
-                        "buses park permanently inside bike lanes",
-                    ],
-                    "answer": "painted strips remain shielded by physical curbs",
-                    "explanation": "Logical and grammatical completion.",
-                },
-            ],
-        },
-        "review_checklist": [
-            "Did my selected heading summarize the whole paragraph rather than one example?",
-            "Did every sentence ending match both tense/number grammar and passage logic?",
-        ],
-    },
-    {
-        "id": "book_listen_distractors",
-        "skill": "listening",
-        "question_type": "All Completion Types, Map Labelling, MCQ & Matching",
-        "title": "Spotting Self-Corrections, Number Traps & Map Anchors",
-        "bangla_summary": "স্পিকারের 'Wait, actually...' ধরনের সংশোধন ও ম্যাপের দিকনির্দেশ (left, opposite, beside) ধরার কৌশল।",
-        "review_status": "ai_checked",
-        "lesson": (
-            "IELTS Listening speakers frequently state an option first, then correct themselves using 'Oh wait', 'Actually', or 'Normally X, but this Friday Y'. "
-            "In Completion questions, strictly count NO MORE THAN TWO WORDS AND/OR A NUMBER. In Map Labelling, keep your finger anchored on the named entrance."
-        ),
-        "strategy": [
-            "Predict the exact part of speech needed in blanks (noun, price, time, day).",
-            "Never switch off after the first answer — wait 3 seconds in case the speaker revises a date, number, or fee.",
-        ],
-        "worked_example": {
-            "passage_snippet": "Clerk: Room 204 holds twenty seats — sorry, they moved the seminar across to Lab 312 because of projector maintenance.",
-            "statement": "Where will the seminar take place?",
-            "answer": "Lab 312",
-            "explanation": "Room 204 was replaced by Lab 312.",
-        },
-        "weak_vs_strong": {
-            "weak": "Writing 'Room 204' immediately and missing 'sorry, they moved...'",
-            "strong": "Jotting a tiny arrow when speakers self-correct and copying the final confirmed detail.",
-            "why_better": "Protects Part 1 and Part 3 scores from classic distractor switches.",
-        },
-        "guided_practice": {
-            "passage": "Agent: Standard fee is 900 Taka, though early morning pass holders pay 650 Taka.",
-            "question": "How much does an early morning pass holder pay (in Taka)?",
-            "options": ["900", "650", "250"],
-            "answer": "650",
-            "hint": "Check the specific condition 'early morning pass holder'.",
-            "explanation": "Early morning pass holders pay 650 Taka.",
-        },
-        "timed_test": {
-            "time_limit_seconds": 60,
-            "questions": [
-                {
-                    "id": "ld_1",
-                    "prompt": "Transcript: 'Turn right at the Fountain; directly opposite the Cafe sits Bicycle Shed B.' Map label opposite the Cafe:",
-                    "options": ["Fountain", "Bicycle Shed B", "Main Gate"],
-                    "answer": "Bicycle Shed B",
-                    "explanation": "'Directly opposite the Cafe sits Bicycle Shed B.'",
-                },
-            ],
-        },
-        "review_checklist": [
-            "Did every gap-fill obey the exact word & number limit?",
-            "Did I wait through self-correction phrases before locking my answer?",
-        ],
-    },
-    {
-        "id": "book_writing_structure",
-        "skill": "writing",
-        "question_type": "Academic Task 1, General Letters & Task 2 Essays",
-        "title": "Band 8 Paragraph Blueprints & Task 2 Double-Weighting",
-        "bangla_summary": "টাস্ক ১-এর স্পষ্ট Overview ও টাস্ক ২-এর শক্তিশালী প্যারাগ্রাফ কাঠামো (টাস্ক ২-এর নম্বর দ্বিগুণ)।",
-        "review_status": "ai_checked",
-        "lesson": (
-            "Task 2 essays count twice as much as Task 1. An Academic Task 1 report needs a clear Overview paragraph summarizing overall trends/differences without copying every tiny digit; "
-            "a General Letter must hit every bullet cleanly in the right tone; and every Task 2 body paragraph needs Topic Sentence -> Reason -> Concrete Example -> Mini-link."
-        ),
-        "strategy": [
-            "Spend 3 minutes outlining before typing a word; protect 40 minutes for Task 2 (250+ words) and 20 minutes for Task 1 (150+ words).",
-            "Write a clear 2-sentence Overview immediately after paraphrasing the Task 1 prompt.",
-        ],
-        "worked_example": {
-            "passage_snippet": "Chart data: Solar share grew from 5% to 62% in Cox's South, while Khulna climbed steadily from 12% to 38%.",
-            "statement": "Strong Band 8 Overview sentence:",
-            "answer": "Overall, renewable power expanded across all towns, with Cox's South surging fastest to overtake every neighbor.",
-            "explanation": "Synthesizes big-picture trend and ranking change without number spam.",
-        },
-        "weak_vs_strong": {
-            "weak": "Listing 'In 2010 it was 5%, in 2015 it was 19%...' with zero Overview or comparison words.",
-            "strong": "Giving a big-picture Overview plus selective comparisons ('surpassed', 'nearly twelvefold higher', 'comparatively modest').",
-            "why_better": "Task Achievement Band 8 requires clear overviews and selective key comparisons.",
-        },
-        "guided_practice": {
-            "passage": "General Letter prompt to a landlord: request a kitchen pipe fix gently but clearly.",
-            "question": "Which closing suits a polite semi-formal letter to a landlord you know?",
-            "options": ["Yours sincerely,", "Hey buddy, cheers!", "To whom it may concern,"],
-            "answer": "Yours sincerely,",
-            "hint": "Semi-formal letters addressed by name close with 'Yours sincerely,' or 'Best regards,'.",
-            "explanation": "'Yours sincerely,' fits a polite landlord letter.",
-        },
-        "timed_test": {
-            "time_limit_seconds": 90,
-            "questions": [
-                {
-                    "id": "wr_1",
-                    "prompt": "Which sentence shows strong Band 8 Task 2 cohesion & complex grammar?",
-                    "options": [
-                        "Traffic is very bad. People are late. Buses help.",
-                        "Although expanding inner-city roads temporarily eases bottlenecks, reliable rapid transit reduces private car dependency far more sustainably.",
-                        "I totally think buses are very good things for people.",
-                    ],
-                    "answer": "Although expanding inner-city roads temporarily eases bottlenecks, reliable rapid transit reduces private car dependency far more sustainably.",
-                    "explanation": "Uses concession ('Although...'), academic collocations, and precise comparison.",
-                },
-            ],
-        },
-        "review_checklist": [
-            "Did I meet 150 words (Task 1) and 250 words (Task 2)?",
-            "Does every Task 1 include a clear Overview and every Task 2 state a consistent position?",
-        ],
-    },
-    {
-        "id": "book_speaking_fluency",
-        "skill": "speaking",
-        "question_type": "Part 1 (Direct+Reason), Part 2 Cue Cards & Part 3 Analysis",
-        "title": "Extending Answers Naturally Without Memorized Scripts",
-        "bangla_summary": "মুখস্থ উত্তর ছাড়াই স্বাভাবিক সংযোগ শব্দ ও ব্যক্তিগত উদাহরণ দিয়ে পার্ট ১–৩ উত্তর দীর্ঘ করার কৌশল।",
-        "review_status": "ai_checked",
-        "lesson": (
-            "Examiners immediately spot memorized scripts, which lowers Coherence & Pronunciation scores. "
-            "Use the 3-step natural frame instead: (1) Direct answer, (2) Reason or past contrast, (3) Brief real detail. "
-            "During Part 2's 1-minute prep, jot 6–8 noun/verb triggers across the bullets — never full sentences."
-        ),
-        "strategy": [
-            "In Part 1, aim for 3–4 natural sentences per question.",
-            "In Part 3, step away from 'I/me' and compare 'younger graduates vs. older workers' or 'short-term vs. long-term impact'.",
-        ],
-        "worked_example": {
-            "passage_snippet": "Part 1 Question: Do you prefer mornings or evenings for studying?",
-            "statement": "Compare Weak vs Band 8 natural response:",
-            "answer": "Definitely early mornings, mainly because the neighborhood stays quiet before 8 AM, so I absorb reading passages twice as quickly compared with late evenings.",
-            "explanation": "Direct answer + clear reason + natural comparison.",
-        },
-        "weak_vs_strong": {
-            "weak": "'Morning. Yes, morning is good.' (stops after 5 words).",
-            "strong": "'Honestly, mornings work far better for me, partly because street traffic is quiet then and I stay much sharper before noon.'",
-            "why_better": "Shows natural discourse flow, subordinating clause ('because'), and clear vocabulary.",
-        },
-        "guided_practice": {
-            "passage": "Part 3 Question: Why do cities struggle to protect green parks?",
-            "question": "Which opener sounds best for IELTS Part 3?",
-            "options": [
-                "My favorite park is near my aunt's house.",
-                "One key tension is rising land prices, which pressure councils to favor apartments over shared greenery.",
-                "Yes, green parks are very green and nice.",
-            ],
-            "answer": "One key tension is rising land prices, which pressure councils to favor apartments over shared greenery.",
-            "hint": "Part 3 rewards abstract societal causes rather than personal preferences.",
-            "explanation": "Addresses broader urban policy & trade-offs.",
-        },
-        "timed_test": {
-            "time_limit_seconds": 60,
-            "questions": [
-                {
-                    "id": "sp_1",
-                    "prompt": "In IELTS Part 2, how should you use the 1-minute preparation notepad?",
-                    "options": [
-                        "Write out full word-for-word paragraphs",
-                        "Jot brief trigger keywords covering all card prompts + one short past detail",
-                        "Leave the card blank and stare at the clock",
-                    ],
-                    "answer": "Jot brief trigger keywords covering all card prompts + one short past detail",
-                    "explanation": "Keywords keep delivery natural and avoid reading robotic sentences.",
-                },
-            ],
-        },
-        "review_checklist": [
-            "Did I speak smoothly without long silent pauses hunting for memorized phrases?",
-            "In Part 3, did I discuss broader groups and causes rather than only myself?",
-        ],
-    },
-]
-
-
-# ---------------------------------------------------------------------------
-# 2. Grammar Path Linked to Learner's Own Logged Mistakes
+# 1. Grammar Path Linked to Learner's Own Logged Mistakes
 # ---------------------------------------------------------------------------
 _GRAMMAR_GUIDES: dict[str, dict[str, str]] = {
     "tense_agreement": {
@@ -408,7 +113,7 @@ def build_user_grammar_path(mistakes: list[MistakeLog], bangla_help_enabled: boo
 
 
 # ---------------------------------------------------------------------------
-# 3. Five-Word Vocabulary Loop (Meaning, Collocations, Bilingual Story, Quiz, Reuse)
+# 2. Five-Word Vocabulary Loop (Meaning, Collocations, Bilingual Story, Quiz, Reuse)
 # ---------------------------------------------------------------------------
 VOCAB_LOOPS: list[dict[str, Any]] = [
     {
@@ -599,7 +304,7 @@ def verify_vocab_reuse(loop_id: str, text: str) -> dict[str, Any]:
 
 
 # ---------------------------------------------------------------------------
-# 4. Six-Step Pronunciation Ladder (Hear Difference -> Word -> Phrase -> Stress -> Sentence -> Talk)
+# 3. Six-Step Pronunciation Ladder (Hear Difference -> Word -> Phrase -> Stress -> Sentence -> Talk)
 # ---------------------------------------------------------------------------
 PRONUNCIATION_LADDER: list[dict[str, Any]] = [
     {
@@ -665,19 +370,8 @@ PRONUNCIATION_LADDER: list[dict[str, Any]] = [
 ]
 
 
-def get_book_catalog(
-    skill: Optional[str] = None,
-    bangla_help_enabled: bool = True,
-) -> dict[str, Any]:
-    """Return structured Book lessons across all skills, Vocab Loops, and 6-step Pronunciation Ladder."""
-    lessons = [
-        {
-            **l,
-            "bangla_summary": l["bangla_summary"] if bangla_help_enabled else "",
-        }
-        for l in BOOK_LESSONS
-        if not skill or l["skill"] == skill.strip().lower()
-    ]
+def get_book_catalog(bangla_help_enabled: bool = True) -> dict[str, Any]:
+    """Return the 5-word Vocab Loops and the 6-step Pronunciation Ladder."""
     loops = [
         {
             **v,
@@ -701,7 +395,6 @@ def get_book_catalog(
         for step in PRONUNCIATION_LADDER
     ]
     return {
-        "lessons": lessons,
         "vocab_loops": loops,
         "pronunciation_ladder": ladder,
     }

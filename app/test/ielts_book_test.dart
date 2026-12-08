@@ -14,56 +14,12 @@ void main() {
     SharedPreferences.setMockInitialValues({});
   });
 
-  testWidgets('IELTS Book loads 7-step lessons, personalized grammar, 5-word vocab reuse & 6-step pronunciation',
+  testWidgets('Vocabulary & grammar drills: personalized grammar, 5-word vocab reuse & 6-step pronunciation',
       (tester) async {
     final mockClient = MockClient((request) async {
       if (request.url.path == '/api/book/catalog') {
         return http.Response.bytes(
           utf8.encode(jsonEncode({
-            'lessons': [
-              {
-                'id': 'book_read_tfng',
-                'skill': 'reading',
-                'question_type': 'True / False / Not Given',
-                'title': 'Distinguishing FALSE vs. NOT GIVEN',
-                'bangla_summary': 'তথ্য বিপরীত হলে FALSE',
-                'review_status': 'ai_checked',
-                'lesson': 'TRUE matches passage; FALSE contradicts; NOT GIVEN lacks info.',
-                'strategy': ['Check qualifying words carefully.'],
-                'worked_example': {
-                  'passage_snippet': 'Buses start at 7 AM on Sunday.',
-                  'statement': 'Same as weekdays.',
-                  'answer': 'FALSE',
-                  'explanation': 'Weekdays start earlier.',
-                },
-                'weak_vs_strong': {
-                  'weak': 'Guessing NOT GIVEN blindly.',
-                  'strong': 'Locating direct contradiction.',
-                  'why_better': 'Avoids synonym traps.',
-                },
-                'guided_practice': {
-                  'passage': 'Attendance stayed unchanged.',
-                  'question': 'Attendance doubled.',
-                  'options': ['TRUE', 'FALSE', 'NOT GIVEN'],
-                  'answer': 'FALSE',
-                  'hint': 'Look at unchanged.',
-                  'explanation': 'Unchanged contradicts doubled.',
-                },
-                'timed_test': {
-                  'time_limit_seconds': 60,
-                  'questions': [
-                    {
-                      'id': 'tf_1',
-                      'prompt': 'Concerts need separate wristbands.',
-                      'options': ['TRUE', 'FALSE', 'NOT GIVEN'],
-                      'answer': 'FALSE',
-                      'explanation': 'Separate wristband required.',
-                    },
-                  ],
-                },
-                'review_checklist': ['Checked quantifiers?'],
-              },
-            ],
             'vocab_loops': [
               {
                 'id': 'vloop_urban_resilience',
@@ -172,12 +128,7 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    expect(find.text('Distinguishing FALSE vs. NOT GIVEN'), findsOneWidget);
-    expect(find.text('1. Lesson Core'), findsOneWidget);
-    expect(find.text('7. Self-Review Checklist'), findsOneWidget);
-
-    await tester.tap(find.text('Grammar Path'));
-    await tester.pumpAndSettle();
+    expect(find.text('Lessons'), findsNothing); // lessons live in the IELTS journey
     expect(find.text('Personalized From Your Real Mistakes'), findsOneWidget);
     expect(find.textContaining('"The society needs"'), findsOneWidget);
 

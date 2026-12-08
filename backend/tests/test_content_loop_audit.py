@@ -19,7 +19,7 @@ import sys
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")))
 
 from backend.engine.characters import list_characters
-from backend.engine.ielts_book import BOOK_LESSONS, PRONUNCIATION_LADDER, VOCAB_LOOPS
+from backend.engine.ielts_book import PRONUNCIATION_LADDER, VOCAB_LOOPS
 from backend.engine.ielts_reading import grade_reading_submission
 from backend.engine.ielts_listening import grade_listening_submission
 from backend.engine.ielts_speaking import READ_ALOUD_SCRIPTS, SPEAKING_SETS
@@ -146,11 +146,6 @@ def test_p4_01_content_loop_audit_writing_speaking_book_and_characters():
     for ra in READ_ALOUD_SCRIPTS:
         _assert_original(ra["text"], ra["id"])
         assert BANGLA_RE.search(ra["bangla_tip"])
-
-    for lesson in BOOK_LESSONS:
-        assert lesson.get("review_status") != "teacher_checked"
-        assert BANGLA_RE.search(lesson["bangla_summary"])
-        assert len(lesson["strategy"]) >= 2
 
     for loop in VOCAB_LOOPS:
         assert len(loop["words"]) == 5

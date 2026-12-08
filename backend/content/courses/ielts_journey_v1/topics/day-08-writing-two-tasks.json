@@ -1,0 +1,217 @@
+{
+  "id": "day-08-writing-two-tasks",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch02-accuracy-basics",
+  "order": 1,
+  "day": 8,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Writing: two tasks, and your first sentence",
+  "title_bn": "রাইটিং: দুটি টাস্ক, আর আপনার প্রথম বাক্য",
+  "estimated_minutes": 40,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": ["task"],
+  "blocks": [
+    {
+      "id": "task1",
+      "kind": "rule",
+      "title": "Task 1: report, do not argue",
+      "body_md": "**Academic Task 1**: you get a graph, chart, table, map or process diagram. You **describe** the most important information in at least **150 words**. You do **not** give your opinion or explain causes that are not shown.\n\n**General Training Task 1**: you write a **letter** (formal, semi-formal or informal) covering three bullet points, in at least **150 words**.\n\nSpend about **20 minutes**.",
+      "body_bn": "টাস্ক ১: তথ্য বর্ণনা করুন (Academic) বা চিঠি লিখুন (General); নিজের মতামত নয়।"
+    },
+    {
+      "id": "task2",
+      "kind": "rule",
+      "title": "Task 2: answer the question with a clear position",
+      "body_md": "Both versions write an **essay** of at least **250 words** about a social topic: education, health, technology, the environment and so on.\n\nYou must answer **exactly what is asked**, give a clear position when the question asks for your opinion, and support it with reasons and examples. Task 2 is worth twice as much as Task 1, so spend about **40 minutes**.\n\nCommon question types: opinion (*to what extent do you agree?*), discussion (*discuss both views*), advantages and disadvantages, problem and solution."
+    },
+    {
+      "id": "first-sentence",
+      "kind": "example",
+      "title": "Your first sentence: paraphrase the question",
+      "body_md": "Examiners read your first sentence first. Copying the question shows nothing; paraphrasing it shows vocabulary and control.\n\n**Task 1 question:** *The graph below shows the number of tourists visiting Cox's Bazar between 2010 and 2020.*\n\n**Your first sentence:** *The line graph illustrates how many tourists travelled to Cox's Bazar over the ten-year period from 2010 to 2020.*\n\n- *shows* → *illustrates*\n- *the number of tourists visiting* → *how many tourists travelled to*\n- *between 2010 and 2020* → *over the ten-year period from 2010 to 2020*"
+    },
+    {
+      "id": "task2-intro",
+      "kind": "tip",
+      "title": "Task 2 introduction in two sentences",
+      "body_md": "1. **Paraphrase the topic**: *It is sometimes argued that cooking should be part of the school curriculum.*\n2. **Give your position** (if the question asks): *I largely agree, as it teaches children a vital life skill.*\n\nTwo sentences are enough. Save your reasons for the body paragraphs."
+    },
+    {
+      "id": "copying",
+      "kind": "mistake",
+      "title": "Copied words do not count",
+      "body_md": "Words copied directly from the question are **not counted** towards your 150 or 250 words, and they show the examiner nothing about your English. Paraphrase instead, using the three tools from Day 3."
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi, the cricket chart and the cricket debate",
+      "blocks": [
+        {
+          "id": "rafi-report",
+          "kind": "example",
+          "title": "Task 1 is reporting",
+          "body_md": "Rafi's friend missed the cricket season and asks him to explain a chart of runs scored by four teams. Rafi says: *'Dhaka scored the most runs all season, while Sylhet improved the most after the halfway point.'* He does **not** say who he supports or why Sylhet improved. He just reports what the chart shows.\n\nThat is Task 1: report the main features, no opinion."
+        },
+        {
+          "id": "rafi-debate",
+          "kind": "rule",
+          "title": "Task 2 is arguing",
+          "body_md": "Later, Ms. Tania asks him: *'Should every school make students play a sport?'* Now Rafi must take a position: *'Yes, I think so, because it builds teamwork and fitness.'* and support it with reasons and examples.\n\nThat is Task 2: answer the question, take a clear position, support it.",
+          "body_bn": "টাস্ক ২-এ প্রশ্নের উত্তর দিয়ে স্পষ্ট অবস্থান নিতে হয়, কারণ ও উদাহরণসহ।"
+        },
+        {
+          "id": "rafi-time",
+          "kind": "tip",
+          "title": "Why the time split matters",
+          "body_md": "The debate with Tania takes longer and counts more. In the exam, Task 2 is worth double, so Rafi spends about 40 minutes on it and about 20 on the chart."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Weak first sentence vs strong first sentence",
+      "blocks": [
+        {
+          "id": "copy-vs-para",
+          "kind": "mistake",
+          "title": "Copied vs paraphrased (Task 1)",
+          "body_md": "Question: *The chart shows the percentage of households with internet access in three countries.*\n\n**Weak:** *The chart shows the percentage of households with internet access in three countries.* (copied, not counted)\n\n**Strong:** *The bar chart compares the proportion of homes that could go online in three nations.*"
+        },
+        {
+          "id": "opinion-in-task1",
+          "kind": "mistake",
+          "title": "Opinion in Task 1",
+          "body_md": "**Weak:** *The graph shows tourist numbers. I think the government should build more hotels.* (Task 1 never asks for your opinion)\n\n**Strong:** *The graph illustrates tourist numbers ... Overall, visitor numbers rose steadily.* (just report)"
+        },
+        {
+          "id": "no-position",
+          "kind": "rule",
+          "title": "No position in Task 2",
+          "body_md": "Question: *To what extent do you agree that cooking should be taught at school?*\n\n**Weak:** *Cooking is an important topic in today's world.* (says nothing)\n\n**Strong:** *Some argue that cookery deserves a place on the school timetable, and I largely agree, as it teaches a vital life skill.*",
+          "body_bn": "টাস্ক ২-এর ভূমিকায় বিষয়টি প্যারাফ্রেজ করুন এবং অবস্থান স্পষ্ট করুন।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Tell Academic Task 1, General Training Task 1 and Task 2 apart",
+      "Write a Task 1 first sentence by paraphrasing the question",
+      "Write a two-sentence Task 2 introduction with a clear position"
+    ],
+    "warmup": {
+      "prompt": "Which of these asks for your opinion? (1) 'The table shows rice prices in four cities.' (2) 'Some say fast food should be taxed. Do you agree?'",
+      "options": ["Only 1", "Only 2", "Both"],
+      "reveal": "Only 2. Number 1 is a Task 1 report: describe what the table shows. Number 2 is a Task 2 essay: you must take a position."
+    },
+    "worked_example": {
+      "title": "From question to introduction",
+      "task": "Task 2 question: 'Some people believe that university education should be free for everyone. To what extent do you agree or disagree?'",
+      "model": "It is often suggested that higher education ought to be provided at no cost to all students. In my view, this is largely a good idea, although a small contribution from wealthier families would be fair.",
+      "notes": [
+        "Sentence 1 paraphrases the topic: 'university education' → 'higher education'; 'free for everyone' → 'at no cost to all students'.",
+        "Sentence 2 gives a clear position: 'largely a good idea', with a small limit.",
+        "No reasons yet. They go in the body paragraphs."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Paraphrase 'The table below shows' for a Task 1 first sentence.",
+        "hint": "Name the chart type and use a synonym for 'shows'.",
+        "answer": "For example: 'The table compares ...' or 'The table provides information about ...'"
+      },
+      {
+        "prompt": "A General Training letter to your landlord. Write a formal first line after 'Dear Mr. Hasan,'.",
+        "hint": "Formal letters often start with 'I am writing to ...'",
+        "answer": "'I am writing to inform you about a problem with the water heater in my flat.'"
+      },
+      {
+        "prompt": "Task 2: 'Should children have a smartphone before age 12?' Write only your position sentence.",
+        "hint": "Start with 'In my view, ...' and keep it to one sentence.",
+        "answer": "For example: 'In my view, children under twelve should not have their own smartphone, although a basic phone for emergencies is sensible.'"
+      }
+    ],
+    "flashcards": [
+      {"front": "illustrates", "back": "A formal synonym for 'shows': 'The graph illustrates ...'", "bn": "দেখায়, তুলে ধরে"},
+      {"front": "compares", "back": "Use when a chart shows two or more groups side by side.", "bn": "তুলনা করে"},
+      {"front": "proportion", "back": "A part of a whole, often a percentage.", "bn": "অনুপাত, অংশ"},
+      {"front": "position", "back": "Your clear opinion in a Task 2 essay.", "bn": "নিজের অবস্থান/মত"},
+      {"front": "Yours sincerely", "back": "Formal letter ending when you used the person's name (Dear Mr. Hasan).", "bn": "নাম জানা থাকলে আনুষ্ঠানিক চিঠির সমাপ্তি"},
+      {"front": "Yours faithfully", "back": "Formal letter ending when you started 'Dear Sir or Madam'.", "bn": "নাম না জানলে আনুষ্ঠানিক চিঠির সমাপ্তি"}
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write two introductions. 1) Task 1: 'The chart below shows the number of students enrolled in five universities in 2015 and 2020.' (one sentence). 2) Task 2: 'Some people think that all young people should do one year of community service. To what extent do you agree or disagree?' (two sentences).",
+      "min_words": 45,
+      "checklist": [
+        "Task 1: you paraphrased the question and did not give an opinion",
+        "Task 2: sentence 1 paraphrases the topic",
+        "Task 2: sentence 2 states a clear position",
+        "No more than three words in a row copied from either question"
+      ],
+      "model_answer": "1) The bar chart compares how many students were registered at five universities in two different years, 2015 and 2020. 2) It is sometimes argued that every young adult should spend a year working for the benefit of their local community. I strongly agree with this view, as it builds responsibility and connects young people with society.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Task 1 (150+ words, about 20 min) reports what you see, no opinion. Task 2 (250+ words, about 40 min) answers the question with a clear position. First sentence: paraphrase the question; copied words are not counted.",
+      "rule_bn": "টাস্ক ১: শুধু বর্ণনা। টাস্ক ২: স্পষ্ট অবস্থান। প্রথম বাক্যে প্রশ্নটি প্যারাফ্রেজ করুন; কপি করা শব্দ গণনা হয় না।"
+    },
+    "hook": "Tomorrow in Listening: the easiest marks to lose, and how to keep every one of them."
+  },
+  "question_groups": [
+    {
+      "id": "which-task",
+      "type": "mcq",
+      "skill_tag": "task types",
+      "variants": [
+        {"id": "a", "stem": "'The chart below shows the percentage of households with internet access in three countries from 2000 to 2020. Summarise the information...' Which task is this?", "options": ["Academic Task 1", "General Training Task 1", "Task 2", "Speaking Part 2"], "answer": "Academic Task 1", "explanation": "Describing a chart is Academic Task 1."},
+        {"id": "b", "stem": "'You recently bought a fan that stopped working after one week. Write a letter to the shop manager...' Which task is this?", "options": ["Academic Task 1", "General Training Task 1", "Task 2", "Speaking Part 2"], "answer": "General Training Task 1", "explanation": "Writing a letter is General Training Task 1."},
+        {"id": "c", "stem": "'Some people believe that university education should be free. To what extent do you agree or disagree?' Which task is this?", "options": ["Academic Task 1", "General Training Task 1", "Task 2", "Speaking Part 3"], "answer": "Task 2", "explanation": "An essay giving your opinion on a social issue is Task 2."}
+      ]
+    },
+    {
+      "id": "task-rules",
+      "type": "mcq",
+      "skill_tag": "task requirements",
+      "variants": [
+        {"id": "a", "stem": "In Academic Task 1, should you give your opinion about the data?", "options": ["No, only report what the data shows", "Yes, always", "Only in the last sentence", "Only if the data is surprising"], "answer": "No, only report what the data shows", "explanation": "Task 1 is a report. Opinions or causes that are not shown in the data do not belong."},
+        {"id": "b", "stem": "Task 2 asks 'To what extent do you agree or disagree?' What must you do?", "options": ["Give a clear position and keep it throughout the essay", "Describe both sides without choosing", "Only give examples", "Write a letter"], "answer": "Give a clear position and keep it throughout the essay", "explanation": "An opinion question needs a clear, consistent position."},
+        {"id": "c", "stem": "What are the minimum word counts for Task 1 and Task 2?", "options": ["150 and 250", "250 and 150", "100 and 200", "200 and 300"], "answer": "150 and 250", "explanation": "At least 150 words for Task 1 and 250 for Task 2."}
+      ]
+    },
+    {
+      "id": "best-first-sentence",
+      "type": "mcq",
+      "skill_tag": "introductions",
+      "variants": [
+        {"id": "a", "stem": "Question: 'The graph below shows the number of tourists visiting Cox's Bazar between 2010 and 2020.' Which first sentence is best?", "options": ["The graph below shows the number of tourists visiting Cox's Bazar between 2010 and 2020.", "The line graph illustrates how many tourists travelled to Cox's Bazar over the ten-year period from 2010 to 2020.", "Tourism is very important for the economy of Bangladesh.", "I think more tourists should visit Cox's Bazar."], "answer": "The line graph illustrates how many tourists travelled to Cox's Bazar over the ten-year period from 2010 to 2020.", "explanation": "It paraphrases the question. The first copies it, the third is off topic, the fourth is an opinion."},
+        {"id": "b", "stem": "Question: 'Some people think children should learn to cook at school. To what extent do you agree?' Which introduction is best?", "options": ["Some people think children should learn to cook at school.", "It is sometimes argued that cookery should be taught in schools, and I largely agree, as it is a vital life skill.", "Food is very important in our daily lives.", "Cooking, school, children: this essay will talk about these."], "answer": "It is sometimes argued that cookery should be taught in schools, and I largely agree, as it is a vital life skill.", "explanation": "It paraphrases the topic and gives a clear position."},
+        {"id": "c", "stem": "General Training: write to your landlord about a broken water heater. Which opening is best?", "options": ["Dear Mr. Hasan, I am writing to inform you about a problem with the water heater in my flat.", "Hi Hasan! Guess what?", "Dear Sir, water heater broken.", "To whom it may concern, water heaters are useful machines."], "answer": "Dear Mr. Hasan, I am writing to inform you about a problem with the water heater in my flat.", "explanation": "A polite, formal greeting followed by a clear purpose."}
+      ]
+    },
+    {
+      "id": "essay-types",
+      "type": "mcq",
+      "skill_tag": "task 2 question types",
+      "variants": [
+        {"id": "a", "stem": "'Discuss both views and give your own opinion.' What type of essay is this?", "options": ["Discussion", "Problem and solution", "Advantages and disadvantages", "A letter"], "answer": "Discussion", "explanation": "'Discuss both views' means explaining two sides, then giving your opinion."},
+        {"id": "b", "stem": "'What are the causes of this problem, and what solutions can you suggest?' What type of essay is this?", "options": ["Discussion", "Problem and solution", "Advantages and disadvantages", "Opinion"], "answer": "Problem and solution", "explanation": "It asks for causes and solutions."},
+        {"id": "c", "stem": "'Do the advantages of this trend outweigh the disadvantages?' What type of essay is this?", "options": ["Discussion", "Problem and solution", "Advantages and disadvantages", "A report"], "answer": "Advantages and disadvantages", "explanation": "It asks you to weigh benefits against drawbacks and decide."}
+      ]
+    },
+    {
+      "id": "formal-words",
+      "type": "fill",
+      "skill_tag": "formal language",
+      "variants": [
+        {"id": "a", "stem": "Complete with a formal word for 'shows' that starts with 'i': 'The graph ______ the number of visitors.'", "answer": "illustrates", "accepted": ["indicates"], "explanation": "'Illustrates' (or 'indicates') is a formal replacement for 'shows'."},
+        {"id": "b", "stem": "A formal letter that starts 'Dear Mr. Hasan' ends with 'Yours ______'.", "answer": "sincerely", "explanation": "Use 'Yours sincerely' when you know the person's name."},
+        {"id": "c", "stem": "A formal letter that starts 'Dear Sir or Madam' ends with 'Yours ______'.", "answer": "faithfully", "explanation": "Use 'Yours faithfully' when you do not know the person's name."}
+      ]
+    }
+  ]
+}

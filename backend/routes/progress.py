@@ -6,7 +6,7 @@ from typing import Any
 from fastapi import APIRouter, Depends
 
 from backend.engine.auth_token import get_current_user_id
-from backend.engine.daily_loop import dhaka_date_of
+from backend.repositories.sqlite_repo import dhaka_date_of
 from backend.repositories import get_repository
 
 router = APIRouter(prefix="/api/progress", tags=["progress"])

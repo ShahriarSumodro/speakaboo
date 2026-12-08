@@ -1,0 +1,409 @@
+{
+  "id": "day-13-mixed-tenses-transport",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch02-accuracy-basics",
+  "order": 6,
+  "day": 13,
+  "kind": "mixed",
+  "skill": "grammar",
+  "title": "Mixed day: tenses for time, on Transport in Dhaka",
+  "title_bn": "মিশ্র দিন: সময়ের জন্য কাল (tense), বিষয় ঢাকার যাতায়াত",
+  "estimated_minutes": 45,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "four-times",
+      "kind": "rule",
+      "title": "Four times, four tenses",
+      "body_md": "Most IELTS answers need just four tenses. Choose by **time**:\n\n- **Past simple**, for a finished time: *In 2015 the journey **took** two hours.* (*last year, in 2015, ago, yesterday*)\n- **Present perfect**, from the past up to now: *Since the metro opened, my journey **has become** shorter.* (*since, for, so far, recently*)\n- **Present simple**, for facts and habits now: *I **take** the bus every day.* (*every day, usually, always*)\n- **Future**, for later: *The line **will open** next year. / Numbers **are expected to** double.* (*next year, by 2030*)",
+      "body_bn": "সময় দেখে কাল বেছে নিন: শেষ হওয়া সময় = past simple; অতীত থেকে এখন পর্যন্ত = present perfect; এখনকার অভ্যাস = present simple; ভবিষ্যৎ = will / be expected to।"
+    },
+    {
+      "id": "signal-words",
+      "kind": "example",
+      "title": "Signal words choose the tense for you",
+      "body_md": "- *in 2019*, *last year*, *two years ago* → **past simple**\n- *since 2019*, *for three years*, *so far*, *up to now* → **present perfect**\n- *every day*, *usually*, *nowadays* → **present simple**\n- *next year*, *by 2030*, *in the future* → **will** / **be expected to**\n\nFind the time word first; the tense follows."
+    },
+    {
+      "id": "in-the-exam",
+      "kind": "tip",
+      "title": "Where each tense appears in IELTS",
+      "body_md": "- **Writing Task 1**: past data → past simple; data up to now → present perfect; projections → *is expected / predicted to*.\n- **Speaking Part 1**: habits → present simple. **Part 2** stories → past tenses.\n- **Listening and Reading**: tense tells you *when*, and that is often the answer (*it was ... but now it is ...*)."
+    },
+    {
+      "id": "tense-mistakes",
+      "kind": "mistake",
+      "title": "The three most common tense errors",
+      "body_md": "- *Sales **increase** in 2010.* → *Sales **increased** in 2010.* (finished time needs past)\n- *I **live** here since 2019.* → *I **have lived** here since 2019.* (since needs present perfect)\n- *In 2015 the number **has risen**.* → *In 2015 the number **rose**.* (a finished year cannot take present perfect)"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's commute, told in four tenses",
+      "blocks": [
+        {
+          "id": "rafi-past",
+          "kind": "example",
+          "title": "Last year",
+          "body_md": "*Last year Rafi **lived** in Uttara and **took** two buses to university. The trip **took** almost two hours.* Finished time, so past simple."
+        },
+        {
+          "id": "rafi-now",
+          "kind": "rule",
+          "title": "Since he moved, and now",
+          "body_md": "*Since he moved to Mirpur, his journey **has become** much shorter.* (from then up to now: present perfect)\n\n*Now he **takes** the metro and **arrives** in twenty minutes.* (habit now: present simple)",
+          "body_bn": "since থাকলে present perfect, এখনকার অভ্যাসে present simple।"
+        },
+        {
+          "id": "rafi-future",
+          "kind": "tip",
+          "title": "Next month",
+          "body_md": "*Next month he **will start** an internship in Gulshan, so his route **is going to** change again.* Future time, so *will* / *going to*.\n\nOne person, one topic, four tenses, each chosen by the time word."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Wrong tense vs right tense",
+      "blocks": [
+        {
+          "id": "c1",
+          "kind": "mistake",
+          "title": "Finished time",
+          "body_md": "Wrong: *In 2010, 40% of people **use** buses.*\n\nRight: *In 2010, 40% of people **used** buses.*"
+        },
+        {
+          "id": "c2",
+          "kind": "mistake",
+          "title": "since and for",
+          "body_md": "Wrong: *The metro **is** open since 2022.*\n\nRight: *The metro **has been** open since 2022.*"
+        },
+        {
+          "id": "c3",
+          "kind": "rule",
+          "title": "Future data in Task 1",
+          "body_md": "Wrong: *In 2030 the number **will be expected** double.*\n\nRight: *By 2030 the number **is expected to** double.*",
+          "body_bn": "ভবিষ্যতের পূর্বাভাসে 'is expected to' + মূল ক্রিয়া।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Choose past simple, present perfect, present simple or future from the time word",
+      "Use the right tense in Task 1 data, a Speaking story and a description of habits",
+      "Use tense to catch answers in Listening and Reading"
+    ],
+    "warmup": {
+      "prompt": "Fill the gap out loud: 'I ____ (live) in Dhaka since 2018.'",
+      "options": [
+        "live",
+        "lived",
+        "have lived"
+      ],
+      "reveal": "'Have lived'. 'Since' joins the past to now, so it needs the present perfect."
+    },
+    "worked_example": {
+      "title": "Task 1 with four tenses",
+      "task": "Data: share of commuters using the metro in a city: 2022 = 2%; 2024 = 15%; projected 2030 = 30%. Write three sentences.",
+      "model": "In 2022, only 2% of commuters used the metro. Since then, its share has risen sharply, reaching 15% in 2024. By 2030, this figure is expected to double to 30%.",
+      "notes": [
+        "'In 2022' is a finished time: 'used' (past simple).",
+        "'Since then' runs up to the latest data: 'has risen' (present perfect).",
+        "'By 2030' is a projection: 'is expected to double'."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Choose the tense: 'Two years ago, the fare ____ (be) 20 taka.'",
+        "hint": "'Ago' means a finished time.",
+        "answer": "was"
+      },
+      {
+        "prompt": "Choose the tense: 'So far this year, I ____ (miss) the bus three times.'",
+        "hint": "'So far' means from the start of the year up to now.",
+        "answer": "have missed"
+      },
+      {
+        "prompt": "Write one sentence about your daily journey using the present simple.",
+        "hint": "Use 'usually' or 'every day'.",
+        "answer": "For example: 'I usually take a rickshaw to the bus stop and then a bus to work.'"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "since / for",
+        "back": "since + a point in time (since 2019); for + a length of time (for three years). Both usually need present perfect.",
+        "bn": "since = কোনো সময় থেকে; for = কত সময় ধরে"
+      },
+      {
+        "front": "so far",
+        "back": "Up to now. Uses present perfect: 'So far, I have read ...'",
+        "bn": "এখন পর্যন্ত"
+      },
+      {
+        "front": "is expected to",
+        "back": "For predictions and projections: 'is expected to double'.",
+        "bn": "আশা করা হচ্ছে"
+      },
+      {
+        "front": "commuter",
+        "back": "A person who travels regularly between home and work or study.",
+        "bn": "নিয়মিত যাতায়াতকারী"
+      },
+      {
+        "front": "each way",
+        "back": "In one direction (there, or back).",
+        "bn": "একদিকে"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write four sentences about your own daily journey (to work, university or school): one in the past simple (how it was before), one in the present perfect (with since or for), one in the present simple (what you do now), and one about the future.",
+      "min_words": 45,
+      "checklist": [
+        "One correct past simple sentence with a finished time word",
+        "One correct present perfect sentence with since or for",
+        "One correct present simple sentence about a habit",
+        "One correct future sentence (will, going to or be expected to)"
+      ],
+      "model_answer": "When I started university in 2021, I travelled by bus and the trip took over an hour. Since I moved closer to the campus, I have walked almost every day. Now I usually leave home at eight and arrive in twenty minutes. Next year I am going to start a job in Banani, so I will probably take the metro.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Choose the tense from the time word: finished time (in 2019, ago) = past simple; since/for/so far = present perfect; habits now = present simple; next year / by 2030 = will / is expected to.",
+      "rule_bn": "সময়ের শব্দ দেখে কাল: ago/in 2019 = past simple; since/for = present perfect; every day = present simple; next year = will।"
+    },
+    "hook": "Tomorrow: Part 1 of the book ends with a short mock test. See how far you have come since Day 1."
+  },
+  "question_groups": [
+    {
+      "id": "choose-tense",
+      "type": "mcq",
+      "skill_tag": "tense choice",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "'In 2015, the journey from Uttara to Motijheel ____ about two hours.'",
+          "options": [
+            "took",
+            "has taken",
+            "takes",
+            "will take"
+          ],
+          "answer": "took",
+          "explanation": "'In 2015' is a finished time, so past simple."
+        },
+        {
+          "id": "b",
+          "stem": "'Since the metro opened, my journey ____ much shorter.'",
+          "options": [
+            "has become",
+            "became",
+            "becomes",
+            "will become"
+          ],
+          "answer": "has become",
+          "explanation": "'Since' links the past to now, so present perfect."
+        },
+        {
+          "id": "c",
+          "stem": "'By 2030, the number of metro passengers ____ to double.'",
+          "options": [
+            "is expected",
+            "expected",
+            "has expected",
+            "was expected"
+          ],
+          "answer": "is expected",
+          "explanation": "A projection: 'is expected to double'."
+        }
+      ]
+    },
+    {
+      "id": "listen-traffic",
+      "type": "fill",
+      "skill_tag": "listening: time and tense",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Listen. The airport road should be clear by ____ o'clock. (Write a number.)",
+          "audio_script": "Good morning, here is the traffic news. Traffic on the airport road has been very heavy since six o'clock because of a broken-down truck. Police expect the road to be clear by nine.",
+          "answer": "9",
+          "accepted": [
+            "nine",
+            "9:00",
+            "9.00"
+          ],
+          "explanation": "'Has been heavy since six' is the problem; 'expect ... clear by nine' is the future time asked for."
+        },
+        {
+          "id": "b",
+          "stem": "Listen. Traffic has been heavy since ____ o'clock. (Write a number.)",
+          "audio_script": "Good morning, here is the traffic news. Traffic on the airport road has been very heavy since six o'clock because of a broken-down truck. Police expect the road to be clear by nine.",
+          "answer": "6",
+          "accepted": [
+            "six",
+            "6:00",
+            "6.00"
+          ],
+          "explanation": "'Has been very heavy since six o'clock': present perfect with 'since'."
+        },
+        {
+          "id": "c",
+          "stem": "Listen. The Mirpur road reopened this ____. (ONE WORD)",
+          "audio_script": "Some better news now. Yesterday the Mirpur road was closed for repairs, but it reopened this morning, and buses are now running normally again.",
+          "answer": "morning",
+          "explanation": "It was closed yesterday (past) and reopened this morning."
+        }
+      ]
+    },
+    {
+      "id": "read-sumi",
+      "type": "tfng",
+      "skill_tag": "reading: time words",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Sumi travelled to work by bus for three years.",
+          "passage": "Sumi has worked in Motijheel since 2019. For her first three years there, she travelled by bus, and the journey usually took about ninety minutes each way. In 2023 she started taking the metro, and now the same trip takes thirty-five minutes. She says she has read eleven novels on the train so far this year. Next year her office is moving to Gulshan, and she is not yet sure how she will travel.",
+          "answer": "TRUE",
+          "explanation": "'For her first three years there, she travelled by bus.'"
+        },
+        {
+          "id": "b",
+          "stem": "Sumi's journey to work now takes longer than it used to.",
+          "passage": "Sumi has worked in Motijheel since 2019. For her first three years there, she travelled by bus, and the journey usually took about ninety minutes each way. In 2023 she started taking the metro, and now the same trip takes thirty-five minutes. She says she has read eleven novels on the train so far this year. Next year her office is moving to Gulshan, and she is not yet sure how she will travel.",
+          "answer": "FALSE",
+          "explanation": "It used to take about ninety minutes; now it takes thirty-five."
+        },
+        {
+          "id": "c",
+          "stem": "Some of Sumi's colleagues also travel by metro.",
+          "passage": "Sumi has worked in Motijheel since 2019. For her first three years there, she travelled by bus, and the journey usually took about ninety minutes each way. In 2023 she started taking the metro, and now the same trip takes thirty-five minutes. She says she has read eleven novels on the train so far this year. Next year her office is moving to Gulshan, and she is not yet sure how she will travel.",
+          "answer": "NOT GIVEN",
+          "explanation": "The text says nothing about her colleagues."
+        }
+      ]
+    },
+    {
+      "id": "write-forms",
+      "type": "fill",
+      "skill_tag": "verb forms",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Present perfect of 'rise': 'Fares ______ since 2020.' (two words)",
+          "answer": "have risen",
+          "explanation": "'Since' needs the present perfect: have risen."
+        },
+        {
+          "id": "b",
+          "stem": "Past simple of 'increase': 'Last year the fare ______ by 10 taka.'",
+          "answer": "increased",
+          "explanation": "'Last year' is finished time, so past simple."
+        },
+        {
+          "id": "c",
+          "stem": "Future of 'open': 'Next year, the city ______ a new metro line.' (two words)",
+          "answer": "will open",
+          "accepted": [
+            "is opening"
+          ],
+          "explanation": "'Next year' is future: will open."
+        }
+      ]
+    },
+    {
+      "id": "task1-tense",
+      "type": "mcq",
+      "skill_tag": "tenses in Task 1",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "A Task 1 graph shows data from 2010 to 2020 only. Which tense do you mainly use?",
+          "options": [
+            "Past simple",
+            "Future",
+            "Present continuous",
+            "Commands (imperatives)"
+          ],
+          "answer": "Past simple",
+          "explanation": "All the data is in a finished period."
+        },
+        {
+          "id": "b",
+          "stem": "A Task 1 chart shows projections for 2030. Which phrase fits?",
+          "options": [
+            "is predicted to",
+            "predicted",
+            "has predicted",
+            "predicts to"
+          ],
+          "answer": "is predicted to",
+          "explanation": "Projections use 'is predicted / expected to' + verb."
+        },
+        {
+          "id": "c",
+          "stem": "A graph runs from 2000 up to the present day. Which tense describes change up to now?",
+          "options": [
+            "Present perfect",
+            "Past continuous",
+            "Future perfect",
+            "Commands (imperatives)"
+          ],
+          "answer": "Present perfect",
+          "explanation": "From the past up to now: present perfect ('has grown')."
+        }
+      ]
+    },
+    {
+      "id": "signal-to-tense",
+      "type": "mcq",
+      "skill_tag": "signal words",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Which tense usually goes with 'since 2019'?",
+          "options": [
+            "Present perfect",
+            "Past simple",
+            "Present simple",
+            "Future"
+          ],
+          "answer": "Present perfect",
+          "explanation": "'Since' connects the past to now."
+        },
+        {
+          "id": "b",
+          "stem": "Which tense usually goes with 'last year'?",
+          "options": [
+            "Past simple",
+            "Present perfect",
+            "Present simple",
+            "Future"
+          ],
+          "answer": "Past simple",
+          "explanation": "'Last year' is a finished time."
+        },
+        {
+          "id": "c",
+          "stem": "Which tense usually goes with 'every day'?",
+          "options": [
+            "Present simple",
+            "Past simple",
+            "Present perfect",
+            "Future"
+          ],
+          "answer": "Present simple",
+          "explanation": "'Every day' describes a habit."
+        }
+      ]
+    }
+  ]
+}

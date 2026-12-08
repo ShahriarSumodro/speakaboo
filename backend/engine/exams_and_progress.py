@@ -2,8 +2,7 @@
 Speakaboo Exams, Question Bank, Bookmarks, Mistake Queue & Progress Analytics Engine.
 
 Implements:
-1. Unified Question Bank with filters (skill, exam_type, question_type, search query),
-   including custom studio items added via ContentStore.
+1. Unified Question Bank with filters (skill, exam_type, question_type, search query).
 2. Section Mocks + at least 4 Full Academic Mocks + 4 Full General Training Mocks.
 3. Official IELTS Overall Band Score rounding (`compute_overall_ielts_band`),
    explicit *approximate* conversion labeling on Listening & Reading, and explicit
@@ -18,7 +17,6 @@ Implements:
 from datetime import datetime
 from typing import Any, Optional
 
-from backend.engine.content_store import ContentStore
 from backend.engine.ielts_band import compute_overall_ielts_band, format_band_range
 from backend.engine.ielts_listening import list_listening_tests, load_listening_test
 from backend.engine.ielts_reading import list_reading_tests, load_reading_test
@@ -185,10 +183,9 @@ def list_question_bank(
     exam_type: Optional[str] = None,
     question_type: Optional[str] = None,
     query: Optional[str] = None,
-    content_store: Optional[ContentStore] = None,
     limit: int = 120,
 ) -> list[dict[str, Any]]:
-    """Build unified Question Bank index dynamically from authored banks + ContentStore items."""
+    """Build unified Question Bank index dynamically from the authored banks."""
     items: list[dict[str, Any]] = []
 
     sk_filter = skill.strip().lower() if skill else ""
@@ -257,20 +254,6 @@ def list_question_bank(
                 "title": s["title"],
                 "prompt": s["part2"]["topic"],
                 "review_status": "ai_checked",
-            })
-
-    # Include teacher/author items created in Content Studio
-    if content_store is not None:
-        for c in content_store.list_items():
-            items.append({
-                "item_id": f"studio::{c.id}",
-                "paper_id": c.id,
-                "skill": c.kind,
-                "exam_type": c.exam_type,
-                "question_type": c.skill or "studio_custom",
-                "title": c.title,
-                "prompt": str(c.payload.get("prompt") or c.payload.get("topic") or c.title),
-                "review_status": c.review_status,
             })
 
     # Apply filters uniformly

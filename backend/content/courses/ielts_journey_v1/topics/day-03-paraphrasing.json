@@ -1,0 +1,218 @@
+{
+  "id": "day-03-paraphrasing",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch01-know-the-exam",
+  "order": 3,
+  "day": 3,
+  "kind": "lesson",
+  "skill": "vocabulary",
+  "title": "Paraphrasing: the master skill",
+  "title_bn": "প্যারাফ্রেজিং: সব অংশের মূল দক্ষতা",
+  "estimated_minutes": 40,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": ["vocabulary"],
+  "blocks": [
+    {
+      "id": "what-it-is",
+      "kind": "rule",
+      "title": "Same meaning, new words",
+      "body_md": "To **paraphrase** is to say the same idea in different words **without changing the meaning**.\n\nIt matters in every paper:\n\n- **Listening and Reading**: the answer in the recording or text almost never uses the same words as the question.\n- **Writing**: your first sentence should paraphrase the question, not copy it.\n- **Speaking**: when you cannot find a word, you explain it another way.",
+      "body_bn": "অর্থ একই রেখে ভিন্ন শব্দে বলা — এটাই প্যারাফ্রেজিং।"
+    },
+    {
+      "id": "three-tools",
+      "kind": "rule",
+      "title": "Three tools",
+      "body_md": "1. **Synonyms**: swap a word for one with the same meaning. *increase* → *rise*; *problem* → *issue*; *many people* → *a large number of people*.\n2. **Word form**: change the type of word. *decide* (verb) → *decision* (noun); *quickly* → *quick*; *popular* → *popularity*.\n3. **Sentence structure**: rearrange the sentence. *Pollution affects health* → *Health is affected by pollution*.\n\nThe best paraphrases use **two or three tools together**.",
+      "body_bn": "তিনটি উপায়: সমার্থক শব্দ, শব্দের রূপ বদলানো, বাক্যের গঠন বদলানো।"
+    },
+    {
+      "id": "full-example",
+      "kind": "example",
+      "title": "All three tools at once",
+      "body_md": "**Original:** *Many students find it difficult to manage their time.*\n\n**Paraphrase:** *Time management is a challenge for a large number of students.*\n\n- synonym: *many students* → *a large number of students*; *difficult* → *a challenge*\n- word form: *manage* (verb) → *management* (noun)\n- structure: the sentence now starts with the topic, *time management*"
+    },
+    {
+      "id": "keep-these",
+      "kind": "tip",
+      "title": "What you should NOT change",
+      "body_md": "Keep **names, numbers, dates and technical words** as they are. *Dhaka*, *2019*, *carbon dioxide* and *the internet* have no natural synonyms, and changing them changes the meaning.\n\nAlso keep the **strength** of the idea: *some* is not *all*; *may* is not *will*."
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Two traps",
+      "body_md": "- **Changing the meaning**: *Some people prefer working from home* is NOT *Everyone prefers working from home*.\n- **Changing one word only**: *Online shopping has become very popular* → *Online shopping has become very common* is too close. Examiners see this as copying."
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Directions to Farmgate, two ways",
+      "blocks": [
+        {
+          "id": "rafi-directions",
+          "kind": "example",
+          "title": "Rafi explains the same route twice",
+          "body_md": "Rafi's cousin is visiting. Rafi says: *'Take the metro from Agargaon and get off two stops later at Farmgate.'*\n\nHis cousin looks confused, so Rafi says it another way: *'Get on the train at Agargaon station. Farmgate is the second station after that, so get off there.'*\n\nSame route, same destination, new words. That is paraphrasing. The station names stay the same, because you cannot change a name."
+        },
+        {
+          "id": "rafi-tools",
+          "kind": "rule",
+          "title": "Which tools did Rafi use?",
+          "body_md": "- synonym: *take the metro* → *get on the train*\n- structure: *get off two stops later at Farmgate* → *Farmgate is the second station after that*\n- kept the same: *Agargaon*, *Farmgate* (names)\n\nIn the exam you do exactly this: same meaning, new words, names kept.",
+          "body_bn": "নাম ও সংখ্যা একই থাকে, বাকিটা নতুন শব্দে বলা হয়।"
+        },
+        {
+          "id": "rafi-exam",
+          "kind": "tip",
+          "title": "Why this matters in Listening",
+          "body_md": "If a Listening question says *'How many stations does Rafi's cousin travel?'*, the recording will probably not say *stations*. It might say *stops*. Your ear must be ready for the paraphrase."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Bad paraphrase vs good paraphrase",
+      "blocks": [
+        {
+          "id": "bad-meaning",
+          "kind": "mistake",
+          "title": "Wrong: the meaning changed",
+          "body_md": "Original: *Some people think children should start school at five.*\n\nBad: *People think children must start school at five.* (*some* became everyone, and *should* became *must*)\n\nGood: *Certain people believe that five is the right age for children to begin school.*"
+        },
+        {
+          "id": "bad-one-word",
+          "kind": "mistake",
+          "title": "Wrong: only one word changed",
+          "body_md": "Original: *The government should spend more on public transport.*\n\nBad: *The government should spend more on public transportation.* (almost a copy)\n\nGood: *Public transport deserves greater investment from the government.* (synonyms + new structure)"
+        },
+        {
+          "id": "bad-wrong-synonym",
+          "kind": "rule",
+          "title": "Wrong: a synonym that does not fit",
+          "body_md": "Original: *The number of cars has risen.*\n\nBad: *The number of cars has raised.* (*raise* needs an object: you raise **something**)\n\nGood: *The number of cars has increased.* A synonym must fit the grammar of the sentence, not just the dictionary.",
+          "body_bn": "সমার্থক শব্দটি বাক্যের ব্যাকরণের সাথে মিলতে হবে।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Paraphrase a sentence using synonyms, word forms and sentence structure",
+      "Spot a paraphrase that changes the meaning",
+      "Paraphrase an exam question for your first sentence"
+    ],
+    "warmup": {
+      "prompt": "Say this in different words, out loud: 'Dhaka has a lot of traffic.'",
+      "options": [],
+      "reveal": "Some good answers: 'Traffic in Dhaka is very heavy.' 'Dhaka's roads are extremely congested.' 'There are huge traffic jams in Dhaka.' Notice that Dhaka stayed the same: names do not change."
+    },
+    "worked_example": {
+      "title": "Paraphrasing a Writing question, step by step",
+      "task": "Question: 'Some people think that children should learn a foreign language at primary school.' Write your first sentence.",
+      "model": "It is sometimes argued that young pupils ought to start studying another language in their first years of education.",
+      "notes": [
+        "'Some people think' → 'It is sometimes argued' (new structure).",
+        "'children ... at primary school' → 'young pupils ... in their first years of education' (synonyms).",
+        "'learn a foreign language' → 'start studying another language' (synonyms).",
+        "The meaning did not change: still 'some people', still 'should', still primary age."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Paraphrase with a word form change: 'Prices increased sharply.'",
+        "hint": "Turn the verb 'increased' into a noun: 'There was a ...'",
+        "answer": "There was a sharp increase in prices."
+      },
+      {
+        "prompt": "Paraphrase with a structure change: 'Many people use smartphones every day.'",
+        "hint": "Start with 'Smartphones are ...'",
+        "answer": "Smartphones are used every day by a large number of people."
+      },
+      {
+        "prompt": "What must NOT change in: 'In 2020, 40% of students in Khulna studied online.'?",
+        "hint": "Look for names and numbers.",
+        "answer": "'2020', '40%' and 'Khulna' stay the same. You can change 'students' (learners) and 'studied online' (took classes on the internet)."
+      }
+    ],
+    "flashcards": [
+      {"front": "paraphrase", "back": "To say the same idea in different words, keeping the meaning.", "bn": "অর্থ ঠিক রেখে ভিন্ন শব্দে বলা"},
+      {"front": "synonym", "back": "A word with the same meaning: rise / increase, issue / problem.", "bn": "সমার্থক শব্দ"},
+      {"front": "word form", "back": "The type of word: decide (verb), decision (noun), decisive (adjective).", "bn": "শব্দের রূপ"},
+      {"front": "a large number of", "back": "Means 'many'. Use with countable nouns: a large number of students.", "bn": "অনেক (গণনাযোগ্য)"},
+      {"front": "a challenge", "back": "Something difficult to do. 'X is a challenge for Y' = 'Y finds X difficult'.", "bn": "চ্যালেঞ্জ, কঠিন কাজ"}
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Paraphrase both exam questions in one sentence each. 1) 'Many young people today spend too much time on social media.' 2) 'Governments should invest more money in public hospitals.'",
+      "min_words": 25,
+      "checklist": [
+        "The meaning is the same as the original",
+        "You used at least two of the three tools",
+        "You did not copy more than three words in a row",
+        "Names and numbers (if any) stayed the same"
+      ],
+      "model_answer": "1) A large number of today's young people devote an excessive amount of time to social networking sites. 2) Public hospitals deserve greater financial investment from the state.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Paraphrase = same meaning, new words. Tools: synonyms, word form, sentence structure. Keep names, numbers and the strength of the idea (some is not all).",
+      "rule_bn": "অর্থ একই, শব্দ নতুন। নাম, সংখ্যা ও ধারণার মাত্রা (কিছু ≠ সব) বদলাবেন না।"
+    },
+    "hook": "Tomorrow in Listening: you will hear answers that never use the question's words. Today's skill is your key."
+  },
+  "question_groups": [
+    {
+      "id": "faithful-paraphrase",
+      "type": "mcq",
+      "skill_tag": "choosing a paraphrase",
+      "variants": [
+        {"id": "a", "stem": "Original: 'More young people are moving to cities to find work.' Which paraphrase keeps the meaning?", "options": ["A growing number of young adults are relocating to urban areas for jobs.", "All young people now live in cities.", "Young people are leaving their jobs in cities.", "Cities are moving young people to find work."], "answer": "A growing number of young adults are relocating to urban areas for jobs.", "explanation": "'More young people' = 'a growing number of young adults'; 'moving to cities' = 'relocating to urban areas'; 'find work' = 'for jobs'."},
+        {"id": "b", "stem": "Original: 'The government should spend more money on public transport.' Which paraphrase keeps the meaning?", "options": ["Public transport deserves greater funding from the government.", "The government spends too much on public transport.", "People should use public transport more often.", "Public transport should be free for everyone."], "answer": "Public transport deserves greater funding from the government.", "explanation": "'Spend more money on' = 'greater funding for'. The others change the meaning."},
+        {"id": "c", "stem": "Original: 'Many students find it difficult to manage their time.' Which paraphrase keeps the meaning?", "options": ["Time management is a challenge for a large number of students.", "Students never have enough time to study.", "Many teachers find time management difficult.", "Managing money is hard for students."], "answer": "Time management is a challenge for a large number of students.", "explanation": "'Find it difficult to manage their time' = 'time management is a challenge'."}
+      ]
+    },
+    {
+      "id": "word-forms",
+      "type": "fill",
+      "skill_tag": "word forms",
+      "variants": [
+        {"id": "a", "stem": "decide (verb) → ___ (noun)", "answer": "decision", "explanation": "decide → decision: 'They decided quickly' → 'They made a quick decision'."},
+        {"id": "b", "stem": "grow (verb) → ___ (noun)", "answer": "growth", "explanation": "grow → growth: 'The economy grew' → 'There was economic growth'."},
+        {"id": "c", "stem": "popular (adjective) → ___ (noun)", "answer": "popularity", "explanation": "popular → popularity: 'It is very popular' → 'Its popularity is high'."}
+      ]
+    },
+    {
+      "id": "which-tool",
+      "type": "mcq",
+      "skill_tag": "paraphrasing tools",
+      "variants": [
+        {"id": "a", "stem": "'Prices increased sharply' → 'Prices rose steeply.' Which tool is used?", "options": ["Synonyms", "Changing the word form", "Changing the sentence structure", "Adding an example"], "answer": "Synonyms", "explanation": "'increased' → 'rose' and 'sharply' → 'steeply' are synonyms. The structure is the same."},
+        {"id": "b", "stem": "'Pollution affects health' → 'Health is affected by pollution.' Which tool is used?", "options": ["Synonyms", "Changing the word form", "Changing the sentence structure", "Adding an example"], "answer": "Changing the sentence structure", "explanation": "The words are the same; the sentence changed from active to passive."},
+        {"id": "c", "stem": "'They decided quickly' → 'They made a quick decision.' Which tool is used?", "options": ["Synonyms", "Changing the word form", "Adding new information", "Adding an example"], "answer": "Changing the word form", "explanation": "'decided' (verb) became 'decision' (noun) and 'quickly' (adverb) became 'quick' (adjective)."}
+      ]
+    },
+    {
+      "id": "spot-the-problem",
+      "type": "mcq",
+      "skill_tag": "paraphrase errors",
+      "variants": [
+        {"id": "a", "stem": "Original: 'Some people prefer to work from home.' Paraphrase: 'Everyone prefers working from home.' What is wrong?", "options": ["It changes the meaning", "It copies the original", "The grammar is wrong", "Nothing; it is a good paraphrase"], "answer": "It changes the meaning", "explanation": "'Some people' is not 'everyone'. The paraphrase makes the idea much stronger."},
+        {"id": "b", "stem": "Original: 'Online shopping has become very popular.' Paraphrase: 'Online shopping has become very common.' What is the problem?", "options": ["It changes the meaning", "It changes only one word, so it is too close to a copy", "The grammar is wrong", "Nothing; it is a strong paraphrase"], "answer": "It changes only one word, so it is too close to a copy", "explanation": "Only 'popular' changed. A strong paraphrase uses more than one tool."},
+        {"id": "c", "stem": "Original: 'Air pollution is a serious problem in Dhaka.' Paraphrase: 'Dhaka faces a serious issue with the quality of its air.' What is the problem?", "options": ["It changes the meaning", "It copies the original", "The grammar is wrong", "Nothing; it is a good paraphrase"], "answer": "Nothing; it is a good paraphrase", "explanation": "Same meaning, new structure, synonyms ('problem' → 'issue'), and the name 'Dhaka' is kept."}
+      ]
+    },
+    {
+      "id": "best-synonym",
+      "type": "mcq",
+      "skill_tag": "synonyms in context",
+      "variants": [
+        {"id": "a", "stem": "'The number of cars has risen.' Which word can replace 'risen'?", "options": ["increased", "raised", "grown up", "lifted"], "answer": "increased", "explanation": "'Raised' needs an object, 'grown up' is for people, 'lifted' is physical. 'Increased' fits."},
+        {"id": "b", "stem": "'Traffic is a serious problem.' Which word can replace 'problem'?", "options": ["issue", "question", "trouble maker", "matter of fact"], "answer": "issue", "explanation": "'A serious issue' is a natural replacement for 'a serious problem'."},
+        {"id": "c", "stem": "Which phrase can replace 'many people'?", "options": ["a large number of people", "a large amount of people", "much people", "plenty people"], "answer": "a large number of people", "explanation": "'A large number of' is used with countable nouns like people. 'Amount' is for uncountable nouns."}
+      ]
+    }
+  ]
+}

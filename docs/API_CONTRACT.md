@@ -69,17 +69,10 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 - `GET /api/reliability/checkpoint/{user_id}/{session_key}` — Load checkpoint for dropped-connection resume
 - `DELETE /api/reliability/checkpoint/{user_id}/{session_key}` — Clear checkpoint
 
-## Content System & Owner Studio (`/studio`, `/api/studio`, `/api/content`)
-- `GET /studio` — Owner Content Studio web page
-- `POST /api/studio/login` — Owner login for Content Studio
-- `GET /api/studio/items` / `POST /api/studio/items` / `DELETE /api/studio/items/{kind}/{item_id}` — Content CRUD
-- `POST /api/studio/items/{kind}/{item_id}/ai-check` — Run structural Content Loop check
-- `GET /api/content/items` / `GET /api/content/items/{kind}/{item_id}` — Public student feed with honest `review_status` & `review_badge`
+## Owner sign-in (`/api/studio`)
+- `POST /api/studio/login` — Owner login; the token unlocks payment review and metrics (`require_studio_owner`). Course content is edited as JSON in `backend/content/courses/`
 
-## Course / Learn tab (`/api/course`) — v5
-- `GET /api/course/list` — Installed courses
-- `GET /api/course/{course_id}` — Chapters → topics with per-learner status (`new/learning/weak/mastered`) when logged in
-- `GET /api/course/{course_id}/next-up` — Adaptive "what next" (weak → due review → continue → new) with a plain-language reason (auth)
+## Course / IELTS journey (`/api/course`)
 - `GET /api/course/{course_id}/topics/{topic_id}` — Lesson blocks ordered by the learner's best teaching style + ONE rotated variant per question group (answers never sent)
 - `POST /api/course/answer` — Grade `mcq/tfng/ynng/fill`; records progress; returns correct answer + explanation. `speak/write` groups return 400 (they go to the AI examiner screens)
 - `POST /api/course/explain` — AI re-explanation (`simpler | example | why_wrong`), capped at 8/day per learner (auth)
@@ -91,7 +84,8 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 
 
 ## v6 additions
-- `GET /api/course/{course_id}/daily-plan` (auth) — today's 6-step loop with inferred completion
+- `GET /api/course/{course_id}/journey` (optional auth) — journey courses only: Parts/Chapters outline (all 90 days), written days with `done` / `locked`, `done_count`, `next_day`, `next_topic_id`, and the learner's notebook cards. Client: `ApiService.getJourney`
+- `GET /api/course/{course_id}/topics/{topic_id}` also returns `day`, `kind` (lesson | mixed | checkpoint) and `class_plan` (warm-up, worked example, guided steps, flashcards, produce task, notebook card, hook) for journey classes; listening variants carry `audio_script`. Journey days past `free_days` return **402** `{"detail": {"code": "pass_required", "message": ...}}` without an active IELTS Pass
 - `GET /api/progress/band-trend` (auth) — Speaking/Writing band estimates over time
 - `POST /api/reliability/events` (auth) — product events (allow-listed names only)
 - `GET /api/reliability/metrics` (studio owner) — D1/D7 retention and event counts

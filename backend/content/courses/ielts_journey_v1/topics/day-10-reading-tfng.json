@@ -1,0 +1,390 @@
+{
+  "id": "day-10-reading-tfng",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch02-accuracy-basics",
+  "order": 3,
+  "day": 10,
+  "kind": "lesson",
+  "skill": "reading",
+  "title": "Reading: True, False or Not Given",
+  "title_bn": "রিডিং: True, False নাকি Not Given",
+  "estimated_minutes": 40,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "three-answers",
+      "kind": "rule",
+      "title": "Three answers, three meanings",
+      "body_md": "You read a statement and compare it with the text:\n\n- **TRUE**: the text says the **same thing** (usually in other words).\n- **FALSE**: the text says the **opposite**. The statement and the text cannot both be right.\n- **NOT GIVEN**: the text **does not say**. You cannot tell from the text whether the statement is right or wrong.\n\nThe key question for FALSE vs NOT GIVEN: *does the text contradict it, or is it just silent?*",
+      "body_bn": "TRUE: পাঠ্যে একই কথা। FALSE: পাঠ্যে উল্টো কথা। NOT GIVEN: পাঠ্যে এ বিষয়ে কিছু বলা নেই।"
+    },
+    {
+      "id": "method",
+      "kind": "rule",
+      "title": "A four-step method",
+      "body_md": "1. Read the statement and underline its **key words**, especially names, numbers and strong words (*all*, *only*, *always*, *never*, *definitely*).\n2. **Scan** for the part of the text about the same thing (Day 5).\n3. Read that part **slowly** and compare it with the statement, one idea at a time.\n4. Decide: same meaning → TRUE; opposite → FALSE; no information → NOT GIVEN."
+    },
+    {
+      "id": "strong-words",
+      "kind": "mistake",
+      "title": "Watch the strong words",
+      "body_md": "Small words change everything:\n\n- Text: *The charity plans to expand, **but only if** it finds a sponsor.*\n- Statement: *The charity will **definitely** expand.* → **FALSE** (the text says it is uncertain)\n\nCheck *all / some*, *always / sometimes*, *will / may*, *only*, *never*."
+    },
+    {
+      "id": "no-knowledge",
+      "kind": "mistake",
+      "title": "Forget what you know",
+      "body_md": "Answer **only from the text**. If the statement is 'Bicycles are good exercise', you may know it is true, but if the text does not say it, the answer is **NOT GIVEN**."
+    },
+    {
+      "id": "order-tip",
+      "kind": "tip",
+      "title": "The questions follow the text",
+      "body_md": "TFNG statements come **in the same order** as the information in the text. If question 3 is in paragraph 2, question 4 is probably later in paragraph 2 or in paragraph 3. Use this to scan faster."
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Checking your friend's claims against the bank notice",
+      "blocks": [
+        {
+          "id": "bank-notice",
+          "kind": "example",
+          "title": "The notice on the door",
+          "body_md": "Your friend says three things about the local bank. The notice on the door says: *'Open Sunday to Thursday, 10 am to 4 pm. Closed on public holidays.'*\n\n1. *'The bank opens at ten.'* The notice says the same: **TRUE**.\n2. *'The bank is open on Fridays.'* The notice says Sunday to Thursday, which rules out Friday: **FALSE**.\n3. *'The bank has a cash machine outside.'* The notice says nothing about it: **NOT GIVEN**."
+        },
+        {
+          "id": "bank-lesson",
+          "kind": "rule",
+          "title": "What you did",
+          "body_md": "You did not use what you know about banks. You checked each claim against the notice only. That is exactly how TFNG works: the text is the only judge.",
+          "body_bn": "নিজের জ্ঞান নয়, শুধু পাঠ্যই বিচারক।"
+        },
+        {
+          "id": "bank-trap",
+          "kind": "mistake",
+          "title": "The trap you avoided",
+          "body_md": "Maybe you have seen a cash machine outside that bank. It does not matter. The notice does not mention it, so in the exam the answer would be NOT GIVEN."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "FALSE vs NOT GIVEN, side by side",
+      "blocks": [
+        {
+          "id": "false-case",
+          "kind": "rule",
+          "title": "FALSE: the text contradicts",
+          "body_md": "Text: *The nearest repair shop was in the district town.*\n\nStatement: *The repair shop was in the girls' village.* → **FALSE**. Both cannot be true: the shop was in the town, not the village."
+        },
+        {
+          "id": "ng-case",
+          "kind": "rule",
+          "title": "NOT GIVEN: the text is silent",
+          "body_md": "Text: *The girls arrived earlier and felt less tired in class.*\n\nStatement: *The girls' exam results improved.* → **NOT GIVEN**. Exam results are never mentioned. Maybe they improved, maybe not; the text does not tell us.",
+          "body_bn": "FALSE: পাঠ্যের সাথে সাংঘর্ষিক। NOT GIVEN: পাঠ্যে তথ্যই নেই।"
+        },
+        {
+          "id": "guess-case",
+          "kind": "mistake",
+          "title": "The common mistake",
+          "body_md": "Thinking *'Less tired girls probably do better in exams, so TRUE.'* That is your reasoning, not the text. If you have to add your own idea to make it true, it is NOT GIVEN."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Tell TRUE, FALSE and NOT GIVEN apart",
+      "Spot strong words that change the answer",
+      "Answer only from the text, not from general knowledge"
+    ],
+    "warmup": {
+      "prompt": "The text says: 'The shop opens at 9 am.' Statement: 'The shop closes at 6 pm.' TRUE, FALSE or NOT GIVEN?",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "reveal": "NOT GIVEN. The text tells us when the shop opens, but says nothing about when it closes."
+    },
+    "worked_example": {
+      "title": "Three statements, one paragraph",
+      "task": "Read the Pedal Forward text in the practice section. Decide: (1) 'Pedal Forward gave out 500 bicycles.' (2) 'The bicycles were made in Bangladesh.' (3) 'All the bicycles worked perfectly for the first six months.'",
+      "model": "(1) TRUE. (2) NOT GIVEN. (3) FALSE.",
+      "notes": [
+        "(1) Paragraph 1: 'gave 500 bicycles'. Same meaning: TRUE.",
+        "(2) The text never says where the bicycles were made: NOT GIVEN.",
+        "(3) Paragraph 3: 'about one in ten bicycles needed repairs'. That contradicts 'all worked perfectly': FALSE.",
+        "The strong word 'all' was the signal to check carefully."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Statement: 'Attendance in the bicycle group rose by 17 percentage points.' Find the numbers and decide.",
+        "hint": "Paragraph 2: from 71 to 88. Do the subtraction.",
+        "answer": "TRUE. 88 minus 71 is 17."
+      },
+      {
+        "prompt": "Statement: 'The charity was started by a former teacher.' What does the text say about who started it?",
+        "hint": "Scan for any person who started the charity.",
+        "answer": "Nothing, so the answer is NOT GIVEN."
+      },
+      {
+        "prompt": "Statement: 'Pedal Forward has already found a company to pay for more bicycles.' Decide.",
+        "hint": "Read the last sentence carefully: 'only if it can find ...'",
+        "answer": "FALSE. The text says it still needs to find a company, which contradicts 'has already found'."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "TRUE",
+        "back": "The text says the same thing, usually in different words.",
+        "bn": "পাঠ্যে একই কথা"
+      },
+      {
+        "front": "FALSE",
+        "back": "The text says the opposite; both cannot be right.",
+        "bn": "পাঠ্যে উল্টো কথা"
+      },
+      {
+        "front": "NOT GIVEN",
+        "back": "The text does not say; you cannot know from the text.",
+        "bn": "পাঠ্যে তথ্য নেই"
+      },
+      {
+        "front": "contradict",
+        "back": "To say the opposite of something.",
+        "bn": "বিরোধিতা করা"
+      },
+      {
+        "front": "only if",
+        "back": "A condition: it happens just in that case, so it is not certain.",
+        "bn": "কেবল যদি"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "In one or two sentences each, explain your answers: (1) Why is 'The girls' exam results improved' NOT GIVEN? (2) Why is 'The charity will definitely expand' FALSE?",
+      "min_words": 30,
+      "checklist": [
+        "For (1), you said the text does not mention exam results",
+        "For (2), you pointed to 'only if' and explained the contradiction",
+        "You did not use your own knowledge as a reason"
+      ],
+      "model_answer": "(1) The text talks about attendance, arriving earlier and feeling less tired, but it never mentions exam results, so we cannot tell. (2) The text says the charity will expand only if it finds a company to pay, so expansion is uncertain, which contradicts 'definitely'.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "TRUE = same meaning. FALSE = the text says the opposite. NOT GIVEN = the text is silent. Check strong words (all, only, definitely) and never use your own knowledge.",
+      "rule_bn": "TRUE = একই অর্থ, FALSE = উল্টো, NOT GIVEN = তথ্য নেই। শক্ত শব্দগুলো (all, only) খেয়াল করুন।"
+    },
+    "hook": "Tomorrow in Writing: the paragraph that decides your Task 1 band, and how to write it in two sentences."
+  },
+  "question_groups": [
+    {
+      "id": "tfng-true",
+      "type": "tfng",
+      "skill_tag": "statements that match",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Pedal Forward gave out 500 bicycles.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "TRUE",
+          "explanation": "Paragraph 1: 'gave 500 bicycles to schoolgirls'."
+        },
+        {
+          "id": "b",
+          "stem": "Some girls had stopped going to school because the journey was too long.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "TRUE",
+          "explanation": "Paragraph 1: 'some stopped attending after primary level because the journey took too long'."
+        },
+        {
+          "id": "c",
+          "stem": "Attendance in the bicycle group rose by more than 15 percentage points.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "TRUE",
+          "explanation": "From 71 to 88 percent is a rise of 17 points."
+        }
+      ]
+    },
+    {
+      "id": "tfng-false",
+      "type": "tfng",
+      "skill_tag": "contradictions",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "All of the bicycles worked perfectly for the first six months.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "FALSE",
+          "explanation": "Paragraph 3: 'about one in ten bicycles needed repairs in the first six months'."
+        },
+        {
+          "id": "b",
+          "stem": "Attendance in the bicycle group fell during the first year.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "FALSE",
+          "explanation": "Paragraph 2: attendance rose from 71 to 88 percent."
+        },
+        {
+          "id": "c",
+          "stem": "The nearest repair shop was in the girls' own village.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "FALSE",
+          "explanation": "Paragraph 3: the nearest repair shop was in the district town."
+        }
+      ]
+    },
+    {
+      "id": "tfng-ng",
+      "type": "tfng",
+      "skill_tag": "missing information",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "The bicycles were made in Bangladesh.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "NOT GIVEN",
+          "explanation": "The text never says where the bicycles were made."
+        },
+        {
+          "id": "b",
+          "stem": "The girls' exam results improved.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "NOT GIVEN",
+          "explanation": "The text mentions attendance, arriving earlier and tiredness, but not exam results."
+        },
+        {
+          "id": "c",
+          "stem": "Pedal Forward was started by a former teacher.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "NOT GIVEN",
+          "explanation": "The text does not say who started the charity."
+        }
+      ]
+    },
+    {
+      "id": "tfng-strong-words",
+      "type": "tfng",
+      "skill_tag": "strong words",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "The charity will definitely expand the project to three more districts.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "FALSE",
+          "explanation": "It will expand 'only if it can find a company', so it is not definite."
+        },
+        {
+          "id": "b",
+          "stem": "The girls with bicycles said they felt less tired in class.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "TRUE",
+          "explanation": "Paragraph 2: they 'said they felt less tired in class'."
+        },
+        {
+          "id": "c",
+          "stem": "Older students were trained to fix punctures and brakes.",
+          "passage": "In 2018, a small charity called Pedal Forward gave 500 bicycles to schoolgirls in a district in northern Bangladesh. Before the project, many of the girls walked more than five kilometres to school, and some stopped attending after primary level because the journey took too long.\n\nA year later, the charity compared the bicycle group with girls from nearby villages who had not received bicycles. Attendance in the bicycle group had risen from 71 percent to 88 percent. The girls also arrived earlier and said they felt less tired in class.\n\nNot every result was positive. About one in ten bicycles needed repairs in the first six months, and the nearest repair shop was in the district town. In response, Pedal Forward trained two older students from each school to fix punctures and brakes.\n\nThe charity now plans to expand the project to three more districts, but only if it can find a company willing to pay for the bicycles.",
+          "answer": "TRUE",
+          "explanation": "Paragraph 3: the charity 'trained two older students from each school to fix punctures and brakes'."
+        }
+      ]
+    },
+    {
+      "id": "tfng-strategy",
+      "type": "mcq",
+      "skill_tag": "tfng method",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "The text says nothing at all about the statement's idea. What is the answer?",
+          "options": [
+            "NOT GIVEN",
+            "FALSE",
+            "TRUE",
+            "Skip the question"
+          ],
+          "answer": "NOT GIVEN",
+          "explanation": "If the text is silent, the answer is NOT GIVEN."
+        },
+        {
+          "id": "b",
+          "stem": "The text says the opposite of the statement. What is the answer?",
+          "options": [
+            "FALSE",
+            "NOT GIVEN",
+            "TRUE",
+            "It depends on your opinion"
+          ],
+          "answer": "FALSE",
+          "explanation": "A contradiction means FALSE."
+        },
+        {
+          "id": "c",
+          "stem": "Should you use your general knowledge to answer TFNG questions?",
+          "options": [
+            "No, answer only from the text",
+            "Yes, always",
+            "Only for science texts",
+            "Only if you are sure"
+          ],
+          "answer": "No, answer only from the text",
+          "explanation": "The text is the only judge, even if you know something different."
+        }
+      ]
+    },
+    {
+      "id": "tfng-vs-ynng",
+      "type": "mcq",
+      "skill_tag": "question families",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "TRUE / FALSE / NOT GIVEN questions check...",
+          "options": [
+            "facts and information in the text",
+            "the writer's opinions only",
+            "your own opinion",
+            "your grammar"
+          ],
+          "answer": "facts and information in the text",
+          "explanation": "TFNG is about factual information; YES/NO/NOT GIVEN is about the writer's views."
+        },
+        {
+          "id": "b",
+          "stem": "YES / NO / NOT GIVEN questions check...",
+          "options": [
+            "the writer's views or claims",
+            "only numbers",
+            "your own opinion",
+            "spelling"
+          ],
+          "answer": "the writer's views or claims",
+          "explanation": "YNNG asks whether a statement agrees with what the writer thinks."
+        },
+        {
+          "id": "c",
+          "stem": "A statement contains 'always' or 'only'. What should you do?",
+          "options": [
+            "Check carefully: it often makes the statement FALSE or NOT GIVEN",
+            "Ignore it",
+            "Choose TRUE",
+            "Skip the question"
+          ],
+          "answer": "Check carefully: it often makes the statement FALSE or NOT GIVEN",
+          "explanation": "Strong words are where the trap usually is."
+        }
+      ]
+    }
+  ]
+}

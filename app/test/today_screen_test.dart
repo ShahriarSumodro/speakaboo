@@ -56,7 +56,7 @@ void main() {
   });
 }
 
-// ---- widget test: the daily loop renders and locks steps ----
+// ---- widget tests: the home screen is the start of the IELTS journey ----
 Widget _todayApp(MockClient client) {
   final api = ApiService(baseUrl: 'http://localhost:8000', client: client, authToken: 'test-token');
   return MultiProvider(
@@ -68,53 +68,93 @@ Widget _todayApp(MockClient client) {
   );
 }
 
-Map<String, dynamic> _step(String id, String title, {bool done = false, bool locked = false, String target = 'learn'}) =>
-    {'id': id, 'title': title, 'detail': '$title detail', 'target': target, 'done': done, 'locked': locked};
+Map<String, dynamic> _day(int n, {bool done = false, bool locked = false}) => {
+      'day': n,
+      'topic_id': 'day-$n',
+      'title': 'Class $n title',
+      'kind': n % 7 == 0 ? 'checkpoint' : 'lesson',
+      'skill': 'strategy',
+      'minutes': 35,
+      'chapter_id': n <= 7 ? 'ch01' : 'ch02',
+      'chapter_title': n <= 7 ? 'Chapter 1: Know the exam' : 'Chapter 2: Accuracy basics',
+      'done': done,
+      'locked': locked,
+      'notebook': done ? {'rule': 'Rule card $n', 'rule_bn': ''} : null,
+    };
 
-void todayWidgetTests() {
-  testWidgets('Today shows the six-step loop with progress and a locked Fix step', (tester) async {
-    SharedPreferences.setMockInitialValues({});
-    final client = MockClient((request) async {
+Map<String, dynamic> _journey({required List<Map<String, dynamic>> days, required int? nextDay, String? nextTopic}) => {
+      'course_id': 'ielts_journey_v1',
+      'title': 'Your IELTS Journey',
+      'total_days': 90,
+      'free_days': 14,
+      'has_pass': false,
+      'parts': [
+        {
+          'number': 1,
+          'title': 'Foundations',
+          'chapters': [
+            {'id': 'ch01', 'title': 'Know the exam', 'first_day': 1, 'last_day': 7},
+            {'id': 'ch02', 'title': 'Accuracy basics', 'first_day': 8, 'last_day': 14},
+          ],
+        },
+        {
+          'number': 2,
+          'title': 'Accuracy',
+          'chapters': [
+            {'id': 'ch03', 'title': 'Details that score', 'first_day': 15, 'last_day': 21},
+          ],
+        },
+      ],
+      'days': days,
+      'done_count': days.where((d) => d['done'] == true).length,
+      'next_day': nextDay,
+      'next_topic_id': nextTopic,
+    };
+
+MockClient _clientFor(Map<String, dynamic> journey) => MockClient((request) async {
       final path = request.url.path;
-      if (path == '/api/course/list') {
-        return http.Response(jsonEncode({'courses': [{'id': 'c1'}]}), 200);
-      }
-      if (path == '/api/course/c1/daily-plan') {
-        return http.Response(
-          jsonEncode({
-            'date': '2026-12-08',
-            'steps': [
-              _step('recall', 'Recall', done: true, target: 'vocabulary'),
-              _step('learn', 'Learn', target: 'topic:t1'),
-              _step('practise', 'Practise', target: 'topic:t1'),
-              _step('produce', 'Speak', target: 'speaking'),
-              _step('fix', 'Fix it', locked: true, target: 'speaking'),
-              _step('reflect', 'Reflect', locked: true, target: 'reflect'),
-            ],
-            'done_count': 1,
-            'total': 6,
-            'all_done': false,
-            'reason': 'Next topic in the course.',
-            'topic_id': 't1',
-          }),
-          200,
-        );
+      if (path == '/api/course/ielts_journey_v1/journey') {
+        return http.Response(jsonEncode(journey), 200);
       }
       return http.Response(jsonEncode({'detail': 'nope'}), 404);
     });
-    await tester.pumpWidget(_todayApp(client));
-    for (var i = 0; i < 6; i++) {
-      await tester.pump(const Duration(milliseconds: 100));
-    }
-    expect(find.text("TODAY'S PLAN"), findsOneWidget);
-    expect(find.text('1 of 6'), findsOneWidget);
-    expect(find.text('Recall'), findsOneWidget);
-    expect(find.byIcon(Icons.check_circle_rounded), findsOneWidget);
-    expect(find.byIcon(Icons.lock_outline_rounded), findsNWidgets(2));
 
-    await tester.tap(find.text('Fix it'));
-    await tester.pump();
-    expect(find.text('Finish the earlier steps first.'), findsOneWidget);
+Future<void> _settle(WidgetTester tester) async {
+  for (var i = 0; i < 6; i++) {
+    await tester.pump(const Duration(milliseconds: 100));
+  }
+}
+
+void todayWidgetTests() {
+  testWidgets('A new learner is invited to start the journey at Day 1', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final days = [for (var n = 1; n <= 14; n++) _day(n)];
+    await tester.pumpWidget(_todayApp(_clientFor(_journey(days: days, nextDay: 1, nextTopic: 'day-1'))));
+    await _settle(tester);
+    expect(find.text('Start your IELTS journey'), findsOneWidget);
+    expect(find.text('Start Day 1'), findsOneWidget);
+    expect(find.text('0/90'), findsOneWidget);
+    expect(find.text('Quick speaking check'), findsNothing);
+  });
+
+  testWidgets('A learner part-way through continues from the next day', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final days = [for (var n = 1; n <= 14; n++) _day(n, done: n == 1)];
+    await tester.pumpWidget(_todayApp(_clientFor(_journey(days: days, nextDay: 2, nextTopic: 'day-2'))));
+    await _settle(tester);
+    expect(find.text('DAY 2 OF 90'), findsOneWidget);
+    expect(find.text('Class 2 title'), findsOneWidget);
+    expect(find.text('Continue: Day 2'), findsOneWidget);
+    expect(find.text('Notebook (1)'), findsOneWidget);
+  });
+
+  testWidgets('Finishing Part 1 offers the IELTS Pass for Day 15', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final days = [for (var n = 1; n <= 14; n++) _day(n, done: true), _day(15, locked: true)];
+    await tester.pumpWidget(_todayApp(_clientFor(_journey(days: days, nextDay: 15, nextTopic: 'day-15'))));
+    await _settle(tester);
+    expect(find.text('PART 1 COMPLETE'), findsOneWidget);
+    expect(find.text('See the IELTS Pass'), findsOneWidget);
   });
 }
 

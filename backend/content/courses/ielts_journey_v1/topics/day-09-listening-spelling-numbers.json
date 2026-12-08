@@ -1,0 +1,218 @@
+{
+  "id": "day-09-listening-spelling-numbers",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch02-accuracy-basics",
+  "order": 2,
+  "day": 9,
+  "kind": "lesson",
+  "skill": "listening",
+  "title": "Listening: spelling, numbers and plurals",
+  "title_bn": "লিসেনিং: বানান, সংখ্যা ও বহুবচন",
+  "estimated_minutes": 35,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": ["grammar"],
+  "blocks": [
+    {
+      "id": "why-it-matters",
+      "kind": "rule",
+      "title": "The easiest marks to lose",
+      "body_md": "In Listening, **a misspelled answer is a wrong answer**, even if you understood everything. The same goes for a missing plural *s* or a wrong number.\n\nPart 1 is full of names, addresses, phone numbers, prices and dates. These are the most winnable marks in the whole test, so today we make them safe.",
+      "body_bn": "লিসেনিং-এ ভুল বানান মানে ভুল উত্তর, যদিও আপনি সঠিকটা বুঝেছিলেন।"
+    },
+    {
+      "id": "letters",
+      "kind": "rule",
+      "title": "Letters and spelling",
+      "body_md": "- Names are often **spelled letter by letter**: *C, H, O, W ...*\n- **Double letters** are said as *double*: *S, U, double N, Y* = **SUNNY**.\n- Confusing pairs: **A / E / I**, **B / P / V**, **G / J**, **M / N**. Practise saying the alphabet aloud.\n- British and American spellings are both accepted (*colour* / *color*). Capital letters do not matter."
+    },
+    {
+      "id": "numbers",
+      "kind": "rule",
+      "title": "Numbers",
+      "body_md": "- **thirTEEN** (13) has the stress at the end; **THIRty** (30) has it at the start. The same for 14/40, 15/50 and so on.\n- In phone numbers, **oh** = 0 and **double five** = 55.\n- Times: *a quarter to ten* = 9:45; *nineteen fifteen* = 19:15.\n- Money: *twelve fifty* = 12.50.\n- Dates: *the fifth of June* → **5 June** or **June 5**."
+    },
+    {
+      "id": "plurals",
+      "kind": "mistake",
+      "title": "Plurals and grammar",
+      "body_md": "Check the words around the gap:\n\n- *two ____* or *several ____* → plural: **forms**, **tickets**\n- *a ____* or *each ____* → singular: **calculator**\n\nIf the speaker says *bring your boots*, write **boots**, not *boot*."
+    },
+    {
+      "id": "spelling-list",
+      "kind": "tip",
+      "title": "Words that are often misspelled",
+      "body_md": "*accommodation*, *environment*, *government*, *library*, *February*, *Wednesday*, *restaurant*, *necessary*, *questionnaire*, *temperature*.\n\nWrite each one three times today. They appear in Listening every year."
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi registers for a course by phone",
+      "blocks": [
+        {
+          "id": "rafi-name",
+          "kind": "example",
+          "title": "Spelling his name",
+          "body_md": "The receptionist asks: *'Can you spell your surname?'* Rafi says: *'Chowdhury. C, H, O, W, D, H, U, R, Y.'* If she writes *Chowdhuri*, Rafi's certificate will have the wrong name. In IELTS, you are the receptionist: one wrong letter, and the mark is gone."
+        },
+        {
+          "id": "rafi-number",
+          "kind": "rule",
+          "title": "Giving his phone number",
+          "body_md": "Rafi says: *'Oh one seven one three, double five, two eight nine oh.'* The receptionist writes **01713 552890**: *oh* became 0, and *double five* became 55.",
+          "body_bn": "ফোন নম্বরে 'oh' মানে ০, 'double five' মানে ৫৫।"
+        },
+        {
+          "id": "rafi-fee",
+          "kind": "tip",
+          "title": "The fee: thirteen or thirty?",
+          "body_md": "The receptionist says the course is *thirTEEN hundred taka per month*. Rafi listens for the stress at the end of the number, so he knows it is 1,300, not 3,000."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Almost right vs right",
+      "blocks": [
+        {
+          "id": "numbers-contrast",
+          "kind": "mistake",
+          "title": "Numbers",
+          "body_md": "Hearing *fourteen* and writing **40**, or *fifty* and writing **15**. Both are wrong.\n\nRight: listen for the stress. Four**TEEN** (end) vs **FOR**ty (start)."
+        },
+        {
+          "id": "plural-contrast",
+          "kind": "mistake",
+          "title": "Plurals",
+          "body_md": "Gap: *Please bring two ____.* You hear *photos*. Writing **photo** is wrong.\n\nRight: *two* means plural, so write **photos**."
+        },
+        {
+          "id": "spelling-contrast",
+          "kind": "rule",
+          "title": "Spelling",
+          "body_md": "*accomodation*, *goverment*, *Wenesday* are all wrong.\n\nRight: **accommodation** (double c, double m), **government**, **Wednesday**. One missing letter costs the mark.",
+          "body_bn": "একটি অক্ষর বাদ পড়লেই নম্বর চলে যায়।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Write names correctly when they are spelled letter by letter",
+      "Tell 13 from 30, and write phone numbers, prices and times correctly",
+      "Decide whether a gap needs a singular or a plural"
+    ],
+    "warmup": {
+      "prompt": "Say these out loud, then listen to yourself: 13 and 30. 15 and 50. Where is the stress in each?",
+      "options": [],
+      "reveal": "thirTEEN, THIRty; fifTEEN, FIFty. The '-teen' numbers are stressed at the end, and the '-ty' numbers at the start. That is how you hear the difference."
+    },
+    "worked_example": {
+      "title": "One form, five traps",
+      "task": "A caller says: 'My name's Farzana Islam, that's F, A, R, Z, A, N, A. I live at 17 Hill View Road. My number is oh one eight double one, four seven three, two oh six. I'd like two tickets for the fifth of June.'",
+      "model": "First name: Farzana. Address: 17 Hill View Road. Phone: 01811 473206. Number of tickets: 2. Date: 5 June.",
+      "notes": [
+        "The name was spelled, so copy the letters exactly.",
+        "'Seventeen' is stressed at the end: 17, not 70.",
+        "'Oh' = 0 and 'double one' = 11.",
+        "'Two tickets' is plural.",
+        "'The fifth of June' is written 5 June."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "You hear: 'S, U, double N, Y, B, R, double O, K.' Write the word.",
+        "hint": "'Double N' is NN and 'double O' is OO.",
+        "answer": "SUNNYBROOK"
+      },
+      {
+        "prompt": "You hear: 'The ticket costs twelve fifty.' Write the price in pounds.",
+        "hint": "The first number is pounds and the second is pence.",
+        "answer": "£12.50"
+      },
+      {
+        "prompt": "Gap: 'Each participant will receive a ____.' You hear: 'all participants get certificates'. Singular or plural?",
+        "hint": "Look at the word before the gap.",
+        "answer": "Singular: 'a certificate'. The gap's grammar decides, not the recording's."
+      }
+    ],
+    "flashcards": [
+      {"front": "double", "back": "Said before a repeated letter or number: 'double S' = SS, 'double five' = 55.", "bn": "পরপর দুবার"},
+      {"front": "oh", "back": "Zero in phone numbers and room numbers.", "bn": "শূন্য (০)"},
+      {"front": "thirteen / thirty", "back": "thirTEEN (stress at the end) = 13; THIRty (stress at the start) = 30.", "bn": "১৩ / ৩০"},
+      {"front": "accommodation", "back": "A place to live or stay. Double c, double m.", "bn": "থাকার জায়গা"},
+      {"front": "questionnaire", "back": "A list of written questions. Double n.", "bn": "প্রশ্নপত্র"}
+    ],
+    "produce": {
+      "mode": "speak",
+      "prompt": "Pretend you are booking a course by phone. Say your full name and spell your surname, give your street address, and say a phone number (real or invented) using 'oh' and 'double'.",
+      "target_seconds": 40,
+      "checklist": [
+        "You spelled your surname letter by letter",
+        "You said a street number clearly",
+        "You used 'oh' for 0 in the phone number",
+        "You used 'double' for a repeated digit"
+      ],
+      "model_answer": "My name is Nadia Rahman. That's R, A, H, M, A, N. I live at 22 Lake Circus, in Kalabagan. My phone number is oh one seven double one, three four five, oh eight two.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Spelling and grammar must be perfect: a wrong letter or missing 's' is a wrong answer. 'Double' = two of the same; 'oh' = 0; thirTEEN vs THIRty. Check the gap's grammar: a/each = singular, two/several = plural.",
+      "rule_bn": "ভুল বানান বা বাদ পড়া 's' মানে ভুল উত্তর। thirTEEN আর THIRty-র জোর আলাদা জায়গায়।"
+    },
+    "hook": "Tomorrow in Reading: True, False or Not Given, the question type most learners find confusing. You will find it logical."
+  },
+  "question_groups": [
+    {
+      "id": "spelled-names",
+      "type": "fill",
+      "skill_tag": "spelling names",
+      "variants": [
+        {"id": "a", "stem": "Listen. Surname: ____", "audio_script": "My surname is Chowdhury. That's C, H, O, W, D, H, U, R, Y.", "answer": "Chowdhury", "explanation": "Copy the letters exactly as they are spelled: C-H-O-W-D-H-U-R-Y."},
+        {"id": "b", "stem": "Listen. Address: 14 ____ Road", "audio_script": "I live at fourteen Lakeview Road. Lakeview is one word: L, A, K, E, V, I, E, W.", "answer": "Lakeview", "explanation": "The speaker spells it and says it is one word: Lakeview."},
+        {"id": "c", "stem": "Listen. Company name: ____", "audio_script": "The company is called Sunnybrook. That's S, U, double N, Y, B, R, double O, K.", "answer": "Sunnybrook", "explanation": "'Double N' and 'double O' give SUNNYBROOK."}
+      ]
+    },
+    {
+      "id": "numbers-codes",
+      "type": "fill",
+      "skill_tag": "numbers",
+      "variants": [
+        {"id": "a", "stem": "Listen. Phone number: ____", "audio_script": "You can reach me on five five oh, double two, nine one.", "answer": "5502291", "accepted": ["550 2291", "550-2291", "55 02291"], "explanation": "'Five five oh' = 550, 'double two' = 22, 'nine one' = 91."},
+        {"id": "b", "stem": "Listen. Booking reference: ____", "audio_script": "Your booking reference is K, seven, double three, oh, nine.", "answer": "K73309", "accepted": ["k 73309"], "explanation": "K, 7, 33 ('double three'), 0 ('oh'), 9."},
+        {"id": "c", "stem": "Listen. Price with the student discount: £____", "audio_script": "The full ticket is fifteen pounds, but with the student discount it's twelve fifty.", "answer": "12.50", "accepted": ["12.5"], "explanation": "Fifteen pounds is the full price; with the discount it is twelve fifty, £12.50."}
+      ]
+    },
+    {
+      "id": "teen-or-ty",
+      "type": "mcq",
+      "skill_tag": "-teen and -ty numbers",
+      "variants": [
+        {"id": "a", "stem": "Listen. How long is the course?", "audio_script": "The course lasts thirteen weeks, and it starts in September.", "options": ["13 weeks", "30 weeks", "3 weeks", "33 weeks"], "answer": "13 weeks", "explanation": "thirTEEN, with the stress at the end, is 13."},
+        {"id": "b", "stem": "Listen. How many seats are left?", "audio_script": "There are only fifty seats left for Saturday's show, so book soon.", "options": ["15", "50", "5", "55"], "answer": "50", "explanation": "FIFty, with the stress at the start, is 50."},
+        {"id": "c", "stem": "Listen. What time is the flight?", "audio_script": "Your flight to Chittagong leaves at nineteen fifteen from gate two.", "options": ["19:15", "9:50", "9:15", "19:50"], "answer": "19:15", "explanation": "'Nineteen fifteen' is 19:15, a quarter past seven in the evening."}
+      ]
+    },
+    {
+      "id": "singular-plural",
+      "type": "mcq",
+      "skill_tag": "plurals and spelling",
+      "variants": [
+        {"id": "a", "stem": "Gap: 'Please bring two ____ of identification.' You hear 'two forms of ID'. What do you write?", "options": ["form", "forms", "a form", "formes"], "answer": "forms", "explanation": "'Two' needs a plural: forms."},
+        {"id": "b", "stem": "Gap: 'Each student needs a ____.' You hear 'every student needs a calculator'. What do you write?", "options": ["calculator", "calculators", "the calculators", "calculater"], "answer": "calculator", "explanation": "'A' needs a singular, and the spelling must be correct: calculator."},
+        {"id": "c", "stem": "Which spelling is correct?", "options": ["accommodation", "accomodation", "acommodation", "accommadation"], "answer": "accommodation", "explanation": "Accommodation: double c, double m."}
+      ]
+    },
+    {
+      "id": "number-words",
+      "type": "mcq",
+      "skill_tag": "number words",
+      "variants": [
+        {"id": "a", "stem": "You hear 'the third of March'. How do you write it?", "options": ["3 March", "3th March", "March the 3st", "3 Marc"], "answer": "3 March", "explanation": "'The third of March' is written 3 March (or March 3)."},
+        {"id": "b", "stem": "In a phone number, you hear 'double seven'. What do you write?", "options": ["77", "27", "7", "707"], "answer": "77", "explanation": "'Double seven' means two sevens: 77."},
+        {"id": "c", "stem": "In a phone number, what does 'oh' mean?", "options": ["0", "The letter O only", "10", "Nothing; ignore it"], "answer": "0", "explanation": "In phone and room numbers, 'oh' means zero."}
+      ]
+    }
+  ]
+}

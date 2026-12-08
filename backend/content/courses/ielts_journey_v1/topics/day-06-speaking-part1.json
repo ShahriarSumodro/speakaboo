@@ -1,0 +1,219 @@
+{
+  "id": "day-06-speaking-part1",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch01-know-the-exam",
+  "order": 6,
+  "day": 6,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "Speaking Part 1: answer, reason, example",
+  "title_bn": "স্পিকিং পার্ট ১: উত্তর, কারণ, উদাহরণ",
+  "estimated_minutes": 40,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": ["coherence"],
+  "blocks": [
+    {
+      "id": "what-part1-is",
+      "kind": "rule",
+      "title": "What Part 1 is",
+      "body_md": "Part 1 lasts **4 to 5 minutes**. The examiner asks simple questions about familiar things: your home, work or studies, hobbies, food, weather, transport.\n\nThe questions are easy on purpose. The examiner wants to hear **how** you talk, not test what you know.",
+      "body_bn": "পার্ট ১ চার থেকে পাঁচ মিনিট, পরিচিত বিষয়ে সহজ প্রশ্ন। পরীক্ষক দেখেন আপনি কীভাবে কথা বলেন।"
+    },
+    {
+      "id": "are-formula",
+      "kind": "rule",
+      "title": "The A-R-E formula",
+      "body_md": "Give every answer three parts:\n\n1. **A**nswer: reply directly. *Yes, I do.* / *Mostly at home.*\n2. **R**eason: say why. *mainly because ...*\n3. **E**xample: add one real detail. *For example, last Friday I ...*\n\nThat makes 2 or 3 sentences, about 15 to 25 seconds. Enough to show your English, short enough to feel natural.",
+      "body_bn": "উত্তর দিন, কারণ বলুন, একটি উদাহরণ দিন: ২–৩ বাক্য।"
+    },
+    {
+      "id": "are-example",
+      "kind": "example",
+      "title": "A-R-E in action",
+      "body_md": "**Q: Do you like cooking?**\n\n*Yes, I really do* (A), *mainly because it helps me switch off after a long day* (R). *For example, on Fridays I usually make chicken biryani for my family, and it takes the whole afternoon* (E)."
+    },
+    {
+      "id": "useful-phrases",
+      "kind": "tip",
+      "title": "Phrases that carry you",
+      "body_md": "- Reason: *mainly because ...*, *the main reason is that ...*, *I suppose it's because ...*\n- Example: *for example ...*, *for instance ...*, *just last week ...*\n- Contrast: *having said that ...*, *although ...*\n- Thinking time: *That's an interesting question ...*, *Let me think ...* (use once, not every time)"
+    },
+    {
+      "id": "match-the-tense",
+      "kind": "mistake",
+      "title": "Answer in the question's tense",
+      "body_md": "- *Did you like school?* → *Yes, I **did** ...* (past)\n- *Would you like to live abroad?* → *Yes, I **would** ...* (imagined)\n- *How often do you ...?* → *I ... every day* (present habit)\n\nA wrong tense in your first three words is an easy mark to lose."
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tea break with Ms. Tania",
+      "blocks": [
+        {
+          "id": "tea-short",
+          "kind": "mistake",
+          "title": "The short answer",
+          "body_md": "Ms. Tania meets a new trainee at the office tea break. *'Do you live near the office?'* The trainee says, *'Yes.'* Silence. Tania tries again: *'Do you like the area?'* *'It's OK.'* The conversation dies, and Tania learns nothing about him."
+        },
+        {
+          "id": "tea-are",
+          "kind": "example",
+          "title": "The A-R-E answer",
+          "body_md": "Another trainee answers: *'Yes, I live in Mohammadpur, just fifteen minutes away* (A). *I chose it mainly because I can walk to work and skip the traffic* (R). *Actually, this morning I walked in and passed three jammed buses on the way!'* (E)\n\nTania laughs and asks a follow-up. That is exactly what the examiner hopes for: a real, easy conversation.",
+          "body_bn": "উত্তর, কারণ, উদাহরণ: কথোপকথন স্বাভাবিকভাবে এগিয়ে যায়।"
+        },
+        {
+          "id": "tea-lesson",
+          "kind": "tip",
+          "title": "The lesson",
+          "body_md": "The second trainee did not use difficult words. He answered, gave a reason and added one real detail. In Part 1, that is what fluent sounds like."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Too short, too long, just right",
+      "blocks": [
+        {
+          "id": "too-short",
+          "kind": "mistake",
+          "title": "Too short",
+          "body_md": "**Q: What do you do in your free time?** *'Watch TV.'*\n\nThe examiner has nothing to mark: no linking, no vocabulary, no grammar range."
+        },
+        {
+          "id": "too-long",
+          "kind": "mistake",
+          "title": "Too long, or memorised",
+          "body_md": "*'Free time is a very important concept in modern society, and there are many ways people around the world spend it, such as sports, reading, travelling ...'*\n\nIt does not answer about **you**, and it sounds like a speech from a book. Examiners are trained to notice memorised answers, and these do not show your real ability."
+        },
+        {
+          "id": "just-right",
+          "kind": "rule",
+          "title": "Just right",
+          "body_md": "*'Mostly I play cricket with my cousins, because it's the only time we all get together. Last Friday we played until it got too dark to see the ball.'*\n\nAnswer, reason, example: 3 sentences, about 20 seconds, all about you.",
+          "body_bn": "নিজের সম্পর্কে, ২–৩ বাক্যে, প্রায় ২০ সেকেন্ড।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Extend any Part 1 answer with a reason and an example",
+      "Answer in the same tense as the question",
+      "Use simple phrases to give reasons, examples and contrasts"
+    ],
+    "warmup": {
+      "prompt": "Answer out loud in one word: 'Do you like tea?' Now answer again, adding 'because ...'. Which answer would you rather listen to?",
+      "options": [],
+      "reveal": "The second one, almost always. One extra clause turns a dead end into a conversation. Today you add a third step: a real example."
+    },
+    "worked_example": {
+      "title": "Building an answer from one word",
+      "task": "Q: 'Do you prefer mornings or evenings?' Start from the one-word answer 'Evenings.'",
+      "model": "I'd say evenings, definitely. The main reason is that my mind feels slow until about ten in the morning, but by the evening I'm much more focused. For example, I do most of my IELTS practice after dinner, when the house is quiet.",
+      "notes": [
+        "A: 'I'd say evenings, definitely.' A direct answer first.",
+        "R: 'The main reason is that ...' A clear reason.",
+        "E: 'For example, I do most of my IELTS practice after dinner ...' A real detail from your life.",
+        "Simple words, natural linking, about 20 seconds."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Add a reason: 'Q: Do you like your hometown? A: Yes, I do ...'",
+        "hint": "Start with 'mainly because ...'",
+        "answer": "For example: 'Yes, I do, mainly because everyone knows each other, so it feels safe and friendly.'"
+      },
+      {
+        "prompt": "Add an example to: 'I enjoy reading, mainly because it helps me relax.'",
+        "hint": "Start with 'For example, ...' and mention a real book or time.",
+        "answer": "For example: 'For example, last month I finished a detective novel in two nights.'"
+      },
+      {
+        "prompt": "Fix the tense: 'Q: Did you play sports as a child? A: Yes, I play football every day.'",
+        "hint": "The question is about the past.",
+        "answer": "'Yes, I did. I played football almost every day after school.'"
+      }
+    ],
+    "flashcards": [
+      {"front": "A-R-E", "back": "Answer, Reason, Example: the shape of a good Part 1 answer.", "bn": "উত্তর-কারণ-উদাহরণ"},
+      {"front": "mainly because", "back": "Introduces your main reason. 'I like it, mainly because ...'", "bn": "মূলত কারণ"},
+      {"front": "for instance", "back": "Same as 'for example'. Introduces a detail.", "bn": "যেমন"},
+      {"front": "having said that", "back": "Introduces a contrast after a positive point. 'I love rain. Having said that, the traffic is terrible.'", "bn": "তবে, তা সত্ত্বেও"},
+      {"front": "switch off", "back": "To relax and stop thinking about work or problems.", "bn": "মন থেকে কাজ সরিয়ে বিশ্রাম নেওয়া"}
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part1",
+      "prompt": "Answer these three Part 1 questions, one after another: 1) Do you work or are you a student? 2) What do you like to do in your free time? 3) Do you prefer mornings or evenings? Why?",
+      "target_seconds": 75,
+      "checklist": [
+        "Each answer starts with a direct reply",
+        "Each answer gives a reason",
+        "At least two answers include a real example",
+        "You used the right tense for each question"
+      ],
+      "model_answer": "I'm a student at the moment. I'm in my final year of a BBA, mainly because I want to work in marketing later. In my free time I mostly play badminton with my neighbours, because it's quick and it's cheap. Just last night we played until ten. And I'd say I prefer evenings. My brain feels slow in the morning, but after dinner I'm much more focused, so that's when I study.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Speaking Part 1: Answer + Reason + Example, 2 to 3 sentences, about 20 seconds. Answer in the tense of the question. Talk about you, not people in general.",
+      "rule_bn": "উত্তর + কারণ + উদাহরণ, ২–৩ বাক্য। প্রশ্নের কাল (tense) অনুযায়ী উত্তর দিন।"
+    },
+    "hook": "Tomorrow is your first checkpoint: no new lesson, just proof of how much you already know."
+  },
+  "question_groups": [
+    {
+      "id": "best-answer",
+      "type": "mcq",
+      "skill_tag": "extending answers",
+      "variants": [
+        {"id": "a", "stem": "Q: 'Do you like cooking?' Which is the best Part 1 answer?", "options": ["Yes.", "Yes, I do, mainly because it relaxes me. For example, on Fridays I usually cook biryani for my family.", "Cooking is the process of preparing food using heat, and it has a long history in many cultures around the world.", "I like cooking, I like cooking very much, cooking is good."], "answer": "Yes, I do, mainly because it relaxes me. For example, on Fridays I usually cook biryani for my family.", "explanation": "It has an answer, a reason and a real example. The others are too short, too general or repetitive."},
+        {"id": "b", "stem": "Q: 'Do you work or are you a student?' Which is the best Part 1 answer?", "options": ["Student.", "I'm a student. I'm studying economics at Chittagong University, mainly because I'd like to work in a bank one day.", "Work and study are both important parts of life in modern society.", "I am a student, I am a student of economics, economics student."], "answer": "I'm a student. I'm studying economics at Chittagong University, mainly because I'd like to work in a bank one day.", "explanation": "A direct answer, a detail and a reason, about the speaker."},
+        {"id": "c", "stem": "Q: 'What do you usually do at weekends?' Which is the best Part 1 answer?", "options": ["Nothing special.", "Mostly I visit my grandparents in Gazipur, because they live alone. Last Saturday I helped my grandfather in his vegetable garden.", "Weekends are days of rest in many countries, and people spend them in different ways.", "Weekend I go, I go to grandparents, grandparents house."], "answer": "Mostly I visit my grandparents in Gazipur, because they live alone. Last Saturday I helped my grandfather in his vegetable garden.", "explanation": "Answer, reason and example, in natural, accurate English."}
+      ]
+    },
+    {
+      "id": "what-is-missing",
+      "type": "mcq",
+      "skill_tag": "answer structure",
+      "variants": [
+        {"id": "a", "stem": "Q: 'Do you like rain?' A: 'Yes, I love it. For example, I often sit on my balcony and watch it.' What is missing?", "options": ["The answer", "The reason", "The example", "Nothing"], "answer": "The reason", "explanation": "There is an answer and an example, but no 'because ...'."},
+        {"id": "b", "stem": "Q: 'Do you like rain?' A: 'Yes, I love it, because it makes the city feel calm.' What is missing?", "options": ["The answer", "The reason", "The example", "Nothing"], "answer": "The example", "explanation": "There is an answer and a reason, but no real detail or example."},
+        {"id": "c", "stem": "Q: 'Do you like rain?' A: 'Because the streets flood. Last July I had to walk to work through the water.' What is missing?", "options": ["The answer", "The reason", "The example", "Nothing"], "answer": "The answer", "explanation": "It never says yes or no. Start with a direct answer: 'Not really, because ...'."}
+      ]
+    },
+    {
+      "id": "match-tense",
+      "type": "mcq",
+      "skill_tag": "tenses in answers",
+      "variants": [
+        {"id": "a", "stem": "Q: 'Did you like school when you were a child?' Which start is correct?", "options": ["Yes, I did ...", "Yes, I do ...", "Yes, I will ...", "Yes, I am ..."], "answer": "Yes, I did ...", "explanation": "'Did you ...?' asks about the past, so answer with 'I did'."},
+        {"id": "b", "stem": "Q: 'Would you like to live in another country?' Which start is correct?", "options": ["Yes, I would ...", "Yes, I do ...", "Yes, I did ...", "Yes, I am ..."], "answer": "Yes, I would ...", "explanation": "'Would you like ...?' is about an imagined situation, so answer with 'I would'."},
+        {"id": "c", "stem": "Q: 'How often do you use public transport?' Which answer is correct?", "options": ["I use it almost every day.", "I used it almost every day.", "I will use it almost every day.", "I am use it almost every day."], "answer": "I use it almost every day.", "explanation": "'How often do you ...?' asks about a present habit, so use the present simple."}
+      ]
+    },
+    {
+      "id": "part1-rules",
+      "type": "mcq",
+      "skill_tag": "part 1 strategy",
+      "variants": [
+        {"id": "a", "stem": "How long should a typical Part 1 answer be?", "options": ["One word", "About two or three sentences", "Two full minutes", "As long as possible"], "answer": "About two or three sentences", "explanation": "About 15 to 25 seconds: long enough to show your English, short enough to stay natural."},
+        {"id": "b", "stem": "Why are memorised Part 1 answers a bad idea?", "options": ["They do not show your real speaking ability, so they do not help your score", "They are always too short", "Examiners are not allowed to listen to them", "They make the test longer"], "answer": "They do not show your real speaking ability, so they do not help your score", "explanation": "Examiners are trained to notice memorised speech. Your natural answers are what get marked."},
+        {"id": "c", "stem": "Q: 'Do you like gardening?' You know nothing about gardening. What is the best move?", "options": ["Say 'I don't know' and stop", "Answer honestly, give a reason and add a small detail", "Talk about a completely different topic", "Stay silent until the next question"], "answer": "Answer honestly, give a reason and add a small detail", "explanation": "'Not really, mainly because I live in a flat with no garden. My mother keeps a few plants on the balcony, though.' Honest answers are fine."}
+      ]
+    },
+    {
+      "id": "linking-phrases",
+      "type": "mcq",
+      "skill_tag": "linking phrases",
+      "variants": [
+        {"id": "a", "stem": "Which phrase introduces an example?", "options": ["For instance,", "However,", "In conclusion,", "On the other hand,"], "answer": "For instance,", "explanation": "'For instance' means 'for example'."},
+        {"id": "b", "stem": "Which phrase introduces a reason?", "options": ["The main reason is that", "For example,", "In conclusion,", "Having said that,"], "answer": "The main reason is that", "explanation": "'The main reason is that ...' gives the 'why'."},
+        {"id": "c", "stem": "Which phrase adds a contrast after a positive point?", "options": ["Having said that,", "For example,", "Because", "Firstly,"], "answer": "Having said that,", "explanation": "'I love rain. Having said that, the traffic is terrible.'"}
+      ]
+    }
+  ]
+}

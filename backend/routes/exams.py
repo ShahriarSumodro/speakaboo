@@ -7,7 +7,6 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 
 from backend.engine.auth_token import get_current_user_id, verify_user_access
-from backend.routes.studio import get_content_store
 from backend.engine.exams_and_progress import (
     build_my_mistakes,
     build_progress_analytics,
@@ -55,13 +54,12 @@ async def get_question_bank(
     query: Optional[str] = Query(default=None),
     limit: int = Query(default=120, ge=1, le=400),
 ):
-    """Filterable Question Bank across Listening, Reading, Writing, Speaking & Content Studio."""
+    """Filterable Question Bank across Listening, Reading, Writing and Speaking."""
     items = list_question_bank(
         skill=skill,
         exam_type=exam_type,
         question_type=question_type,
         query=query,
-        content_store=get_content_store(),
         limit=limit,
     )
     return {"count": len(items), "items": items}

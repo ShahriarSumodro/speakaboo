@@ -1,0 +1,408 @@
+{
+  "id": "day-11-writing-task1-overview",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch02-accuracy-basics",
+  "order": 4,
+  "day": 11,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Writing: the Task 1 overview",
+  "title_bn": "রাইটিং: টাস্ক ১-এর ওভারভিউ",
+  "estimated_minutes": 40,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task",
+    "coherence"
+  ],
+  "blocks": [
+    {
+      "id": "what-overview",
+      "kind": "rule",
+      "title": "The overview: the big picture in two sentences",
+      "body_md": "The **overview** tells the reader the **main features** of the data: the biggest trends, differences or changes. It has **no detailed numbers**.\n\nIt usually comes right after your introduction and starts with **Overall,**.\n\nExaminers look for it first. Without a clear overview, your Task 1 score is held down, often to about band 5 for the task, however good your grammar is.",
+      "body_bn": "ওভারভিউ: ডেটার মূল প্রবণতা দুই বাক্যে, নির্দিষ্ট সংখ্যা ছাড়া। এটি না থাকলে টাস্ক ১-এর স্কোর আটকে যায়।"
+    },
+    {
+      "id": "find-features",
+      "kind": "rule",
+      "title": "How to find the main features",
+      "body_md": "Before writing, ask four questions:\n\n1. **Direction**: what went up, what went down, what stayed stable?\n2. **Biggest and smallest**: which item was highest or lowest overall?\n3. **Biggest change**: which item changed the most?\n4. **Exceptions**: did anything move against the general pattern?\n\nPick the **two** most important answers. That is your overview."
+    },
+    {
+      "id": "overview-example",
+      "kind": "example",
+      "title": "An overview for the parks data",
+      "body_md": "Data: Park A rose from 20 to 50 thousand visitors; Park B fell from 40 to 30 thousand; Park C stayed at about 15 thousand.\n\n**Overview:** *Overall, Park A became much more popular over the period, while visitor numbers at Park B declined. Park C attracted the fewest visitors and remained stable throughout.*\n\nNo numbers, just the pattern."
+    },
+    {
+      "id": "trend-words",
+      "kind": "tip",
+      "title": "Words for the big picture",
+      "body_md": "- up: *rose, increased, grew, climbed*\n- down: *fell, decreased, declined, dropped*\n- no change: *remained stable, stayed steady, levelled off*\n- comparison: *the most / least popular*, *by far the highest*, *while*, *whereas*\n- time: *over the period*, *throughout*, *by the end of the period*"
+    },
+    {
+      "id": "overview-mistakes",
+      "kind": "mistake",
+      "title": "Three overview mistakes",
+      "body_md": "- **Numbers in the overview**: *Overall, Park A rose from 20 to 50 thousand* is a detail, not an overview.\n- **Opinion**: *Overall, Park A is the best park* is not in the data.\n- **No overview at all**: describing every number in order and never stepping back."
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Telling your family about rice prices",
+      "blocks": [
+        {
+          "id": "rice-detail",
+          "kind": "mistake",
+          "title": "Too much detail",
+          "body_md": "Your father asks how rice prices changed this year. You say: *'In January it was 62 taka, in February 63, in March 61, in April 65 ...'* By May, he has stopped listening."
+        },
+        {
+          "id": "rice-overview",
+          "kind": "rule",
+          "title": "The big picture",
+          "body_md": "Instead you say: *'Overall, prices went up during the year, especially after the monsoon, and fine rice rose much more than coarse rice.'*\n\nTwo sentences, no numbers, and your father understands everything important. That is an overview. If he wants the numbers, you give them next: that is the body paragraph.",
+          "body_bn": "আগে বড় চিত্র, তারপর বিস্তারিত।"
+        },
+        {
+          "id": "rice-exam",
+          "kind": "tip",
+          "title": "In the exam",
+          "body_md": "The examiner is your father. Give the big picture first (overview), then the key numbers (body paragraphs). Never make them dig through numbers to find the main point."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Weak overview vs strong overview",
+      "blocks": [
+        {
+          "id": "weak-numbers",
+          "kind": "mistake",
+          "title": "Weak: numbers instead of a pattern",
+          "body_md": "*Overall, 75% of 18-30 year olds used mobile banking in 2023, compared with 55% of 31-50 year olds and 20% of people over 50.*\n\nThis is detail. It belongs in the body."
+        },
+        {
+          "id": "weak-opinion",
+          "kind": "mistake",
+          "title": "Weak: an opinion",
+          "body_md": "*Overall, mobile banking is very useful and older people should learn it.*\n\nThe data does not say this. Task 1 never asks for your opinion."
+        },
+        {
+          "id": "strong",
+          "kind": "rule",
+          "title": "Strong: the pattern",
+          "body_md": "*Overall, mobile banking became more popular in every age group, and younger people used it the most throughout the period.*\n\nDirection (up everywhere) plus the biggest difference (young people highest). No numbers.",
+          "body_bn": "দিক (বেড়েছে) আর সবচেয়ে বড় পার্থক্য: এই দুটিই ওভারভিউ।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Find the two main features of a set of data",
+      "Write a two-sentence overview starting with 'Overall,'",
+      "Keep numbers and opinions out of the overview"
+    ],
+    "warmup": {
+      "prompt": "Look at the parks data in the practice section. In five words or fewer: what is the most important thing that happened?",
+      "options": [],
+      "reveal": "Something like: 'Park A grew a lot.' Spotting that in a few words is the first step of an overview."
+    },
+    "worked_example": {
+      "title": "From data to overview: the river routes",
+      "task": "Data: Route X (ferry) fell from 6.0 to 3.5 million passengers between 2012 and 2020. Route Y (bridge bus) rose from 1.0 to 6.5 million. Write the overview.",
+      "model": "Overall, the bridge bus route grew dramatically while the ferry route lost passengers, and by the end of the period the bus had overtaken the ferry as the more popular way to cross.",
+      "notes": [
+        "Direction: one route up, one down.",
+        "Biggest feature: the two routes swapped places, because the bus overtook the ferry.",
+        "No numbers, no opinion, and it starts with 'Overall'."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Mobile banking data: what is the direction of change for all three age groups?",
+        "hint": "Compare 2015 with 2023 for each group.",
+        "answer": "All three rose."
+      },
+      {
+        "prompt": "Mobile banking data: which group was highest in every year?",
+        "hint": "Look down each column.",
+        "answer": "18-30 year olds."
+      },
+      {
+        "prompt": "Combine the two answers into one overview sentence.",
+        "hint": "Start with 'Overall,' and use 'and' or 'while'.",
+        "answer": "Overall, mobile banking use grew in all age groups, and young adults were the biggest users throughout the period."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "overview",
+        "back": "1-2 sentences giving the main trends or differences, with no detailed numbers.",
+        "bn": "সামগ্রিক চিত্র"
+      },
+      {
+        "front": "trend",
+        "back": "The general direction of change: up, down or stable.",
+        "bn": "প্রবণতা"
+      },
+      {
+        "front": "remained stable",
+        "back": "Stayed about the same.",
+        "bn": "স্থির ছিল"
+      },
+      {
+        "front": "overtook",
+        "back": "Went past something to become higher (past of 'overtake').",
+        "bn": "ছাড়িয়ে গেল"
+      },
+      {
+        "front": "throughout the period",
+        "back": "During the whole time shown.",
+        "bn": "পুরো সময় জুড়ে"
+      },
+      {
+        "front": "declined",
+        "back": "Went down; decreased.",
+        "bn": "কমে গেছে"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write an overview (two sentences, starting with 'Overall,') for this data. Passengers on two river routes (millions): Route X (ferry) 2012 = 6.0, 2016 = 5.0, 2020 = 3.5; Route Y (bridge bus) 2012 = 1.0, 2016 = 3.0, 2020 = 6.5.",
+      "min_words": 25,
+      "checklist": [
+        "It starts with 'Overall,'",
+        "It gives the direction of both routes",
+        "It mentions the biggest feature (the bus overtook the ferry)",
+        "It contains no exact numbers and no opinion"
+      ],
+      "model_answer": "Overall, the number of people using the bridge bus rose sharply, while ferry passengers fell steadily. By the end of the period, the bus route had overtaken the ferry to become the more popular way to cross the river.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Task 1 overview: 1-2 sentences, start with 'Overall,', give the main direction(s) and the biggest difference or change. No numbers, no opinion. Without it, the task score is held down.",
+      "rule_bn": "ওভারভিউ: 'Overall,' দিয়ে শুরু, মূল প্রবণতা ও বড় পার্থক্য, কোনো সংখ্যা বা মতামত নয়।"
+    },
+    "hook": "Tomorrow in Speaking: you will talk for two full minutes, and it will be easier than you think."
+  },
+  "question_groups": [
+    {
+      "id": "best-overview",
+      "type": "mcq",
+      "skill_tag": "choosing an overview",
+      "variants": [
+        {
+          "id": "a",
+          "passage": "Visitors to three city parks (thousands per year)\nPark A: 2010 = 20 | 2015 = 35 | 2020 = 50\nPark B: 2010 = 40 | 2015 = 38 | 2020 = 30\nPark C: 2010 = 15 | 2015 = 16 | 2020 = 15",
+          "stem": "Which is the best overview of this data?",
+          "answer": "Overall, Park A grew much more popular, while Park B lost visitors and Park C stayed stable.",
+          "explanation": "It gives the direction of every park with no numbers.",
+          "options": [
+            "Overall, Park A grew much more popular, while Park B lost visitors and Park C stayed stable.",
+            "Overall, Park A had 20 thousand visitors in 2010 and 50 thousand in 2020.",
+            "Overall, Park A is the best park in the city.",
+            "The table shows the number of visitors to three parks."
+          ]
+        },
+        {
+          "id": "b",
+          "passage": "People using mobile banking, by age group (% of each group)\nAge 18-30: 2015 = 20% | 2019 = 50% | 2023 = 75%\nAge 31-50: 2015 = 10% | 2019 = 30% | 2023 = 55%\nAge 51+:   2015 = 2%  | 2019 = 8%  | 2023 = 20%",
+          "stem": "Which is the best overview of this data?",
+          "answer": "Overall, mobile banking use rose in every age group, and young adults used it the most throughout.",
+          "explanation": "Direction plus the biggest difference, no numbers.",
+          "options": [
+            "Overall, mobile banking use rose in every age group, and young adults used it the most throughout.",
+            "Overall, 75% of people aged 18-30 used mobile banking in 2023.",
+            "Overall, older people should learn mobile banking.",
+            "The table gives information about mobile banking."
+          ]
+        },
+        {
+          "id": "c",
+          "passage": "Passengers on two river routes (millions per year)\nRoute X (ferry): 2012 = 6.0 | 2016 = 5.0 | 2020 = 3.5\nRoute Y (bridge bus): 2012 = 1.0 | 2016 = 3.0 | 2020 = 6.5",
+          "stem": "Which is the best overview of this data?",
+          "answer": "Overall, bridge bus use grew sharply while ferry use fell, and the bus became the more popular route.",
+          "explanation": "It captures both directions and the overtaking, with no numbers.",
+          "options": [
+            "Overall, bridge bus use grew sharply while ferry use fell, and the bus became the more popular route.",
+            "Overall, the ferry carried 6.0 million passengers in 2012.",
+            "Overall, the bridge is better than the ferry.",
+            "The data shows passengers on two routes from 2012 to 2020."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "main-trend",
+      "type": "mcq",
+      "skill_tag": "reading the data",
+      "variants": [
+        {
+          "id": "a",
+          "passage": "Visitors to three city parks (thousands per year)\nPark A: 2010 = 20 | 2015 = 35 | 2020 = 50\nPark B: 2010 = 40 | 2015 = 38 | 2020 = 30\nPark C: 2010 = 15 | 2015 = 16 | 2020 = 15",
+          "stem": "What happened to Park B over the period?",
+          "answer": "It decreased",
+          "explanation": "Park B went from 40 to 30 thousand.",
+          "options": [
+            "It decreased",
+            "It increased",
+            "It stayed the same",
+            "It doubled"
+          ]
+        },
+        {
+          "id": "b",
+          "passage": "People using mobile banking, by age group (% of each group)\nAge 18-30: 2015 = 20% | 2019 = 50% | 2023 = 75%\nAge 31-50: 2015 = 10% | 2019 = 30% | 2023 = 55%\nAge 51+:   2015 = 2%  | 2019 = 8%  | 2023 = 20%",
+          "stem": "Which age group grew by the most percentage points between 2015 and 2023?",
+          "answer": "Age 18-30",
+          "explanation": "18-30 grew by 55 points, 31-50 by 45 and 51+ by 18.",
+          "options": [
+            "Age 18-30",
+            "Age 31-50",
+            "Age 51+",
+            "They all grew equally"
+          ]
+        },
+        {
+          "id": "c",
+          "passage": "Passengers on two river routes (millions per year)\nRoute X (ferry): 2012 = 6.0 | 2016 = 5.0 | 2020 = 3.5\nRoute Y (bridge bus): 2012 = 1.0 | 2016 = 3.0 | 2020 = 6.5",
+          "stem": "What is the most striking feature of this data?",
+          "answer": "The bus route overtook the ferry",
+          "explanation": "The bus went from far lower to higher than the ferry.",
+          "options": [
+            "The bus route overtook the ferry",
+            "The ferry stayed the most popular",
+            "Both routes fell",
+            "Both routes stayed stable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "overview-rules",
+      "type": "mcq",
+      "skill_tag": "overview rules",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Should an overview include exact numbers?",
+          "options": [
+            "No, it gives the big picture only",
+            "Yes, as many as possible",
+            "Only the largest number",
+            "Only percentages"
+          ],
+          "answer": "No, it gives the big picture only",
+          "explanation": "Numbers belong in the body paragraphs."
+        },
+        {
+          "id": "b",
+          "stem": "Which word often starts an overview?",
+          "options": [
+            "Overall,",
+            "Firstly,",
+            "In my opinion,",
+            "To sum up my feelings,"
+          ],
+          "answer": "Overall,",
+          "explanation": "'Overall,' signals the big picture."
+        },
+        {
+          "id": "c",
+          "stem": "What happens to your Task 1 score if there is no clear overview?",
+          "options": [
+            "The task score is held down, often to about band 5",
+            "Nothing changes",
+            "You get a higher grammar score",
+            "The answer is not marked"
+          ],
+          "answer": "The task score is held down, often to about band 5",
+          "explanation": "A clear overview is needed for the higher task bands."
+        }
+      ]
+    },
+    {
+      "id": "trend-vocab",
+      "type": "fill",
+      "skill_tag": "trend vocabulary",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Park B's visitors went down. Use a verb in the past tense that starts with 'd': 'Visitor numbers at Park B ______.'",
+          "answer": "decreased",
+          "accepted": [
+            "declined",
+            "dropped"
+          ],
+          "explanation": "decreased / declined / dropped all mean 'went down'."
+        },
+        {
+          "id": "b",
+          "stem": "Park C stayed about the same. Complete: 'Park C remained ______.' (ONE WORD)",
+          "answer": "stable",
+          "accepted": [
+            "steady",
+            "constant"
+          ],
+          "explanation": "'Remained stable' (or steady / constant) means no real change."
+        },
+        {
+          "id": "c",
+          "stem": "The general direction of change in data is called the ______. (ONE WORD)",
+          "answer": "trend",
+          "explanation": "A trend is the general direction: upward, downward or stable."
+        }
+      ]
+    },
+    {
+      "id": "not-for-overview",
+      "type": "mcq",
+      "skill_tag": "detail vs overview",
+      "variants": [
+        {
+          "id": "a",
+          "passage": "People using mobile banking, by age group (% of each group)\nAge 18-30: 2015 = 20% | 2019 = 50% | 2023 = 75%\nAge 31-50: 2015 = 10% | 2019 = 30% | 2023 = 55%\nAge 51+:   2015 = 2%  | 2019 = 8%  | 2023 = 20%",
+          "stem": "Which sentence is NOT suitable for an overview?",
+          "answer": "In 2023, 55% of people aged 31-50 used mobile banking.",
+          "explanation": "It is a specific detail with a number; it belongs in the body.",
+          "options": [
+            "Mobile banking grew in every age group.",
+            "The youngest group used it most throughout.",
+            "In 2023, 55% of people aged 31-50 used mobile banking.",
+            "Use rose most steeply among young adults."
+          ]
+        },
+        {
+          "id": "b",
+          "passage": "Visitors to three city parks (thousands per year)\nPark A: 2010 = 20 | 2015 = 35 | 2020 = 50\nPark B: 2010 = 40 | 2015 = 38 | 2020 = 30\nPark C: 2010 = 15 | 2015 = 16 | 2020 = 15",
+          "stem": "Which sentence is NOT suitable for an overview?",
+          "answer": "Park C had 16 thousand visitors in 2015.",
+          "explanation": "It is a single number; it belongs in the body.",
+          "options": [
+            "Park A became much more popular.",
+            "Park B lost visitors over the period.",
+            "Park C had 16 thousand visitors in 2015.",
+            "Park C remained the least visited park."
+          ]
+        },
+        {
+          "id": "c",
+          "passage": "Passengers on two river routes (millions per year)\nRoute X (ferry): 2012 = 6.0 | 2016 = 5.0 | 2020 = 3.5\nRoute Y (bridge bus): 2012 = 1.0 | 2016 = 3.0 | 2020 = 6.5",
+          "stem": "Which sentence is NOT suitable for an overview?",
+          "answer": "The government should build more bridges.",
+          "explanation": "It is an opinion. Task 1 does not ask for opinions.",
+          "options": [
+            "The bus route grew sharply.",
+            "Ferry use declined steadily.",
+            "The bus overtook the ferry.",
+            "The government should build more bridges."
+          ]
+        }
+      ]
+    }
+  ]
+}

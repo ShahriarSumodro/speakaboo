@@ -1,0 +1,213 @@
+{
+  "id": "day-04-listening-paraphrase",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch01-know-the-exam",
+  "order": 4,
+  "day": 4,
+  "kind": "lesson",
+  "skill": "listening",
+  "title": "Listening: catching the answer in other words",
+  "title_bn": "লিসেনিং: ভিন্ন শব্দে বলা উত্তর ধরা",
+  "estimated_minutes": 40,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": ["vocabulary"],
+  "blocks": [
+    {
+      "id": "predict",
+      "kind": "rule",
+      "title": "Step 1: predict before you listen",
+      "body_md": "You get a few seconds before each part. Use them to read the gaps and **predict the type of answer**:\n\n- *Phone number: ____* → a number\n- *The meeting is in the ____* → a place (a noun)\n- *Arrive by ____* → a time\n\nWhen you know what you are waiting for, your ear catches it faster.",
+      "body_bn": "শোনার আগে প্রতিটি ফাঁকা জায়গায় কী ধরনের উত্তর আসবে (সংখ্যা, নাম, জায়গা) তা অনুমান করুন।"
+    },
+    {
+      "id": "paraphrase-ear",
+      "kind": "rule",
+      "title": "Step 2: listen for the meaning, not the same words",
+      "body_md": "The question and the recording usually say the same thing **in different words**:\n\n- Question: *cost per month* → Recording: *students pay ... every month*\n- Question: *closes at* → Recording: *we shut at*\n- Question: *bring* → Recording: *carry from home*\n\nYesterday's paraphrasing skill is how you recognise the moment the answer arrives."
+    },
+    {
+      "id": "corrections",
+      "kind": "mistake",
+      "title": "Step 3: wait for corrections",
+      "body_md": "Speakers often give one answer and then **change it**. This is the most common trap in Part 1.\n\nListen for: *actually*, *sorry, I mean*, *it was ... but now*, *no, wait*, *we've changed it to*.\n\nThe **last** answer is usually the right one."
+    },
+    {
+      "id": "word-limits",
+      "kind": "tip",
+      "title": "Step 4: obey the word limit",
+      "body_md": "Instructions like **ONE WORD ONLY** or **NO MORE THAN TWO WORDS AND/OR A NUMBER** are strict. Even a correct answer is marked wrong if it has too many words.\n\n- NO MORE THAN TWO WORDS: *city centre* ✓, *the city centre* ✗\n- ONE WORD AND/OR A NUMBER: *15 May* ✓"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Nusrat's call from the clinic",
+      "blocks": [
+        {
+          "id": "nusrat-call",
+          "kind": "example",
+          "title": "A phone call in Dhanmondi",
+          "body_md": "Nusrat gets a call from her clinic in Dhanmondi: *'Your appointment was on Tuesday, but the doctor is away that day, so it's now on Thursday at half past ten.'*\n\nIf Nusrat writes **Tuesday** in her diary, she goes on the wrong day. She must wait for the **change**: *it was ... but ... so it's now*.",
+          "body_bn": "প্রথমে শোনা উত্তর নয়, পরিবর্তিত শেষ উত্তরটিই সঠিক।"
+        },
+        {
+          "id": "nusrat-paraphrase",
+          "kind": "rule",
+          "title": "Same meaning, different words",
+          "body_md": "Her diary says *Time:* but the caller says *half past ten*. Her diary says *Doctor:* and the caller says *Dr. Karim will see you*. The words are different, the meaning is the same. In IELTS the question sheet is Nusrat's diary, and the recording is the phone call."
+        },
+        {
+          "id": "nusrat-predict",
+          "kind": "tip",
+          "title": "Before the call",
+          "body_md": "If Nusrat had looked at her diary first (*Day: __ Time: __*), she would know to listen for a **day** and a **time**. That is predicting, and it is step 1 of every Listening part."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Weak listener vs strong listener",
+      "blocks": [
+        {
+          "id": "first-vs-final",
+          "kind": "mistake",
+          "title": "Writing the first thing you hear vs waiting",
+          "body_md": "**Weak:** hears *9 pm*, writes 9 pm, stops listening.\n\n**Strong:** hears *usually 9 pm*, notices *usually*, keeps listening, hears *but tonight it's 9:45*, writes **9:45**."
+        },
+        {
+          "id": "same-words",
+          "kind": "mistake",
+          "title": "Waiting for the question's words vs listening for meaning",
+          "body_md": "**Weak:** waits for the word *closes* and never hears it.\n\n**Strong:** knows *closes* might be *shuts*, *finishes* or *is open until*, and catches *we shut at eight*."
+        },
+        {
+          "id": "limit",
+          "kind": "rule",
+          "title": "Writing everything vs obeying the limit",
+          "body_md": "**Weak:** writes *the big main hall* for ONE WORD ONLY.\n\n**Strong:** writes **hall**. The word limit is part of the question.",
+          "body_bn": "শব্দসীমা মানা বাধ্যতামূলক।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Predict the type of answer before you listen",
+      "Recognise an answer said in different words",
+      "Catch the corrected answer, not the first one",
+      "Follow the word limit exactly"
+    ],
+    "warmup": {
+      "prompt": "Look at this gap: 'The library closes at ____ on Saturdays.' What kind of answer will you hear?",
+      "options": ["A time", "A name", "A colour"],
+      "reveal": "A time, like 6 pm or half past five. Knowing this before you listen means you only have to catch one thing."
+    },
+    "worked_example": {
+      "title": "One gap, three steps",
+      "task": "Gap: 'Tonight's bus to Cox's Bazar leaves at ____ pm.' The recording says: 'The bus usually leaves at nine, but tonight, because of road works, it will leave at a quarter to ten.'",
+      "model": "Answer: 9:45",
+      "notes": [
+        "Predict: a time.",
+        "Hear 'usually leaves at nine'. The word 'usually' warns you that this may not be tonight's time.",
+        "Hear 'but tonight ... a quarter to ten'. This is the correction.",
+        "Write it as a time: 9:45. The word limit allows a number."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Gap: 'Students must bring their own ____.' Which words in a recording might mean 'bring'?",
+        "hint": "Think of ways to say 'take something with you from home'.",
+        "answer": "carry, take along, have with you, come with, don't forget your ..."
+      },
+      {
+        "prompt": "You hear: 'The meeting is in room 12. Oh, sorry, room 21.' What do you write?",
+        "hint": "Which number came after 'sorry'?",
+        "answer": "21. 'Sorry' signals a correction."
+      },
+      {
+        "prompt": "Instruction: NO MORE THAN TWO WORDS. Is 'the front desk' allowed?",
+        "hint": "Count every word, including 'the'.",
+        "answer": "No, it is three words. Write 'front desk'."
+      }
+    ],
+    "flashcards": [
+      {"front": "predict", "back": "Guess what kind of answer is coming (number, name, place) before you listen.", "bn": "আগে থেকে অনুমান করা"},
+      {"front": "distractor", "back": "A wrong answer the speaker mentions to trick you, often corrected later.", "bn": "বিভ্রান্তিকর উত্তর"},
+      {"front": "correction signals", "back": "actually, sorry I mean, but now, no wait, we've changed it to", "bn": "সংশোধনের সংকেত"},
+      {"front": "half past ten", "back": "10:30", "bn": "সাড়ে দশটা"},
+      {"front": "a quarter to ten", "back": "9:45", "bn": "পৌনে দশটা"},
+      {"front": "word limit", "back": "The maximum number of words allowed in an answer, for example NO MORE THAN TWO WORDS.", "bn": "শব্দসীমা"}
+    ],
+    "produce": {
+      "mode": "speak",
+      "prompt": "Leave a 30-second voicemail for a friend to change a plan. Say the old plan, the new plan and the reason. Use one correction signal (actually, sorry, but now).",
+      "target_seconds": 30,
+      "checklist": [
+        "You said the old day or time",
+        "You used a correction signal",
+        "You said the new day or time clearly",
+        "You gave a reason"
+      ],
+      "model_answer": "Hi Tanvir, it's Rafi. We said we'd meet at the coffee shop on Friday at five, but actually I have a class then, so can we make it Saturday at four instead? Same place. Call me back if that doesn't work. Thanks!",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Listening: 1) predict the answer type, 2) listen for the meaning, not the same words, 3) wait for corrections (actually, sorry, but now), 4) obey the word limit.",
+      "rule_bn": "অনুমান করুন, অর্থ শুনুন, সংশোধনের জন্য অপেক্ষা করুন, শব্দসীমা মানুন।"
+    },
+    "hook": "Tomorrow in Reading: how to find an answer in a long text in two minutes, without reading every word."
+  },
+  "question_groups": [
+    {
+      "id": "catch-the-correction",
+      "type": "fill",
+      "skill_tag": "corrections",
+      "variants": [
+        {"id": "a", "stem": "Listen. New appointment day: ____ (ONE WORD)", "audio_script": "Hello, this is the Green Road Clinic calling for Ms. Nusrat Jahan. We need to move your appointment with Doctor Karim. It was on Tuesday, but the doctor is away that day, so it's now on Thursday at half past ten. Please arrive fifteen minutes early. Thank you.", "answer": "Thursday", "explanation": "The appointment 'was on Tuesday' but is 'now on Thursday'. The last day mentioned is the answer."},
+        {"id": "b", "stem": "Listen. The talk will now be in the main ____ (ONE WORD)", "audio_script": "Good afternoon everyone. A quick change to this evening's talk on study skills. We planned to use room twelve, but so many people have signed up that we've moved it to the main hall on the ground floor. It still starts at six.", "answer": "hall", "explanation": "Room twelve was the old plan; 'we've moved it to the main hall' is the correction."},
+        {"id": "c", "stem": "Listen. Tonight's bus leaves at ____ pm (Write a time.)", "audio_script": "Passengers for Cox's Bazar, please note. The night bus usually leaves at nine, but tonight, because of road works on the highway, it will leave at a quarter to ten. Please be at gate three by half past nine.", "answer": "9:45", "accepted": ["9.45", "945", "quarter to ten", "a quarter to ten", "nine forty-five", "nine forty five"], "explanation": "'Usually at nine' is the normal time; 'tonight ... a quarter to ten' is the answer. Half past nine is when to be at the gate, not when the bus leaves."}
+      ]
+    },
+    {
+      "id": "hear-the-paraphrase",
+      "type": "fill",
+      "skill_tag": "paraphrase in listening",
+      "variants": [
+        {"id": "a", "stem": "Listen. Course fee per month: ____ taka (Write a number.)", "audio_script": "Our spoken English course runs for three months. Students pay four thousand five hundred taka every month, and all the books are free. Classes are on Sundays and Wednesdays.", "answer": "4500", "accepted": ["4,500", "four thousand five hundred"], "explanation": "'Fee per month' is said as 'students pay ... every month'."},
+        {"id": "b", "stem": "Listen. On Fridays, the gym closes at ____ pm (Write a number.)", "audio_script": "The gym is open from six in the morning until ten at night, Saturday to Thursday. On Fridays we shut earlier, at eight in the evening, so the staff can clean the equipment.", "answer": "8", "accepted": ["eight", "8:00", "8.00"], "explanation": "'Closes' is said as 'we shut'. On Fridays: eight in the evening."},
+        {"id": "c", "stem": "Listen. Participants must bring their own ____ (ONE WORD)", "audio_script": "Welcome to the cooking workshop. We provide all the ingredients and the knives. The only thing you need to carry from home is an apron, so your clothes stay clean.", "answer": "apron", "accepted": ["aprons"], "explanation": "'Bring' is said as 'carry from home'."}
+      ]
+    },
+    {
+      "id": "predict-the-type",
+      "type": "mcq",
+      "skill_tag": "predicting answers",
+      "variants": [
+        {"id": "a", "stem": "Gap: 'Phone number: ________'. What type of answer do you expect?", "options": ["A number", "A person's name", "A place", "An adjective"], "answer": "A number", "explanation": "A phone number is a number, so you listen for digits."},
+        {"id": "b", "stem": "Gap: 'The library is next to the ________.' What type of answer do you expect?", "options": ["A noun, such as a place or building", "A verb", "A number", "An adverb"], "answer": "A noun, such as a place or building", "explanation": "After 'next to the' you need a noun, probably a place."},
+        {"id": "c", "stem": "Gap: 'The tour starts on ________ morning.' What type of answer do you expect?", "options": ["A day of the week", "A price", "A person's name", "A colour"], "answer": "A day of the week", "explanation": "'____ morning' needs a day, such as Monday or Sunday."}
+      ]
+    },
+    {
+      "id": "word-limit",
+      "type": "mcq",
+      "skill_tag": "word limits",
+      "variants": [
+        {"id": "a", "stem": "Instruction: NO MORE THAN TWO WORDS. Which answer is NOT allowed?", "options": ["city centre", "the city centre", "centre", "main square"], "answer": "the city centre", "explanation": "'The city centre' is three words. 'The' counts."},
+        {"id": "b", "stem": "Instruction: ONE WORD ONLY. You hear 'a beautiful old library'. The gap is 'The meeting is in the ____.' What do you write?", "options": ["library", "old library", "beautiful old library", "a library"], "answer": "library", "explanation": "Only one word is allowed, and 'library' completes the sentence."},
+        {"id": "c", "stem": "Instruction: ONE WORD AND/OR A NUMBER. Which answer is allowed?", "options": ["15 May", "on 15 May", "the fifteenth of May", "May the 15th please"], "answer": "15 May", "explanation": "'15 May' is one word plus a number. The others are too long."}
+      ]
+    },
+    {
+      "id": "listen-for-meaning",
+      "type": "fill",
+      "skill_tag": "listening for meaning",
+      "variants": [
+        {"id": "a", "stem": "Listen. Volunteers will help ____ people with their shopping. (ONE WORD)", "audio_script": "We're looking for volunteers who can help older residents in our area with their weekly shopping. It only takes one hour a week.", "answer": "older", "accepted": ["elderly", "old"], "explanation": "'People' in the question is 'residents' in the recording; the answer is 'older'."},
+        {"id": "b", "stem": "Listen. The museum is famous for its collection of ____ (ONE WORD)", "audio_script": "Most visitors come to our museum to see the boat collection. It is the largest in the country, with boats from every river district.", "answer": "boats", "accepted": ["boat"], "explanation": "'Famous for' is said as 'most visitors come to see'."},
+        {"id": "c", "stem": "Listen. Farhan can come to the meeting on ____ afternoon. (ONE WORD)", "audio_script": "Hi, it's Farhan. I can't make the meeting on Sunday because I've got an exam, but I could come on Monday afternoon if that works for everyone.", "answer": "Monday", "explanation": "Sunday is not possible; Monday afternoon is when he can come."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": "day-12-speaking-part2-story",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch02-accuracy-basics",
+  "order": 5,
+  "day": 12,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "Speaking Part 2: telling a two-minute story",
+  "title_bn": "স্পিকিং পার্ট ২: দুই মিনিটের গল্প বলা",
+  "estimated_minutes": 40,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": ["coherence"],
+  "blocks": [
+    {
+      "id": "what-part2-is",
+      "kind": "rule",
+      "title": "What Part 2 is",
+      "body_md": "The examiner gives you a **cue card** with a topic and 3 or 4 bullet points, plus paper and a pencil.\n\n- You get **1 minute to prepare** and can make notes.\n- Then you talk for **1 to 2 minutes** without help. The examiner stops you at 2 minutes; that is normal.\n- The examiner may ask one or two short questions at the end.\n\nThe bullets are your plan. The last one usually starts *and explain why ...*.",
+      "body_bn": "১ মিনিট প্রস্তুতি, তারপর ১–২ মিনিট একটানা বলা। কিউ কার্ডের পয়েন্টগুলোই আপনার পরিকল্পনা।"
+    },
+    {
+      "id": "story-frame",
+      "kind": "rule",
+      "title": "The story frame: four steps",
+      "body_md": "1. **Set the scene** (about 20 seconds): when, where, who.\n2. **What happened** (about 40 seconds): the events in order. Use past tenses: *we left, we were waiting, suddenly*.\n3. **How you felt** (about 20 seconds): emotions, and what you saw or heard.\n4. **Why it matters** (about 30 seconds): the *explain* bullet. What you learned, and why you still remember it.\n\nFour steps, about two minutes."
+    },
+    {
+      "id": "notes",
+      "kind": "example",
+      "title": "One minute of notes",
+      "body_md": "Cue card: *Describe a journey you remember well.*\n\nNotes (keywords only):\n\n*Eid 2022 · train Dhaka → Rajshahi · cousins · 3 hrs late · sang songs · met school friend · felt grown-up · first trip without parents*\n\nNo full sentences. Each keyword reminds you of a whole part of the story."
+    },
+    {
+      "id": "keep-going",
+      "kind": "tip",
+      "title": "If you run out of things to say",
+      "body_md": "Add detail instead of stopping:\n\n- the **senses**: *the platform smelled of tea and diesel*\n- a **comparison**: *it was nothing like flying*\n- a **small moment**: *my cousin fell asleep on my shoulder*\n- a **reflection**: *if I did it again, I would ...*\n\nThe examiner rewards keeping going, which is fluency."
+    },
+    {
+      "id": "part2-mistakes",
+      "kind": "mistake",
+      "title": "Three Part 2 mistakes",
+      "body_md": "- **Writing full sentences** in the preparation minute. You will not finish, and you will read instead of talk.\n- **Stopping after 40 seconds** with *That's all.*\n- **Mixing tenses**: *Last year I go to Rajshahi and I meet my friend.* A past story needs past tenses."
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi tells Professor Anika about his Eid journey",
+      "blocks": [
+        {
+          "id": "rafi-scene",
+          "kind": "example",
+          "title": "Setting the scene",
+          "body_md": "Professor Anika asks Rafi about a journey he remembers. He begins: *'This was during Eid two years ago. My cousins and I took the train from Dhaka to Rajshahi. It was the first time I had travelled without my parents.'* In 15 seconds she knows when, where and who."
+        },
+        {
+          "id": "rafi-events",
+          "kind": "rule",
+          "title": "The events, in order",
+          "body_md": "*'The train was three hours late, so we were waiting on the platform with hundreds of families. When it finally arrived, it was so crowded that we had to sit on our bags. Then, completely by chance, I saw my best friend from school in the same carriage.'*\n\nPast simple for the events (*arrived*, *saw*), past continuous for the background (*were waiting*), and sequence words (*when*, *then*).",
+          "body_bn": "ঘটনার জন্য past simple, পটভূমির জন্য past continuous।"
+        },
+        {
+          "id": "rafi-why",
+          "kind": "tip",
+          "title": "Why it matters",
+          "body_md": "*'I think I remember it so clearly because it was the first time I felt like an adult. Nobody was telling me what to do, and even the delay felt like an adventure.'*\n\nAnika nods. Two minutes have passed, and Rafi never ran out of things to say, because he followed the four steps."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "A list of facts vs a story",
+      "blocks": [
+        {
+          "id": "list-version",
+          "kind": "mistake",
+          "title": "The list (40 seconds, then silence)",
+          "body_md": "*'I went to Rajshahi. I went by train. I went with my cousins. It was Eid. It was good. That's all.'*\n\nIt answers the bullets, but it is a list: no events, no feelings, no reason. The examiner has nothing to reward, and there are 80 seconds of silence left."
+        },
+        {
+          "id": "story-version",
+          "kind": "rule",
+          "title": "The story (two full minutes)",
+          "body_md": "Same facts, told as a story: the scene (Eid, train, cousins), the events (the delay, the crowd, meeting a friend), the feelings (grown-up, excited) and the reason (first trip alone).\n\nThe four-step frame turns six facts into two minutes of natural speech.",
+          "body_bn": "একই তথ্য, কিন্তু গল্পের কাঠামোতে বললে সহজেই দুই মিনিট হয়।"
+        },
+        {
+          "id": "tense-version",
+          "kind": "mistake",
+          "title": "Present tense for a past story vs past tense",
+          "body_md": "**Wrong:** *Last year I go to Rajshahi and I meet my friend.*\n\n**Right:** *Last year I went to Rajshahi, and I met my friend there.*"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use the preparation minute to write keyword notes",
+      "Tell a two-minute story with the four-step frame",
+      "Use past tenses correctly in a story",
+      "Keep going by adding detail instead of stopping"
+    ],
+    "warmup": {
+      "prompt": "Think of a journey you remember. In 10 seconds, name three things about it: where, who, and one thing that happened.",
+      "options": [],
+      "reveal": "You just did the hardest part: choosing a real memory. Real memories are easier to talk about for two minutes than invented ones, because the details are already there."
+    },
+    "worked_example": {
+      "title": "From cue card to talk",
+      "task": "Cue card: 'Describe a time you helped someone. You should say: who you helped, what the problem was, what you did, and explain how you felt about it.'",
+      "model": "Notes: neighbour Mrs. Begum · 70 · phone broke, missed son's calls · took it to repair shop · set up WhatsApp video · she cried when she saw grandson · felt useful, proud. Talk (opening): 'I'd like to talk about the time I helped my neighbour, Mrs. Begum. She's about seventy and lives alone on the floor below us. Last winter her phone stopped working, and she couldn't talk to her son, who works in Dubai ...'",
+      "notes": [
+        "The notes follow the four bullets and fit in one minute.",
+        "The opening sets the scene: who, where, when.",
+        "The story will move through what happened, then feelings, then why it mattered: about two minutes."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Turn this into keyword notes: 'I went to Cox's Bazar with my university friends in December, and we watched the sunset on the beach.'",
+        "hint": "Keep only the words that carry the meaning.",
+        "answer": "Cox's Bazar · uni friends · December · sunset on beach"
+      },
+      {
+        "prompt": "Put the verbs in the past: 'We (wait) for the bus when it (start) to rain.'",
+        "hint": "The background action is past continuous; the sudden event is past simple.",
+        "answer": "We were waiting for the bus when it started to rain."
+      },
+      {
+        "prompt": "You have said everything after 70 seconds. Add one sentence of sensory detail about a market.",
+        "hint": "What could you smell, hear or see?",
+        "answer": "For example: 'The whole place smelled of fried onions, and the shopkeepers were shouting prices over each other.'"
+      }
+    ],
+    "flashcards": [
+      {"front": "cue card", "back": "The Part 2 card with a topic and bullet points.", "bn": "পার্ট ২-এর কার্ড"},
+      {"front": "set the scene", "back": "Say when, where and who at the start of a story.", "bn": "পটভূমি তৈরি করা"},
+      {"front": "completely by chance", "back": "Without planning; by luck.", "bn": "একেবারে কাকতালীয়ভাবে"},
+      {"front": "I'd like to talk about ...", "back": "A natural way to start your Part 2 talk.", "bn": "আমি ... নিয়ে বলতে চাই"},
+      {"front": "looking back", "back": "Thinking about the past now. 'Looking back, I realise ...'", "bn": "পেছনে ফিরে তাকালে"}
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part2",
+      "prompt": "Describe a journey you remember well. You should say: where you went, who you went with, what happened during the journey, and explain why you remember it.",
+      "prep_seconds": 60,
+      "target_seconds": 120,
+      "checklist": [
+        "You set the scene: when, where, who",
+        "You told the events in order, in past tenses",
+        "You said how you felt",
+        "You explained why you remember it",
+        "You kept talking for at least 90 seconds"
+      ],
+      "model_answer": "I'd like to talk about a train journey I took during Eid two years ago, from Dhaka to Rajshahi, with three of my cousins. It was the first time I had travelled without my parents, so I was really excited. The train was three hours late, so we were waiting on the platform with hundreds of families, drinking tea from paper cups. When it finally arrived, it was so crowded that we had to sit on our bags in the corridor. Then, completely by chance, I saw my best friend from school in the same carriage, and we spent the whole journey catching up and singing songs. I felt tired, but also strangely grown-up. Looking back, I think I remember it because it was my first real taste of independence. Nobody was telling me what to do, and even the delay felt like an adventure.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Speaking Part 2: 1 minute of keyword notes, then about 2 minutes: set the scene, what happened (past tenses), how you felt, why it matters. If you run out, add detail; never stop early.",
+      "rule_bn": "পটভূমি, ঘটনা, অনুভূতি, কেন গুরুত্বপূর্ণ: চার ধাপে দুই মিনিট। কথা ফুরালে বিস্তারিত যোগ করুন।"
+    },
+    "hook": "Tomorrow: one topic, all four skills, and the grammar that made today's story work."
+  },
+  "question_groups": [
+    {
+      "id": "part2-format",
+      "type": "mcq",
+      "skill_tag": "part 2 format",
+      "variants": [
+        {"id": "a", "stem": "How long should you aim to speak in Part 2?", "options": ["About 30 seconds", "Up to 2 minutes; the examiner will stop you", "5 minutes", "Exactly 1 minute"], "answer": "Up to 2 minutes; the examiner will stop you", "explanation": "Aim for the full 2 minutes. Being stopped is normal."},
+        {"id": "b", "stem": "What can you do during the 1-minute preparation?", "options": ["Make short notes on the paper", "Use your phone", "Ask the examiner for ideas", "Nothing; you must sit silently"], "answer": "Make short notes on the paper", "explanation": "You get paper and a pencil for notes."},
+        {"id": "c", "stem": "The last bullet on a cue card usually begins with...", "options": ["and explain why or how ...", "first of all ...", "in conclusion ...", "write a letter ..."], "answer": "and explain why or how ...", "explanation": "The 'explain' bullet asks for your reasons and reflection."}
+      ]
+    },
+    {
+      "id": "good-notes",
+      "type": "mcq",
+      "skill_tag": "preparation notes",
+      "variants": [
+        {"id": "a", "stem": "Cue card: 'Describe a journey you remember.' Which notes are best for one minute?", "options": ["Eid 2022 · train to Rajshahi · cousins · 3 hrs late · met school friend · felt grown-up", "A full paragraph describing the whole journey", "No notes; just start talking", "The first sentence written out perfectly"], "answer": "Eid 2022 · train to Rajshahi · cousins · 3 hrs late · met school friend · felt grown-up", "explanation": "Keywords are fast to write and cover every part of the story."},
+        {"id": "b", "stem": "Cue card: 'Describe a person who helped you.' Which notes are best?", "options": ["Uncle Kamal · maths tutor · Class 9 · failed test · extra Fridays · passed · patient · believed in me", "My uncle Kamal is a very kind person who helped me with maths when I was in Class 9.", "No notes", "Kamal"], "answer": "Uncle Kamal · maths tutor · Class 9 · failed test · extra Fridays · passed · patient · believed in me", "explanation": "Keywords, in story order, cover who, what happened, and why it mattered."},
+        {"id": "c", "stem": "Cue card: 'Describe a celebration you enjoyed.' Which notes are best?", "options": ["sister's wedding · Dec · Sylhet · 300 guests · danced · power cut · candles · whole family together", "Weddings in Bangladesh are very big and colourful.", "No notes", "A list of every guest's name"], "answer": "sister's wedding · Dec · Sylhet · 300 guests · danced · power cut · candles · whole family together", "explanation": "Specific keywords give you a real story to tell."}
+      ]
+    },
+    {
+      "id": "story-structure",
+      "type": "mcq",
+      "skill_tag": "story structure",
+      "variants": [
+        {"id": "a", "stem": "Which order makes the clearest Part 2 story?", "options": ["Set the scene → what happened → how you felt → why it matters", "Why it matters → how you felt → set the scene → what happened", "What happened → set the scene → why it matters → how you felt", "How you felt → why it matters → what happened → set the scene"], "answer": "Set the scene → what happened → how you felt → why it matters", "explanation": "The four-step frame follows the natural order of a story."},
+        {"id": "b", "stem": "You run out of things to say after 70 seconds. What is the best way to keep going?", "options": ["Describe what you saw, heard or felt in more detail", "Stop and wait for the examiner", "Start a different topic", "Read the cue card aloud again"], "answer": "Describe what you saw, heard or felt in more detail", "explanation": "Sensory detail and feelings extend your story naturally."},
+        {"id": "c", "stem": "The cue card asks about a past event. Which tenses will you mostly use?", "options": ["Past simple and past continuous", "Future tenses", "Present simple only", "Commands (imperatives)"], "answer": "Past simple and past continuous", "explanation": "Past simple for events, past continuous for background."}
+      ]
+    },
+    {
+      "id": "during-the-talk",
+      "type": "mcq",
+      "skill_tag": "fluency",
+      "variants": [
+        {"id": "a", "stem": "You finish after 50 seconds. What should you do?", "options": ["Add more: feelings, details, or what you learned", "Say 'That's all' and stop", "Ask the examiner a question", "Change the topic"], "answer": "Add more: feelings, details, or what you learned", "explanation": "Use the time: the examiner needs to hear you speak at length."},
+        {"id": "b", "stem": "The examiner stops you at 2 minutes in the middle of a sentence. Is that bad?", "options": ["No, it is normal and does not lose marks", "Yes, you lose a band", "You must finish your sentence anyway", "You must apologise"], "answer": "No, it is normal and does not lose marks", "explanation": "Examiners stop everyone at 2 minutes."},
+        {"id": "c", "stem": "You forget a word in the middle of your talk. What is the best move?", "options": ["Explain it another way and keep going", "Stop talking", "Switch to Bangla", "Say sorry several times"], "answer": "Explain it another way and keep going", "explanation": "Paraphrasing (Day 3) keeps you fluent."}
+      ]
+    },
+    {
+      "id": "past-forms",
+      "type": "fill",
+      "skill_tag": "past tense forms",
+      "variants": [
+        {"id": "a", "stem": "go → ______ (past simple)", "answer": "went", "explanation": "go → went (irregular)."},
+        {"id": "b", "stem": "take → ______ (past simple)", "answer": "took", "explanation": "take → took (irregular)."},
+        {"id": "c", "stem": "feel → ______ (past simple)", "answer": "felt", "explanation": "feel → felt (irregular)."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "id": "day-07-checkpoint-1",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch01-know-the-exam",
+  "order": 7,
+  "day": 7,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 1: Chapter 1 review",
+  "title_bn": "চেকপয়েন্ট ১: অধ্যায় ১-এর পুনরালোচনা",
+  "estimated_minutes": 25,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "how-it-works",
+      "kind": "rule",
+      "title": "How a checkpoint works",
+      "body_md": "No new lesson today. You answer questions about Days 1 to 6, **without looking back first**. Trying to remember is what makes learning stick, even when you get some wrong.\n\nAfter each answer you see the explanation. Anything you miss comes back in your recall questions later this week.",
+      "body_bn": "আজ নতুন পাঠ নেই। আগে না দেখে মনে করার চেষ্টা করুন; এভাবেই শেখা স্থায়ী হয়।"
+    },
+    {
+      "id": "chapter-summary",
+      "kind": "example",
+      "title": "Chapter 1 in six lines",
+      "body_md": "1. **The exam**: Listening, Reading, Writing in one sitting; Speaking separately. Academic for university, General Training for work and migration.\n2. **Scoring**: four bands averaged and rounded to the nearest half; Writing and Speaking have four criteria each.\n3. **Paraphrasing**: same meaning, new words, using synonyms, word forms and structure.\n4. **Listening**: predict, listen for meaning, wait for corrections, obey the word limit.\n5. **Reading**: skim for a paragraph map, scan for names, dates and numbers, then read the sentence slowly.\n6. **Speaking Part 1**: Answer, Reason, Example, in the question's tense."
+    },
+    {
+      "id": "how-to-use-results",
+      "kind": "tip",
+      "title": "What to do with your result",
+      "body_md": "- **8 or more groups right**: you are ready for Chapter 2.\n- **5 to 7**: re-read the notebook cards for the days you missed, then continue.\n- **Under 5**: repeat the class for your weakest day before moving on. There is no rush: this is your book."
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Recall the key ideas of Days 1 to 6 without notes",
+      "Find which day you need to review"
+    ],
+    "warmup": {
+      "prompt": "Before you start: without looking, list the four papers in the order you take them.",
+      "options": [],
+      "reveal": "Listening, Reading, Writing (one sitting), and Speaking (same day or up to a week before or after). If you got this, you already remember more than you think."
+    },
+    "flashcards": [
+      {
+        "front": "General Training",
+        "back": "The IELTS version for work and migration.",
+        "bn": "কাজ বা অভিবাসনের জন্য"
+      },
+      {
+        "front": "overall band",
+        "back": "The average of four bands, rounded to the nearest half band.",
+        "bn": "সামগ্রিক ব্যান্ড"
+      },
+      {
+        "front": "paraphrase",
+        "back": "Same meaning, new words.",
+        "bn": "ভিন্ন শব্দে একই অর্থ"
+      },
+      {
+        "front": "correction signals",
+        "back": "actually, sorry I mean, but now, no wait",
+        "bn": "সংশোধনের সংকেত"
+      },
+      {
+        "front": "skim / scan",
+        "back": "Skim = fast for the main idea. Scan = search for one detail.",
+        "bn": "স্কিম / স্ক্যান"
+      },
+      {
+        "front": "A-R-E",
+        "back": "Answer, Reason, Example.",
+        "bn": "উত্তর-কারণ-উদাহরণ"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Reflection: Which day this week felt easiest, and which felt hardest? Write one thing you will do differently next week.",
+      "min_words": 30,
+      "checklist": [
+        "You named your easiest day and said why",
+        "You named your hardest day and said why",
+        "You wrote one specific action for next week"
+      ],
+      "model_answer": "The easiest day was Day 6, because I already talk to people every day and the A-R-E idea made sense at once. The hardest was Day 4: I kept writing the first answer I heard. Next week I will wait for words like 'actually' before I write anything.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Chapter 1 complete. Remember first, then check: trying to recall without notes makes learning stick.",
+      "rule_bn": "অধ্যায় ১ সম্পূর্ণ। আগে মনে করার চেষ্টা, তারপর মিলিয়ে দেখা।"
+    },
+    "hook": "Tomorrow Chapter 2 begins: the two Writing tasks, and a first sentence that examiners notice."
+  },
+  "question_groups": [
+    {
+      "id": "cp-format",
+      "type": "mcq",
+      "skill_tag": "exam format (Day 1)",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "How many times do you hear each Listening recording?",
+          "options": [
+            "Once",
+            "Twice",
+            "Three times",
+            "As many times as you like"
+          ],
+          "answer": "Once",
+          "explanation": "Each recording plays once (Day 1)."
+        },
+        {
+          "id": "b",
+          "stem": "How long is the Reading paper?",
+          "options": [
+            "30 minutes",
+            "40 minutes",
+            "60 minutes",
+            "90 minutes"
+          ],
+          "answer": "60 minutes",
+          "explanation": "Reading is 60 minutes for 3 texts and 40 questions (Day 1)."
+        },
+        {
+          "id": "c",
+          "stem": "Which papers are taken together in one sitting?",
+          "options": [
+            "Listening, Reading and Writing",
+            "Reading, Writing and Speaking",
+            "Listening and Speaking",
+            "All four"
+          ],
+          "answer": "Listening, Reading and Writing",
+          "explanation": "Speaking is scheduled separately (Day 1)."
+        }
+      ]
+    },
+    {
+      "id": "cp-version",
+      "type": "mcq",
+      "skill_tag": "versions (Day 1)",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Arif needs IELTS for a PhD place at a university. Which version?",
+          "options": [
+            "Academic",
+            "General Training",
+            "Either",
+            "Speaking only"
+          ],
+          "answer": "Academic",
+          "explanation": "University study needs Academic (Day 1)."
+        },
+        {
+          "id": "b",
+          "stem": "Which papers are different in Academic and General Training?",
+          "options": [
+            "Reading and Writing",
+            "Listening and Speaking",
+            "Only Speaking",
+            "None"
+          ],
+          "answer": "Reading and Writing",
+          "explanation": "Listening and Speaking are the same; Reading and Writing differ (Day 1)."
+        },
+        {
+          "id": "c",
+          "stem": "Which Writing task is worth more?",
+          "options": [
+            "Task 2",
+            "Task 1",
+            "They are worth the same",
+            "It depends on the version"
+          ],
+          "answer": "Task 2",
+          "explanation": "Task 2 counts twice as much as Task 1 (Day 1)."
+        }
+      ]
+    },
+    {
+      "id": "cp-overall",
+      "type": "fill",
+      "skill_tag": "overall band (Day 2)",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Listening 7.0, Reading 6.5, Writing 6.0, Speaking 6.5. Overall band = ___",
+          "answer": "6.5",
+          "explanation": "26 / 4 = 6.5 exactly (Day 2)."
+        },
+        {
+          "id": "b",
+          "stem": "Listening 5.5, Reading 6.0, Writing 5.0, Speaking 6.0. Overall band = ___",
+          "answer": "5.5",
+          "explanation": "22.5 / 4 = 5.625, which is below 5.75, so it rounds down to 5.5 (Day 2)."
+        },
+        {
+          "id": "c",
+          "stem": "Listening 6.0, Reading 6.0, Writing 6.0, Speaking 7.0. Overall band = ___",
+          "answer": "6.5",
+          "explanation": "25 / 4 = 6.25, which rounds up to 6.5 (Day 2)."
+        }
+      ]
+    },
+    {
+      "id": "cp-criteria",
+      "type": "mcq",
+      "skill_tag": "criteria (Day 2)",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Which is a Speaking criterion but NOT a Writing criterion?",
+          "options": [
+            "Pronunciation",
+            "Lexical resource",
+            "Grammatical range and accuracy",
+            "Coherence"
+          ],
+          "answer": "Pronunciation",
+          "explanation": "Pronunciation is only marked in Speaking (Day 2)."
+        },
+        {
+          "id": "b",
+          "stem": "You answer a different question from the one asked in Writing Task 2. Which criterion suffers most?",
+          "options": [
+            "Task response",
+            "Pronunciation",
+            "Fluency",
+            "Lexical resource"
+          ],
+          "answer": "Task response",
+          "explanation": "Task response is about answering the actual question (Day 2)."
+        },
+        {
+          "id": "c",
+          "stem": "Does a Bangladeshi accent lower your Pronunciation score?",
+          "options": [
+            "No, being clear and easy to understand is what matters",
+            "Yes, always",
+            "Only in Part 2",
+            "Only on the computer test"
+          ],
+          "answer": "No, being clear and easy to understand is what matters",
+          "explanation": "Pronunciation is about clarity, not a British or American accent (Day 2)."
+        }
+      ]
+    },
+    {
+      "id": "cp-paraphrase",
+      "type": "mcq",
+      "skill_tag": "paraphrasing (Day 3)",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Original: 'Many families cannot afford private hospitals.' Which paraphrase keeps the meaning?",
+          "options": [
+            "Private hospitals are too expensive for a large number of families.",
+            "All families avoid private hospitals.",
+            "Private hospitals cannot afford many families.",
+            "Many families prefer private hospitals."
+          ],
+          "answer": "Private hospitals are too expensive for a large number of families.",
+          "explanation": "'Cannot afford' = 'too expensive for'; 'many' = 'a large number of' (Day 3)."
+        },
+        {
+          "id": "b",
+          "stem": "Original: 'Some students study better at night.' Which paraphrase keeps the meaning?",
+          "options": [
+            "Certain learners find night-time the best time to study.",
+            "All students study at night.",
+            "Students should never study at night.",
+            "Some students sleep better at night."
+          ],
+          "answer": "Certain learners find night-time the best time to study.",
+          "explanation": "'Some' stays 'certain' (not all), and the idea is unchanged (Day 3)."
+        },
+        {
+          "id": "c",
+          "stem": "Original: 'The city built a new bridge in 2022.' What should NOT change in a paraphrase?",
+          "options": [
+            "2022",
+            "built",
+            "new",
+            "The city"
+          ],
+          "answer": "2022",
+          "explanation": "Numbers and dates stay the same (Day 3)."
+        }
+      ]
+    },
+    {
+      "id": "cp-wordform",
+      "type": "fill",
+      "skill_tag": "word forms (Day 3)",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "improve (verb) → ___ (noun)",
+          "answer": "improvement",
+          "explanation": "improve → improvement (Day 3)."
+        },
+        {
+          "id": "b",
+          "stem": "develop (verb) → ___ (noun)",
+          "answer": "development",
+          "explanation": "develop → development (Day 3)."
+        },
+        {
+          "id": "c",
+          "stem": "safe (adjective) → ___ (noun)",
+          "answer": "safety",
+          "explanation": "safe → safety (Day 3)."
+        }
+      ]
+    },
+    {
+      "id": "cp-listen",
+      "type": "fill",
+      "skill_tag": "listening corrections (Day 4)",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Listen. The class now starts at ____ (Write a time.)",
+          "audio_script": "Hi everyone, a quick message about tomorrow's English class. It normally starts at four o'clock, but the teacher has a meeting, so tomorrow we'll start at half past four. Please don't be late.",
+          "answer": "4:30",
+          "accepted": [
+            "4.30",
+            "half past four",
+            "430",
+            "four thirty"
+          ],
+          "explanation": "'Normally four' is the old time; 'tomorrow ... half past four' is the answer (Day 4)."
+        },
+        {
+          "id": "b",
+          "stem": "Listen. The parcel will arrive on ____ (ONE WORD)",
+          "audio_script": "Hello, this is a message from City Courier about your parcel. We said it would arrive on Wednesday, but sorry, there's been a delay at the depot, so it will now come on Friday morning.",
+          "answer": "Friday",
+          "explanation": "Wednesday was corrected: 'it will now come on Friday' (Day 4)."
+        },
+        {
+          "id": "c",
+          "stem": "Listen. The room number is ____ (Write a number.)",
+          "audio_script": "For the job interview, go to the second floor and look for room two hundred and six. Oh, sorry, I mean two hundred and nine. Room two oh six is the kitchen.",
+          "answer": "209",
+          "accepted": [
+            "two hundred and nine",
+            "two oh nine"
+          ],
+          "explanation": "'Sorry, I mean two hundred and nine' corrects the first number (Day 4)."
+        }
+      ]
+    },
+    {
+      "id": "cp-limit",
+      "type": "mcq",
+      "skill_tag": "word limits (Day 4)",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Instruction: NO MORE THAN TWO WORDS. Which answer is allowed?",
+          "options": [
+            "bus station",
+            "the bus station",
+            "the main bus station",
+            "near the bus station"
+          ],
+          "answer": "bus station",
+          "explanation": "Only 'bus station' is two words or fewer (Day 4)."
+        },
+        {
+          "id": "b",
+          "stem": "Instruction: ONE WORD ONLY. Which answer is allowed?",
+          "options": [
+            "museum",
+            "the museum",
+            "a museum",
+            "city museum"
+          ],
+          "answer": "museum",
+          "explanation": "Only one word is allowed, and 'the' counts as a word (Day 4)."
+        },
+        {
+          "id": "c",
+          "stem": "Instruction: ONE WORD AND/OR A NUMBER. Which answer is allowed?",
+          "options": [
+            "Gate 4",
+            "the Gate 4",
+            "at Gate number 4",
+            "Gate four please"
+          ],
+          "answer": "Gate 4",
+          "explanation": "One word plus a number is allowed (Day 4)."
+        }
+      ]
+    },
+    {
+      "id": "cp-reading",
+      "type": "fill",
+      "skill_tag": "skim and scan (Day 5)",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Scan. In what year did Mrs. Rahman start the garden?",
+          "passage": "A  When the Rahman family moved into a sixth-floor flat in Mirpur, the roof was empty and grey. In 2019, Mrs. Rahman carried up twelve plastic buckets and planted chillies, tomatoes and spinach.\n\nB  Today the roof holds more than sixty pots. Neighbours from four other flats help with watering, and in return they share the vegetables. The family says they now buy almost no green chillies at the market.\n\nC  The garden also keeps the top floor cooler. In summer, the bedroom under the roof is about three degrees cooler than before, so the family uses the fan less at night.",
+          "answer": "2019",
+          "explanation": "Paragraph A: 'In 2019, Mrs. Rahman carried up twelve plastic buckets' (Day 5)."
+        },
+        {
+          "id": "b",
+          "stem": "Scan. The roof now holds more than ____ pots. (Write a number.)",
+          "passage": "A  When the Rahman family moved into a sixth-floor flat in Mirpur, the roof was empty and grey. In 2019, Mrs. Rahman carried up twelve plastic buckets and planted chillies, tomatoes and spinach.\n\nB  Today the roof holds more than sixty pots. Neighbours from four other flats help with watering, and in return they share the vegetables. The family says they now buy almost no green chillies at the market.\n\nC  The garden also keeps the top floor cooler. In summer, the bedroom under the roof is about three degrees cooler than before, so the family uses the fan less at night.",
+          "answer": "60",
+          "explanation": "Paragraph B: 'more than sixty pots'. Twelve was the number of buckets at the start (Day 5).",
+          "accepted": [
+            "sixty"
+          ]
+        },
+        {
+          "id": "c",
+          "stem": "Scan. The bedroom under the roof is about ____ degrees cooler. (Write a number.)",
+          "passage": "A  When the Rahman family moved into a sixth-floor flat in Mirpur, the roof was empty and grey. In 2019, Mrs. Rahman carried up twelve plastic buckets and planted chillies, tomatoes and spinach.\n\nB  Today the roof holds more than sixty pots. Neighbours from four other flats help with watering, and in return they share the vegetables. The family says they now buy almost no green chillies at the market.\n\nC  The garden also keeps the top floor cooler. In summer, the bedroom under the roof is about three degrees cooler than before, so the family uses the fan less at night.",
+          "answer": "3",
+          "explanation": "Paragraph C: 'about three degrees cooler' (Day 5).",
+          "accepted": [
+            "three"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp-speaking",
+      "type": "mcq",
+      "skill_tag": "speaking Part 1 (Day 6)",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Q: 'Do you enjoy travelling?' Which answer follows A-R-E?",
+          "options": [
+            "Yes, I do, because I love trying local food. Last winter I went to Srimangal and tried seven-layer tea.",
+            "Yes.",
+            "Travelling is an important industry worldwide.",
+            "Because it is fun."
+          ],
+          "answer": "Yes, I do, because I love trying local food. Last winter I went to Srimangal and tried seven-layer tea.",
+          "explanation": "Answer, reason and example (Day 6)."
+        },
+        {
+          "id": "b",
+          "stem": "Q: 'Did you have a favourite teacher at school?' Which start is correct?",
+          "options": [
+            "Yes, I did.",
+            "Yes, I do.",
+            "Yes, I will.",
+            "Yes, I have."
+          ],
+          "answer": "Yes, I did.",
+          "explanation": "'Did you ...?' asks about the past (Day 6)."
+        },
+        {
+          "id": "c",
+          "stem": "Which phrase introduces a reason?",
+          "options": [
+            "mainly because",
+            "for instance",
+            "having said that",
+            "first of all, the end"
+          ],
+          "answer": "mainly because",
+          "explanation": "'Mainly because' gives the reason in A-R-E (Day 6)."
+        }
+      ]
+    }
+  ]
+}

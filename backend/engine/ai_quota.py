@@ -78,7 +78,7 @@ def is_free_redo(prior_attempt_timestamps: list[float]) -> bool:
 
     Revising is where learners improve most, so the daily mark limit must not block it.
     """
-    from backend.engine.daily_loop import dhaka_date_of
+    from backend.repositories.sqlite_repo import dhaka_date_of
     from backend.repositories.sqlite_repo import dhaka_today
 
     today = dhaka_today()

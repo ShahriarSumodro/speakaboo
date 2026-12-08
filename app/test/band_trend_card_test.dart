@@ -30,24 +30,6 @@ void main() {
     expect(text, contains('not an official score'));
   });
 
-  test('DailyPlan parses steps and counts', () {
-    final plan = DailyPlan.fromJson({
-      'date': '2026-12-08',
-      'steps': [
-        {'id': 'recall', 'title': 'Recall', 'detail': 'x', 'target': 'vocabulary', 'done': true, 'locked': false},
-        {'id': 'fix', 'title': 'Fix it', 'detail': 'y', 'target': 'speaking', 'done': false, 'locked': true},
-      ],
-      'done_count': 1,
-      'total': 6,
-      'all_done': false,
-      'reason': 'Next topic',
-      'topic_id': 't',
-    });
-    expect(plan.steps.length, 2);
-    expect(plan.steps.last.locked, isTrue);
-    expect(plan.doneCount, 1);
-  });
-
   testWidgets('BandTrendCard shows honest empty state with no marks', (tester) async {
     final empty = {
       'skills': {

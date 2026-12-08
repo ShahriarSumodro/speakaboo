@@ -247,7 +247,7 @@ void main() {
 
     // Bottom Navigation Bar items
     expect(find.text('Today'), findsWidgets);
-    expect(find.text('Learn'), findsOneWidget);
+    expect(find.text('Journey'), findsOneWidget);
     expect(find.text('Practice'), findsOneWidget);
     expect(find.text('Me'), findsOneWidget);
 

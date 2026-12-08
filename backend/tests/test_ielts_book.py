@@ -1,4 +1,4 @@
-"""Tests for P3-06: Book Lessons (all 4 skills), Error-Linked Grammar Path, 5-Word Vocab Loop + Reuse + SRS, Pronunciation Ladder."""
+"""Vocabulary & grammar drills: Error-Linked Grammar Path, 5-Word Vocab Loop + Reuse + SRS, Pronunciation Ladder."""
 
 import uuid
 from fastapi.testclient import TestClient
@@ -12,16 +12,11 @@ def test_book_catalog_vocab_reuse_srs_and_error_linked_grammar(monkeypatch):
     monkeypatch.setenv("TEST_MODE", "true")
     client = TestClient(app)
 
-    # 1. Book catalog covers all 4 skills + 7 book elements + 5-word Vocab Loop + 6-step Pronunciation Ladder
+    # 1. Catalog: 5-word Vocab Loops + 6-step Pronunciation Ladder (lessons live in the IELTS journey)
     cat_res = client.get("/api/book/catalog?bangla_help_enabled=true")
     assert cat_res.status_code == 200
     data = cat_res.json()
-    skills_covered = {l["skill"] for l in data["lessons"]}
-    assert skills_covered == {"reading", "listening", "writing", "speaking"}
-    for lesson in data["lessons"]:
-        for key in ("lesson", "strategy", "worked_example", "weak_vs_strong", "guided_practice", "timed_test", "review_checklist"):
-            assert key in lesson and lesson[key]
-        assert lesson["review_status"] != "teacher_checked"
+    assert "lessons" not in data
 
     assert len(data["vocab_loops"]) >= 2
     assert len(data["vocab_loops"][0]["words"]) == 5

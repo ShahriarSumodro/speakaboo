@@ -1,179 +1,3 @@
-class BookWorkedExample {
-  final String passageSnippet;
-  final String statement;
-  final String answer;
-  final String explanation;
-
-  const BookWorkedExample({
-    required this.passageSnippet,
-    required this.statement,
-    required this.answer,
-    required this.explanation,
-  });
-
-  factory BookWorkedExample.fromJson(Map<String, dynamic> json) {
-    return BookWorkedExample(
-      passageSnippet: (json['passage_snippet'] as String?) ?? '',
-      statement: (json['statement'] as String?) ?? '',
-      answer: (json['answer'] as String?) ?? '',
-      explanation: (json['explanation'] as String?) ?? '',
-    );
-  }
-}
-
-class BookWeakVsStrong {
-  final String weak;
-  final String strong;
-  final String whyBetter;
-
-  const BookWeakVsStrong({
-    required this.weak,
-    required this.strong,
-    required this.whyBetter,
-  });
-
-  factory BookWeakVsStrong.fromJson(Map<String, dynamic> json) {
-    return BookWeakVsStrong(
-      weak: (json['weak'] as String?) ?? '',
-      strong: (json['strong'] as String?) ?? '',
-      whyBetter: (json['why_better'] as String?) ?? '',
-    );
-  }
-}
-
-class BookGuidedPractice {
-  final String passage;
-  final String question;
-  final List<String> options;
-  final String answer;
-  final String hint;
-  final String explanation;
-
-  const BookGuidedPractice({
-    required this.passage,
-    required this.question,
-    required this.options,
-    required this.answer,
-    required this.hint,
-    required this.explanation,
-  });
-
-  factory BookGuidedPractice.fromJson(Map<String, dynamic> json) {
-    return BookGuidedPractice(
-      passage: (json['passage'] as String?) ?? '',
-      question: (json['question'] as String?) ?? '',
-      options: List<String>.from(json['options'] ?? const <String>[]),
-      answer: (json['answer'] as String?) ?? '',
-      hint: (json['hint'] as String?) ?? '',
-      explanation: (json['explanation'] as String?) ?? '',
-    );
-  }
-}
-
-class BookTimedQuestion {
-  final String id;
-  final String prompt;
-  final List<String> options;
-  final String answer;
-  final String explanation;
-
-  const BookTimedQuestion({
-    required this.id,
-    required this.prompt,
-    required this.options,
-    required this.answer,
-    required this.explanation,
-  });
-
-  factory BookTimedQuestion.fromJson(Map<String, dynamic> json) {
-    return BookTimedQuestion(
-      id: (json['id'] as String?) ?? '',
-      prompt: (json['prompt'] as String?) ?? '',
-      options: List<String>.from(json['options'] ?? const <String>[]),
-      answer: (json['answer'] as String?) ?? '',
-      explanation: (json['explanation'] as String?) ?? '',
-    );
-  }
-}
-
-class BookTimedTest {
-  final int timeLimitSeconds;
-  final List<BookTimedQuestion> questions;
-
-  const BookTimedTest({
-    required this.timeLimitSeconds,
-    required this.questions,
-  });
-
-  factory BookTimedTest.fromJson(Map<String, dynamic> json) {
-    return BookTimedTest(
-      timeLimitSeconds: (json['time_limit_seconds'] as num?)?.toInt() ?? 60,
-      questions: (json['questions'] as List<dynamic>? ?? const [])
-          .map((e) => BookTimedQuestion.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
-  }
-}
-
-class BookLesson {
-  final String id;
-  final String skill;
-  final String questionType;
-  final String title;
-  final String banglaSummary;
-  final String reviewStatus;
-  final String lesson;
-  final List<String> strategy;
-  final BookWorkedExample workedExample;
-  final BookWeakVsStrong weakVsStrong;
-  final BookGuidedPractice guidedPractice;
-  final BookTimedTest timedTest;
-  final List<String> reviewChecklist;
-
-  const BookLesson({
-    required this.id,
-    required this.skill,
-    required this.questionType,
-    required this.title,
-    required this.banglaSummary,
-    required this.reviewStatus,
-    required this.lesson,
-    required this.strategy,
-    required this.workedExample,
-    required this.weakVsStrong,
-    required this.guidedPractice,
-    required this.timedTest,
-    required this.reviewChecklist,
-  });
-
-  factory BookLesson.fromJson(Map<String, dynamic> json) {
-    return BookLesson(
-      id: (json['id'] as String?) ?? '',
-      skill: (json['skill'] as String?) ?? '',
-      questionType: (json['question_type'] as String?) ?? '',
-      title: (json['title'] as String?) ?? '',
-      banglaSummary: (json['bangla_summary'] as String?) ?? '',
-      reviewStatus: (json['review_status'] as String?) ?? 'ai_checked',
-      lesson: (json['lesson'] as String?) ?? '',
-      strategy: List<String>.from(json['strategy'] ?? const <String>[]),
-      workedExample: BookWorkedExample.fromJson(
-        (json['worked_example'] as Map<String, dynamic>?) ?? const {},
-      ),
-      weakVsStrong: BookWeakVsStrong.fromJson(
-        (json['weak_vs_strong'] as Map<String, dynamic>?) ?? const {},
-      ),
-      guidedPractice: BookGuidedPractice.fromJson(
-        (json['guided_practice'] as Map<String, dynamic>?) ?? const {},
-      ),
-      timedTest: BookTimedTest.fromJson(
-        (json['timed_test'] as Map<String, dynamic>?) ?? const {},
-      ),
-      reviewChecklist:
-          List<String>.from(json['review_checklist'] ?? const <String>[]),
-    );
-  }
-}
-
 class VocabLoopWord {
   final String word;
   final String phonetic;
@@ -324,21 +148,16 @@ class PronunciationLadderStep {
 }
 
 class BookCatalogResponse {
-  final List<BookLesson> lessons;
   final List<VocabLoopSet> vocabLoops;
   final List<PronunciationLadderStep> pronunciationLadder;
 
   const BookCatalogResponse({
-    required this.lessons,
     required this.vocabLoops,
     required this.pronunciationLadder,
   });
 
   factory BookCatalogResponse.fromJson(Map<String, dynamic> json) {
     return BookCatalogResponse(
-      lessons: (json['lessons'] as List<dynamic>? ?? const [])
-          .map((e) => BookLesson.fromJson(e as Map<String, dynamic>))
-          .toList(),
       vocabLoops: (json['vocab_loops'] as List<dynamic>? ?? const [])
           .map((e) => VocabLoopSet.fromJson(e as Map<String, dynamic>))
           .toList(),

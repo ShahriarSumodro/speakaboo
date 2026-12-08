@@ -1,0 +1,500 @@
+{
+  "id": "day-14-checkpoint-2-part1-complete",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch02-accuracy-basics",
+  "order": 7,
+  "day": 14,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 2: Part 1 complete",
+  "title_bn": "চেকপয়েন্ট ২: প্রথম পর্ব সম্পূর্ণ",
+  "estimated_minutes": 35,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [],
+  "blocks": [
+    {
+      "id": "mini-mock",
+      "kind": "rule",
+      "title": "Today: a short mock across all four skills",
+      "body_md": "This is the end of Part 1: Foundations. Today's practice is a **mini mock**: Listening, Reading, Writing and grammar questions, then a full Speaking Part 2 that is marked.\n\nDo it in one go, without notes, like the real exam. Then compare your Speaking mark with your starting point from Day 2.",
+      "body_bn": "আজ চারটি দক্ষতার ছোট একটি মক টেস্ট। নোট না দেখে, একটানা করুন।"
+    },
+    {
+      "id": "part1-summary",
+      "kind": "example",
+      "title": "Part 1 in twelve lines",
+      "body_md": "1. Four papers; Academic for study, General Training for work and migration.\n2. Overall band = average of four, rounded to the nearest half.\n3. Paraphrase: same meaning, new words.\n4. Listening: predict, listen for meaning, wait for corrections, obey the word limit.\n5. Reading: skim for a map, scan for details, read the sentence slowly.\n6. Speaking Part 1: Answer, Reason, Example.\n7. Writing: Task 1 reports, Task 2 argues; paraphrase in your first sentence.\n8. Listening: spelling, numbers and plurals must be perfect.\n9. TRUE = same, FALSE = opposite, NOT GIVEN = silent.\n10. Task 1 overview: the big picture, no numbers.\n11. Speaking Part 2: scene, events, feelings, why it matters.\n12. Choose the tense from the time word."
+    },
+    {
+      "id": "whats-next",
+      "kind": "tip",
+      "title": "What comes next: Part 2, Accuracy",
+      "body_md": "Part 2 builds on everything here: form and table completion, sentence completion, describing change in Task 1, Part 1 topics, maps and plans, matching headings, word stress and articles.\n\nYour notebook now has 14 cards. Read them once before you start Day 15."
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Complete a short mixed mock without notes",
+      "Compare your Speaking with your Day 2 starting point",
+      "Name your strongest and weakest skill after Part 1"
+    ],
+    "warmup": {
+      "prompt": "Before the mock, write down which of the four skills you think is now your strongest, and which is your weakest.",
+      "options": [
+        "Listening",
+        "Reading",
+        "Writing",
+        "Speaking"
+      ],
+      "reveal": "Keep your guess in mind. After the mock, check whether the results agree. Learners are often stronger than they think in one skill and weaker in another."
+    },
+    "flashcards": [
+      {
+        "front": "paraphrase",
+        "back": "Same meaning, new words.",
+        "bn": "ভিন্ন শব্দে একই অর্থ"
+      },
+      {
+        "front": "NOT GIVEN",
+        "back": "The text does not say.",
+        "bn": "পাঠ্যে তথ্য নেই"
+      },
+      {
+        "front": "overview",
+        "back": "The big picture of Task 1 data, with no numbers.",
+        "bn": "সামগ্রিক চিত্র"
+      },
+      {
+        "front": "A-R-E",
+        "back": "Answer, Reason, Example (Speaking Part 1).",
+        "bn": "উত্তর-কারণ-উদাহরণ"
+      },
+      {
+        "front": "since / for",
+        "back": "Signals for the present perfect.",
+        "bn": "present perfect-এর সংকেত"
+      },
+      {
+        "front": "double / oh",
+        "back": "double five = 55; oh = 0.",
+        "bn": "৫৫ / ০"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part2",
+      "prompt": "Describe a place in your town or city that you like to visit. You should say: where it is, what it looks like, what you do there, and explain why you like going there.",
+      "prep_seconds": 60,
+      "target_seconds": 120,
+      "checklist": [
+        "You used your minute for keyword notes",
+        "You covered all four bullet points",
+        "You used the present simple for what you usually do there",
+        "You explained why you like it",
+        "You kept going for at least 90 seconds"
+      ],
+      "model_answer": "I'd like to talk about Rabindra Sarobar, a lakeside area in Dhanmondi, about ten minutes from my house. It's a long path around a lake, with big old trees, benches and a small open-air stage where there are concerts in the evening. I usually go there on Friday afternoons with two friends from my university. We walk around the lake once, then we sit by the water, drink tea from a stall and talk about the week. Sometimes there's a music performance, and we stay until it gets dark. I like going there mainly because it's one of the few places in Dhaka where you can breathe. The traffic noise disappears, and for an hour the city feels slower. Looking back, some of my best conversations with my friends have happened on those benches.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Part 1 complete. Fourteen classes, four skills, one habit: predict, paraphrase, check. Read your notebook before Part 2.",
+      "rule_bn": "প্রথম পর্ব শেষ। পরের পর্ব শুরুর আগে নোটবুকটি একবার পড়ুন।"
+    },
+    "hook": "Part 2, Accuracy, begins on Day 15: the details that turn a 6 into a 7."
+  },
+  "question_groups": [
+    {
+      "id": "mock-listen-details",
+      "type": "fill",
+      "skill_tag": "mock: listening details",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Listen. New date of the talk: Thursday the ____. (Write a number.)",
+          "audio_script": "A change to next week's library talk. It was planned for Tuesday the fourteenth, but the speaker is unwell, so it will now be on Thursday the sixteenth, at the same time.",
+          "answer": "16",
+          "accepted": [
+            "16th",
+            "sixteenth"
+          ],
+          "explanation": "Tuesday the fourteenth was corrected to Thursday the sixteenth."
+        },
+        {
+          "id": "b",
+          "stem": "Listen. When you arrive, ask for Mr. ____.",
+          "audio_script": "When you arrive at reception, please ask for Mr. Haque. That's H, A, Q, U, E. He will show you to the interview room.",
+          "answer": "Haque",
+          "explanation": "The name is spelled H-A-Q-U-E."
+        },
+        {
+          "id": "c",
+          "stem": "Listen. Ticket price for a child: ____ taka. (Write a number.)",
+          "audio_script": "The river tour costs four hundred taka for adults, and half that for children under twelve. Children under three go free.",
+          "answer": "200",
+          "accepted": [
+            "two hundred"
+          ],
+          "explanation": "Half of four hundred is two hundred."
+        }
+      ]
+    },
+    {
+      "id": "mock-listen-numbers",
+      "type": "mcq",
+      "skill_tag": "mock: listening numbers",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Listen. How many places are left in the workshop?",
+          "audio_script": "There are only seventeen places left in Saturday's photography workshop, so please book soon.",
+          "options": [
+            "17",
+            "70",
+            "7",
+            "77"
+          ],
+          "answer": "17",
+          "explanation": "SevenTEEN, stressed at the end, is 17."
+        },
+        {
+          "id": "b",
+          "stem": "Listen. Which gate does the flight leave from?",
+          "audio_script": "Passengers for the flight to Sylhet, please go to gate fourteen. Boarding starts in twenty minutes.",
+          "options": [
+            "14",
+            "40",
+            "4",
+            "44"
+          ],
+          "answer": "14",
+          "explanation": "FourTEEN is 14."
+        },
+        {
+          "id": "c",
+          "stem": "Listen. What time does the bus leave?",
+          "audio_script": "The university bus leaves at twenty past eight every morning from the main gate.",
+          "options": [
+            "8:20",
+            "8:40",
+            "7:40",
+            "2:08"
+          ],
+          "answer": "8:20",
+          "explanation": "'Twenty past eight' is 8:20."
+        }
+      ]
+    },
+    {
+      "id": "mock-read-tfng",
+      "type": "tfng",
+      "skill_tag": "mock: reading TFNG",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "The boat picks the children up from their homes.",
+          "passage": "Every monsoon, the roads in some riverside villages disappear under water for weeks, and children cannot reach school. In 2017, a community group in one river district turned an old wooden boat into a classroom. Each morning the boat collects about thirty children from their homes, holds a three-hour lesson on board, and then takes them home again.\n\nThe boat has a solar-powered light and a small library of about two hundred books. Lessons follow the national primary curriculum, and the teachers are paid by the community group.\n\nParents say their children no longer fall behind during the flood season. The group now runs four boats, although it says it needs at least ten to reach every village that floods.",
+          "answer": "TRUE",
+          "explanation": "'The boat collects about thirty children from their homes.'"
+        },
+        {
+          "id": "b",
+          "stem": "The teachers on the boat are unpaid volunteers.",
+          "passage": "Every monsoon, the roads in some riverside villages disappear under water for weeks, and children cannot reach school. In 2017, a community group in one river district turned an old wooden boat into a classroom. Each morning the boat collects about thirty children from their homes, holds a three-hour lesson on board, and then takes them home again.\n\nThe boat has a solar-powered light and a small library of about two hundred books. Lessons follow the national primary curriculum, and the teachers are paid by the community group.\n\nParents say their children no longer fall behind during the flood season. The group now runs four boats, although it says it needs at least ten to reach every village that floods.",
+          "answer": "FALSE",
+          "explanation": "'The teachers are paid by the community group.'"
+        },
+        {
+          "id": "c",
+          "stem": "The boat school has won a national award.",
+          "passage": "Every monsoon, the roads in some riverside villages disappear under water for weeks, and children cannot reach school. In 2017, a community group in one river district turned an old wooden boat into a classroom. Each morning the boat collects about thirty children from their homes, holds a three-hour lesson on board, and then takes them home again.\n\nThe boat has a solar-powered light and a small library of about two hundred books. Lessons follow the national primary curriculum, and the teachers are paid by the community group.\n\nParents say their children no longer fall behind during the flood season. The group now runs four boats, although it says it needs at least ten to reach every village that floods.",
+          "answer": "NOT GIVEN",
+          "explanation": "No award is mentioned."
+        }
+      ]
+    },
+    {
+      "id": "mock-read-scan",
+      "type": "fill",
+      "skill_tag": "mock: reading scan",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Scan. About how many children does the boat collect each morning? (Write a number.)",
+          "passage": "Every monsoon, the roads in some riverside villages disappear under water for weeks, and children cannot reach school. In 2017, a community group in one river district turned an old wooden boat into a classroom. Each morning the boat collects about thirty children from their homes, holds a three-hour lesson on board, and then takes them home again.\n\nThe boat has a solar-powered light and a small library of about two hundred books. Lessons follow the national primary curriculum, and the teachers are paid by the community group.\n\nParents say their children no longer fall behind during the flood season. The group now runs four boats, although it says it needs at least ten to reach every village that floods.",
+          "answer": "30",
+          "explanation": "'about thirty children'.",
+          "accepted": [
+            "thirty"
+          ]
+        },
+        {
+          "id": "b",
+          "stem": "Scan. How many hours does the lesson on board last? (Write a number.)",
+          "passage": "Every monsoon, the roads in some riverside villages disappear under water for weeks, and children cannot reach school. In 2017, a community group in one river district turned an old wooden boat into a classroom. Each morning the boat collects about thirty children from their homes, holds a three-hour lesson on board, and then takes them home again.\n\nThe boat has a solar-powered light and a small library of about two hundred books. Lessons follow the national primary curriculum, and the teachers are paid by the community group.\n\nParents say their children no longer fall behind during the flood season. The group now runs four boats, although it says it needs at least ten to reach every village that floods.",
+          "answer": "3",
+          "explanation": "'a three-hour lesson'.",
+          "accepted": [
+            "three"
+          ]
+        },
+        {
+          "id": "c",
+          "stem": "Scan. How many boats does the group run now? (Write a number.)",
+          "passage": "Every monsoon, the roads in some riverside villages disappear under water for weeks, and children cannot reach school. In 2017, a community group in one river district turned an old wooden boat into a classroom. Each morning the boat collects about thirty children from their homes, holds a three-hour lesson on board, and then takes them home again.\n\nThe boat has a solar-powered light and a small library of about two hundred books. Lessons follow the national primary curriculum, and the teachers are paid by the community group.\n\nParents say their children no longer fall behind during the flood season. The group now runs four boats, although it says it needs at least ten to reach every village that floods.",
+          "answer": "4",
+          "explanation": "'The group now runs four boats'. Ten is how many it needs.",
+          "accepted": [
+            "four"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mock-write-overview",
+      "type": "mcq",
+      "skill_tag": "mock: Task 1",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Which is the best overview of this data?",
+          "passage": "Vehicles registered in a city (thousands)\nCars: 2015 = 50 | 2020 = 65\nMotorbikes: 2015 = 40 | 2020 = 110",
+          "answer": "Overall, both types of vehicle increased, but motorbikes grew far faster and overtook cars.",
+          "explanation": "Direction plus the biggest feature, with no numbers.",
+          "options": [
+            "Overall, both types of vehicle increased, but motorbikes grew far faster and overtook cars.",
+            "Overall, there were 110 thousand motorbikes in 2020.",
+            "Overall, motorbikes are dangerous and should be limited.",
+            "The table shows vehicles registered in a city."
+          ]
+        },
+        {
+          "id": "b",
+          "stem": "Which sentence is NOT suitable for an overview of this data?",
+          "passage": "Vehicles registered in a city (thousands)\nCars: 2015 = 50 | 2020 = 65\nMotorbikes: 2015 = 40 | 2020 = 110",
+          "answer": "Car registrations went from 50 to 65 thousand.",
+          "explanation": "That is a detail with numbers; it belongs in the body.",
+          "options": [
+            "Both vehicle types became more common.",
+            "Motorbikes overtook cars.",
+            "Car registrations went from 50 to 65 thousand.",
+            "Motorbike numbers rose much more steeply."
+          ]
+        },
+        {
+          "id": "c",
+          "stem": "Which is the best first sentence for this Task 1?",
+          "passage": "Vehicles registered in a city (thousands)\nCars: 2015 = 50 | 2020 = 65\nMotorbikes: 2015 = 40 | 2020 = 110",
+          "answer": "The table compares how many cars and motorbikes were registered in a city in 2015 and 2020.",
+          "explanation": "It paraphrases the task without copying or giving an opinion.",
+          "options": [
+            "The table compares how many cars and motorbikes were registered in a city in 2015 and 2020.",
+            "Vehicles registered in a city (thousands).",
+            "I think the city has too many motorbikes.",
+            "Motorbikes increased from 40 to 110 thousand."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mock-tense",
+      "type": "mcq",
+      "skill_tag": "mock: tenses",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "'Motorbike registrations ____ sharply between 2015 and 2020.'",
+          "options": [
+            "rose",
+            "have risen",
+            "rise",
+            "will rise"
+          ],
+          "answer": "rose",
+          "explanation": "A finished period: past simple."
+        },
+        {
+          "id": "b",
+          "stem": "'I ____ English seriously since I started this journey.'",
+          "options": [
+            "have studied",
+            "studied",
+            "study",
+            "will study"
+          ],
+          "answer": "have studied",
+          "explanation": "'Since' needs present perfect."
+        },
+        {
+          "id": "c",
+          "stem": "'By 2030, motorbike numbers ____ to reach 200 thousand.'",
+          "options": [
+            "are expected",
+            "expected",
+            "have expected",
+            "were expecting"
+          ],
+          "answer": "are expected",
+          "explanation": "A projection: 'are expected to'."
+        }
+      ]
+    },
+    {
+      "id": "mock-paraphrase",
+      "type": "mcq",
+      "skill_tag": "mock: paraphrasing",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Original: 'Many children cannot reach school during floods.' Which paraphrase keeps the meaning?",
+          "options": [
+            "A large number of pupils are unable to get to school when there is flooding.",
+            "All children stay home during the rainy season.",
+            "Floods are caused by children.",
+            "Many schools close every year."
+          ],
+          "answer": "A large number of pupils are unable to get to school when there is flooding.",
+          "explanation": "'Many' = 'a large number of'; 'cannot reach' = 'are unable to get to'."
+        },
+        {
+          "id": "b",
+          "stem": "Original: 'The group needs more boats.' Which paraphrase keeps the meaning?",
+          "options": [
+            "Additional boats are required by the group.",
+            "The group has too many boats.",
+            "The group sells boats.",
+            "Boats need the group."
+          ],
+          "answer": "Additional boats are required by the group.",
+          "explanation": "New structure and synonyms, same meaning."
+        },
+        {
+          "id": "c",
+          "stem": "Original: 'Some parents prefer evening classes.' Which paraphrase changes the meaning?",
+          "options": [
+            "All parents prefer evening classes.",
+            "Certain parents would rather choose evening classes.",
+            "Evening classes are preferred by some parents.",
+            "A number of parents favour evening classes."
+          ],
+          "answer": "All parents prefer evening classes.",
+          "explanation": "'Some' became 'all', which changes the meaning."
+        }
+      ]
+    },
+    {
+      "id": "mock-speaking-rules",
+      "type": "mcq",
+      "skill_tag": "mock: speaking",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Part 1 question: 'Do you like your neighbourhood?' Which answer is best?",
+          "options": [
+            "Yes, mostly, because it's quiet. For example, I can study on my balcony in the evening without any noise.",
+            "Yes.",
+            "Neighbourhoods are important places in every city.",
+            "Because quiet."
+          ],
+          "answer": "Yes, mostly, because it's quiet. For example, I can study on my balcony in the evening without any noise.",
+          "explanation": "Answer, reason and example."
+        },
+        {
+          "id": "b",
+          "stem": "In Part 2 you finish after 60 seconds. What should you do?",
+          "options": [
+            "Add detail: what you saw, felt or learned",
+            "Stop and wait",
+            "Ask the examiner a question",
+            "Start a new topic"
+          ],
+          "answer": "Add detail: what you saw, felt or learned",
+          "explanation": "Use the full time."
+        },
+        {
+          "id": "c",
+          "stem": "Which notes are best for the Part 2 preparation minute?",
+          "options": [
+            "Keywords for each bullet point",
+            "A full written answer",
+            "No notes",
+            "Only the first sentence"
+          ],
+          "answer": "Keywords for each bullet point",
+          "explanation": "Keywords are fast and cover the whole talk."
+        }
+      ]
+    },
+    {
+      "id": "mock-scoring",
+      "type": "fill",
+      "skill_tag": "mock: scoring",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Listening 6.0, Reading 5.5, Writing 5.5, Speaking 6.0. Overall band = ___",
+          "answer": "6.0",
+          "accepted": [
+            "6"
+          ],
+          "explanation": "23 / 4 = 5.75, which rounds up to 6.0."
+        },
+        {
+          "id": "b",
+          "stem": "Listening 7.0, Reading 7.0, Writing 6.0, Speaking 6.5. Overall band = ___",
+          "answer": "6.5",
+          "explanation": "26.5 / 4 = 6.625, which is below 6.75, so it rounds down to 6.5."
+        },
+        {
+          "id": "c",
+          "stem": "Listening 5.0, Reading 5.5, Writing 5.0, Speaking 5.5. Overall band = ___",
+          "answer": "5.5",
+          "explanation": "21 / 4 = 5.25, which rounds up to 5.5."
+        }
+      ]
+    },
+    {
+      "id": "mock-tfng-logic",
+      "type": "mcq",
+      "skill_tag": "mock: TFNG logic",
+      "variants": [
+        {
+          "id": "a",
+          "stem": "Statement: 'The group has enough boats to reach every flooded village.' What is the answer?",
+          "passage": "Every monsoon, the roads in some riverside villages disappear under water for weeks, and children cannot reach school. In 2017, a community group in one river district turned an old wooden boat into a classroom. Each morning the boat collects about thirty children from their homes, holds a three-hour lesson on board, and then takes them home again.\n\nThe boat has a solar-powered light and a small library of about two hundred books. Lessons follow the national primary curriculum, and the teachers are paid by the community group.\n\nParents say their children no longer fall behind during the flood season. The group now runs four boats, although it says it needs at least ten to reach every village that floods.",
+          "answer": "FALSE",
+          "explanation": "It has four and needs at least ten, which contradicts 'enough'.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ]
+        },
+        {
+          "id": "b",
+          "stem": "Statement: 'The boat has a light that runs on solar power.' What is the answer?",
+          "passage": "Every monsoon, the roads in some riverside villages disappear under water for weeks, and children cannot reach school. In 2017, a community group in one river district turned an old wooden boat into a classroom. Each morning the boat collects about thirty children from their homes, holds a three-hour lesson on board, and then takes them home again.\n\nThe boat has a solar-powered light and a small library of about two hundred books. Lessons follow the national primary curriculum, and the teachers are paid by the community group.\n\nParents say their children no longer fall behind during the flood season. The group now runs four boats, although it says it needs at least ten to reach every village that floods.",
+          "answer": "TRUE",
+          "explanation": "'The boat has a solar-powered light.'",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ]
+        },
+        {
+          "id": "c",
+          "stem": "Statement: 'Most of the books on the boat are in English.' What is the answer?",
+          "passage": "Every monsoon, the roads in some riverside villages disappear under water for weeks, and children cannot reach school. In 2017, a community group in one river district turned an old wooden boat into a classroom. Each morning the boat collects about thirty children from their homes, holds a three-hour lesson on board, and then takes them home again.\n\nThe boat has a solar-powered light and a small library of about two hundred books. Lessons follow the national primary curriculum, and the teachers are paid by the community group.\n\nParents say their children no longer fall behind during the flood season. The group now runs four boats, although it says it needs at least ten to reach every village that floods.",
+          "answer": "NOT GIVEN",
+          "explanation": "The text gives the number of books, not their language.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ]
+        }
+      ]
+    }
+  ]
+}

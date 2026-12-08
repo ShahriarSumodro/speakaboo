@@ -34,6 +34,11 @@ def dhaka_today() -> str:
     return dhaka_time.strftime("%Y-%m-%d")
 
 
+def dhaka_date_of(ts: float) -> str:
+    """The Asia/Dhaka calendar date (YYYY-MM-DD) of a Unix timestamp."""
+    return datetime.fromtimestamp(ts, tz=timezone(DHAKA_OFFSET)).strftime("%Y-%m-%d")
+
+
 def dhaka_date_add(days: int, from_date: Optional[str] = None) -> str:
     """Add days to a given YYYY-MM-DD date (or today in Asia/Dhaka)."""
     if from_date:
@@ -1815,65 +1820,6 @@ class SqliteRepository(BaseRepository):
         )
         self._conn.commit()
         return cur.rowcount > 0
-
-    # --- Diagnostic Results & Study Plan Progress (v4 Phase 3) ---
-    async def save_diagnostic_result(
-        self,
-        user_id: str,
-        exam_type: str,
-        result_data: Dict[str, Any],
-    ) -> str:
-        import uuid
-        diag_id = str(uuid.uuid4())
-        self._conn.execute(
-            """
-            INSERT INTO diagnostic_results (id, user_id, exam_type, result_json, created_at)
-            VALUES (?, ?, ?, ?, ?)
-            """,
-            (diag_id, user_id, exam_type, json.dumps(result_data), time.time()),
-        )
-        self._conn.commit()
-        return diag_id
-
-    async def get_latest_diagnostic(self, user_id: str) -> Optional[Dict[str, Any]]:
-        row = self._conn.execute(
-            "SELECT exam_type, result_json, created_at FROM diagnostic_results WHERE user_id = ? ORDER BY created_at DESC LIMIT 1",
-            (user_id,),
-        ).fetchone()
-        if not row:
-            return None
-        data = json.loads(row["result_json"])
-        data["exam_type"] = row["exam_type"]
-        data["created_at"] = row["created_at"]
-        return data
-
-    async def mark_study_task_completed(
-        self,
-        user_id: str,
-        task_id: str,
-        date_str: Optional[str] = None,
-    ) -> None:
-        target_date = date_str or dhaka_today()
-        self._conn.execute(
-            """
-            INSERT OR REPLACE INTO study_plan_progress (user_id, date, task_id, completed_at)
-            VALUES (?, ?, ?, ?)
-            """,
-            (user_id, target_date, task_id, time.time()),
-        )
-        self._conn.commit()
-
-    async def get_completed_study_tasks(
-        self,
-        user_id: str,
-        date_str: Optional[str] = None,
-    ) -> set[str]:
-        target_date = date_str or dhaka_today()
-        rows = self._conn.execute(
-            "SELECT task_id FROM study_plan_progress WHERE user_id = ? AND date = ?",
-            (user_id, target_date),
-        ).fetchall()
-        return {r["task_id"] for r in rows}
 
     # --- IELTS Speaking Attempts (v4 Phase 3.2) ---
     async def save_speaking_attempt(

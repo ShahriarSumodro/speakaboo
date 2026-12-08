@@ -1,7 +1,7 @@
 """
-Course routes: the "book" the learner studies (Course -> Chapter -> Topic -> adaptive questions).
+Course routes: the IELTS journey (90 days, one class per day) and the classes inside it.
 
-Content is read from validated JSON (zero AI cost). Personalisation uses `engine/adaptive.py`.
+Content is read from validated JSON (zero AI cost). Variant rotation uses `engine/adaptive.py`.
 The only AI call here is the optional, daily-capped /explain.
 """
 
@@ -13,14 +13,13 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
 from backend.engine import adaptive
-from backend.engine.daily_loop import build_daily_plan
-from backend.engine.learner_focus import focus_tags
+from backend.engine.ai_quota import has_active_pass
+from backend.engine.journey import build_journey_overview, day_locked
 from backend.engine.auth_token import get_current_user_id, get_optional_user_id
 from backend.engine.course_store import AUTO_GRADED, CourseStore, Topic, get_course_store, grade_variant
 from backend.providers.base import Message, ProviderError
 from backend.providers.registry import get_ai_switchboard
 from backend.repositories import get_repository
-from backend.repositories.sqlite_repo import dhaka_today
 
 router = APIRouter(prefix="/api/course", tags=["course"])
 
@@ -74,98 +73,32 @@ def _summary(topic: Topic, status: Optional[adaptive.TopicStatus] = None) -> dic
     }
 
 
-@router.get("/list")
-async def list_courses():
-    store = _store()
-    return {
-        "courses": [
-            {
-                "id": c.id,
-                "title": c.title,
-                "title_bn": c.title_bn,
-                "exam_type": c.exam_type,
-                "level": c.level,
-                "description": c.description,
-                "topic_count": len(store.topics_of(c.id)),
-            }
-            for c in store.list_courses()
-        ]
-    }
-
-
-@router.get("/{course_id}")
-async def get_course(course_id: str, user_id: Optional[str] = Depends(get_optional_user_id)):
+@router.get("/{course_id}/journey")
+async def get_journey(course_id: str, user_id: Optional[str] = Depends(get_optional_user_id)):
+    """The whole journey as a book: Parts, Chapters, written days, progress, the learner's notebook, next class."""
     store = _store()
     course = store.get_course(course_id)
-    if course is None:
-        raise HTTPException(status_code=404, detail=f"Course '{course_id}' not found")
+    if course is None or course.journey is None:
+        raise HTTPException(status_code=404, detail=f"Journey '{course_id}' not found")
     answers = await (await get_repository()).get_course_answers(user_id, course_id) if user_id else []
-    topics = store.topics_of(course_id)
-    chapters = []
-    for ch in sorted(course.chapters, key=lambda c: c.order):
-        chapters.append({
-            "id": ch.id,
-            "title": ch.title,
-            "title_bn": ch.title_bn,
-            "topics": [_summary(t, adaptive.topic_status(t.id, answers)) for t in topics if t.chapter_id == ch.id],
-        })
-    mastered = sum(1 for t in topics if adaptive.topic_status(t.id, answers).status == "mastered")
-    return {
-        "id": course.id,
-        "title": course.title,
-        "title_bn": course.title_bn,
-        "description": course.description,
-        "chapters": chapters,
-        "topic_count": len(topics),
-        "mastered_count": mastered,
-    }
-
-
-@router.get("/{course_id}/next-up")
-async def get_next_up(course_id: str, user_id: str = Depends(get_current_user_id)):
-    store = _store()
-    if store.get_course(course_id) is None:
-        raise HTTPException(status_code=404, detail=f"Course '{course_id}' not found")
-    repo = await get_repository()
-    answers = await repo.get_course_answers(user_id, course_id)
-    focus = await _focus_for(user_id)
-    pick = adaptive.next_up(store.topics_of(course_id), answers, dhaka_today(), focus=focus)
-    if pick is None:
-        raise HTTPException(status_code=404, detail="This course has no topics yet")
-    topic = _topic_or_404(course_id, pick["topic_id"])
-    return {**pick, "topic": _summary(topic, adaptive.topic_status(topic.id, answers))}
-
-
-async def _focus_for(user_id: str) -> list[str]:
-    """Weakness tags from the learner's last marks and conversation mistakes."""
-    repo = await get_repository()
-    marks = await repo.list_marked_attempts(user_id, limit=6)
-    mistakes = await repo.get_mistakes(user_id, limit=20)
-    categories = [m.category for m in mistakes for _ in range(max(1, int(m.count)))]
-    return focus_tags(categories, marks)
-
-
-@router.get("/{course_id}/daily-plan")
-async def get_daily_plan(course_id: str, user_id: str = Depends(get_current_user_id)):
-    """Today's loop: Recall, Learn, Practise, Produce, Fix, Reflect, with what is already done."""
-    store = _store()
-    if store.get_course(course_id) is None:
-        raise HTTPException(status_code=404, detail=f"Course '{course_id}' not found")
-    repo = await get_repository()
-    today = dhaka_today()
-    answers = await repo.get_course_answers(user_id, course_id)
-    pick = adaptive.next_up(store.topics_of(course_id), answers, today, focus=await _focus_for(user_id))
-    title = _topic_or_404(course_id, pick["topic_id"]).title if pick else ""
-    due = await repo.get_due_vocabulary(user_id, today)
-    marks = await repo.list_marked_attempts(user_id, limit=40)
-    return build_daily_plan(
-        today=today, due_vocab_count=len(due), pick=pick, topic_title=title, answers=answers, marked_attempts=marks
-    )
+    has_pass = await has_active_pass(user_id) if user_id else False
+    return build_journey_overview(course, store.journey_days(course_id), answers, has_pass)
 
 
 @router.get("/{course_id}/topics/{topic_id}")
 async def get_topic(course_id: str, topic_id: str, user_id: Optional[str] = Depends(get_optional_user_id)):
     topic = _topic_or_404(course_id, topic_id)
+    course = _store().get_course(course_id)
+    if course is not None and course.journey is not None and topic.day is not None:
+        has_pass = await has_active_pass(user_id) if user_id else False
+        if day_locked(course, topic, has_pass):
+            raise HTTPException(
+                status_code=402,
+                detail={
+                    "code": "pass_required",
+                    "message": f"Day {topic.day} is part of the IELTS Pass. Part 1 (Days 1-{course.journey.free_days}) is free.",
+                },
+            )
     answers = await (await get_repository()).get_course_answers(user_id, course_id) if user_id else []
     topic_answers = [a for a in answers if a["topic_id"] == topic_id]
     seed = user_id or "anonymous"
@@ -195,6 +128,7 @@ async def get_topic(course_id: str, topic_id: str, user_id: Optional[str] = Depe
                     else ["YES", "NO", "NOT GIVEN"] if g.type == "ynng" else []
                 ),
                 "task_prompt": v.task_prompt,
+                "audio_script": v.audio_script,
             },
         })
 
@@ -204,7 +138,17 @@ async def get_topic(course_id: str, topic_id: str, user_id: Optional[str] = Depe
         "style_reason": style_reason,
         "quiz_first": style == "quiz_first",
         "blocks": blocks,
+        # Every teaching style for this topic (rule, scenario, contrast). The app switches between them locally
+        # with no AI call. The first one is the default for this learner.
+        "explanations": [
+            {"style": e.style, "title": e.title, "blocks": [b.model_dump() for b in e.blocks]}
+            for e in topic.all_explanations()
+        ],
         "questions": questions,
+        # Journey classes only (null otherwise): the day, the kind of class and the full class plan.
+        "day": topic.day,
+        "kind": topic.kind,
+        "class_plan": topic.class_plan.model_dump() if topic.class_plan else None,
     }
 
 

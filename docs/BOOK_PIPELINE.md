@@ -10,7 +10,7 @@ backend/content/courses/<course_id>/
   course.json                 id, title, chapters[]
   topics/<topic_id>.json      blocks[] (rule/example/mistake/tip) + question_groups[] (3 variants each)
 ```
-Validated by `backend/engine/course_store.py`. See `backend/content/courses/ielts_foundation_sample/` for a complete example.
+Validated by `backend/engine/course_store.py`. See `backend/content/courses/ielts_journey_v1/` for a complete example.
 Check any time with `python scripts/validate_content.py`.
 
 ## 5 steps (about 1–2 hours of your attention per book; the AI does the heavy lifting)
@@ -25,7 +25,7 @@ Check any time with `python scripts/validate_content.py`.
    (a = paraphrase, b/c = new passage + same idea), then **blind-answers its own questions** and drops any variant whose key it disagrees with.
    Text sharing 8+ consecutive words with the book is rejected automatically.
 4. **Validate** — `python scripts/validate_content.py` (exit code 1 if anything is invalid).
-5. **Human review** — open the topic JSON (or Content Studio at `/studio`), fix anything odd, and only then set
+5. **Human review** — open the topic JSON, fix anything odd, and only then set
    `"review_status": "teacher_checked"`. The app shows "Draft" for anything not reviewed.
 
 ## What to send me
@@ -44,7 +44,6 @@ Do **one chapter first**; the prompt in `backend/engine/content_generation.py` i
 - **More variants later:** raise variants per group by re-running with `--force` on weak topics, or hand-write extra variants in the JSON.
 
 
-## No book yet? Original starter content
-`python pipeline/seed_original.py work/core` writes 30 short topic briefs (our own words, general IELTS technique), then run
-`pipeline/generate.py ... --course-id ielts_core_v1` and `pipeline/seed_original.py work/core --finish ielts_core_v1`.
-The result is `ai_checked` (answer keys blind-checked by the AI) or `draft`; only a human sets `teacher_checked`.
+## Original content (what the app ships today)
+The IELTS journey (`backend/content/courses/ielts_journey_v1/`) is written by Speakaboo directly as JSON, one class per day
+(plan: `docs/COURSE_90_DAY_PLAN.md`). Answer keys are blind-checked by the AI (`ai_checked`) or left `draft`; only a human sets `teacher_checked`.

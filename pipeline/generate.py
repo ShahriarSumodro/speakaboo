@@ -21,8 +21,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 os.environ.setdefault("TEST_MODE", "false")
 
-from backend.engine.content_generation import GenerationFailed, generate_topic, verify_answer_key  # noqa: E402
-from backend.engine.course_store import COURSES_ROOT, lint_topic  # noqa: E402
+from backend.engine.content_generation import GenerationFailed, generate_explanation, generate_topic, verify_answer_key  # noqa: E402
+from backend.engine.course_store import COURSES_ROOT, Explanation, lint_topic  # noqa: E402
 from backend.providers.registry import get_ai_switchboard  # noqa: E402
 
 
@@ -36,6 +36,8 @@ async def main() -> int:
     ap.add_argument("--no-verify", action="store_true")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--pause", type=float, default=20.0)
+    ap.add_argument("--styles", default="scenario,contrast",
+                    help="extra teaching styles to write besides the default rule (\"\" for none)")
     args = ap.parse_args()
 
     work = Path(args.work)
@@ -77,6 +79,18 @@ async def main() -> int:
             notes = []
             if not args.no_verify:
                 topic, notes = await verify_answer_key(brain, topic)
+            extra_styles = [st for st in args.styles.split(",") if st.strip()]
+            explanations = [Explanation(style="rule", title=topic.title, blocks=topic.blocks)]
+            for style in extra_styles:
+                try:
+                    explanations.append(await generate_explanation(
+                        brain, (work / "chunks" / f"{e['topic_id']}.txt").read_text(encoding="utf-8"),
+                        style=style, topic_id=e["topic_id"]))
+                except GenerationFailed as exc:
+                    notes.append(f"style {style} skipped: {exc}")
+                await asyncio.sleep(args.pause)
+            if len(explanations) > 1:
+                topic = topic.model_copy(update={"explanations": explanations[1:]})
             target.write_text(topic.model_dump_json(indent=2), encoding="utf-8")
             warn = lint_topic(topic)
             print(f"wrote  {e['topic_id']} [{topic.review_status}] {len(topic.question_groups)} groups"

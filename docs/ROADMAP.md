@@ -51,10 +51,11 @@ Principles: characters are data (`backend/characters/*.json`); a new character n
 | F. Launch | Product events + owner metrics (D1/D7), crash reporting, CI, Bangla strings for onboarding/paywall/errors/settings | 🟡 Postgres/Redis not done (see Known Issues) |
 | 7. Characters + device | Two original sitcom-style characters; WebSocket audio protocol for a device (`/api/device/stream`) | 🟡 backend done and tested; no hardware or app pairing screen yet 🔒 |
 | 8. Group chat + clips | Group-chat turn-taker with per-speaker cost control (flag off by default) | 🟡 backend done and tested; no app screen yet; film-clip shadowing blocked on licensed clips 🔒 |
+| Journey | 90-day IELTS journey read like a book (Parts → Chapters → one class a day, notebook, Part 1 free); Days 1–14 written. The Learn tab became the Journey tab; the older overlapping features were removed: the old Learn course list and `ielts_core_v1`/sample courses, next-up, the 6-step daily plan, the roadmap screen, the 4-skill diagnostic + adaptive study plan, the old Book lessons and the empty Content Studio | 🟡 Days 15–90 wait for owner review of Days 1–14 🔒 |
 
 ## Next
 1. Real phone test of mic, audio and reminders (Phase D/6).
-2. A human teacher reads the 30 core topics, then sets `teacher_checked`.
+2. A human teacher reads journey Days 1–14, then sets `teacher_checked`.
 3. Choose and open the real payment path (Play Billing, or a licensed bKash aggregator) and set `MANUAL_BKASH_NUMBER` for now.
 4. Turn `MULTI_CHARACTER_GROUP_CHAT=true` after building the group-chat screen.
 5. Read `GET /api/reliability/metrics` (owner login) weekly; the launch gates are in docs/V6_PLAN.md.

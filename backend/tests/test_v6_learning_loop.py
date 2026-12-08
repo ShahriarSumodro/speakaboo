@@ -1,106 +1,18 @@
-"""v6 Phase C: daily loop, mistake-driven next-up, free redo, band trend."""
+"""v6 Phase C: free redo, band trend, Dhaka dates, referrals and product metrics."""
 
 import time
 import uuid
 
-from backend.engine import adaptive
 from backend.engine.ai_quota import is_free_redo
 from backend.engine.course_store import CourseStore
-from backend.engine.daily_loop import build_daily_plan, dhaka_date_of, weaker_skill
-from backend.engine.learner_focus import criterion_tag, focus_tags
 from backend.routes.progress import summarize_trend
-from backend.repositories.sqlite_repo import dhaka_today
+from backend.repositories.sqlite_repo import dhaka_date_of
 
-COURSE = "ielts_foundation_sample"
+COURSE = "ielts_journey_v1"
 
 
 def _mark(skill, band, crit, key="t1", ts=None):
     return {"skill": skill, "band": band, "criteria": crit, "task_key": key, "created_at": ts or time.time()}
-
-
-# ---------- focus ----------
-def test_criterion_tag_mapping():
-    assert criterion_tag("grammatical_range_and_accuracy") == "grammar"
-    assert criterion_tag("lexical_resource") == "vocabulary"
-    assert criterion_tag("fluency_and_coherence") == "coherence"
-    assert criterion_tag("coherence_and_cohesion") == "coherence"
-    assert criterion_tag("task_response") == "task"
-    assert criterion_tag("pronunciation") is None
-
-
-def test_focus_uses_weakest_criterion_and_ignores_flat_scores():
-    weak_grammar = _mark("writing", 6.0, {"task_response": 6.5, "lexical_resource": 6.5, "grammatical_range_and_accuracy": 5.5})
-    assert focus_tags([], [weak_grammar]) == ["grammar"]
-    flat = _mark("writing", 6.0, {"task_response": 6.0, "lexical_resource": 6.0, "grammatical_range_and_accuracy": 6.0})
-    assert focus_tags([], [flat]) == []
-
-
-def test_focus_combines_conversation_mistakes():
-    tags = focus_tags(["articles", "articles", "prepositions", "word_choice"], [])
-    assert tags[0] == "grammar"
-
-
-# ---------- next_up ----------
-def test_next_up_prefers_a_topic_that_fixes_the_learners_weakness():
-    topics = CourseStore().topics_of(COURSE)
-    pick = adaptive.next_up(topics, [], dhaka_today(), focus=["coherence"])
-    assert pick["reason_code"] == "mistakes"
-    chosen = next(t for t in topics if t.id == pick["topic_id"])
-    assert "coherence" in chosen.focus
-    assert "organising and linking" in pick["reason"]
-
-
-def test_next_up_without_matching_topic_falls_back_to_normal_order():
-    topics = CourseStore().topics_of(COURSE)
-    pick = adaptive.next_up(topics, [], dhaka_today(), focus=["vocabulary"])  # no sample topic tagged vocabulary
-    assert pick["reason_code"] == "new"
-
-
-# ---------- daily plan ----------
-def _plan(**kw):
-    base = dict(today=dhaka_today(), due_vocab_count=0, pick={"topic_id": "tfng", "reason": "Next topic in the course."},
-                topic_title="TFNG", answers=[], marked_attempts=[])
-    base.update(kw)
-    return build_daily_plan(**base)
-
-
-def test_plan_starts_with_recall_done_only_when_nothing_due():
-    assert _plan(due_vocab_count=0)["steps"][0]["done"] is True
-    p = _plan(due_vocab_count=3)
-    assert p["steps"][0]["done"] is False and "3 saved words" in p["steps"][0]["detail"]
-
-
-def test_plan_infers_progress_from_todays_activity():
-    today = dhaka_today()
-    answers = [{"date": today, "topic_id": "tfng"}] * 3
-    p = _plan(answers=answers)
-    by = {s["id"]: s for s in p["steps"]}
-    assert by["learn"]["done"] and by["practise"]["done"]
-    assert not by["produce"]["done"] and by["fix"]["locked"] and by["reflect"]["locked"]
-
-
-def test_answers_from_yesterday_do_not_count():
-    p = _plan(answers=[{"date": "2020-01-01", "topic_id": "tfng"}] * 5)
-    assert not {s["id"]: s for s in p["steps"]}["learn"]["done"]
-
-
-def test_fix_step_needs_a_redo_of_the_same_task_and_loop_completes():
-    today = dhaka_today()
-    answers = [{"date": today, "topic_id": "tfng"}] * 3
-    one = [_mark("speaking", 6.0, {}, key="s1:part1")]
-    p = _plan(answers=answers, marked_attempts=one)
-    by = {s["id"]: s for s in p["steps"]}
-    assert by["produce"]["done"] and not by["fix"]["done"] and not by["fix"]["locked"] and by["reflect"]["done"]
-    two = one + [_mark("speaking", 6.5, {}, key="s1:part1")]
-    p2 = _plan(answers=answers, marked_attempts=two)
-    assert p2["all_done"] is True and p2["done_count"] == p2["total"] == 6
-
-
-def test_produce_targets_the_weaker_skill():
-    marks = [_mark("speaking", 7.0, {}), _mark("writing", 5.5, {})]
-    assert weaker_skill(marks) == "writing"
-    assert weaker_skill([]) == "speaking"
-    assert weaker_skill([_mark("speaking", 6.0, {})]) == "writing"
 
 
 def test_dhaka_date_boundary():
@@ -140,14 +52,9 @@ def _login(client):
     return r.json()["user_id"], {"Authorization": f"Bearer {r.json()['token']}"}
 
 
-def test_daily_plan_and_band_trend_routes_need_login_and_work(client):
-    assert client.get(f"/api/course/{COURSE}/daily-plan", headers={"Authorization": "Bearer bad"}).status_code == 401
+def test_band_trend_route_needs_login_and_works(client):
+    assert client.get("/api/progress/band-trend", headers={"Authorization": "Bearer bad"}).status_code == 401
     uid, h = _login(client)
-    plan = client.get(f"/api/course/{COURSE}/daily-plan", headers=h)
-    assert plan.status_code == 200, plan.text
-    body = plan.json()
-    assert [s["id"] for s in body["steps"]] == ["recall", "learn", "practise", "produce", "fix", "reflect"]
-    assert body["done_count"] >= 1 and body["all_done"] is False
     trend = client.get("/api/progress/band-trend", headers=h)
     assert trend.status_code == 200
     assert trend.json()["skills"]["speaking"]["count"] == 0

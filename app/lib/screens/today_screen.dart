@@ -1,13 +1,13 @@
 /// Today tab: one clear thing to do now.
 ///
-/// Answers "what should I do today?" with a single primary card (the next lesson), then a short
-/// progress strip. Everything else lives in Learn and Practice.
+/// The home of the IELTS journey: one card that starts or continues today's class (a 90-day course
+/// read like a book). Free practice lives in the Practice tab.
 library;
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../models/course_models.dart';
+import '../models/journey_models.dart';
 import '../models/learning_models.dart';
 import '../providers/auth_provider.dart';
 import '../services/analytics_service.dart';
@@ -16,11 +16,9 @@ import '../services/notification_service.dart';
 import '../theme/speakaboo_theme.dart';
 import '../widgets/friendly_error.dart';
 import '../widgets/sticker/sticker.dart';
-import 'ielts_speaking_screen.dart';
-import 'ielts_writing_screen.dart';
+import '../widgets/pass_paywall.dart';
+import 'journey_screen.dart';
 import 'settings_screen.dart';
-import 'topic_screen.dart';
-import 'vocabulary_screen.dart';
 
 /// Whole days from today (Asia/Dhaka, UTC+6) to [examDate] (`YYYY-MM-DD`); null if unset/invalid/past.
 int? daysUntilExam(String examDate, {DateTime? nowUtc}) {
@@ -34,7 +32,7 @@ int? daysUntilExam(String examDate, {DateTime? nowUtc}) {
 }
 
 class TodayScreen extends StatefulWidget {
-  /// Switches the bottom tab (0 Today, 1 Learn, 2 Practice, 3 Me).
+  /// Switches the bottom tab (0 Today, 1 Journey, 2 Practice, 3 Me).
   final ValueChanged<int>? onNavigateTab;
 
   const TodayScreen({super.key, this.onNavigateTab});
@@ -45,8 +43,8 @@ class TodayScreen extends StatefulWidget {
 
 class _TodayScreenState extends State<TodayScreen> {
   LearningProgress? _progress;
-  DailyPlan? _plan;
-  String? _courseId;
+  JourneyOverview? _journey;
+  Object? _journeyError;
   Object? _error;
   bool _loading = true;
 
@@ -65,29 +63,34 @@ class _TodayScreenState extends State<TodayScreen> {
     final api = context.read<ApiService>();
     final auth = context.read<AuthProvider>();
     try {
-      final courses = await api.listCourses();
       LearningProgress? progress;
-      DailyPlan? plan;
-      String? courseId;
+      var dueWords = 0;
+      JourneyOverview? journey;
+      Object? journeyError;
+      try {
+        journey = await api.getJourney(kJourneyCourseId);
+      } catch (e) {
+        debugPrint('[Today] journey unavailable: $e');
+        journeyError = e;
+      }
       try {
         progress = await api.getProgress(auth.userId);
       } on ApiException catch (e) {
         debugPrint('[Today] progress unavailable: $e');
       }
-      if (courses.isNotEmpty) {
-        courseId = courses.first['id'] as String;
+      if (auth.userId.isNotEmpty) {
         try {
-          plan = await api.getDailyPlan(courseId);
+          dueWords = (await api.getDueVocabulary(auth.userId)).length;
         } on ApiException catch (e) {
-          debugPrint('[Today] daily plan unavailable: $e');
+          debugPrint('[Today] due words unavailable: $e');
         }
       }
-      AnalyticsService().track('app_open', {'steps_done': plan?.doneCount ?? 0});
+      AnalyticsService().track('app_open', {'classes_done': journey?.doneCount ?? 0});
       AnalyticsService().flush();
       final profile = auth.profile;
       try {
         await NotificationService.reschedule(
-          dueWords: plan?.dueVocabCount ?? 0,
+          dueWords: dueWords,
           streak: progress?.streakDays ?? 0,
           daysToExam: daysUntilExam(profile?.examDate ?? ''),
         );
@@ -97,8 +100,8 @@ class _TodayScreenState extends State<TodayScreen> {
       if (!mounted) return;
       setState(() {
         _progress = progress;
-        _plan = plan;
-        _courseId = courseId;
+        _journey = journey;
+        _journeyError = journeyError;
         _loading = false;
       });
     } catch (e) {
@@ -110,73 +113,13 @@ class _TodayScreenState extends State<TodayScreen> {
     }
   }
 
-  Future<void> _openStep(DailyStep step) async {
-    if (step.locked) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Finish the earlier steps first.')),
-      );
-      return;
-    }
-    Widget? page;
-    final target = step.target;
-    if (target == 'vocabulary') {
-      page = const VocabularyScreen();
-    } else if (target.startsWith('topic:') && _courseId != null) {
-      page = TopicScreen(courseId: _courseId!, topicId: target.substring(6));
-    } else if (target == 'speaking') {
-      page = const IeltsSpeakingScreen();
-    } else if (target == 'writing') {
-      page = const IeltsWritingScreen();
-    } else if (target == 'reflect') {
-      await _showReflection();
-      return;
-    } else {
-      widget.onNavigateTab?.call(1);
-      return;
-    }
-    await Navigator.push(context, MaterialPageRoute(builder: (_) => page!));
+  Future<void> _openDay(JourneyDay day) async {
+    await openJourneyDay(context, kJourneyCourseId, day);
     if (mounted) _load();
   }
 
-  Future<void> _showReflection() async {
-    final plan = _plan;
-    if (plan == null) return;
-    await showModalBottomSheet<void>(
-      context: context,
-      showDragHandle: true,
-      builder: (ctx) => Padding(
-        padding: const EdgeInsets.fromLTRB(24, 8, 24, 32),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              plan.allDone ? 'Great work today' : '${plan.doneCount} of ${plan.total} steps done',
-              style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 22),
-            ),
-            const SizedBox(height: 12),
-            for (final s in plan.steps.where((s) => s.id != 'reflect'))
-              Padding(
-                padding: const EdgeInsets.only(bottom: 6),
-                child: Row(children: [
-                  Icon(s.done ? Icons.check_circle_rounded : Icons.radio_button_unchecked_rounded,
-                      size: 20, color: s.done ? ctx.colors.lime : ctx.colors.textSecondary),
-                  const SizedBox(width: 10),
-                  Expanded(child: Text('${s.title}: ${s.detail}')),
-                ]),
-              ),
-            const SizedBox(height: 12),
-            Text(
-              plan.allDone
-                  ? 'Come back tomorrow: your spaced review and next lesson will be ready.'
-                  : 'Finish the open steps to complete today and protect your streak.',
-              style: TextStyle(color: ctx.colors.textSecondary, height: 1.4),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
+  /// The whole journey is the Journey tab.
+  void _openJourney() => widget.onNavigateTab?.call(1);
 
   @override
   Widget build(BuildContext context) {
@@ -189,7 +132,7 @@ class _TodayScreenState extends State<TodayScreen> {
     return Scaffold(
       body: DotBackground(
         child: SafeArea(
-          child: _error != null && _plan == null && _progress == null
+          child: _error != null && _journey == null && _progress == null
               ? FriendlyError(error: _error!, onRetry: _load, context: 'Today')
               : RefreshIndicator(
                   onRefresh: _load,
@@ -217,40 +160,19 @@ class _TodayScreenState extends State<TodayScreen> {
                       const SizedBox(height: SpeakabooTheme.spacingMd),
                       _StatusStrip(streak: streak, daysToExam: days, targetBand: profile?.targetBand),
                       const SizedBox(height: SpeakabooTheme.spacingLg),
-                      if (_loading && _plan == null)
+                      if (_loading && _journey == null)
                         const Padding(
                           padding: EdgeInsets.symmetric(vertical: 48),
                           child: Center(child: CircularProgressIndicator()),
                         )
                       else
-                        _DailyLoopCard(plan: _plan, onStep: _openStep, onOpenLearn: () => widget.onNavigateTab?.call(1)),
-                      const SizedBox(height: SpeakabooTheme.spacingLg),
-                      StickerCard(
-                        backgroundColor: c.surface,
-                        onTap: () => Navigator.push(
-                          context,
-                          MaterialPageRoute(builder: (_) => const IeltsSpeakingScreen()),
+                        _JourneyHomeCard(
+                          journey: _journey,
+                          error: _journeyError,
+                          onRetry: _load,
+                          onOpenDay: _openDay,
+                          onOpenJourney: _openJourney,
                         ),
-                        child: Row(
-                          children: [
-                            Icon(Icons.mic_rounded, color: c.orange, size: 30),
-                            const SizedBox(width: 12),
-                            Expanded(
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  const Text('Quick speaking check',
-                                      style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
-                                  const SizedBox(height: 2),
-                                  Text('Answer one question, get a band estimate and one fix.',
-                                      style: TextStyle(color: c.textSecondary, fontSize: 13)),
-                                ],
-                              ),
-                            ),
-                            const Icon(Icons.chevron_right_rounded),
-                          ],
-                        ),
-                      ),
                       const SizedBox(height: SpeakabooTheme.spacingMd),
                       Center(
                         child: TextButton(
@@ -300,112 +222,121 @@ class _StatusStrip extends StatelessWidget {
   }
 }
 
-class _DailyLoopCard extends StatelessWidget {
-  final DailyPlan? plan;
-  final ValueChanged<DailyStep> onStep;
-  final VoidCallback onOpenLearn;
+class _JourneyHomeCard extends StatelessWidget {
+  final JourneyOverview? journey;
+  final Object? error;
+  final VoidCallback onRetry;
+  final ValueChanged<JourneyDay> onOpenDay;
+  final VoidCallback onOpenJourney;
 
-  const _DailyLoopCard({required this.plan, required this.onStep, required this.onOpenLearn});
+  const _JourneyHomeCard({
+    required this.journey,
+    required this.error,
+    required this.onRetry,
+    required this.onOpenDay,
+    required this.onOpenJourney,
+  });
 
   @override
   Widget build(BuildContext context) {
     final c = context.colors;
-    final p = plan;
-    if (p == null) {
+    final j = journey;
+    if (j == null) {
       return StickerCard(
         backgroundColor: c.yellow,
         padding: const EdgeInsets.all(20),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            const PillLabel(text: "TODAY'S LESSON"),
-            const SizedBox(height: 12),
-            const Text('Pick your first lesson',
-                style: TextStyle(fontWeight: FontWeight.w900, fontSize: 24, height: 1.15)),
-            const SizedBox(height: 6),
-            const Text('Open the Learn tab to see every lesson in order.'),
-            const SizedBox(height: 16),
-            PopButton(label: 'Open Learn', icon: Icons.menu_book_rounded, onPressed: onOpenLearn, fullWidth: true),
-          ],
-        ),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          const PillLabel(text: 'YOUR IELTS JOURNEY'),
+          const SizedBox(height: 12),
+          Text(error == null ? 'Your journey is loading' : friendlyMessage(error!, context: 'Today journey'),
+              style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 18)),
+          const SizedBox(height: 12),
+          PopButton(label: 'Try again', icon: Icons.refresh_rounded, onPressed: onRetry),
+        ]),
       );
     }
+
+    final next = j.nextClass;
+    final nextDay = j.nextDay;
+    final part = nextDay == null ? null : j.partForDay(nextDay);
+    final chapter = nextDay == null ? null : j.chapterForDay(nextDay);
+    final String pill;
+    final String headline;
+    final String detail;
+    Widget action;
+
+    if (j.notStarted && next != null) {
+      pill = 'YOUR IELTS JOURNEY';
+      headline = 'Start your IELTS journey';
+      detail = '${j.totalDays} days, one class a day, like reading a book. '
+          'Part 1 (${j.freeDays} days) is free.\nDay 1: ${next.title} · ${next.minutes} min';
+      action = PopButton(label: 'Start Day 1', icon: Icons.play_arrow_rounded, onPressed: () => onOpenDay(next), fullWidth: true);
+    } else if (next != null && next.locked) {
+      pill = 'PART 1 COMPLETE';
+      headline = 'You finished Part 1. Ready for Part 2?';
+      detail = 'Day ${next.day} onwards is part of the IELTS Pass, which unlocks the whole journey.';
+      action = PopButton(
+        label: 'See the IELTS Pass',
+        icon: Icons.workspace_premium_rounded,
+        onPressed: () => showPassPaywall(context, reason: 'Continue your journey from Day ${next.day}.'),
+        fullWidth: true,
+      );
+    } else if (next != null) {
+      pill = 'DAY ${next.day} OF ${j.totalDays}';
+      headline = next.title;
+      detail = [
+        if (part != null) 'Part ${part.number}: ${part.title}',
+        if (chapter != null) chapter.title,
+        '${next.minutes} min',
+      ].join(' · ');
+      action = PopButton(label: 'Continue: Day ${next.day}', icon: Icons.play_arrow_rounded, onPressed: () => onOpenDay(next), fullWidth: true);
+    } else if (nextDay != null) {
+      pill = 'DAY $nextDay OF ${j.totalDays}';
+      headline = 'Day $nextDay is coming soon';
+      detail = 'You are up to date. Review your notebook while the next class is being written.';
+      action = PopButton(label: 'Open my notebook', icon: Icons.bookmarks_outlined, onPressed: () => showNotebook(context, j), fullWidth: true);
+    } else {
+      pill = 'BOOK COMPLETE';
+      headline = 'You finished the whole journey';
+      detail = 'Every class is done. Your notebook is your summary of the book.';
+      action = PopButton(label: 'Open my notebook', icon: Icons.bookmarks_outlined, onPressed: () => showNotebook(context, j), fullWidth: true);
+    }
+
     return StickerCard(
       backgroundColor: c.yellow,
       padding: const EdgeInsets.all(20),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(children: [
-            const PillLabel(text: "TODAY'S PLAN"),
-            const Spacer(),
-            Text('${p.doneCount} of ${p.total}', style: const TextStyle(fontWeight: FontWeight.w800)),
-          ]),
-          const SizedBox(height: 10),
-          LinearProgressIndicator(
-            value: p.total == 0 ? 0 : p.doneCount / p.total,
-            minHeight: 8,
-            borderRadius: BorderRadius.circular(4),
-          ),
-          if (p.reason.isNotEmpty) ...[
-            const SizedBox(height: 10),
-            Text(p.reason, style: const TextStyle(fontSize: 13.5, height: 1.35)),
-          ],
-          const SizedBox(height: 8),
-          for (final step in p.steps) _StepRow(step: step, onTap: () => onStep(step)),
-        ],
-      ),
-    );
-  }
-}
-
-class _StepRow extends StatelessWidget {
-  final DailyStep step;
-  final VoidCallback onTap;
-
-  const _StepRow({required this.step, required this.onTap});
-
-  @override
-  Widget build(BuildContext context) {
-    final c = context.colors;
-    final muted = step.locked ? c.textSecondary : c.textPrimary;
-    return InkWell(
-      onTap: onTap,
-      borderRadius: BorderRadius.circular(8),
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(minHeight: 48),
-        child: Row(
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          PillLabel(text: pill),
+          const Spacer(),
+          Text('${j.doneCount}/${j.totalDays}', style: const TextStyle(fontWeight: FontWeight.w800)),
+        ]),
+        const SizedBox(height: 10),
+        LinearProgressIndicator(
+          value: j.totalDays == 0 ? 0 : j.doneCount / j.totalDays,
+          minHeight: 8,
+          borderRadius: BorderRadius.circular(4),
+        ),
+        const SizedBox(height: 12),
+        Text(headline, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 24, height: 1.15)),
+        const SizedBox(height: 6),
+        Text(detail, style: const TextStyle(fontSize: 13.5, height: 1.4)),
+        const SizedBox(height: 16),
+        action,
+        const SizedBox(height: 8),
+        Wrap(
+          alignment: WrapAlignment.spaceBetween,
+          spacing: 8,
           children: [
-            Icon(
-              step.done
-                  ? Icons.check_circle_rounded
-                  : step.locked
-                      ? Icons.lock_outline_rounded
-                      : Icons.radio_button_unchecked_rounded,
-              color: step.done ? c.textPrimary : muted,
-              size: 24,
+            TextButton.icon(onPressed: onOpenJourney, icon: const Icon(Icons.route_rounded), label: const Text('Whole journey')),
+            TextButton.icon(
+              onPressed: () => showNotebook(context, j),
+              icon: const Icon(Icons.bookmarks_outlined),
+              label: Text('Notebook (${j.notebook.length})'),
             ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Text(step.title,
-                      style: TextStyle(
-                        fontWeight: FontWeight.w800,
-                        fontSize: 15,
-                        color: muted,
-                        decoration: step.done ? TextDecoration.lineThrough : null,
-                      )),
-                  Text(step.detail, style: TextStyle(fontSize: 12.5, color: c.textSecondary)),
-                ],
-              ),
-            ),
-            if (!step.done && !step.locked) const Icon(Icons.chevron_right_rounded),
           ],
         ),
-      ),
+      ]),
     );
   }
 }

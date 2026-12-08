@@ -12,7 +12,6 @@ import '../models/learning_models.dart';
 import '../models/usage_info.dart';
 import '../models/payment_models.dart';
 import '../models/course_models.dart';
-import '../models/diagnostic_models.dart';
 import '../models/ielts_speaking_models.dart';
 import '../models/ielts_writing_models.dart';
 import '../models/ielts_listening_models.dart';
@@ -1197,123 +1196,6 @@ class ApiService {
     }
   }
 
-  /// Fetch data-driven exam tracks (IELTS Academic, IELTS General, etc.) for onboarding.
-  Future<List<ExamTrack>> getDiagnosticTracks() async {
-    final response = await _client.get(
-      Uri.parse('$baseUrl/api/diagnostic/tracks'),
-      headers: _headers(),
-    );
-    if (response.statusCode != 200) {
-      throw ApiException('Failed to fetch exam tracks', response.statusCode);
-    }
-    final data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
-    final tracks = data['tracks'] as List<dynamic>? ?? [];
-    return tracks.map((t) => ExamTrack.fromJson(t as Map<String, dynamic>)).toList();
-  }
-
-  /// Fetch 4-skill diagnostic items (try-before-signup supported).
-  Future<DiagnosticPackage> getDiagnosticItems({String examType = 'ielts_academic'}) async {
-    final response = await _client.get(
-      Uri.parse('$baseUrl/api/diagnostic/items?exam_type=$examType'),
-      headers: _headers(),
-    );
-    if (response.statusCode != 200) {
-      throw ApiException('Failed to fetch diagnostic items', response.statusCode);
-    }
-    return DiagnosticPackage.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
-  }
-
-  /// Evaluate 4-skill diagnostic (works both for guests before sign-up and signed-in learners).
-  Future<DiagnosticEvaluation> evaluateDiagnostic({
-    String? userId,
-    String examType = 'ielts_academic',
-    double targetBand = 8.0,
-    String examDate = '',
-    int dailyMinutes = 30,
-    bool banglaHelpEnabled = true,
-    Map<String, String> readingAnswers = const {},
-    Map<String, String> listeningAnswers = const {},
-    String writingText = '',
-    String speakingTranscript = '',
-    double speakingDurationSeconds = 25.0,
-  }) async {
-    final response = await _client.post(
-      Uri.parse('$baseUrl/api/diagnostic/evaluate'),
-      headers: _headers(),
-      body: jsonEncode({
-        'user_id': userId,
-        'exam_type': examType,
-        'target_band': targetBand,
-        'exam_date': examDate,
-        'daily_minutes': dailyMinutes,
-        'bangla_help_enabled': banglaHelpEnabled,
-        'reading_answers': readingAnswers,
-        'listening_answers': listeningAnswers,
-        'writing_text': writingText,
-        'speaking_transcript': speakingTranscript,
-        'speaking_duration_seconds': speakingDurationSeconds,
-      }),
-    );
-    if (response.statusCode != 200) {
-      throw ApiException('Failed to evaluate diagnostic', response.statusCode);
-    }
-    return DiagnosticEvaluation.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
-  }
-
-  /// Preview adaptive study plan without requiring account registration.
-  Future<StudyPlanResponse> previewStudyPlan({
-    String examType = 'ielts_academic',
-    double targetBand = 8.0,
-    String examDate = '',
-    int dailyMinutes = 30,
-    bool banglaHelpEnabled = true,
-  }) async {
-    final uri = Uri.parse('$baseUrl/api/study-plan/preview').replace(queryParameters: {
-      'exam_type': examType,
-      'target_band': targetBand.toString(),
-      'exam_date': examDate,
-      'daily_minutes': dailyMinutes.toString(),
-      'bangla_help_enabled': banglaHelpEnabled.toString(),
-    });
-    final response = await _client.get(uri, headers: _headers());
-    if (response.statusCode != 200) {
-      throw ApiException('Failed to preview study plan', response.statusCode);
-    }
-    return StudyPlanResponse.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
-  }
-
-  /// Fetch today's adaptive study plan for authenticated learner.
-  Future<StudyPlanResponse> getTodayStudyPlan(String userId) async {
-    final response = await _sendWithAuthRetry(
-      () => _client.get(
-        Uri.parse('$baseUrl/api/study-plan/today/$userId'),
-        headers: _headers(),
-      ),
-    );
-    if (response.statusCode != 200) {
-      throw ApiException('Failed to fetch Today study plan', response.statusCode);
-    }
-    return StudyPlanResponse.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
-  }
-
-  /// Mark a Today study plan task completed and get updated plan.
-  Future<StudyPlanResponse> completeStudyTask({
-    required String userId,
-    required String taskId,
-  }) async {
-    final response = await _sendWithAuthRetry(
-      () => _client.post(
-        Uri.parse('$baseUrl/api/study-plan/today/$userId/complete'),
-        headers: _headers(),
-        body: jsonEncode({'task_id': taskId}),
-      ),
-    );
-    if (response.statusCode != 200) {
-      throw ApiException('Failed to complete study task', response.statusCode);
-    }
-    return StudyPlanResponse.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
-  }
-
   /// Fetch 3-part IELTS Speaking sets and Read-Aloud scripts.
   Future<({List<IeltsSpeakingSet> sets, List<ReadAloudScript> readAloud})> getIeltsSpeakingSets() async {
     final response = await _client.get(
@@ -1385,7 +1267,7 @@ class ApiService {
     return SpeakingEvalResult.fromJson(jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>);
   }
 
-  // ---------------------------------------------------------------- Course (Learn tab)
+  // ---------------------------------------------------------------- Course (the IELTS journey)
 
   Future<Map<String, dynamic>> _getJson(Uri uri, String failure) async {
     final response = await _sendWithAuthRetry(
@@ -1397,22 +1279,12 @@ class ApiService {
     return jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
   }
 
-  Future<List<Map<String, dynamic>>> listCourses() async {
-    final body = await _getJson(Uri.parse('$baseUrl/api/course/list'), 'Could not load courses');
-    return (body['courses'] as List<dynamic>).cast<Map<String, dynamic>>();
-  }
-
-  Future<CourseDetail> getCourse(String courseId) async =>
-      CourseDetail.fromJson(await _getJson(Uri.parse('$baseUrl/api/course/$courseId'), 'Could not load the course'));
-
-  Future<NextUp> getCourseNextUp(String courseId) async =>
-      NextUp.fromJson(await _getJson(Uri.parse('$baseUrl/api/course/$courseId/next-up'), 'Could not pick your next lesson'));
-
-  Future<DailyPlan> getDailyPlan(String courseId) async =>
-      DailyPlan.fromJson(await _getJson(Uri.parse('$baseUrl/api/course/$courseId/daily-plan'), 'Could not load your plan for today'));
-
   Future<BandTrend> getBandTrend() async =>
       BandTrend.fromJson(await _getJson(Uri.parse('$baseUrl/api/progress/band-trend'), 'Could not load your progress'));
+
+  /// The IELTS journey as a book: Parts, Chapters, written days, progress and the learner's notebook.
+  Future<JourneyOverview> getJourney(String courseId) async => JourneyOverview.fromJson(
+      await _getJson(Uri.parse('$baseUrl/api/course/$courseId/journey'), 'Could not load your journey'));
 
   Future<TopicContent> getCourseTopic(String courseId, String topicId) async => TopicContent.fromJson(
       await _getJson(Uri.parse('$baseUrl/api/course/$courseId/topics/$topicId'), 'Could not load this lesson'));
@@ -1840,20 +1712,14 @@ class ApiService {
   }
 
   /// Fetch Book lessons, 5-word Vocabulary Loops, and 6-step Pronunciation Ladder.
-  Future<BookCatalogResponse> getBookCatalog({
-    String? skill,
-    bool banglaHelpEnabled = true,
-  }) async {
-    final query = <String, String>{
-      'bangla_help_enabled': banglaHelpEnabled.toString(),
-      if (skill != null && skill.isNotEmpty) 'skill': skill,
-    };
+  Future<BookCatalogResponse> getBookCatalog({bool banglaHelpEnabled = true}) async {
+    final query = <String, String>{'bangla_help_enabled': banglaHelpEnabled.toString()};
     final uri = Uri.parse('$baseUrl/api/book/catalog').replace(queryParameters: query);
     final response = await _sendWithAuthRetry(
       () => _client.get(uri, headers: _headers()),
     );
     if (response.statusCode != 200) {
-      throw ApiException('Failed to load IELTS Book catalog', response.statusCode);
+      throw ApiException('Failed to load vocabulary & grammar drills', response.statusCode);
     }
     return BookCatalogResponse.fromJson(
       jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>,

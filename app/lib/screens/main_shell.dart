@@ -1,12 +1,12 @@
 /// Main application shell with Sticker Pop bottom navigation bar.
 ///
-/// 4 tabs: Today | Learn (the course) | Practice | Me
+/// 4 tabs: Today | Journey (the 90-day course) | Practice | Me
 /// All tap targets >= 48px.
 library;
 
 import 'package:flutter/material.dart';
 import '../widgets/sticker/sticker.dart';
-import 'learn_screen.dart';
+import 'journey_screen.dart';
 import 'practice_screen.dart';
 import 'profile_screen.dart';
 import 'today_screen.dart';
@@ -20,17 +20,21 @@ class MainShell extends StatefulWidget {
 
 class _MainShellState extends State<MainShell> {
   int _currentIndex = 0;
+  int _journeyVisit = 0; // a new key each time the Journey tab opens, so it shows fresh progress
 
   void _selectTab(int index) {
     if (index == _currentIndex) return;
-    setState(() => _currentIndex = index);
+    setState(() {
+      _currentIndex = index;
+      if (index == 1) _journeyVisit++;
+    });
   }
 
   @override
   Widget build(BuildContext context) {
     final screens = [
       TodayScreen(onNavigateTab: _selectTab),
-      const LearnScreen(),
+      JourneyScreen(key: ValueKey('journey-$_journeyVisit')),
       const PracticeScreen(),
       const ProfileScreen(),
     ];
@@ -50,9 +54,9 @@ class _MainShellState extends State<MainShell> {
             label: 'Today',
           ),
           StickerNavItem(
-            icon: Icons.menu_book_outlined,
-            activeIcon: Icons.menu_book_rounded,
-            label: 'Learn',
+            icon: Icons.route_outlined,
+            activeIcon: Icons.route_rounded,
+            label: 'Journey',
           ),
           StickerNavItem(
             icon: Icons.fitness_center_outlined,

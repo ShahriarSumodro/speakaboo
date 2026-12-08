@@ -45,7 +45,7 @@ def test_question_bank_4x4_mocks_rounding_bookmarks_mistakes_and_progress():
         assert len({m["writing_task1_id"] for m in gen_full}) >= 4
         assert len({m["writing_task2_id"] for m in gen_full}) >= 4
 
-        # 2. Verify Question Bank filters (including studio items)
+        # 2. Verify Question Bank filters
         bank_res = client.get(
             "/api/exams/question-bank",
             params={"skill": "reading", "exam_type": "ielts_academic", "question_type": "true_false_not_given"},

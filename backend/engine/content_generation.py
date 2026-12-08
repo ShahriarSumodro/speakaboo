@@ -17,7 +17,7 @@ from typing import Any, Optional
 
 from pydantic import ValidationError
 
-from backend.engine.course_store import AUTO_GRADED, Topic
+from backend.engine.course_store import AUTO_GRADED, Explanation, Topic
 from backend.engine.rubric_scoring import _extract_json
 from backend.providers.base import Message, ProviderError
 
@@ -163,7 +163,8 @@ async def verify_answer_key(brain: Any, topic: Topic) -> tuple[Topic, list[str]]
             opts = f"\nOptions: {v.options}" if v.options else (
                 "\nOptions: ['TRUE','FALSE','NOT GIVEN']" if g.type == "tfng" else
                 "\nOptions: ['YES','NO','NOT GIVEN']" if g.type == "ynng" else "")
-            lines.append(f"{n}. Passage: {v.passage or '(none)'}\nQuestion: {v.stem}{opts}")
+            source = v.passage or (f"(recording) {v.audio_script}" if v.audio_script else "(none)")
+            lines.append(f"{n}. Passage: {source}\nQuestion: {v.stem}{opts}")
     if not items:
         return topic, []
 
@@ -196,3 +197,64 @@ async def verify_answer_key(brain: Any, topic: Topic) -> tuple[Topic, list[str]]
             notes.append(f"dropped whole group {g['id']}: no variant passed the answer check")
     data_out["question_groups"] = kept_groups
     return Topic.model_validate(data_out), notes
+
+
+# ---- Multi-style explanations (rule is generated with the topic; scenario and contrast are added here) ----
+
+STYLE_BRIEFS = {
+    "rule": "Explain the rule step by step: what it is, when to use it, the steps, then one worked example.",
+    "scenario": (
+        "Teach the SAME rule through one real-life situation a Bangladeshi learner knows well "
+        "(a bazaar, a bus stop, a university office, a family dinner, a bank queue). "
+        "The situation must be what shows the rule working, not an extra example added on top."
+    ),
+    "contrast": (
+        "Teach the SAME rule by contrast: show one wrong version and one right version side by side, "
+        "explain exactly what changed, and say why learners make the wrong version."
+    ),
+}
+
+EXPLAIN_SYSTEM = """\
+You rewrite a lesson in ONE teaching style. The SOURCE TEXT teaches a rule. Your job is to teach that same rule
+in the requested style, in your own words.
+
+Hard rules:
+- PARAPHRASE everything. Never reuse more than 6 consecutive words from the source.
+- Teach the same rule and the same facts as the source. Do not add new rules or new facts.
+- Write for Bangladeshi learners at band 4-6: short sentences, concrete words.
+- 2 to 4 blocks. Block kinds: rule, example, mistake, tip. Add a one-line Bangla translation in body_bn of the rule block (\"\" if unsure).
+- Return ONLY JSON (no markdown): {"title": str, "blocks": [{"id": str, "kind": str, "title": str, "body_md": str, "body_bn": str}]}
+- Block ids: lowercase letters, digits, '-' or '_' only.
+
+STYLE: """
+
+
+async def generate_explanation(
+    brain: Any, source_text: str, *, style: str, topic_id: str, max_attempts: int = 3
+) -> Explanation:
+    """Write one extra teaching style for a topic. Raises GenerationFailed if it cannot be done safely."""
+    if style not in STYLE_BRIEFS or style == "rule":
+        raise GenerationFailed(f"{topic_id}: style '{style}' is not an extra style")
+    feedback, last_error = "", "no attempt made"
+    for attempt in range(1, max_attempts + 1):
+        user = f"SOURCE TEXT:\n{source_text}\n{feedback}"
+        try:
+            raw = await _ask(brain, EXPLAIN_SYSTEM + STYLE_BRIEFS[style], user, max_tokens=2500, json_mode=(attempt == 1))
+            raw.update({"style": style})
+            raw["blocks"] = [{**b, "id": str(b.get("id", ""))} for b in raw.get("blocks", [])]
+            explanation = Explanation.model_validate(raw)
+            copied = [
+                f"{b.id}: copies {run} consecutive words from the source"
+                for b in explanation.blocks
+                if (run := longest_shared_run(b.body_md, source_text)) > MAX_SHARED_WORDS
+            ]
+            if copied:
+                raise ValueError("; ".join(copied[:3]))
+            return explanation
+        except ProviderError as exc:
+            last_error = f"provider error: {exc}"
+        except (ValidationError, ValueError, KeyError, TypeError, json.JSONDecodeError) as exc:
+            last_error = f"{type(exc).__name__}: {str(exc)[:500]}"
+            feedback = f"\nYour previous answer was rejected: {last_error}\nFix exactly that and return the full JSON again."
+        logger.warning("generate_explanation %s/%s attempt %d failed: %s", topic_id, style, attempt, last_error)
+    raise GenerationFailed(f"{topic_id} [{style}]: {last_error}")

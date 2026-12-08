@@ -31,12 +31,9 @@ class VocabReuseRequest(BaseModel):
 
 
 @router.get("/catalog")
-async def get_ielts_book_catalog(
-    skill: Optional[str] = Query(default=None),
-    bangla_help_enabled: bool = Query(default=True),
-):
-    """Return skill/question-type book lessons, 5-word Vocabulary Loops, and 6-step Pronunciation Ladder."""
-    return get_book_catalog(skill=skill, bangla_help_enabled=bangla_help_enabled)
+async def get_ielts_book_catalog(bangla_help_enabled: bool = Query(default=True)):
+    """Return the 5-word Vocabulary Loops and the 6-step Pronunciation Ladder."""
+    return get_book_catalog(bangla_help_enabled=bangla_help_enabled)
 
 
 @router.get("/grammar/{user_id}")

@@ -20,7 +20,7 @@ import struct
 from typing import Any, Optional
 
 from backend.engine.rubric_scoring import rubric_score
-from backend.engine.diagnostic import _is_nonsense_or_spam
+from backend.engine.text_checks import is_nonsense_or_spam
 from backend.engine.ielts_band import format_band_range, round_to_ielts_band
 
 
@@ -389,7 +389,7 @@ async def evaluate_speaking_attempt(
             "band8_sample": "",
         }
 
-    if _is_nonsense_or_spam(clean):
+    if is_nonsense_or_spam(clean):
         return {
             "sufficient_evidence": False,
             "word_count": word_count,

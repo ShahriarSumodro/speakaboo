@@ -18,7 +18,7 @@ import json
 import re
 from typing import Any, Optional
 
-from backend.engine.diagnostic import _is_nonsense_or_spam
+from backend.engine.text_checks import is_nonsense_or_spam
 from backend.engine.rubric_scoring import rubric_score
 from backend.engine.ielts_band import (
     compute_writing_combined_band,
@@ -615,7 +615,7 @@ async def evaluate_writing_submission(
             "band8_sample": task["band8_sample"],
         }
 
-    if _is_nonsense_or_spam(clean) or _prompt_overlap_ratio(clean, task["prompt"]) >= 0.78:
+    if is_nonsense_or_spam(clean) or _prompt_overlap_ratio(clean, task["prompt"]) >= 0.78:
         return {
             "sufficient_evidence": False,
             "task_id": task["id"],

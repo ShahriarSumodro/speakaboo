@@ -1,0 +1,231 @@
+{
+  "id": "day-02-how-ielts-is-scored",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch01-know-the-exam",
+  "order": 2,
+  "day": 2,
+  "kind": "lesson",
+  "skill": "strategy",
+  "title": "How IELTS is scored, and your 90-day plan",
+  "title_bn": "IELTS-এর নম্বর কীভাবে দেওয়া হয়, আর আপনার ৯০ দিনের পরিকল্পনা",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": ["task"],
+  "blocks": [
+    {
+      "id": "band-scale",
+      "kind": "rule",
+      "title": "The band scale: 0 to 9",
+      "body_md": "Every paper gets a band from 0 to 9, including half bands (5.5, 6.5 and so on). Then you get one **overall band**.\n\n- **9** Expert\n- **8** Very good\n- **7** Good\n- **6** Competent\n- **5** Modest\n- **4** Limited\n\nMost universities ask for 6.0 to 7.0. Many also ask for a minimum in every paper, for example 'overall 6.5, no band below 6.0'.",
+      "body_bn": "প্রতিটি অংশে ০ থেকে ৯ ব্যান্ড, অর্ধেক ব্যান্ডসহ। তারপর একটি সামগ্রিক (overall) ব্যান্ড।"
+    },
+    {
+      "id": "overall-band",
+      "kind": "rule",
+      "title": "How the overall band is worked out",
+      "body_md": "Add your four bands and divide by 4. Then round to the nearest half band:\n\n- an average ending in **.25** goes **up** to **.5** (6.25 becomes 6.5)\n- an average ending in **.75** goes **up** to the next whole band (6.75 becomes 7.0)\n- anything below .25 goes down to the whole band (6.125 becomes 6.0)\n\nExample: Listening 6.5 + Reading 6.5 + Writing 5.0 + Speaking 7.0 = 25. 25 / 4 = 6.25, so the overall band is **6.5**.",
+      "body_bn": "চারটি ব্যান্ড যোগ করে ৪ দিয়ে ভাগ করুন, তারপর নিকটতম অর্ধেক ব্যান্ডে নিন।"
+    },
+    {
+      "id": "how-marked",
+      "kind": "example",
+      "title": "Who marks what",
+      "body_md": "- **Listening and Reading**: 40 questions, 1 mark each. Your number correct becomes a band. Roughly: 23 correct is about band 6.0, 30 correct is about band 7.0 (the exact table changes slightly between tests).\n- **Writing**: an examiner marks four things, each worth a quarter: **Task response** (did you answer the question fully?), **Coherence and cohesion** (is it organised and linked?), **Lexical resource** (vocabulary) and **Grammatical range and accuracy**.\n- **Speaking**: four things, each a quarter: **Fluency and coherence**, **Lexical resource**, **Grammatical range and accuracy** and **Pronunciation**."
+    },
+    {
+      "id": "what-moves-a-band",
+      "kind": "tip",
+      "title": "What actually moves your band",
+      "body_md": "Examiners reward **clear, accurate and complete** answers, not rare words.\n\n- In Listening and Reading, every extra correct answer counts. Easy marks lost to spelling or time hurt the most.\n- In Writing, fully answering the question (Task response) is a quarter of your mark.\n- In Speaking, keeping going without long pauses (Fluency) is a quarter of your mark.\n\nIn this journey, every class targets one of these."
+    },
+    {
+      "id": "your-journey",
+      "kind": "rule",
+      "title": "How this 90-day journey works",
+      "body_md": "Think of it as a book with 90 pages, one class a day.\n\n- **Parts and chapters**: 6 Parts. Each chapter is one week: Listening, Reading, Writing, Speaking, Language, a Mixed day, then a Checkpoint.\n- **Each class**: warm-up, lesson, a worked example, guided practice, key words, practice questions, your turn, recap.\n- **Three ways to learn**: every lesson has a step-by-step version, a real-life story and a wrong-vs-right version. Tap **Explain differently** any time.\n- **Your notebook**: each class adds one rule card. By Day 90 you have your own summary of the whole book.\n- Missed a day? Nothing breaks. You continue from your page.",
+      "body_bn": "প্রতিদিন একটি ক্লাস, প্রতিটি ক্লাস শেষে আপনার নোটবুকে একটি নিয়মের কার্ড যোগ হয়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania's hiring scorecard",
+      "blocks": [
+        {
+          "id": "tania-scorecard",
+          "kind": "example",
+          "title": "Four boxes, equal weight",
+          "body_md": "When Ms. Tania hires someone, she scores every candidate on four boxes: experience, communication, teamwork and problem-solving. Each box is worth a quarter. A candidate who is brilliant in one box but weak in three does not get the job.\n\nIELTS examiners work the same way. In Writing and Speaking they score **four criteria**, each worth a quarter of the band."
+        },
+        {
+          "id": "rafi-results",
+          "kind": "rule",
+          "title": "Rafi's results sheet",
+          "body_md": "Rafi gets Listening 6.5, Reading 6.5, Writing 5.0 and Speaking 7.0. He adds them: 25. He divides by 4: 6.25. An average ending in .25 rounds **up** to .5, so his overall band is **6.5**.\n\nBut his university asks for 'no band below 6.0', and his Writing is 5.0. Overall is not enough: the weakest paper matters too.",
+          "body_bn": "শুধু সামগ্রিক ব্যান্ড নয়, প্রতিটি অংশের ন্যূনতম ব্যান্ডও দেখতে হয়।"
+        },
+        {
+          "id": "rafi-plan",
+          "kind": "tip",
+          "title": "What Rafi does next",
+          "body_md": "Rafi now knows exactly where to work: Writing. That is what a band score is for. It is a map of where you are, not a judgement of you. Today you will record your own starting point, so you can see how far you travel in 90 days."
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "What examiners reward, and what they do not",
+      "blocks": [
+        {
+          "id": "big-words",
+          "kind": "mistake",
+          "title": "Wrong: 'Use big, rare words to impress the examiner'",
+          "body_md": "Right: use words **accurately and naturally**. 'The city is very crowded' scores better than 'The metropolis is excessively congested' if the second one sounds forced or is used wrongly. Vocabulary is one quarter of the mark, and accuracy is part of it."
+        },
+        {
+          "id": "accent",
+          "kind": "mistake",
+          "title": "Wrong: 'I need a British or American accent'",
+          "body_md": "Right: **Pronunciation** means being **easy to understand**: clear sounds, word stress and natural rhythm. A Bangladeshi accent is fine. Mumbling, swallowing word endings and speaking too fast are the problems."
+        },
+        {
+          "id": "overall-only",
+          "kind": "rule",
+          "title": "Wrong: 'Only the overall band matters'",
+          "body_md": "Right: many universities and visa offices also set a **minimum for each paper**. Overall 7.0 with Writing 5.5 can still be rejected if the rule is 'no band below 6.0'. Always read the full requirement.",
+          "body_bn": "প্রতিটি অংশের ন্যূনতম ব্যান্ডও গুরুত্বপূর্ণ।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Work out an overall band from four paper bands",
+      "Name the four things examiners mark in Writing and Speaking",
+      "Read a university requirement and know what you need",
+      "Record your starting point for the journey"
+    ],
+    "warmup": {
+      "prompt": "Quick guess: your four bands are 6.5, 6.5, 5.0 and 7.0. What is your overall band?",
+      "options": ["6.0", "6.25", "6.5"],
+      "reveal": "6.5. The average is 6.25, and an average ending in .25 rounds up to the next half band. You will learn the full rounding rule in this class."
+    },
+    "worked_example": {
+      "title": "Checking a university requirement",
+      "task": "A university asks for: 'IELTS Academic, overall 6.5, no band below 6.0.' Jamil has Listening 7.0, Reading 6.5, Writing 5.5, Speaking 7.0. Does he meet it?",
+      "model": "His bands add up to 26.0, and 26.0 / 4 = 6.5, so his overall is 6.5. That part is met. But his Writing is 5.5, which is below 6.0. So he does **not** meet the requirement. He needs to raise Writing to at least 6.0.",
+      "notes": [
+        "Step 1: add the four bands and divide by 4.",
+        "Step 2: round to the nearest half band.",
+        "Step 3: check each paper against the minimum. This is the step people forget."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Listening 6.0, Reading 6.5, Writing 5.5, Speaking 6.0. What is the overall band?",
+        "hint": "Add them (24.0), then divide by 4.",
+        "answer": "6.0. The average is exactly 6.0, so no rounding is needed."
+      },
+      {
+        "prompt": "Listening 6.5, Reading 7.0, Writing 6.0, Speaking 7.5. What is the overall band?",
+        "hint": "The total is 27.0. What happens to an average ending in .75?",
+        "answer": "7.0. The average is 6.75, which rounds up to 7.0."
+      },
+      {
+        "prompt": "In Speaking, you pause for a long time before every answer. Which criterion is hurt most?",
+        "hint": "Which criterion is about keeping going?",
+        "answer": "Fluency and coherence."
+      }
+    ],
+    "flashcards": [
+      {"front": "overall band", "back": "The average of your four paper bands, rounded to the nearest half band.", "bn": "চার অংশের গড় ব্যান্ড"},
+      {"front": "task response", "back": "In Writing Task 2: how fully and clearly you answer the actual question.", "bn": "প্রশ্নের উত্তর কতটা সম্পূর্ণ"},
+      {"front": "coherence and cohesion", "back": "How well your ideas are organised and linked.", "bn": "ভাবনাগুলোর সংগঠন ও সংযোগ"},
+      {"front": "lexical resource", "back": "Your vocabulary: range, accuracy and how natural it sounds.", "bn": "শব্দভান্ডার"},
+      {"front": "fluency", "back": "Speaking smoothly, without long pauses or many restarts.", "bn": "সাবলীলভাবে কথা বলা"},
+      {"front": "no band below 6.0", "back": "A requirement that every paper must be 6.0 or higher, not just the overall.", "bn": "প্রতিটি অংশে অন্তত ৬.০"}
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part1",
+      "prompt": "Your starting point. Answer like in Speaking Part 1: Tell me about your hometown. What do you like about it?",
+      "target_seconds": 60,
+      "checklist": [
+        "Name your hometown and say where it is",
+        "Say one thing you like and why",
+        "Give one small example or detail",
+        "Keep going for about a minute without long pauses"
+      ],
+      "model_answer": "I'm from Sylhet, in the north-east of Bangladesh. What I like most is how green it is: there are tea gardens just outside the city, so it never feels too crowded. For example, on Fridays my friends and I often ride out to a tea garden and have a cup of fresh tea there. It's a small thing, but I really miss it when I'm away.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Overall band = average of 4 bands, rounded to the nearest half (.25 goes up to .5, .75 goes up to the next band). Writing and Speaking are marked on 4 criteria, a quarter each.",
+      "rule_bn": "চার ব্যান্ডের গড়, নিকটতম অর্ধেকে রাউন্ড। রাইটিং ও স্পিকিং-এ চারটি মানদণ্ড, প্রতিটি এক-চতুর্থাংশ।"
+    },
+    "hook": "Tomorrow: the one skill that helps in all four papers, and that examiners notice in your first sentence."
+  },
+  "question_groups": [
+    {
+      "id": "overall-calc",
+      "type": "fill",
+      "skill_tag": "overall band",
+      "variants": [
+        {"id": "a", "stem": "Listening 6.5, Reading 6.5, Writing 5.0, Speaking 7.0. Overall band = ___", "answer": "6.5", "explanation": "25 / 4 = 6.25, which rounds up to 6.5."},
+        {"id": "b", "stem": "Listening 6.0, Reading 6.5, Writing 5.5, Speaking 6.0. Overall band = ___", "answer": "6.0", "accepted": ["6"], "explanation": "24 / 4 = 6.0 exactly."},
+        {"id": "c", "stem": "Listening 6.5, Reading 7.0, Writing 6.0, Speaking 7.5. Overall band = ___", "answer": "7.0", "accepted": ["7"], "explanation": "27 / 4 = 6.75, which rounds up to 7.0."}
+      ]
+    },
+    {
+      "id": "rounding",
+      "type": "mcq",
+      "skill_tag": "rounding",
+      "variants": [
+        {"id": "a", "stem": "Your four bands average 5.75. What is your overall band?", "options": ["5.5", "5.75", "6.0", "6.5"], "answer": "6.0", "explanation": "An average ending in .75 rounds up to the next whole band."},
+        {"id": "b", "stem": "Your four bands average 6.25. What is your overall band?", "options": ["6.0", "6.25", "6.5", "7.0"], "answer": "6.5", "explanation": "An average ending in .25 rounds up to the next half band."},
+        {"id": "c", "stem": "Your four bands average 6.125. What is your overall band?", "options": ["6.0", "6.125", "6.5", "5.5"], "answer": "6.0", "explanation": "6.125 is below 6.25, so it rounds down to 6.0."}
+      ]
+    },
+    {
+      "id": "criteria",
+      "type": "mcq",
+      "skill_tag": "marking criteria",
+      "variants": [
+        {"id": "a", "stem": "Which of these is NOT one of the four Writing criteria?", "options": ["Task response", "Coherence and cohesion", "Handwriting", "Lexical resource"], "answer": "Handwriting", "explanation": "The four are task response, coherence and cohesion, lexical resource, and grammatical range and accuracy."},
+        {"id": "b", "stem": "Which Speaking criterion is about how clearly you say sounds and words?", "options": ["Fluency and coherence", "Lexical resource", "Grammatical range and accuracy", "Pronunciation"], "answer": "Pronunciation", "explanation": "Pronunciation is about being easy to understand: sounds, stress and rhythm."},
+        {"id": "c", "stem": "'Lexical resource' is mainly about your...", "options": ["grammar", "vocabulary", "handwriting", "speed"], "answer": "vocabulary", "explanation": "Lexical resource means vocabulary: range, accuracy and natural use."}
+      ]
+    },
+    {
+      "id": "raw-scores",
+      "type": "mcq",
+      "skill_tag": "listening and reading marks",
+      "variants": [
+        {"id": "a", "stem": "In Listening, roughly how many correct answers out of 40 give band 6.0?", "options": ["10", "16", "23", "35"], "answer": "23", "explanation": "About 23 correct is roughly band 6.0. The exact table changes slightly between tests."},
+        {"id": "b", "stem": "In Listening, roughly how many correct answers out of 40 give band 7.0?", "options": ["16", "23", "30", "39"], "answer": "30", "explanation": "About 30 correct is roughly band 7.0."},
+        {"id": "c", "stem": "How many marks is each Listening or Reading question worth?", "options": ["1", "2", "It depends on the part", "Half a mark"], "answer": "1", "explanation": "Every question is worth 1 mark, so every correct answer counts the same."}
+      ]
+    },
+    {
+      "id": "requirement",
+      "type": "tfng",
+      "skill_tag": "reading a requirement",
+      "variants": [
+        {"id": "a", "passage": "Entry requirement: applicants need IELTS Academic with an overall band of 6.5 and no band lower than 6.0 in any paper. Results must be less than two years old on the day you apply.", "stem": "A student with 7.0 overall but 5.5 in Writing meets the requirement.", "answer": "FALSE", "explanation": "No band may be lower than 6.0, and 5.5 is lower."},
+        {"id": "b", "passage": "Entry requirement: applicants need IELTS Academic with an overall band of 6.5 and no band lower than 6.0 in any paper. Results must be less than two years old on the day you apply.", "stem": "A result from three years ago cannot be used.", "answer": "TRUE", "explanation": "Results must be less than two years old, so a three-year-old result is too old."},
+        {"id": "c", "passage": "Entry requirement: applicants need IELTS Academic with an overall band of 6.5 and no band lower than 6.0 in any paper. Results must be less than two years old on the day you apply.", "stem": "The university offers English classes to students who score below 6.5.", "answer": "NOT GIVEN", "explanation": "The text does not mention English classes at all."}
+      ]
+    },
+    {
+      "id": "band-names",
+      "type": "mcq",
+      "skill_tag": "band descriptions",
+      "variants": [
+        {"id": "a", "stem": "What is band 6 called?", "options": ["Expert", "Good", "Competent", "Limited"], "answer": "Competent", "explanation": "Band 6 is a competent user."},
+        {"id": "b", "stem": "What is band 7 called?", "options": ["Modest", "Good", "Expert", "Competent"], "answer": "Good", "explanation": "Band 7 is a good user."},
+        {"id": "c", "stem": "What is band 9 called?", "options": ["Very good", "Good", "Expert", "Competent"], "answer": "Expert", "explanation": "Band 9 is an expert user."}
+      ]
+    }
+  ]
+}
