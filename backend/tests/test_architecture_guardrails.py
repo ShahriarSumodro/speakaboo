@@ -31,25 +31,26 @@ def test_backend_layering_boundaries():
     assert not violations, f"Backend layering violations: {violations}"
 
 
-def test_flutter_layering_boundaries():
-    """Data models, the API client and app services (app/lib/data/, core/api/, core/services/) never import Flutter UI."""
+def test_app_layering_boundaries():
+    """The app's data layer (src/api, src/lib) never imports UI code (src/ui, src/features, app/ screens)."""
     violations = []
-    for layer in ("data", "core/api", "core/services"):
-        layer_dir = REPO_ROOT / "app" / "lib" / layer
-        for dart_file in layer_dir.rglob("*.dart"):
-            text = dart_file.read_text(encoding="utf-8")
-            if "package:flutter/material.dart" in text:
-                violations.append(str(dart_file.relative_to(REPO_ROOT)))
-    assert not violations, f"Flutter layering violations: {violations}"
+    for layer in ("api", "lib"):
+        for ts_file in (REPO_ROOT / "app" / "src" / layer).rglob("*.ts*"):
+            for line in ts_file.read_text(encoding="utf-8").splitlines():
+                is_type_only = line.lstrip().startswith("import type")
+                if not is_type_only and re.search(r"from\s+['\"](\.\./)+(ui|features|theme)\b", line):
+                    violations.append(str(ts_file.relative_to(REPO_ROOT)))
+    assert not violations, f"App layering violations: {violations}"
 
 
-def test_no_swallowed_dart_catches():
-    """Ensure zero empty catch (_) {} blocks exist in app/lib/."""
+def test_no_swallowed_catches_in_the_app():
+    """Ensure zero empty catch blocks exist in app/src and app/app."""
     violations = []
-    for dart_file in (REPO_ROOT / "app" / "lib").rglob("*.dart"):
-        for idx, line in enumerate(dart_file.read_text(encoding="utf-8").splitlines(), 1):
-            if re.search(r"catch\s*\([^)]*\)\s*\{\s*\}", line):
-                violations.append(f"{dart_file.relative_to(REPO_ROOT)}:{idx}")
+    for d in ("src", "app"):
+        for ts_file in (REPO_ROOT / "app" / d).rglob("*.ts*"):
+            for idx, line in enumerate(ts_file.read_text(encoding="utf-8").splitlines(), 1):
+                if re.search(r"catch\s*(\([^)]*\))?\s*\{\s*\}", line):
+                    violations.append(f"{ts_file.relative_to(REPO_ROOT)}:{idx}")
     assert not violations, f"Swallowed catch blocks found: {violations}"
 
 

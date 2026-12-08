@@ -4,7 +4,7 @@ check_docs.py — Verify that handoff documentation matches the actual codebase.
 Checks:
 1. Required handoff pack files exist (AGENTS.md, GEMINI.md, docs/*, docs/ai/*).
 2. All file paths referenced in docs/MODULE_MAP.md exist on disk.
-3. All HTTP endpoints called in app/lib/core/api/*.dart (the ApiService) match a real
+3. All HTTP endpoints called in app/src/api/ (the app's API client) match a real
    @router.* endpoint in backend/routes/*.py.
 4. No swallowed errors (except: pass / catch (_) {}) in product code.
 """
@@ -61,21 +61,23 @@ def check_api_route_parity() -> list[str]:
             norm = re.sub(r"\{[^}]+\}", "{id}", prefix + m.group(1))
             be_paths.add(norm)
 
-    api_dir = REPO_ROOT / "app" / "lib" / "core" / "api"
-    dart_text = "\n".join(p.read_text(encoding="utf-8") for p in sorted(api_dir.glob("*.dart")))
-    for m in re.finditer(r'Uri\.parse\(\s*["\']\$baseUrl([^"\']+)["\']', dart_text):
-        path = m.group(1).split("?")[0]
-        norm = re.sub(r"\$\{?[\w.]+\}?", "{id}", path)
+    api_dir = REPO_ROOT / "app" / "src" / "api"
+    ts_text = "\n".join(p.read_text(encoding="utf-8") for p in sorted(api_dir.glob("*.ts")))
+    # Every `/api/...` path in a string or template literal, with ${...} segments treated as path parameters.
+    for m in re.finditer(r"[`'\"](/api/[^`'\"?]*)", ts_text):
+        norm = re.sub(r"\$\{[^}]+\}", "{id}", m.group(1))
         if norm not in be_paths:
-            errors.append(f"ApiService endpoint '{norm}' has no matching backend route")
+            errors.append(f"App API client endpoint '{norm}' has no matching backend route")
     return errors
 
 
 def check_swallowed_errors() -> list[str]:
     errors = []
-    for p in sorted((REPO_ROOT / "app" / "lib").rglob("*.dart")):
+    app_src = REPO_ROOT / "app"
+    files = [p for d in ("src", "app") for p in sorted((app_src / d).rglob("*.ts*"))]
+    for p in files:
         for i, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
-            if re.search(r"catch\s*\([^)]*\)\s*\{\s*\}", line):
+            if re.search(r"catch\s*(\([^)]*\))?\s*\{\s*\}", line):
                 errors.append(f"Swallowed error in {p.relative_to(REPO_ROOT)}:{i}")
     return errors
 

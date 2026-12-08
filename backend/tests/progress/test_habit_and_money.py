@@ -60,9 +60,11 @@ def test_passes_30_60_90_sandbox_billing_kind_streak_repair_and_disclaimer():
             store_txt = f.read()
         assert "Speakaboo is not affiliated with or endorsed by the IELTS owners" in store_txt
 
-        with open(os.path.join(os.path.dirname(__file__), "..", "..", "..", "app", "lib", "features", "settings", "settings_screen.dart"), encoding="utf-8") as f:
+        with open(os.path.join(os.path.dirname(__file__), "..", "..", "..", "app", "app", "(tabs)", "me.tsx"), encoding="utf-8") as f:
             settings_txt = f.read()
         assert "Speakaboo is not affiliated with or endorsed by the IELTS owners" in settings_txt
         assert "Kid safety" not in settings_txt
+        with open(os.path.join(os.path.dirname(__file__), "..", "..", "..", "app", "app", "welcome.tsx"), encoding="utf-8") as f:
+            assert "not affiliated with or endorsed by the IELTS owners" in f.read()
 
         client.delete(f"/api/privacy/user/{uid}", headers=headers)

@@ -19,3 +19,7 @@
 5. **Payments:**
    - Verification is idempotent on `payments.status == "completed"`.
    - Manual TrxID verification enforces global uniqueness of `transaction_id`.
+
+## Accounts (website + app)
+- A learner is a guest (device id) or has an email account. Registering from a guest device keeps that learner and all progress; logging in on another device or on the website returns the same learner.
+- Passwords are stored only as scrypt hashes. Login errors never reveal whether an email exists. An email maps to exactly one learner, and a device that already has an account cannot be re-claimed by a new registration.

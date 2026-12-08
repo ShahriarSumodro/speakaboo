@@ -5,6 +5,7 @@ Persistent device-based authentication using SQLite repository and cryptographic
 Handles profile loading, updating, and secure parent PIN verification.
 """
 
+import uuid
 from typing import Optional
 from fastapi import APIRouter, HTTPException, Depends
 from pydantic import BaseModel, Field
@@ -14,6 +15,7 @@ from backend.repositories import get_repository
 from backend.engine.account.auth_token import (
     create_device_token, get_current_user_id,
 )
+from backend.engine.account.passwords import hash_password, is_valid_email, normalize_email, verify_password
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
 
@@ -84,6 +86,84 @@ def _profile_response(profile: UserProfile) -> ProfileResponse:
         bangla_help_enabled=profile.bangla_help_enabled,
         onboarding_completed=profile.onboarding_completed,
     )
+
+
+class RegisterRequest(BaseModel):
+    email: str = Field(..., max_length=254)
+    password: str = Field(..., min_length=8, max_length=128)
+    display_name: str = Field(default="", max_length=60)
+    device_id: Optional[str] = Field(default=None, min_length=3, max_length=128)
+
+
+class LoginRequest(BaseModel):
+    email: str = Field(..., max_length=254)
+    password: str = Field(..., min_length=1, max_length=128)
+
+
+async def _session_for(user: User, is_new: bool) -> DeviceAuthResponse:
+    repo = await get_repository()
+    profile = await repo.get_profile(user.id)
+    if not profile:
+        profile = await repo.save_profile(UserProfile(user_id=user.id, display_name=user.display_name or "Learner"))
+    token = create_device_token(user_id=user.id, device_id=user.device_id)
+    return DeviceAuthResponse(
+        user_id=user.id,
+        token=token,
+        auth_token=token,
+        is_new=is_new,
+        plan=user.plan.value,
+        display_name=profile.display_name,
+        profile=_profile_response(profile),
+    )
+
+
+@router.post("/register", response_model=DeviceAuthResponse)
+async def register(request: RegisterRequest):
+    """Create an email account. If `device_id` belongs to a guest learner, that learner (and all their progress) keeps going."""
+    email = normalize_email(request.email)
+    if not is_valid_email(email):
+        raise HTTPException(status_code=400, detail="Please enter a valid email address.")
+    repo = await get_repository()
+    if await repo.get_account_by_email(email):
+        raise HTTPException(status_code=409, detail="An account with this email already exists. Try logging in.")
+
+    user = await repo.get_user_by_device(request.device_id.strip()) if request.device_id else None
+    if user and await repo.get_account_by_user(user.id):
+        user = None  # that device is already someone's account: start a fresh learner instead
+    is_new = user is None
+    if user is None:
+        user = await repo.create_user(User(device_id=f"acct-{uuid.uuid4().hex}", display_name=request.display_name or "Learner", plan=Plan.FREE))
+    if request.display_name.strip():
+        user.display_name = request.display_name.strip()
+        await repo.update_user(user)
+        profile = await repo.get_profile(user.id)
+        if profile:
+            profile.display_name = user.display_name
+            await repo.save_profile(profile)
+    if not await repo.create_account(user.id, email, hash_password(request.password)):
+        raise HTTPException(status_code=409, detail="An account with this email already exists. Try logging in.")
+    return await _session_for(user, is_new)
+
+
+@router.post("/login", response_model=DeviceAuthResponse)
+async def login(request: LoginRequest):
+    """Log in with email and password on any device (app or website)."""
+    repo = await get_repository()
+    account = await repo.get_account_by_email(normalize_email(request.email))
+    # Same message for "no such email" and "wrong password" so emails cannot be probed.
+    if not account or not verify_password(request.password, account["password_hash"]):
+        raise HTTPException(status_code=401, detail="Email or password is not correct.")
+    user = await repo.get_user(account["user_id"])
+    if not user:
+        raise HTTPException(status_code=401, detail="Email or password is not correct.")
+    return await _session_for(user, False)
+
+
+@router.get("/me")
+async def me(user_id: str = Depends(get_current_user_id)):
+    """Is this learner a guest or signed in with an email? Lets the apps offer 'Save your progress'."""
+    account = await (await get_repository()).get_account_by_user(user_id)
+    return {"user_id": user_id, "has_account": account is not None, "email": account["email"] if account else ""}
 
 
 @router.post("/device", response_model=DeviceAuthResponse)

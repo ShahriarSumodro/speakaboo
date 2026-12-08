@@ -1,6 +1,6 @@
 # Speakaboo — API Contract
 
-All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by the app's `ApiService` (`app/lib/core/api/`, one `part` file per area).
+All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by the app's typed client (`app/src/api/index.ts`). The same endpoints serve the phone apps and the website.
 
 ## Health & Debug
 - `GET /health` — Server + provider health (`ok` / `degraded`)
@@ -9,7 +9,10 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by the 
 - `POST /api/debug/diagnostics/{stage}` — Live diagnostic probe for `stt`, `llm`, `tts`
 
 ## Auth & Profile (`/api/auth`)
-- `POST /api/auth/device` — Register/login device, returns `user_id`, `token`, `auth_token`, `profile`
+- `POST /api/auth/device` — Register/login a guest device, returns `user_id`, `token`, `auth_token`, `profile`
+- `POST /api/auth/register` — Email account (`email`, `password` 8+ chars, optional `display_name`, optional `device_id`). If `device_id` is a guest, that learner and all progress carry over. 409 if the email exists
+- `POST /api/auth/login` — Email + password, same response as `/device`. Same 401 for unknown email and wrong password
+- `GET /api/auth/me` — `{user_id, has_account, email}` (lets the apps offer "Save your progress")
 - `GET /api/auth/profile` — Get authenticated user's profile
 - `PUT /api/auth/profile` — Update profile fields
 

@@ -2,7 +2,7 @@
 
 ## Overview
 Speakaboo is a voice-first English speaking companion for learners in Bangladesh. It consists of:
-1. **Flutter App (`app/lib/`)**: Records learner speech, streams/receives character replies + audio chunks, teaches the 90-day IELTS journey, renders corrections, and tracks streaks, vocabulary and band estimates.
+1. **Expo App (`app/`)** (React Native + TypeScript; one codebase for Android, iPhone and the website): Records learner speech, streams/receives character replies + audio chunks, teaches the 90-day IELTS journey, renders corrections, and tracks streaks, vocabulary and band estimates.
 2. **FastAPI Backend (`backend/`)**: Orchestrates STT -> Safety -> Level -> LLM -> Correction -> Safety -> TTS, persists state in SQLite (`speakaboo.db`), and exposes REST + SSE endpoints.
 
 ## Backend Layers
@@ -16,16 +16,21 @@ backend/main.py (FastAPI app, CORS, 120 req/min rate limiter, 10MB max upload, c
               └── backend/models/ (dataclasses & enums: user.py, learning.py)
 ```
 
-## Flutter Layers
+## App Layers
 ```
-app/lib/main.dart (MultiProvider + MaterialApp with SpeakabooTheme light/dark)
-  └── app/lib/app/main_shell.dart (tabs: Today · Journey · Practice · Me)
-        └── app/lib/features/<area>/ (screens + their widgets; e.g. journey/, ielts/, talk/)
-              ├── app/lib/ui/ (one widget kit: ui/kit/, plus shared widgets)
-              └── app/lib/core/ (api/ = ApiService split by area, services/, state/AuthProvider, config/, theme/, l10n/)
-                    └── app/lib/data/models/ (plain data classes, no UI imports)
+app/app/_layout.tsx (fonts, ThemeProvider, AuthProvider, navigation stack)
+  ├── app/app/(tabs)/ (Today · Journey · Practice · Me; sidebar on laptops, bottom bar on phones)
+  ├── app/app/class/[topicId].tsx, app/app/practice/*.tsx (a class; each practice skill)
+  └── app/src/
+        ├── features/ (shared screen pieces: question card, speak-and-mark, reports)
+        ├── ui/ (the one component kit) and theme/ (light/dark palettes, fonts, layout hook)
+        ├── auth/ (guest + email accounts; token kept in secure storage or localStorage)
+        ├── api/ (typed client: base-URL detection, bearer token, one 401 retry, readable errors)
+        └── lib/ (audio record/play, storage, journey helpers)
 ```
 
+The same build runs as the website. `npm run build:web` exports it to `app/dist`; the backend serves that folder
+(`WEB_DIST_DIR`), so one server hosts the website, the API and the same accounts as the phone apps.
 
 ## Physical companion device (backend only)
 

@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Speakaboo",
+    "slug": "speakaboo",
+    "scheme": "speakaboo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.speakaboo.app"
+    },
+    "android": {
+      "package": "com.speakaboo.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#4338CA",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "name": "Speakaboo",
+      "shortName": "Speakaboo",
+      "themeColor": "#4338CA",
+      "backgroundColor": "#F6F5F1"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Speakaboo uses the microphone so you can practise speaking and get feedback."
+        }
+      ],
+      "expo-font",
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

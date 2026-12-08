@@ -12,8 +12,12 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI, Request, HTTPException
 from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError
+import os
+from pathlib import Path
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
+from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from backend.config import load_settings, validate_providers
 from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, owner, ielts_speaking, ielts_writing, ielts_listening, ielts_reading, ielts_drills, exams, course, progress, group_chat, device
@@ -74,8 +78,11 @@ app = FastAPI(
 allowed_origins = [
     "http://localhost:8000",
     "http://localhost:3000",
+    "http://localhost:8081",  # Expo web (npx expo start --web)
     "http://127.0.0.1:8000",
+    "http://127.0.0.1:8081",
     "http://10.0.2.2:8000",
+    *[o.strip() for o in os.environ.get("CORS_ORIGINS", "").split(",") if o.strip()],  # the deployed website
 ]
 if settings.server.debug or settings.server.test_mode:
     allowed_origins = ["*"]
@@ -208,3 +215,22 @@ app.include_router(course.router)
 app.include_router(progress.router)
 app.include_router(group_chat.router)
 app.include_router(device.router)
+
+
+# ---- The website: the same app, exported for the web (`npm run build:web` in app/), served by this server.
+# API routes above win; any other path returns the app so deep links like /journey work after a refresh.
+WEB_DIST_DIR = Path(os.environ.get("WEB_DIST_DIR", Path(__file__).resolve().parent.parent / "app" / "dist"))
+
+
+class _SpaFiles(StaticFiles):
+    async def get_response(self, path: str, scope):
+        try:
+            return await super().get_response(path, scope)
+        except StarletteHTTPException as exc:
+            if exc.status_code == 404 and not path.replace("\\", "/").startswith("api/"):
+                return await super().get_response("index.html", scope)
+            raise
+
+
+if (WEB_DIST_DIR / "index.html").exists():
+    app.mount("/", _SpaFiles(directory=WEB_DIST_DIR, html=True), name="web")

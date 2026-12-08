@@ -29,12 +29,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: subosito/flutter-action@v2
+      - uses: actions/setup-node@v4
         with:
-          channel: stable
-      - name: Analyze and test
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Install
+        working-directory: app
+        run: npm ci
+      - name: Type-check, test, and build the website
         working-directory: app
         run: |
-          flutter pub get
-          dart analyze lib test
-          flutter test --no-pub
+          npx tsc --noEmit
+          npx vitest run
+          npx expo export --platform web

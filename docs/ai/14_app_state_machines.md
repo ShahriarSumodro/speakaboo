@@ -1,13 +1,11 @@
-# Spec 14: App State Machines (`app/lib/core/state/auth_provider.dart`, `app/lib/features/talk/conversation_provider.dart`)
+# Spec 14: App State Machines (`app/src/auth/index.tsx`, `app/app/practice/talk.tsx`)
 
 ## Purpose
 Manages authentication/connectivity (`AuthProvider`) and turn lifecycle (`ConversationProvider`).
 
 ## Rules & Invariants
-1. `AuthProvider`:
-   - `checkHealth()` probes `/health`; marks `serverConnected = true` on `ok` or `degraded`, else `false` and starts 15s polling timer `_healthTimer`.
-   - `initialize()` loads stored userId/token, registers device via `/api/auth/device` if missing, loads cached profile then refreshes from `/api/auth/profile`.
-2. `ConversationProvider`:
-   - States: `idle`, `ready`, `recording`, `processing`, `playing`, `error`, `busy`.
-   - `stopRecordingAndSend()` uses SSE streaming (`_processAudioStreaming`) with automatic fallback to blocking `/api/conversation/turn` (`_processAudioBlocking`) on stream exception.
-   - `clearError()` returns to `ready` if `_conversationId != null`, else `idle`.
+1. `AuthProvider` (`status`: `loading` -> `signedOut` | `ready`):
+   - On start it loads the saved token, then `GET /api/auth/profile` + `/me`. If the server cannot confirm it, the learner is signed out (never silently kept in a broken state).
+   - A guest signs in with a random `device_id` (`/api/auth/device`). `signUp` sends that `device_id` so the guest's progress becomes the account.
+   - On any 401 the API client calls `onUnauthorized`: guests quietly re-register with their device id and the request is retried once; account holders are sent to the sign-in screen.
+2. Free talk (`practice/talk.tsx`): pick a partner -> `/conversation/start` -> each turn records audio, posts it to `/conversation/turn`, shows the transcript + correction, then plays the reply (server audio, or the device voice as fallback so it is never silent).

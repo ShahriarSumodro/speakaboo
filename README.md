@@ -9,7 +9,7 @@ The app works **fully standalone without the physical device**. Hardware toy sup
 
 ## 🎯 Hard Rules & Guiding Principles
 
-1. **Clean Architecture**: Flutter mobile app in `/app`, Python FastAPI backend in `/backend`. API keys live **only** in the backend `.env`.
+1. **Clean Architecture**: one Expo (React Native) app in `/app` that runs on Android, iPhone and the web, and a Python FastAPI backend in `/backend`. API keys live **only** in the backend `.env`.
 2. **Swappable AI Providers**: STT (`SttProvider`), LLM (`LlmProvider`), and TTS (`TtsProvider`) are abstract interfaces. Defaults use Groq Whisper Large v3 Turbo, Groq chat models (`llama-4-scout-17b-16e-instruct`), and PlayAI TTS, with mock implementations for offline development and testing.
 3. **Short Spoken Turns**: AI replies are strictly constrained to **max 2 sentences** and **under 200 characters per TTS chunk** for natural conversational pacing, low latency (<2.5s turnaround), and high student speaking time.
 4. **Kid Safety First**: All student and AI messages pass through real-time safety classification. Violence, sexual content, self-harm, drugs, and personal identifying data (address, school, phone) are blocked and gently redirected. **Raw voice audio is NEVER stored**.
@@ -28,15 +28,10 @@ The app works **fully standalone without the physical device**. Hardware toy sup
 
 ```
 speakaboo/
-├── app/                          # Flutter app
-│   ├── lib/
-│   │   ├── app/                  # Shell: Today · Journey · Practice · Me
-│   │   ├── core/                 # api/ (ApiService by area), services/, state/, config/, theme/, l10n/
-│   │   ├── data/models/          # Plain data classes
-│   │   ├── ui/                   # One widget kit (ui/kit/) + shared widgets
-│   │   └── features/             # journey, today, practice, ielts, talk, characters, vocabulary,
-│   │                             # shadowing, profile, settings, onboarding, paywall
-│   └── test/                     # Mirrors lib/ (core/, features/<area>/)
+├── app/                          # Expo app: Android + iPhone + website from one TypeScript codebase
+│   ├── app/                      # Screens (Expo Router): (tabs)/, class/, practice/, sign-in
+│   ├── src/                      # api/ (typed client), auth/, theme/, ui/ (component kit), features/, lib/
+│   └── tests/                    # Unit tests (vitest)
 ├── backend/                      # FastAPI backend
 │   ├── routes/                   # One file per URL area
 │   ├── engine/                   # Rules: course/, ielts/, talk/, progress/, account/
@@ -45,7 +40,7 @@ speakaboo/
 │   ├── repositories/, models/    # SQLite data layer
 │   └── tests/                    # Grouped like engine/ (+ payments/, platform/)
 ├── docs/                         # Architecture, module map, API contract, rules, plans
-├── scripts/                      # verify_all, check_docs, validate_content, check_answer_keys, build_listening_audio
+├── scripts/                      # dev, verify_all, check_docs, validate_content, check_answer_keys, build_listening_audio
 ├── eval/                         # Live scoring evaluation
 └── AGENTS.md                     # Start here
 ```
@@ -56,7 +51,7 @@ speakaboo/
 
 ### Prerequisites
 - Python 3.11+
-- Flutter 3.19+
+- Node.js 20+ (for the app and website)
 - Git
 
 ### 1. Backend Setup
@@ -109,29 +104,27 @@ python -m uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000
 ```
 Interactive API documentation is accessible at `http://localhost:8000/docs` and health check at `http://localhost:8000/api/health`.
 
-### 4. Connect Physical Android Phone via USB (Windows PowerShell)
-
-When testing on a physical Android phone over a USB cable:
+### 4. Run the app and the website (one command)
 
 ```powershell
-# 1. Enable USB Debugging on your phone, plug it into your PC, and verify connection
-adb devices
-
-# 2. Reverse port 8000 so requests from phone to localhost:8000 route to your PC
-adb reverse tcp:8000 tcp:8000
-
-# 3. Launch Flutter app on the connected phone
-Push-Location app
-flutter pub get
-flutter run
-Pop-Location
+powershell -ExecutionPolicy Bypass -File scripts/dev.ps1
 ```
 
-> **Note on Backend URL Configuration:**
-> - By default, the app connects to `http://localhost:8000` (working seamlessly with `adb reverse`).
-> - You can pass a custom host at compile time:
->   `flutter run --dart-define=BACKEND_URL=http://192.168.1.15:8000`
-> - **In-App Runtime Setting:** In `TalkScreen`, tap the Server Settings icon (`settings_ethernet`) in the header or long-press the Speakaboo title to open the Developer Server Dialog, test the connection, and change the server URL on the fly without recompiling.
+This starts the backend on port 8000 and the Expo dev server. In the Expo window:
+
+- press **`w`** to open the app in **Chrome** (it reloads in about a second when you save a file);
+- or install **Expo Go** on your phone (same Wi-Fi as your computer) and **scan the QR code**.
+
+The app finds the backend by itself (same address as Expo, port 8000), so there is nothing to type. Add `-Offline` to run the backend with the built-in test providers when you have no AI keys. To point the app somewhere else, set `EXPO_PUBLIC_API_URL`, or use *Me → Server address*.
+
+### 4b. Publish the website
+
+```powershell
+cd app
+npm run build:web      # writes app/dist
+```
+
+The backend serves `app/dist` automatically (or the folder in `WEB_DIST_DIR`), so one server hosts the website, the API and the same accounts as the phone app. Set `CORS_ORIGINS` to your site's address if the website is hosted on a different domain from the API.
 
 ### 5. Docker Deployment (Containerized Production)
 
@@ -148,18 +141,13 @@ docker compose logs -f
 curl http://localhost:8000/api/health
 ```
 
-### 6. Build Android Release APK / App Bundle
+### 6. Build the phone apps
 
-To build production-ready artifacts for testing or publishing to Google Play:
+The phone apps are built with EAS (Expo's build service), which also handles the Play Store and App Store uploads:
 
 ```powershell
-Push-Location app
-# 1. Build universal release APK pointing to production backend
-flutter build apk --release --dart-define=BACKEND_URL=https://api.speakaboo.app
-
-# 2. Build Google Play Store App Bundle (.aab)
-flutter build appbundle --release --dart-define=BACKEND_URL=https://api.speakaboo.app
-Pop-Location
+cd app
+npx eas-cli build --platform android     # or ios
 ```
 
 ---
@@ -172,11 +160,17 @@ Pop-Location
 python -m pytest backend/tests/ -v
 ```
 
-### Run Flutter Analysis & Tests
+### Run App Checks
 ```bash
 cd app
-flutter analyze
-flutter test
+npx tsc --noEmit      # type-check
+npx vitest run        # unit tests
+npx expo-doctor       # project health
+```
+
+### Run Everything
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/verify_all.ps1
 ```
 
 ### Interactive CLI Chat

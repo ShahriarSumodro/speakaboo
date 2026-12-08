@@ -10,10 +10,10 @@
 8. **In-memory state:** conversation state and rate limits are per-process; multi-worker deployment needs Redis.
 9. **`TEST_MODE=true` bypasses login and is exempt from AI quotas** (`get_current_user_id` returns `test-user`). Never set it on a deployed server. `AUTH_SECRET_KEY` is now mandatory when `DEBUG=false`.
 10. **SQLite is file-based.** Fine for early launch; move to Postgres when concurrent users grow.
-11. **Characters screen has no entry point.** `features/characters/` is built and tested but no tab or button opens it; free talk always uses the current (default) character.
+11. **Flutter features not yet in the new app:** reminders (push notifications), offline sync and session checkpoints, product-event analytics, the share-progress card, character detail/preview-voice screen, the live diagnostics screen and the end-of-session summary sheet. The backend for all of them is intact.
 12. **Account = device.** Losing the phone or reinstalling loses progress and the pass. Google sign-in was postponed by the owner; until then support must be able to look a payment up by TrxID (`payments` table) and re-grant by hand.
 13. **Postgres and Redis not done.** The repository is ~2,000 lines of SQLite SQL; porting is its own project. AI quotas live in the database (safe for one server). Rate limits and group-chat sessions are in memory (single worker).
 14. **Content is AI-drafted.** The IELTS journey (`ielts_journey_v1`, Days 1–14) was written by the AI and its answer keys were blind-checked by the AI (`ai_checked` or `draft`). No human has read it. The app labels it as not teacher-checked.
-15. **Reminders, mic and audio are untested on a real phone** (flutter_local_notifications needs Android desugaring + permission; configured, not run on a device).
+15. **The new app is tested in Chrome, not yet on a physical phone.** Both phone bundles compile (`expo export`) and `expo-doctor` passes, but microphone, recording and audio playback on a real Android/iPhone are untested. Recording formats differ by platform (webm in Chrome, m4a on phones); the server's speech-to-text accepts both.
 16. **Legacy content outside the course format:** listening/reading tests and drills are still hand-written Python/JSON (`backend/content/practice/`, `engine/ielts/`), not in the course schema.
 17. **Group chat and the device stream have no app UI.** They are backend-only until you decide to ship them.

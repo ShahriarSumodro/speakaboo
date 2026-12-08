@@ -1,0 +1,8 @@
+node_modules
+app/node_modules
+app/dist
+app/.expo
+.git
+**/__pycache__
+.env
+*.db

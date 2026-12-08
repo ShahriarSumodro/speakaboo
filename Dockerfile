@@ -2,13 +2,23 @@
 # Speakaboo Backend - Production Dockerfile
 # ==============================================================================
 
-FROM python:3.11-slim as base
+# ---- Stage 1: build the website (the same Expo app that runs on phones) ----
+FROM node:22-slim AS web
+WORKDIR /web
+COPY app/package.json app/package-lock.json ./
+RUN npm ci
+COPY app ./
+RUN npx expo export --platform web
+
+# ---- Stage 2: the backend, which also serves the website ----
+FROM python:3.11-slim AS base
 
 # Set environment flags
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
     PORT=8000 \
-    DATABASE_PATH=/app/data/speakaboo.db
+    DATABASE_PATH=/app/data/speakaboo.db \
+    WEB_DIST_DIR=/app/web
 
 WORKDIR /app
 
@@ -27,6 +37,9 @@ RUN pip install --no-cache-dir -r /app/requirements.txt
 
 # Copy backend application source code
 COPY backend /app/backend
+
+# The website, built in stage 1 (served at / by the backend)
+COPY --from=web /web/dist /app/web
 
 # Create data directory for SQLite persistence and set permissions
 RUN mkdir -p /app/data && chown -R appuser:speakaboo /app

@@ -84,6 +84,12 @@ class BaseRepository(ABC):
     @abstractmethod
     async def update_user(self, user: User) -> User: ...
     @abstractmethod
+    async def create_account(self, user_id: str, email: str, password_hash: str) -> bool: ...
+    @abstractmethod
+    async def get_account_by_email(self, email: str) -> Optional[Dict[str, Any]]: ...
+    @abstractmethod
+    async def get_account_by_user(self, user_id: str) -> Optional[Dict[str, Any]]: ...
+    @abstractmethod
     async def delete_user_data(self, user_id: str) -> bool: ...
     @abstractmethod
     async def get_profile(self, user_id: str) -> Optional[UserProfile]: ...
@@ -248,6 +254,15 @@ class SqliteRepository(BaseRepository):
                 updated_at REAL
             );
             
+            -- Email accounts: let one learner use the same progress on the app and the website
+            CREATE TABLE IF NOT EXISTS accounts (
+                user_id TEXT PRIMARY KEY,
+                email TEXT NOT NULL UNIQUE,
+                password_hash TEXT NOT NULL,
+                created_at REAL,
+                FOREIGN KEY (user_id) REFERENCES users(id)
+            );
+
             CREATE TABLE IF NOT EXISTS conversations (
                 id TEXT PRIMARY KEY,
                 user_id TEXT NOT NULL,
@@ -707,6 +722,27 @@ class SqliteRepository(BaseRepository):
     async def get_user_by_device(self, device_id: str) -> Optional[User]:
         row = self._conn.execute("SELECT * FROM users WHERE device_id = ?", (device_id,)).fetchone()
         return self._row_to_user(row) if row else None
+
+    async def create_account(self, user_id: str, email: str, password_hash: str) -> bool:
+        """Attach an email login to a learner. False if the email or the learner already has an account."""
+        try:
+            self._conn.execute(
+                "INSERT INTO accounts (user_id, email, password_hash, created_at) VALUES (?, ?, ?, ?)",
+                (user_id, email, password_hash, time.time()),
+            )
+            self._conn.commit()
+            return True
+        except sqlite3.IntegrityError:
+            self._conn.rollback()
+            return False
+
+    async def get_account_by_email(self, email: str) -> Optional[Dict[str, Any]]:
+        row = self._conn.execute("SELECT * FROM accounts WHERE email = ?", (email,)).fetchone()
+        return dict(row) if row else None
+
+    async def get_account_by_user(self, user_id: str) -> Optional[Dict[str, Any]]:
+        row = self._conn.execute("SELECT * FROM accounts WHERE user_id = ?", (user_id,)).fetchone()
+        return dict(row) if row else None
 
     async def update_user(self, user: User) -> User:
         user.updated_at = time.time()
@@ -1486,6 +1522,7 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM question_bookmarks WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM exam_mistake_queue WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM full_mock_attempts WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM accounts WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM users WHERE id = ?", (user_id,))
         self._conn.commit()
         return True

@@ -24,37 +24,38 @@ if ($proc.ExitCode -eq 0) {
     Write-Host "  FAIL: backend pytest (exit $($proc.ExitCode))" -ForegroundColor Red
 }
 
-# --- 2. Dart analyze ---
-Write-Host "`n[2/4] Dart analyze..." -ForegroundColor Yellow
+# --- 2. App type-check ---
+Write-Host "`n[2/4] App type-check (TypeScript)..." -ForegroundColor Yellow
 $appDir = Join-Path $repoRoot "app"
 Push-Location $appDir
 try {
-    $analyzeOutput = & dart analyze lib test 2>&1
-    $analyzeExit = $LASTEXITCODE
-    if ($analyzeExit -eq 0) {
-        $passed += "dart-analyze"
-        Write-Host "  PASS: dart analyze" -ForegroundColor Green
+    if (-not (Test-Path "node_modules")) { npm install | Out-Null }
+    $tscOutput = & npx tsc --noEmit 2>&1
+    $tscExit = $LASTEXITCODE
+    if ($tscExit -eq 0) {
+        $passed += "app-typecheck"
+        Write-Host "  PASS: tsc" -ForegroundColor Green
     } else {
-        $failed += "dart-analyze"
-        Write-Host "  FAIL: dart analyze (exit $analyzeExit)" -ForegroundColor Red
-        Write-Host $analyzeOutput
+        $failed += "app-typecheck"
+        Write-Host "  FAIL: tsc (exit $tscExit)" -ForegroundColor Red
+        Write-Host $tscOutput
     }
 } finally {
     Pop-Location
 }
 
-# --- 3. Flutter test ---
-Write-Host "`n[3/4] Flutter test..." -ForegroundColor Yellow
+# --- 3. App unit tests ---
+Write-Host "`n[3/4] App tests (vitest)..." -ForegroundColor Yellow
 Push-Location $appDir
 try {
-    $testOutput = & flutter test --no-pub 2>&1
+    $testOutput = & npx vitest run 2>&1
     $testExit = $LASTEXITCODE
     if ($testExit -eq 0) {
-        $passed += "flutter-test"
-        Write-Host "  PASS: flutter test" -ForegroundColor Green
+        $passed += "app-tests"
+        Write-Host "  PASS: vitest" -ForegroundColor Green
     } else {
-        $failed += "flutter-test"
-        Write-Host "  FAIL: flutter test (exit $testExit)" -ForegroundColor Red
+        $failed += "app-tests"
+        Write-Host "  FAIL: vitest (exit $testExit)" -ForegroundColor Red
         Write-Host $testOutput
     }
 } finally {
