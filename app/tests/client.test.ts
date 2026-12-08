@@ -3,6 +3,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 vi.mock('react-native', () => ({ Platform: { OS: 'web' } }));
 vi.mock('expo-constants', () => ({ default: { expoConfig: {} } }));
 vi.mock('expo-secure-store', () => ({}));
+vi.mock('expo/fetch', () => ({ fetch: vi.fn() }));
 
 const { client, ApiError } = await import('../src/api/client');
 

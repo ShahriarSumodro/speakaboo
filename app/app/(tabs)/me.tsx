@@ -6,6 +6,7 @@ import { api, client } from '../../src/api';
 import { useAuth } from '../../src/auth';
 import { useAsync } from '../../src/lib/useAsync';
 import { storage } from '../../src/lib/storage';
+import { sfx, setSoundEnabled, soundEnabled } from '../../src/lib/sound';
 import { Badge, Button, Card, Chip, ErrorView, Input, ListRow, Row, Screen, SectionTitle, Stack, Txt } from '../../src/ui';
 import { radius, ThemeMode, useLayout, useTheme } from '../../src/theme';
 
@@ -40,6 +41,7 @@ export default function Me() {
   const trend = useAsync(() => api.bandTrend(), []);
   const [server, setServer] = useState(client.baseUrl);
   const [savedServer, setSavedServer] = useState(false);
+  const [sound, setSound] = useState(soundEnabled());
   const [aiCheck, setAiCheck] = useState<AiCheck | null>(null);
   const [aiError, setAiError] = useState('');
   const checkServer = async () => {
@@ -130,6 +132,12 @@ export default function Me() {
       <Stack gap={12}>
         <SectionTitle title="Account" />
         <ListRow icon="award" tone="accent" title="IELTS Pass" subtitle="Unlock the whole 90-day journey" onPress={() => router.push('/paywall')} />
+        <Card>
+          <Row style={{ justifyContent: 'space-between' }}>
+            <Txt v="title">Sounds</Txt>
+            <Switch value={sound} onValueChange={async (on) => { setSound(on); await setSoundEnabled(on); if (on) sfx.correct(); }} />
+          </Row>
+        </Card>
         <Card style={{ gap: 10 }}>
           <Row style={{ justifyContent: 'space-between' }}>
             <Txt v="title">Check the AI</Txt>

@@ -1,4 +1,5 @@
 import { Platform } from 'react-native';
+import { File } from 'expo-file-system';
 import { client } from './client';
 import type {
   AnswerResult,
@@ -36,7 +37,7 @@ export async function audioForm(uri: string, fields: Record<string, string> = {}
   } else {
     const format = audioFormatOf('', uri);
     form.append('audio_format', format);
-    form.append('audio', { uri, name: `recording.${format}`, type: `audio/${format}` } as any);
+    form.append('audio', new File(uri) as any); // an Expo File is a Blob; see expo-file-system
   }
   return form;
 }

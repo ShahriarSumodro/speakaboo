@@ -1,3 +1,4 @@
+import { sfx } from '../../src/lib/sound';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, Switch, View } from 'react-native';
 import { Stack as RouterStack, useLocalSearchParams, useRouter } from 'expo-router';
@@ -145,7 +146,7 @@ export default function ClassPage() {
           <Row style={{ width: '100%', maxWidth: 820, justifyContent: 'space-between' }}>
             <Button label="Back" variant="secondary" disabled={step === 0 && page === 0 && qi === 0} icon="arrow-left" onPress={back} />
             {last ? (
-              <Button label="Finish class" icon="check" onPress={() => router.replace('/journey')} />
+              <Button label="Finish class" icon="check" onPress={() => { sfx.complete(); router.replace('/journey'); }} />
             ) : (
               <Button label={mustAnswer ? 'Answer to continue' : key === 'practice' && !lastQ ? 'Next question' : 'Next'} icon="arrow-right" disabled={mustAnswer} onPress={forward} />
             )}

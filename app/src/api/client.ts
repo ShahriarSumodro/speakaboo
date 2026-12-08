@@ -1,5 +1,6 @@
 import { Platform } from 'react-native';
 import Constants from 'expo-constants';
+import { fetch as expoFetch } from 'expo/fetch';
 import { storage } from '../lib/storage';
 
 export class ApiError extends Error {
@@ -51,9 +52,12 @@ class Client {
     if (body !== undefined && !isForm) headers['Content-Type'] = 'application/json';
     let res: Response;
     try {
-      res = await fetch(`${this.baseUrl}${path}`, { method, headers, body: body === undefined ? undefined : isForm ? body : JSON.stringify(body) });
+      // Uploads of recorded files go through Expo's fetch on phones: React Native's own fetch cannot always read a recording file.
+      const doFetch: typeof fetch = isForm && Platform.OS !== 'web' ? (expoFetch as any) : fetch;
+      res = await doFetch(`${this.baseUrl}${path}`, { method, headers, body: body === undefined ? undefined : isForm ? body : JSON.stringify(body) });
     } catch (e) {
-      throw new ApiError(`Cannot reach the Speakaboo server at ${this.baseUrl}. Is it running, and are you online?`, 0, 'network');
+      const why = e instanceof Error && e.message ? ` (${e.message})` : '';
+      throw new ApiError(`Cannot reach the Speakaboo server at ${this.baseUrl}. Is it running, and are you online?${why}`, 0, 'network');
     }
     if (res.status === 401 && retry && this.onUnauthorized) {
       const fresh = await this.onUnauthorized();

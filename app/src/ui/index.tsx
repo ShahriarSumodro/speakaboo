@@ -16,7 +16,7 @@ import {
 import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Feather } from '@expo/vector-icons';
-import * as Haptics from 'expo-haptics';
+import { sfx } from '../lib/sound';
 import { fonts, radius, shadow, space, useLayout, useTheme } from '../theme';
 
 export type IconName = React.ComponentProps<typeof Feather>['name'];
@@ -209,7 +209,7 @@ export function Button({
   );
   const press = () => {
     if (off) return;
-    if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => undefined);
+    sfx.tap();
     onPress?.();
   };
   const frame: ViewStyle = {

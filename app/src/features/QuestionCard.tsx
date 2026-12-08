@@ -1,3 +1,4 @@
+import { sfx } from '../lib/sound';
 import React, { useState } from 'react';
 import { View } from 'react-native';
 import { api, ClassQuestion } from '../api';
@@ -46,6 +47,7 @@ export function QuestionCard({
       const r = await api.answer({ course_id: courseId, topic_id: topicId, group_id: q.group_id, variant_id: v.id, answer, style });
       setResult(r);
       setPicked(answer);
+      if (r.correct) sfx.correct(); else sfx.wrong();
       onAnswered?.(q.group_id, r.correct);
     } catch (e) {
       setError(e);
