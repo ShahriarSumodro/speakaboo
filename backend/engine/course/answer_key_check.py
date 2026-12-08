@@ -46,7 +46,9 @@ async def verify_answer_key(brain: Any, topic: Topic) -> tuple[Topic, list[str]]
             opts = f"\nOptions: {v.options}" if v.options else (
                 "\nOptions: ['TRUE','FALSE','NOT GIVEN']" if g.type == "tfng" else
                 "\nOptions: ['YES','NO','NOT GIVEN']" if g.type == "ynng" else "")
-            source = v.passage or (f"(recording) {v.audio_script}" if v.audio_script else "(none)")
+            # A class may show notes or a map next to a recording: the checker needs both, as the learner has both.
+            parts = [v.passage, f"(recording) {v.audio_script}" if v.audio_script else ""]
+            source = " | ".join(x for x in parts if x) or "(none)"
             lines.append(f"{n}. Passage: {source}\nQuestion: {v.stem}{opts}")
     if not items:
         return topic, []

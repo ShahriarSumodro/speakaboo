@@ -1,0 +1,444 @@
+{
+  "id": "day-88-exam-day-plan",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch13-exam-week",
+  "order": 4,
+  "day": 88,
+  "kind": "lesson",
+  "skill": "strategy",
+  "title": "Your exam-day plan: from the night before to the last minute",
+  "title_bn": "আপনার পরীক্ষার দিনের পরিকল্পনা: আগের রাত থেকে শেষ মিনিট পর্যন্ত",
+  "estimated_minutes": 45,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "why-a-plan-matters",
+      "kind": "rule",
+      "title": "Why a plan matters",
+      "body_md": "On exam day, **small problems** (a missing ID, a late bus, a dry pen, panic) cost more marks than a hard question. A **written plan** removes surprises and lets your **attention** go to the test. Rules differ slightly between test centres and between **paper-based** and **computer-delivered** IELTS, so **always follow your booking confirmation** and the centre's instructions. This class gives a **general plan** you can adapt.",
+      "body_bn": "ছোট সমস্যা বড় নম্বর কাটে; লিখিত পরিকল্পনা রাখুন।"
+    },
+    {
+      "id": "the-night-before-and-the-morning",
+      "kind": "rule",
+      "title": "The night before and the morning",
+      "body_md": "**Night before**\n- **Check documents**: the **same ID** you used to register (usually your passport), your confirmation, and the **test centre address**.\n- Plan the **route and the time**; arrive **early** (often 30 minutes or more before the start).\n- Prepare a **clear bag** with pencils, an eraser and a pen **if allowed**, and a bottle of water only if the centre allows it (many centres provide water or have rules).\n- **Light review** of your notebook for 30 minutes, then **stop**.\n- **Sleep** 7 to 8 hours.\n\n**Morning**\n- Eat a **light, familiar breakfast**.\n- Leave **early**; **switch off** your phone before you enter.\n- **Stay calm**: breathe slowly (in 4, hold 4, out 6).",
+      "body_bn": "আগের রাতে নথিপত্র, ঘুম; সকালে হালকা খাবার।"
+    },
+    {
+      "id": "inside-the-test-room",
+      "kind": "rule",
+      "title": "Inside the test room",
+      "body_md": "**Listening** (about 30 minutes): read the instructions; use every pause; write answers **clearly**; on **paper** you copy answers in the last **10 minutes**; on **computer** you have about **2 minutes** to check. **Reading** (60 minutes): follow your timing (about 20 per passage). **Writing** (60 minutes): Task 1 first (20 min), then Task 2 (40 min), **plan for 5 minutes** in Task 2.\n\n**Speaking** can be on the **same day or on another day** (within about a week before or after, depending on the centre). Do **not** study new material that morning; relax, warm up your voice with an easy conversation in English.",
+      "body_bn": "লিসেনিং ৩০ মিনিট, রিডিং ৬০ মিনিট, রাইটিং ৬০ মিনিট।"
+    },
+    {
+      "id": "managing-nerves",
+      "kind": "rule",
+      "title": "Managing nerves",
+      "body_md": "A little nervousness **helps** attention. When it grows:\n\n- **Breathe** slowly (4-4-6).\n- **Use your routine**: the first step of the routine **starts** your brain.\n- **One question at a time**: do not think about the total.\n- **If you panic in Listening**, write something for the question and move on.\n- **If you freeze in Speaking**, use a buying-time phrase: *That is an interesting question. Let me think...*\n- **Tell yourself**: *I have practised this. Routine, not luck.*",
+      "body_bn": "শ্বাসের নিয়ম, রুটিন, একবারে একটি প্রশ্ন।"
+    },
+    {
+      "id": "exam-day-mistakes",
+      "kind": "mistake",
+      "title": "Exam-day mistakes",
+      "body_md": "- **Wrong ID** or a different name from the booking.\n- **Arriving late** because of traffic.\n- **Studying new rules** on the day.\n- **Skipping breakfast**.\n- **Phone in your pocket** after entering the room (rules are strict).\n- **Spending too long** on a hard question.\n- **Not using the whole time**: check your work.",
+      "body_bn": "নথিপত্র, সময় ও মোবাইলের নিয়ম মানুন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania's exam morning",
+      "blocks": [
+        {
+          "id": "the-checklist",
+          "kind": "example",
+          "title": "The checklist",
+          "body_md": "Tania packs the night before: passport, confirmation, pencils, eraser, pen. She reads her notebook for 30 minutes and sleeps at 10 pm."
+        },
+        {
+          "id": "the-test",
+          "kind": "example",
+          "title": "The test",
+          "body_md": "She arrives 45 minutes early, switches off her phone, and uses her breathing method in the waiting room. In Writing she plans Task 2 for five minutes and finishes with three minutes to check."
+        },
+        {
+          "id": "the-result",
+          "kind": "tip",
+          "title": "The result",
+          "body_md": "She feels calm because she has done everything on her list.",
+          "body_bn": "তালিকা মেনে চললে মন শান্ত থাকে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Winging it vs a plan",
+      "blocks": [
+        {
+          "id": "winging-it",
+          "kind": "mistake",
+          "title": "Winging it",
+          "body_md": "The learner studies until 2 am, forgets the confirmation, arrives late, and feels panicked in Listening."
+        },
+        {
+          "id": "a-plan",
+          "kind": "rule",
+          "title": "A plan",
+          "body_md": "The learner prepares in advance, arrives calm, and starts each paper with their routine.",
+          "body_bn": "পরিকল্পনা থাকলে শান্ত থাকা যায়।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Prepare a checklist for the night before and the morning",
+      "Describe the structure and timing of the test day",
+      "Use breathing and routine to manage nerves"
+    ],
+    "warmup": {
+      "prompt": "List five items you must have with you on exam day. How many are documents?",
+      "options": [],
+      "reveal": "Your ID (the same one you registered with), booking confirmation, pencils and eraser if required, a pen, and any allowed items. Rules differ: check your confirmation."
+    },
+    "worked_example": {
+      "title": "A calm morning script",
+      "task": "Write a three-line script for the first five minutes of Listening.",
+      "model": "1. Take a slow breath. 2. Read the instruction and the word limit. 3. Underline keywords and predict the first answer type.",
+      "notes": [
+        "The routine starts before the audio.",
+        "The steps are the same each time.",
+        "Practice makes them automatic."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "You realise you left your ID at home. What do you do?",
+        "hint": "Check the rules.",
+        "answer": "Go back for it immediately; an ID is required and the test centre will not let you in without it."
+      },
+      {
+        "prompt": "You panic in Listening. What do you do?",
+        "hint": "Routine.",
+        "answer": "Breathe, write something for the question, and focus on the next one."
+      },
+      {
+        "prompt": "How long before the exam should you stop studying new material?",
+        "hint": "Rest.",
+        "answer": "About 24 hours."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "confirmation",
+        "back": "The document that confirms your test booking.",
+        "bn": "নিশ্চিতকরণ নথি"
+      },
+      {
+        "front": "ID",
+        "back": "Proof of identity, such as a passport.",
+        "bn": "পরিচয়পত্র"
+      },
+      {
+        "front": "routine",
+        "back": "A set of steps you repeat.",
+        "bn": "নিয়মিত পদ্ধতি"
+      },
+      {
+        "front": "calm",
+        "back": "Not nervous.",
+        "bn": "শান্ত"
+      },
+      {
+        "front": "arrive early",
+        "back": "To come before the required time.",
+        "bn": "আগে পৌঁছানো"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write your own exam-day checklist (8 to 10 lines): documents, route and time, night-before routine, morning routine, a breathing plan, and one plan for each paper (Listening, Reading, Writing, Speaking).",
+      "min_words": 50,
+      "checklist": [
+        "You included documents and travel",
+        "You included a night-before and a morning routine",
+        "You included one tip for each paper",
+        "You included a nerves plan"
+      ],
+      "model_answer": "Documents: passport, confirmation. Travel: leave at 7.00, arrive by 8.15. Night before: light review, sleep at 10. Morning: breakfast, phone off, breathe 4-4-6. Listening: read, predict, write, leave missed answers. Reading: skim 3 minutes, easy types first, 20 minutes each. Writing: Task 1 in 20 minutes, 5-minute plan for Task 2. Speaking: extend answers, use markers, stay calm.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Exam day: ID and confirmation ready; arrive early; light review then sleep; breathe 4-4-6; follow your routine for each paper; Speaking may be on a separate day; check your centre's rules.",
+      "rule_bn": "পরীক্ষার দিন: ID, আগে পৌঁছানো, ঘুম, শ্বাসের নিয়ম, রুটিন; কেন্দ্রের নিয়ম দেখুন।"
+    },
+    "hook": "Tomorrow: a light review of your notebook, the 90 rule cards you wrote day by day."
+  },
+  "question_groups": [
+    {
+      "id": "night-before",
+      "type": "mcq",
+      "skill_tag": "what to do",
+      "variants": [
+        {
+          "stem": "The night before the exam you should:",
+          "options": [
+            "check documents, review lightly and sleep",
+            "study new topics until 2 am",
+            "skip dinner",
+            "change your method"
+          ],
+          "answer": "check documents, review lightly and sleep",
+          "explanation": "Prepare and rest.",
+          "id": "a"
+        },
+        {
+          "stem": "Which ID should you take?",
+          "options": [
+            "the same ID you used to register",
+            "any card",
+            "a photocopy only",
+            "no ID"
+          ],
+          "answer": "the same ID you used to register",
+          "explanation": "Must match your booking.",
+          "id": "b"
+        },
+        {
+          "stem": "How early should you plan to arrive?",
+          "options": [
+            "well before the start, often 30 minutes or more",
+            "exactly at the start",
+            "after the start",
+            "whenever"
+          ],
+          "answer": "well before the start, often 30 minutes or more",
+          "explanation": "Allow time.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "during-the-test",
+      "type": "mcq",
+      "skill_tag": "the test day",
+      "variants": [
+        {
+          "stem": "How long is the Reading test?",
+          "options": [
+            "60 minutes",
+            "30 minutes",
+            "90 minutes",
+            "20 minutes"
+          ],
+          "answer": "60 minutes",
+          "explanation": "Reading is 60 minutes.",
+          "id": "a"
+        },
+        {
+          "stem": "In Writing you should do Task 1 in about:",
+          "options": [
+            "20 minutes",
+            "40 minutes",
+            "5 minutes",
+            "60 minutes"
+          ],
+          "answer": "20 minutes",
+          "explanation": "20 minutes.",
+          "id": "b"
+        },
+        {
+          "stem": "On a paper-based Listening test you get extra time to:",
+          "options": [
+            "copy your answers",
+            "replay the audio",
+            "start Reading",
+            "speak"
+          ],
+          "answer": "copy your answers",
+          "explanation": "About 10 minutes to transfer.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "nerves",
+      "type": "mcq",
+      "skill_tag": "managing nerves",
+      "variants": [
+        {
+          "stem": "Which helps most when nervous?",
+          "options": [
+            "slow breathing and your routine",
+            "speaking faster",
+            "avoiding the question",
+            "leaving the room"
+          ],
+          "answer": "slow breathing and your routine",
+          "explanation": "Breathe and follow routine.",
+          "id": "a"
+        },
+        {
+          "stem": "If you panic in Listening you should:",
+          "options": [
+            "write something and focus on the next question",
+            "stop writing",
+            "cry",
+            "ask for the audio again"
+          ],
+          "answer": "write something and focus on the next question",
+          "explanation": "Protect the next answers.",
+          "id": "b"
+        },
+        {
+          "stem": "A buying-time phrase in Speaking is:",
+          "options": [
+            "That is an interesting question. Let me think...",
+            "I do not know.",
+            "Next.",
+            "Stop."
+          ],
+          "answer": "That is an interesting question. Let me think...",
+          "explanation": "Natural phrase.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "rules-and-surprises",
+      "type": "mcq",
+      "skill_tag": "exam rules",
+      "variants": [
+        {
+          "stem": "Your phone should be:",
+          "options": [
+            "switched off and stored as instructed",
+            "on your desk",
+            "in your hand",
+            "on silent in your pocket"
+          ],
+          "answer": "switched off and stored as instructed",
+          "explanation": "Follow the centre's rules.",
+          "id": "a"
+        },
+        {
+          "stem": "The Speaking test is:",
+          "options": [
+            "often on the same day, but sometimes another day",
+            "always a month later",
+            "never recorded",
+            "written"
+          ],
+          "answer": "often on the same day, but sometimes another day",
+          "explanation": "Depends on the centre.",
+          "id": "b"
+        },
+        {
+          "stem": "Where should you check the exact rules?",
+          "options": [
+            "your booking confirmation and the centre",
+            "a friend's memory only",
+            "social media",
+            "guesses"
+          ],
+          "answer": "your booking confirmation and the centre",
+          "explanation": "Official instructions.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "after-the-test",
+      "type": "mcq",
+      "skill_tag": "after the exam",
+      "variants": [
+        {
+          "stem": "After the exam you should:",
+          "options": [
+            "rest and avoid replaying every answer",
+            "study for another test the same evening",
+            "compare every answer with friends",
+            "ignore sleep"
+          ],
+          "answer": "rest and avoid replaying every answer",
+          "explanation": "Recover.",
+          "id": "a"
+        },
+        {
+          "stem": "Test results are usually available:",
+          "options": [
+            "within days or about two weeks, depending on the test type and centre",
+            "immediately",
+            "after a year",
+            "never"
+          ],
+          "answer": "within days or about two weeks, depending on the test type and centre",
+          "explanation": "It varies; check your centre.",
+          "id": "b"
+        },
+        {
+          "stem": "If the score is lower than you hoped, you can:",
+          "options": [
+            "plan a retake using your error log",
+            "give up",
+            "blame luck",
+            "stop English"
+          ],
+          "answer": "plan a retake using your error log",
+          "explanation": "Retakes are possible.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-82-87",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 87: the cheapest marks to recover are usually:",
+          "options": [
+            "careless errors",
+            "rare advanced errors",
+            "none",
+            "only timing"
+          ],
+          "answer": "careless errors",
+          "explanation": "Habit fixes.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 85: during a mock you should:",
+          "options": [
+            "not replay the audio",
+            "pause often",
+            "check notes",
+            "skip"
+          ],
+          "answer": "not replay the audio",
+          "explanation": "Exam conditions.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 83: -teen numbers are stressed:",
+          "options": [
+            "at the end",
+            "at the start",
+            "nowhere",
+            "in the middle"
+          ],
+          "answer": "at the end",
+          "explanation": "thirTEEN.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

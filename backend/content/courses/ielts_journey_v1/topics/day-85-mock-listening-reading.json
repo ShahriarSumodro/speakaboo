@@ -1,0 +1,538 @@
+{
+  "id": "day-85-mock-listening-reading",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch13-exam-week",
+  "order": 1,
+  "day": 85,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Exam Week mock 1: Listening and Reading",
+  "title_bn": "পরীক্ষা-সপ্তাহ মক ১: লিসেনিং ও রিডিং",
+  "estimated_minutes": 60,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-the-first-full-length-mock",
+      "kind": "rule",
+      "title": "Today: the first full-length mock",
+      "body_md": "Exam Week begins. Today is **Mock 1: Listening and Reading**. Do it **as if it were the real test**: no notes, no replays beyond the audio design, a **timer**, a **quiet room**, one sitting.\n\nThis class has the **core of a full mock**: Listening Sections 1 to 4 and a Reading passage with mixed question types. For a **full 40-question Listening and Reading test** (30 and 60 minutes), also use **Practice → Mocks** in this app.\n\nTarget **70% or more** (about Band 6.5 to 7).",
+      "body_bn": "আজ পূর্ণ মক টেস্ট; সময় ধরে, একবসায়।"
+    },
+    {
+      "id": "exam-conditions-checklist",
+      "kind": "rule",
+      "title": "Exam conditions checklist",
+      "body_md": "- **Time**: Listening about 30 minutes, Reading 60 minutes.\n- **Room**: quiet, a table, no phone, **water and pencil** ready.\n- **Materials**: a pencil, an eraser, a pen. (On paper tests you write answers in **pencil**; on computer you type.)\n- **No pausing**: the audio plays once.\n- **Mark yourself honestly** afterwards: write the answer you would have written in the exam.\n- **Record** your score **by section** to find where marks are lost.",
+      "body_bn": "পরীক্ষার মতো পরিবেশ বানান।"
+    },
+    {
+      "id": "your-routine-for-each-section-recap",
+      "kind": "rule",
+      "title": "Your routine for each section (recap)",
+      "body_md": "**Listening**: read the questions in the pause; predict; write short answers at once; leave missed answers; check spelling in the last seconds.\n**Reading**: skim 2 to 3 minutes; easy question types first; 90-second rule; fill every blank; 20 minutes per passage.\n**All**: stay calm; one question at a time; marks are earned by **routine**, not by luck.",
+      "body_bn": "পরিচিত রুটিন অনুসরণ করুন।"
+    },
+    {
+      "id": "scoring-yourself",
+      "kind": "rule",
+      "title": "Scoring yourself",
+      "body_md": "Approximate **raw score to band** (Academic): **30 to 32 / 40 ≈ Band 7**, **26 to 29 ≈ 6.5**, **23 to 25 ≈ 6**. Exact conversions vary slightly between tests. A **mini-mock** like today's is a guide; a **full mock** gives a better estimate.\n\nDo not obsess over a single number. Look at **patterns**: which question types lose marks?",
+      "body_bn": "কাঁচা নম্বর থেকে ব্যান্ডের আনুমানিক হিসাব।"
+    },
+    {
+      "id": "mock-day-mistakes",
+      "kind": "mistake",
+      "title": "Mock-day mistakes",
+      "body_md": "- **Pausing the audio** or replaying to feel better.\n- **Looking up** answers during the test.\n- **Doing it tired** at midnight.\n- **Not reviewing** the mistakes afterwards.\n- **Ignoring timing** data.\n- **Judging yourself harshly** after one score.",
+      "body_bn": "মক টেস্টে অডিও থামাবেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi sits the mock properly",
+      "blocks": [
+        {
+          "id": "the-setup",
+          "kind": "example",
+          "title": "The setup",
+          "body_md": "Rafi switches off his phone, puts a pencil, water and a timer on the table, and starts at 9 am. He treats the mock like the exam."
+        },
+        {
+          "id": "the-result",
+          "kind": "example",
+          "title": "The result",
+          "body_md": "He scores 8/12 in Listening and 8/12 in Reading on this mini-mock, with timing under control. He notes that he lost marks on YNNG and a number in Section 4."
+        },
+        {
+          "id": "the-plan",
+          "kind": "tip",
+          "title": "The plan",
+          "body_md": "He will fix those two on Day 87, using his error log.",
+          "body_bn": "দুটি ভুল ৮৭ নম্বর দিনে সারাবেন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Mock as a game vs a rehearsal",
+      "blocks": [
+        {
+          "id": "a-game",
+          "kind": "mistake",
+          "title": "A game",
+          "body_md": "The learner takes breaks, replays, and checks notes. The score is high but meaningless."
+        },
+        {
+          "id": "a-rehearsal",
+          "kind": "rule",
+          "title": "A rehearsal",
+          "body_md": "The learner follows exam conditions, so the score and the errors tell the truth.",
+          "body_bn": "সত্যিকারের মক = সত্যিকারের তথ্য।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Sit a Listening and Reading mini-mock under exam conditions",
+      "Apply the routine for each section",
+      "Score yourself and spot patterns in your errors"
+    ],
+    "warmup": {
+      "prompt": "Before you start, take three slow breaths, set a timer for 45 minutes and write your target score on a sticky note.",
+      "options": [],
+      "reveal": "A clear target and a calm start help. Remember: your routine does the work."
+    },
+    "worked_example": {
+      "title": "Reading a result",
+      "task": "Your mock result: Listening 22/40 equivalent, Reading 28/40 equivalent. What do you do?",
+      "model": "Listening is weaker. Review Sections 3 and 4 errors, practise note completion and number checking, and retest in 48 hours.",
+      "notes": [
+        "Compare sections.",
+        "Choose the weaker skill.",
+        "Link to specific task types."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "You are tempted to replay a part of the audio. What do you do?",
+        "hint": "Exam rule.",
+        "answer": "Do not; audio plays once in the exam."
+      },
+      {
+        "prompt": "A passage is taking 25 minutes. What do you do?",
+        "hint": "Time.",
+        "answer": "Fill blanks quickly and move on."
+      },
+      {
+        "prompt": "How do you record your result?",
+        "hint": "By section.",
+        "answer": "Write the score for each section and the question types you lost marks on."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "mock test",
+        "back": "A practice test that copies the real exam.",
+        "bn": "মক টেস্ট"
+      },
+      {
+        "front": "raw score",
+        "back": "The number of correct answers.",
+        "bn": "কাঁচা নম্বর"
+      },
+      {
+        "front": "exam conditions",
+        "back": "The rules and timing of the real test.",
+        "bn": "পরীক্ষার অবস্থা"
+      },
+      {
+        "front": "pattern",
+        "back": "A repeated feature in your mistakes.",
+        "bn": "ধরন"
+      },
+      {
+        "front": "rehearsal",
+        "back": "A practice run.",
+        "bn": "মহড়া"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "After the mock, say aloud for 40 seconds: what went well, what went badly, and what you will fix on Day 87. Use \"I lost marks on...\" and \"I will...\".",
+      "prep_seconds": 0,
+      "target_seconds": 40,
+      "checklist": [
+        "You named one strength and one weakness",
+        "You gave a specific plan for Day 87",
+        "You spoke clearly and calmly"
+      ],
+      "model_answer": "The mock went well in Section 1 and Reading Passage 1, because I followed my routine. I lost marks on Section 4 numbers and on a Yes, No, Not Given question. On Day 87 I will practise numbers dictation and redo the YNNG method.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Mock 1: sit it under exam conditions; record scores by section; look for patterns in lost marks; do not replay audio; fix the top two weaknesses on Day 87.",
+      "rule_bn": "মক ১: পরীক্ষার অবস্থায়; অংশ ধরে স্কোর; দুটি দুর্বলতা ৮৭ নম্বরে সারান।"
+    },
+    "hook": "Tomorrow is Mock 2: Writing and Speaking."
+  },
+  "question_groups": [
+    {
+      "id": "s1-form",
+      "type": "fill",
+      "skill_tag": "Section 1: form completion",
+      "variants": [
+        {
+          "stem": "Listen. Surname: Karim ____ (ONE WORD)",
+          "answer": "Uddin",
+          "accepted": [
+            "uddin"
+          ],
+          "explanation": "U, D, D, I, N.",
+          "passage": "Booking form: Weekend cycling tour\nName: Karim ____\nDeparture day: ____\nMeeting point: ____ Station\nCost: ____ taka",
+          "audio_script": "Hello, I would like to book a place on the weekend cycling tour. Of course. Can I have your name? Karim Uddin, that is U, D, D, I, N. And which day would you like? I was thinking of Saturday, but I have a family event, so Sunday please. Sunday is fine. The group meets at Central Station, at half past seven. Is there a fee? Yes, it is two thousand four hundred taka, including lunch and a helmet.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Departure day: ____ (ONE WORD)",
+          "answer": "Sunday",
+          "accepted": [
+            "sunday"
+          ],
+          "explanation": "Saturday is rejected.",
+          "passage": "Booking form: Weekend cycling tour\nName: Karim ____\nDeparture day: ____\nMeeting point: ____ Station\nCost: ____ taka",
+          "audio_script": "Hello, I would like to book a place on the weekend cycling tour. Of course. Can I have your name? Karim Uddin, that is U, D, D, I, N. And which day would you like? I was thinking of Saturday, but I have a family event, so Sunday please. Sunday is fine. The group meets at Central Station, at half past seven. Is there a fee? Yes, it is two thousand four hundred taka, including lunch and a helmet.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Cost: ____ taka (A NUMBER)",
+          "answer": "2,400",
+          "accepted": [
+            "2400"
+          ],
+          "explanation": "Two thousand four hundred.",
+          "passage": "Booking form: Weekend cycling tour\nName: Karim ____\nDeparture day: ____\nMeeting point: ____ Station\nCost: ____ taka",
+          "audio_script": "Hello, I would like to book a place on the weekend cycling tour. Of course. Can I have your name? Karim Uddin, that is U, D, D, I, N. And which day would you like? I was thinking of Saturday, but I have a family event, so Sunday please. Sunday is fine. The group meets at Central Station, at half past seven. Is there a fee? Yes, it is two thousand four hundred taka, including lunch and a helmet.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "s2-map",
+      "type": "mcq",
+      "skill_tag": "Section 2: plan",
+      "variants": [
+        {
+          "stem": "Where is the cloakroom?",
+          "options": [
+            "4",
+            "1",
+            "5",
+            "6"
+          ],
+          "answer": "4",
+          "explanation": "Opposite the ticket desk.",
+          "passage": "Plan of the Riverside Museum\nThe entrance is at the WEST end. A hall runs EAST.\nNORTH side, from the entrance: 1 Ticket desk, 2 Dinosaur room, 3 Space room.\nSOUTH side, from the entrance: 4 Cloakroom, 5 Cafe, 6 Gift shop. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)",
+          "audio_script": "When you come in, the ticket desk is on your left. The cloakroom is opposite it, on the right, where you can leave heavy bags. The dinosaur room is next to the ticket desk, and the cafe is directly across from the dinosaur room. The space room is the last one on the left, and the gift shop is opposite it, so you pass it on your way out.",
+          "id": "a"
+        },
+        {
+          "stem": "Where is the cafe?",
+          "options": [
+            "5",
+            "2",
+            "4",
+            "6"
+          ],
+          "answer": "5",
+          "explanation": "Across from the dinosaur room.",
+          "passage": "Plan of the Riverside Museum\nThe entrance is at the WEST end. A hall runs EAST.\nNORTH side, from the entrance: 1 Ticket desk, 2 Dinosaur room, 3 Space room.\nSOUTH side, from the entrance: 4 Cloakroom, 5 Cafe, 6 Gift shop. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)",
+          "audio_script": "When you come in, the ticket desk is on your left. The cloakroom is opposite it, on the right, where you can leave heavy bags. The dinosaur room is next to the ticket desk, and the cafe is directly across from the dinosaur room. The space room is the last one on the left, and the gift shop is opposite it, so you pass it on your way out.",
+          "id": "b"
+        },
+        {
+          "stem": "Where is the gift shop?",
+          "options": [
+            "6",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "6",
+          "explanation": "Opposite the space room.",
+          "passage": "Plan of the Riverside Museum\nThe entrance is at the WEST end. A hall runs EAST.\nNORTH side, from the entrance: 1 Ticket desk, 2 Dinosaur room, 3 Space room.\nSOUTH side, from the entrance: 4 Cloakroom, 5 Cafe, 6 Gift shop. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)",
+          "audio_script": "When you come in, the ticket desk is on your left. The cloakroom is opposite it, on the right, where you can leave heavy bags. The dinosaur room is next to the ticket desk, and the cafe is directly across from the dinosaur room. The space room is the last one on the left, and the gift shop is opposite it, so you pass it on your way out.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "s3-discussion",
+      "type": "mcq",
+      "skill_tag": "Section 3: discussion",
+      "variants": [
+        {
+          "stem": "Why does the supervisor reject the first topic?",
+          "options": [
+            "It is too broad",
+            "It is too narrow",
+            "It is too expensive",
+            "It is too old"
+          ],
+          "answer": "It is too broad",
+          "explanation": "Too broad.",
+          "audio_script": "Tutor: Have you decided on your research topic? Student: I wanted to study tourism in Cox's Bazar, but my supervisor suggested that the topic is too broad. Tutor: I agree. Why not focus on beach cleaning projects? Student: That is more specific, but I am not sure there is enough data. Tutor: There is a recent report from the local council. Student: In that case, I will use that. Tutor: Good, and the proposal is due on the twentieth of May.",
+          "id": "a"
+        },
+        {
+          "stem": "What topic do they agree on?",
+          "options": [
+            "Beach cleaning projects",
+            "Tourism in general",
+            "Hotels",
+            "Transport"
+          ],
+          "answer": "Beach cleaning projects",
+          "explanation": "Beach cleaning.",
+          "audio_script": "Tutor: Have you decided on your research topic? Student: I wanted to study tourism in Cox's Bazar, but my supervisor suggested that the topic is too broad. Tutor: I agree. Why not focus on beach cleaning projects? Student: That is more specific, but I am not sure there is enough data. Tutor: There is a recent report from the local council. Student: In that case, I will use that. Tutor: Good, and the proposal is due on the twentieth of May.",
+          "id": "b"
+        },
+        {
+          "stem": "When is the proposal due?",
+          "options": [
+            "20 May",
+            "2 May",
+            "12 May",
+            "30 May"
+          ],
+          "answer": "20 May",
+          "explanation": "The twentieth of May.",
+          "audio_script": "Tutor: Have you decided on your research topic? Student: I wanted to study tourism in Cox's Bazar, but my supervisor suggested that the topic is too broad. Tutor: I agree. Why not focus on beach cleaning projects? Student: That is more specific, but I am not sure there is enough data. Tutor: There is a recent report from the local council. Student: In that case, I will use that. Tutor: Good, and the proposal is due on the twentieth of May.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "s4-notes",
+      "type": "fill",
+      "skill_tag": "Section 4: lecture notes",
+      "variants": [
+        {
+          "stem": "Listen. Fragments smaller than ____ millimetres (A NUMBER)",
+          "answer": "5",
+          "accepted": [
+            "five"
+          ],
+          "explanation": "Five millimetres.",
+          "passage": "Lecture notes: Microplastics\n- Fragments smaller than ____ millimetres\n- Source 1: breakdown of larger plastic ____\n- Practical solution: fitting washing machines with ____",
+          "audio_script": "Today I want to talk about microplastics. These are fragments smaller than five millimetres, and they are found in oceans, soil and even drinking water. There are two main sources. The first is the breakdown of larger plastic waste. The second is the shedding of tiny fibres when we wash synthetic clothes. Scientists are still studying the effect on human health, but there is already evidence that they can harm small marine animals. One practical solution is fitting washing machines with filters.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Source 1: breakdown of larger plastic ____ (ONE WORD)",
+          "answer": "waste",
+          "explanation": "Larger plastic waste.",
+          "passage": "Lecture notes: Microplastics\n- Fragments smaller than ____ millimetres\n- Source 1: breakdown of larger plastic ____\n- Practical solution: fitting washing machines with ____",
+          "audio_script": "Today I want to talk about microplastics. These are fragments smaller than five millimetres, and they are found in oceans, soil and even drinking water. There are two main sources. The first is the breakdown of larger plastic waste. The second is the shedding of tiny fibres when we wash synthetic clothes. Scientists are still studying the effect on human health, but there is already evidence that they can harm small marine animals. One practical solution is fitting washing machines with filters.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Practical solution: fitting washing machines with ____ (ONE WORD)",
+          "answer": "filters",
+          "accepted": [
+            "filter"
+          ],
+          "explanation": "Filters.",
+          "passage": "Lecture notes: Microplastics\n- Fragments smaller than ____ millimetres\n- Source 1: breakdown of larger plastic ____\n- Practical solution: fitting washing machines with ____",
+          "audio_script": "Today I want to talk about microplastics. These are fragments smaller than five millimetres, and they are found in oceans, soil and even drinking water. There are two main sources. The first is the breakdown of larger plastic waste. The second is the shedding of tiny fibres when we wash synthetic clothes. Scientists are still studying the effect on human health, but there is already evidence that they can harm small marine animals. One practical solution is fitting washing machines with filters.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "r-tfng",
+      "type": "tfng",
+      "skill_tag": "Reading: True / False / Not Given",
+      "variants": [
+        {
+          "stem": "Every kilometre of protected lane was followed by a rise in daily cyclists.",
+          "answer": "TRUE",
+          "explanation": "\"every kilometre of protected lane was followed by a rise\".",
+          "passage": "The Rise of Urban Cycling\n\nTwenty years ago, cycling in many large cities was seen as a hobby or a way for students to save money. Today, in cities that have built protected lanes, it is a serious means of transport. A study of nine cities found that every kilometre of protected lane was followed by a rise in the number of daily cyclists, and that the effect was strongest in the first two years. Commuters say they choose bicycles mainly because they are faster than cars over short distances, since they avoid traffic jams and parking searches. Some critics argue that bike lanes take space from drivers and slow buses. However, evidence from the nine cities suggests that bus journey times changed very little after the lanes opened.",
+          "id": "a"
+        },
+        {
+          "stem": "Bus journey times increased significantly after the lanes opened.",
+          "answer": "FALSE",
+          "explanation": "They \"changed very little\".",
+          "passage": "The Rise of Urban Cycling\n\nTwenty years ago, cycling in many large cities was seen as a hobby or a way for students to save money. Today, in cities that have built protected lanes, it is a serious means of transport. A study of nine cities found that every kilometre of protected lane was followed by a rise in the number of daily cyclists, and that the effect was strongest in the first two years. Commuters say they choose bicycles mainly because they are faster than cars over short distances, since they avoid traffic jams and parking searches. Some critics argue that bike lanes take space from drivers and slow buses. However, evidence from the nine cities suggests that bus journey times changed very little after the lanes opened.",
+          "id": "b"
+        },
+        {
+          "stem": "Most commuters who cycle are under thirty.",
+          "answer": "NOT GIVEN",
+          "explanation": "Age is not mentioned.",
+          "passage": "The Rise of Urban Cycling\n\nTwenty years ago, cycling in many large cities was seen as a hobby or a way for students to save money. Today, in cities that have built protected lanes, it is a serious means of transport. A study of nine cities found that every kilometre of protected lane was followed by a rise in the number of daily cyclists, and that the effect was strongest in the first two years. Commuters say they choose bicycles mainly because they are faster than cars over short distances, since they avoid traffic jams and parking searches. Some critics argue that bike lanes take space from drivers and slow buses. However, evidence from the nine cities suggests that bus journey times changed very little after the lanes opened.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "r-completion",
+      "type": "fill",
+      "skill_tag": "Reading: sentence completion",
+      "variants": [
+        {
+          "stem": "The effect on cyclist numbers was strongest in the first ____ years. (ONE WORD)",
+          "answer": "two",
+          "accepted": [
+            "2"
+          ],
+          "explanation": "Passage.",
+          "passage": "The Rise of Urban Cycling\n\nTwenty years ago, cycling in many large cities was seen as a hobby or a way for students to save money. Today, in cities that have built protected lanes, it is a serious means of transport. A study of nine cities found that every kilometre of protected lane was followed by a rise in the number of daily cyclists, and that the effect was strongest in the first two years. Commuters say they choose bicycles mainly because they are faster than cars over short distances, since they avoid traffic jams and parking searches. Some critics argue that bike lanes take space from drivers and slow buses. However, evidence from the nine cities suggests that bus journey times changed very little after the lanes opened.",
+          "id": "a"
+        },
+        {
+          "stem": "Commuters say bicycles avoid traffic jams and ____ searches. (ONE WORD)",
+          "answer": "parking",
+          "explanation": "Passage.",
+          "passage": "The Rise of Urban Cycling\n\nTwenty years ago, cycling in many large cities was seen as a hobby or a way for students to save money. Today, in cities that have built protected lanes, it is a serious means of transport. A study of nine cities found that every kilometre of protected lane was followed by a rise in the number of daily cyclists, and that the effect was strongest in the first two years. Commuters say they choose bicycles mainly because they are faster than cars over short distances, since they avoid traffic jams and parking searches. Some critics argue that bike lanes take space from drivers and slow buses. However, evidence from the nine cities suggests that bus journey times changed very little after the lanes opened.",
+          "id": "b"
+        },
+        {
+          "stem": "Critics argue that bike lanes take space from drivers and slow ____. (ONE WORD)",
+          "answer": "buses",
+          "accepted": [
+            "bus"
+          ],
+          "explanation": "Passage.",
+          "passage": "The Rise of Urban Cycling\n\nTwenty years ago, cycling in many large cities was seen as a hobby or a way for students to save money. Today, in cities that have built protected lanes, it is a serious means of transport. A study of nine cities found that every kilometre of protected lane was followed by a rise in the number of daily cyclists, and that the effect was strongest in the first two years. Commuters say they choose bicycles mainly because they are faster than cars over short distances, since they avoid traffic jams and parking searches. Some critics argue that bike lanes take space from drivers and slow buses. However, evidence from the nine cities suggests that bus journey times changed very little after the lanes opened.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "r-ynng",
+      "type": "ynng",
+      "skill_tag": "Reading: Yes / No / Not Given",
+      "variants": [
+        {
+          "stem": "The writer believes free entry is valuable.",
+          "answer": "YES",
+          "explanation": "\"one of the most valuable things\".",
+          "passage": "Should Museums Charge for Entry?\n\nIn my view, free entry is one of the most valuable things a city can offer. Museums are not luxuries; they are places where ordinary people, including those who cannot afford books or travel, can meet history and science for themselves. Opponents say that charging a modest fee would pay for better exhibitions, and I accept that the money matters. But when I visited a museum that charged, the galleries were quiet and I noticed few children. A museum that only the comfortable can afford has failed in its purpose. I do not claim that free entry solves every problem; funding must come from somewhere, and governments must be willing to provide it.",
+          "id": "a"
+        },
+        {
+          "stem": "The writer thinks charging a fee would improve exhibitions.",
+          "answer": "NO",
+          "explanation": "She accepts the money matters but disagrees with charging.",
+          "passage": "Should Museums Charge for Entry?\n\nIn my view, free entry is one of the most valuable things a city can offer. Museums are not luxuries; they are places where ordinary people, including those who cannot afford books or travel, can meet history and science for themselves. Opponents say that charging a modest fee would pay for better exhibitions, and I accept that the money matters. But when I visited a museum that charged, the galleries were quiet and I noticed few children. A museum that only the comfortable can afford has failed in its purpose. I do not claim that free entry solves every problem; funding must come from somewhere, and governments must be willing to provide it.",
+          "id": "b"
+        },
+        {
+          "stem": "The writer works in a museum.",
+          "answer": "NOT GIVEN",
+          "explanation": "Not stated.",
+          "passage": "Should Museums Charge for Entry?\n\nIn my view, free entry is one of the most valuable things a city can offer. Museums are not luxuries; they are places where ordinary people, including those who cannot afford books or travel, can meet history and science for themselves. Opponents say that charging a modest fee would pay for better exhibitions, and I accept that the money matters. But when I visited a museum that charged, the galleries were quiet and I noticed few children. A museum that only the comfortable can afford has failed in its purpose. I do not claim that free entry solves every problem; funding must come from somewhere, and governments must be willing to provide it.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "r-mcq",
+      "type": "mcq",
+      "skill_tag": "Reading: multiple choice",
+      "variants": [
+        {
+          "stem": "What does the writer say about the museum she visited that charged?",
+          "options": [
+            "It was quiet with few children",
+            "It was crowded",
+            "It had better exhibitions",
+            "It was free"
+          ],
+          "answer": "It was quiet with few children",
+          "explanation": "Quiet, few children.",
+          "passage": "Should Museums Charge for Entry?\n\nIn my view, free entry is one of the most valuable things a city can offer. Museums are not luxuries; they are places where ordinary people, including those who cannot afford books or travel, can meet history and science for themselves. Opponents say that charging a modest fee would pay for better exhibitions, and I accept that the money matters. But when I visited a museum that charged, the galleries were quiet and I noticed few children. A museum that only the comfortable can afford has failed in its purpose. I do not claim that free entry solves every problem; funding must come from somewhere, and governments must be willing to provide it.",
+          "id": "a"
+        },
+        {
+          "stem": "The writer's main point is that museums:",
+          "options": [
+            "should be accessible to ordinary people",
+            "should be luxuries",
+            "should close",
+            "should charge more"
+          ],
+          "answer": "should be accessible to ordinary people",
+          "explanation": "Free access matters.",
+          "passage": "Should Museums Charge for Entry?\n\nIn my view, free entry is one of the most valuable things a city can offer. Museums are not luxuries; they are places where ordinary people, including those who cannot afford books or travel, can meet history and science for themselves. Opponents say that charging a modest fee would pay for better exhibitions, and I accept that the money matters. But when I visited a museum that charged, the galleries were quiet and I noticed few children. A museum that only the comfortable can afford has failed in its purpose. I do not claim that free entry solves every problem; funding must come from somewhere, and governments must be willing to provide it.",
+          "id": "b"
+        },
+        {
+          "stem": "What does the writer admit at the end?",
+          "options": [
+            "Funding must come from somewhere",
+            "Free entry solves everything",
+            "Fees are always good",
+            "Governments are wrong"
+          ],
+          "answer": "Funding must come from somewhere",
+          "explanation": "She does not claim to solve every problem.",
+          "passage": "Should Museums Charge for Entry?\n\nIn my view, free entry is one of the most valuable things a city can offer. Museums are not luxuries; they are places where ordinary people, including those who cannot afford books or travel, can meet history and science for themselves. Opponents say that charging a modest fee would pay for better exhibitions, and I accept that the money matters. But when I visited a museum that charged, the galleries were quiet and I noticed few children. A museum that only the comfortable can afford has failed in its purpose. I do not claim that free entry solves every problem; funding must come from somewhere, and governments must be willing to provide it.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-habits",
+      "type": "mcq",
+      "skill_tag": "exam habits",
+      "variants": [
+        {
+          "stem": "During a mock, you should:",
+          "options": [
+            "not replay the audio",
+            "pause often",
+            "check notes",
+            "skip sections"
+          ],
+          "answer": "not replay the audio",
+          "explanation": "Exam conditions.",
+          "id": "a"
+        },
+        {
+          "stem": "How do you use mock results?",
+          "options": [
+            "find patterns by question type",
+            "ignore them",
+            "compare with friends only",
+            "throw away"
+          ],
+          "answer": "find patterns by question type",
+          "explanation": "Patterns guide revision.",
+          "id": "b"
+        },
+        {
+          "stem": "A raw score of 30 to 32 out of 40 is about:",
+          "options": [
+            "Band 7",
+            "Band 5",
+            "Band 9",
+            "Band 4"
+          ],
+          "answer": "Band 7",
+          "explanation": "Approximately Band 7.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

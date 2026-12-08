@@ -1,6 +1,6 @@
 # The Speakaboo 90-Day IELTS Book: Plan
 
-Status: **shape approved; Days 1–14 built and waiting for owner review**. No content is generated until the owner approves Days 1–14.
+Status: **all 90 days are written** (Days 1–14 reviewed by the owner; Days 15–90 written on the owner's instruction "generate the whole 90 days"). Days 15–90 are `draft` until their answer keys are blind-checked (`scripts/check_answer_keys.py`); only a human sets `teacher_checked`.
 Source: only lessons Speakaboo writes itself (the 30 `ielts_core_v1` topics, upgraded, plus new ones). No third-party book text.
 
 ## 1. The goal
@@ -130,3 +130,24 @@ A second AI answered every question without seeing the key. It agreed on all of 
 1. Overall shape (6 Parts, weekly rhythm, Exam Week): **approved** (2026-12-08).
 2. Days 1–14 content: **built; waiting for owner review** (open the app: Today → Start Day 1).
 3. Free vs paid: **approved** (2026-12-08). Part 1 (Days 1–14) is free; the IELTS Pass is offered at "Part 1 complete" on Day 14.
+
+
+## 9. Days 15–90, as built
+
+Every lesson day has the same class shape as Days 1–14 (warm-up, three teaching styles, worked example, guided help, key words, practice, your turn, recap). Lesson and mixed days have 6 question groups of 3 variants; checkpoints have 8 to 10 groups. Days 15 to 90 need the IELTS Pass.
+
+| Chapter | Days | Mon–Sun rhythm (L, R, W, S, Language, Mixed, Checkpoint) |
+|---|---|---|
+| 3 Details that score | 15–21 | Form and table completion · Sentence completion · Task 1 describing change · Part 1 home/work/study · Subject-verb agreement · Mixed: Health · Checkpoint 3 |
+| 4 Seeing the shape | 22–28 | Maps and plans · Matching headings · Task 1 comparisons · Word stress and chunking · Articles · Mixed: Cities and housing · Checkpoint 4 (Part 2 ends) |
+| 5 Saying more | 29–35 | MCQ distractors · MCQ traps · Pie charts and tables · Part 2 people and places · Collocations · Mixed: Travel · Checkpoint 5 |
+| 6 Structure and flow | 36–42 | Lectures and signposts · Matching information · Processes and maps · When you are stuck · Complex sentences · Mixed: Media · Checkpoint 6 (Part 3 ends) |
+| 7 Having an opinion | 43–49 | Discussions (Section 3) · Yes/No/Not Given · Task 2 essay types · Part 3 developing ideas · Conditionals · Mixed: Family and society · Checkpoint 7 |
+| 8 Building an argument | 50–56 | Following an argument · Summary completion · Body paragraphs · Then vs now · Linking without overdoing it · Mixed: Money · Checkpoint 8 (Part 4 ends) |
+| 9 Against the clock | 57–63 | Sections 1–2 timed · Passage 1 timed · Intro and conclusion in time · Full Part 2 · Education and work words · Mixed: Education and work · Checkpoint 9 |
+| 10 Full sections | 64–70 | Sections 3–4 timed · Passages 2–3 timed · Task 1 in 20 minutes · Full Speaking test · Environment and technology words · Mixed · Checkpoint 10 (Part 5 ends) |
+| 11 Your weakness week | 71–77 | Diagnose errors · Grammar repair · Vocabulary repair · General Training letters · Coherence and task repair · Fluency and pronunciation repair (for Bangla speakers) · Checkpoint 11 |
+| 12 From 6 to 7 | 78–84 | Precise vocabulary · Accurate complex grammar · Deeper Task 2 ideas · Natural speech · Hard Reading types · Fast Listening and accents · Checkpoint 12 |
+| 13 Exam Week | 85–90 | Mock 1 (Listening, Reading) · Mock 2 (Writing, Speaking) · Fix your mock mistakes · Exam-day plan · Light notebook review · **Book complete** |
+
+Totals: 90 classes, about 1,760 question variants, 90 notebook cards. Several lessons say "use Practice → Mocks / Speaking" for the full-length timed tests that the AI marks.

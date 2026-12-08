@@ -1,0 +1,450 @@
+{
+  "id": "day-87-fix-your-mock-mistakes",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch13-exam-week",
+  "order": 3,
+  "day": 87,
+  "kind": "lesson",
+  "skill": "strategy",
+  "title": "Fix day: turn your mock mistakes into marks",
+  "title_bn": "মেরামতের দিন: মক ভুলকে নম্বরে বদলান",
+  "estimated_minutes": 50,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "two-days-of-mocks-one-day-to-fix",
+      "kind": "rule",
+      "title": "Two days of mocks, one day to fix",
+      "body_md": "You have two mock results. Today you turn them into **marks**. The method is the same as Day 71, but now with **exam-realistic evidence**:\n\n1. **List** every lost mark (or weak feature) from both mocks.\n2. **Classify** it: **careless** (spelling, number, word limit), **skill gap** (question type not mastered), **language gap** (grammar, vocabulary), or **timing**.\n3. **Rank** the groups by **how many marks** each cost.\n4. **Fix the top two** in the next 48 hours.\n5. **Retest** with a fresh task of the same type.",
+      "body_bn": "মক থেকে প্রাপ্ত প্রমাণ দিয়ে ভুল সারুন।"
+    },
+    {
+      "id": "the-four-kinds-of-lost-mark",
+      "kind": "rule",
+      "title": "The four kinds of lost mark",
+      "body_md": "| Type | Example | Fix |\n|---|---|---|\n| **Careless** | wrong spelling, missed *s*, 2 words instead of 1 | proofread routine; word-limit check |\n| **Skill gap** | lost 3 marks on YNNG | redo the day for that type with new passages |\n| **Language gap** | repeated article/agreement errors | the repair drills (Days 72, 73) |\n| **Timing** | did not finish Passage 3 | timed practice; 90-second rule |\n\nCareless errors are the **cheapest** to fix: they take no new knowledge, only **habit**.",
+      "body_bn": "অসাবধান ভুল সবচেয়ে সস্তা: শুধু অভ্যাস বদলান।"
+    },
+    {
+      "id": "repair-routines-by-skill",
+      "kind": "rule",
+      "title": "Repair routines by skill",
+      "body_md": "**Listening**: replay the mistakes **after** the test, read the script, find **why** you missed it (speed, distractor, spelling). Write 5 spelling words and 5 numbers daily.\n**Reading**: for each wrong answer, **find the exact words** that prove the right one, name the **trap**, and write a one-line rule.\n**Writing**: compare your essay with the checklist; **rewrite one paragraph** fixing the top two criteria; count **errors per 100 words**.\n**Speaking**: listen for **one criterion at a time**; record the same answer again with the fix.",
+      "body_bn": "প্রতিটি দক্ষতার জন্য আলাদা মেরামত।"
+    },
+    {
+      "id": "do-not-chase-everything",
+      "kind": "rule",
+      "title": "Do not chase everything",
+      "body_md": "Two days before the test is **not** the time to learn new rules. Aim to:\n\n- **Fix the cheap things** (spelling, word limit, checking).\n- **Strengthen** your most reliable routine.\n- **Stop** studying new material 24 hours before the exam; rest and review the notebook.\n\n**Confidence** comes from **reliable routines**, not from last-minute cramming.",
+      "body_bn": "পরীক্ষার ঠিক আগে নতুন কিছু শেখা নয়।"
+    },
+    {
+      "id": "mistakes-on-fix-day",
+      "kind": "mistake",
+      "title": "Mistakes on fix day",
+      "body_md": "- **Changing everything**: new methods the day before the exam.\n- **Blaming luck** instead of analysing.\n- **Fixing rare errors** while frequent ones remain.\n- **Only reading corrections.**\n- **Avoiding the mock results** because they are uncomfortable.",
+      "body_bn": "ভাগ্যকে দোষ না দিয়ে বিশ্লেষণ করুন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's fix list",
+      "blocks": [
+        {
+          "id": "the-list",
+          "kind": "example",
+          "title": "The list",
+          "body_md": "Rafi lost 11 marks: 4 careless (spelling ×2, number ×1, word limit ×1), 3 YNNG (skill gap), 2 articles in Writing (language gap), 2 timing in Reading Passage 3."
+        },
+        {
+          "id": "the-plan",
+          "kind": "example",
+          "title": "The plan",
+          "body_md": "He fixes the cheap ones first (proofread spelling and word limits), then redoes Day 44 with a new passage, and times Passage 3 at 18 minutes."
+        },
+        {
+          "id": "the-result",
+          "kind": "tip",
+          "title": "The result",
+          "body_md": "In a second mini-mock two days later he recovers 6 of the 11 marks.",
+          "body_bn": "দুই দিন পরে ১১-এর মধ্যে ৬টি ফিরে এসেছে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Fixing the type vs fixing the question",
+      "blocks": [
+        {
+          "id": "fixing-the-question",
+          "kind": "mistake",
+          "title": "Fixing the question",
+          "body_md": "The learner reads the answer to the wrong question and moves on. The same type of error appears again in the exam."
+        },
+        {
+          "id": "fixing-the-type",
+          "kind": "rule",
+          "title": "Fixing the type",
+          "body_md": "The learner names the trap and the rule: *\"The writer's view only; ignore reported views.\"* The next YNNG goes right.",
+          "body_bn": "ধরন সারালে ভুল আর ফিরে আসে না।"
+        },
+        {
+          "id": "the-habit",
+          "kind": "rule",
+          "title": "The habit",
+          "body_md": "Write one rule line for every wrong answer and read the lines the night before the exam."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Classify lost marks as careless, skill, language or timing",
+      "Fix the cheapest and most frequent problems first",
+      "Write a two-item action plan for the final days"
+    ],
+    "warmup": {
+      "prompt": "Think of one mark you lost in the mocks. Was it careless, skill, language or timing?",
+      "options": [],
+      "reveal": "Most learners find that at least a third of lost marks are careless: spelling, word limit, numbers. Those are the cheapest to recover."
+    },
+    "worked_example": {
+      "title": "Classifying lost marks",
+      "task": "You lost marks for: (a) \"recieve\" in Listening, (b) three YNNG, (c) running out of time in Passage 3, (d) \"informations\" in Writing. Classify each.",
+      "model": "(a) careless (spelling), (b) skill gap, (c) timing, (d) language gap (uncountable noun).",
+      "notes": [
+        "Spelling is careless.",
+        "YNNG is a question-type skill.",
+        "Timing relates to pace.",
+        "The word form is a language gap."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "\"I wrote two words in a ONE WORD gap.\" Which type?",
+        "hint": "Word-limit check.",
+        "answer": "Careless"
+      },
+      {
+        "prompt": "\"I missed the correction in Section 1.\" Which type?",
+        "hint": "Skill.",
+        "answer": "Skill gap (listening for corrections)"
+      },
+      {
+        "prompt": "\"I used the wrong tense.\" Which type?",
+        "hint": "Language.",
+        "answer": "Language gap"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "careless error",
+        "back": "A mistake caused by lack of care, not lack of knowledge.",
+        "bn": "অসাবধান ভুল"
+      },
+      {
+        "front": "skill gap",
+        "back": "A weakness in a particular task type.",
+        "bn": "দক্ষতার ফাঁক"
+      },
+      {
+        "front": "retest",
+        "back": "To test again after fixing.",
+        "bn": "আবার পরীক্ষা"
+      },
+      {
+        "front": "cheap fix",
+        "back": "An easy change with a big result.",
+        "bn": "সহজ সমাধান"
+      },
+      {
+        "front": "routine",
+        "back": "A fixed series of steps.",
+        "bn": "নিয়মিত পদ্ধতি"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write a five-line action plan for the next three days: your top two weaknesses (with type), the exact fix for each, how you will retest, and when you will stop studying before the exam.",
+      "min_words": 40,
+      "checklist": [
+        "You named two weaknesses and their type",
+        "You wrote a specific fix and a retest",
+        "You planned to stop studying 24 hours before the exam"
+      ],
+      "model_answer": "Weakness 1: Yes/No/Not Given (skill gap). Fix: redo Day 44 with a new passage and write a rule line for each mistake. Weakness 2: spelling in Listening (careless). Fix: dictate ten words a day and check word limits. Retest: a mini-mock on Day 89 morning. I will stop studying new material 24 hours before the exam and only review my notebook.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Fix day: classify lost marks (careless, skill, language, timing); fix cheap, frequent ones first; write a rule line for each wrong answer; retest; stop new study 24 hours before the exam.",
+      "rule_bn": "মেরামতের দিন: ভুলের ধরন; সস্তা ও ঘন ঘন ভুল আগে; রুল-লাইন; পরীক্ষার ২৪ ঘণ্টা আগে নতুন কিছু নয়।"
+    },
+    "hook": "Tomorrow: your exam-day plan, from the night before to the last minute of Speaking."
+  },
+  "question_groups": [
+    {
+      "id": "classify-mistakes",
+      "type": "mcq",
+      "skill_tag": "what kind of lost mark?",
+      "variants": [
+        {
+          "stem": "\"I wrote two words where one was allowed.\" This is:",
+          "options": [
+            "careless",
+            "a skill gap",
+            "a timing problem",
+            "a grammar gap"
+          ],
+          "answer": "careless",
+          "explanation": "Word-limit check.",
+          "id": "a"
+        },
+        {
+          "stem": "\"I could not finish Passage 3.\" This is:",
+          "options": [
+            "timing",
+            "careless",
+            "a spelling error",
+            "a conjunction"
+          ],
+          "answer": "timing",
+          "explanation": "Pace problem.",
+          "id": "b"
+        },
+        {
+          "stem": "\"I always miss articles in my essays.\" This is:",
+          "options": [
+            "a language gap",
+            "careless",
+            "timing",
+            "a pronunciation error"
+          ],
+          "answer": "a language gap",
+          "explanation": "Repeated grammar issue.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "priorities",
+      "type": "mcq",
+      "skill_tag": "what to fix first",
+      "variants": [
+        {
+          "stem": "Which should you fix first?",
+          "options": [
+            "cheap, frequent errors",
+            "rare advanced errors",
+            "nothing",
+            "the easiest tasks only"
+          ],
+          "answer": "cheap, frequent errors",
+          "explanation": "Frequency and ease.",
+          "id": "a"
+        },
+        {
+          "stem": "Two days before the exam you should:",
+          "options": [
+            "strengthen routines and fix cheap errors",
+            "learn many new rules",
+            "change your method",
+            "stop sleeping"
+          ],
+          "answer": "strengthen routines and fix cheap errors",
+          "explanation": "Stability.",
+          "id": "b"
+        },
+        {
+          "stem": "When should you stop studying new material?",
+          "options": [
+            "about 24 hours before the exam",
+            "the minute before",
+            "a week before",
+            "never"
+          ],
+          "answer": "about 24 hours before the exam",
+          "explanation": "Rest and review.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "listening-repair",
+      "type": "mcq",
+      "skill_tag": "repairing Listening",
+      "variants": [
+        {
+          "stem": "After a Listening mock, the best use of the script is:",
+          "options": [
+            "find why you missed each answer",
+            "ignore it",
+            "only count marks",
+            "memorise it"
+          ],
+          "answer": "find why you missed each answer",
+          "explanation": "Understand causes.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is a cheap fix for Listening?",
+          "options": [
+            "practise spelling and number dictation daily",
+            "buy a new pen",
+            "avoid practice",
+            "listen once a month"
+          ],
+          "answer": "practise spelling and number dictation daily",
+          "explanation": "Habit.",
+          "id": "b"
+        },
+        {
+          "stem": "A missed correction (\"Thursday... no, Friday\") is:",
+          "options": [
+            "a skill gap in listening for corrections",
+            "a spelling error",
+            "a timing error",
+            "a handwriting error"
+          ],
+          "answer": "a skill gap in listening for corrections",
+          "explanation": "Skill.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "reading-repair",
+      "type": "mcq",
+      "skill_tag": "repairing Reading",
+      "variants": [
+        {
+          "stem": "For each wrong Reading answer you should:",
+          "options": [
+            "find the exact proving words and name the trap",
+            "skip it",
+            "guess again",
+            "copy the key"
+          ],
+          "answer": "find the exact proving words and name the trap",
+          "explanation": "Evidence and trap.",
+          "id": "a"
+        },
+        {
+          "stem": "Not finishing Passage 3 is a:",
+          "options": [
+            "timing problem",
+            "spelling problem",
+            "pronunciation problem",
+            "grammar problem"
+          ],
+          "answer": "timing problem",
+          "explanation": "Time.",
+          "id": "b"
+        },
+        {
+          "stem": "A one-line rule after a mistake helps because:",
+          "options": [
+            "you can reread it before the exam",
+            "it is long",
+            "it avoids study",
+            "it replaces practice"
+          ],
+          "answer": "you can reread it before the exam",
+          "explanation": "Quick revision.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "writing-speaking-repair",
+      "type": "mcq",
+      "skill_tag": "repairing Writing and Speaking",
+      "variants": [
+        {
+          "stem": "To repair Writing, you should:",
+          "options": [
+            "rewrite one paragraph fixing the top two issues",
+            "read the model only",
+            "avoid writing",
+            "copy an essay"
+          ],
+          "answer": "rewrite one paragraph fixing the top two issues",
+          "explanation": "Active rewriting.",
+          "id": "a"
+        },
+        {
+          "stem": "To repair Speaking, you should:",
+          "options": [
+            "re-record the same answer with the fix",
+            "never speak",
+            "only read grammar",
+            "memorise a speech"
+          ],
+          "answer": "re-record the same answer with the fix",
+          "explanation": "Practice again.",
+          "id": "b"
+        },
+        {
+          "stem": "How many criteria should you listen for in one replay?",
+          "options": [
+            "one",
+            "four",
+            "ten",
+            "none"
+          ],
+          "answer": "one",
+          "explanation": "One at a time.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-81-86",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 85: during a mock you should:",
+          "options": [
+            "not replay the audio",
+            "pause often",
+            "check notes",
+            "skip sections"
+          ],
+          "answer": "not replay the audio",
+          "explanation": "Exam conditions.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 86: Task 1 takes about:",
+          "options": [
+            "20 minutes",
+            "40 minutes",
+            "5 minutes",
+            "60 minutes"
+          ],
+          "answer": "20 minutes",
+          "explanation": "20.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 71: the first step in repairing errors is to:",
+          "options": [
+            "count them by type",
+            "ignore them",
+            "read corrections once",
+            "write more"
+          ],
+          "answer": "count them by type",
+          "explanation": "Diagnose.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

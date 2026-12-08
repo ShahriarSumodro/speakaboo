@@ -1,0 +1,489 @@
+{
+  "id": "day-90-book-complete",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch13-exam-week",
+  "order": 6,
+  "day": 90,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Day 90: Book complete",
+  "title_bn": "দিন ৯০: বই সম্পূর্ণ",
+  "estimated_minutes": 35,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "you-have-read-the-whole-book",
+      "kind": "rule",
+      "title": "You have read the whole book",
+      "body_md": "Ninety days ago you opened **Day 1: How IELTS works**. Today you close **the last page**. You have worked through **six Parts and thirteen chapters**:\n\n1. **Foundations** (Days 1 to 14): how the exam works, scoring, paraphrasing, the basic skills.\n2. **Accuracy** (15 to 28): details that score, seeing the shape of data and texts.\n3. **Range** (29 to 42): multiple choice, pie charts, processes, complex sentences.\n4. **Ideas and argument** (43 to 56): discussions, opinions, essay types, developed ideas.\n5. **Speed and stamina** (57 to 70): timed sections, topic words, full tests.\n6. **Mastery** (71 to 90): your weakness week, Band 7 skills, mocks and Exam Week.\n\nYou also wrote **your own notebook**: a card for every class. That notebook is **yours**; it is the summary of the book.",
+      "body_bn": "নব্বই দিনে ছয়টি পার্ট ও তেরোটি অধ্যায় শেষ।"
+    },
+    {
+      "id": "what-you-can-do-now-that-you-could-not-do-on-day",
+      "kind": "rule",
+      "title": "What you can do now that you could not do on Day 1",
+      "body_md": "- **Read** a question before you listen or read, and **predict** the answer.\n- **Spot traps**: corrections, distractors, keyword matches, extreme words.\n- **Describe** data in a structured report with an overview.\n- **Plan and write** a Task 2 essay with a clear position and developed paragraphs.\n- **Speak** for two minutes with a story, and develop Part 3 ideas.\n- **Find your own errors** and fix them.\n- **Run a routine** under time pressure.\n\nThese are **skills**, not tricks. They stay with you after the test.",
+      "body_bn": "এগুলো কৌশল নয়, দক্ষতা; পরীক্ষার পরেও থাকবে।"
+    },
+    {
+      "id": "what-comes-next",
+      "kind": "rule",
+      "title": "What comes next",
+      "body_md": "**On exam day**: follow your plan from Day 88.\n**After the exam**: rest; avoid replaying each answer. Results arrive in the time your centre states.\n**If you reach your target**: use your score for your application, and **keep speaking and reading** in English: the skills fade without use.\n**If you are close**: study your error log, retake the **mock** tasks, and consider re-sitting after **4 to 8 weeks** of focused practice on your **top two** weaknesses. Many candidates improve by **half a band** with a short, targeted plan.\n\nThis app continues with **Practice**: speaking, writing, listening, reading and mocks.",
+      "body_bn": "পরীক্ষার পরের পরিকল্পনা: বিশ্রাম, ফলাফল, দরকারে লক্ষ্যভিত্তিক পুনঃপ্রস্তুতি।"
+    },
+    {
+      "id": "a-note-on-honesty-about-the-score",
+      "kind": "rule",
+      "title": "A note on honesty about the score",
+      "body_md": "Speakaboo gives **practice estimates** from AI against the official-style descriptors. They are **useful guidance**, but they are **not official scores**, and results on the real test can differ. IELTS is a registered trademark of its owners; Speakaboo is **not affiliated with or endorsed** by them. The **best evidence** of your level is your own **timed practice** and the **official test**.",
+      "body_bn": "এআই নম্বর অনুমান মাত্র; অফিসিয়াল স্কোর নয়।"
+    },
+    {
+      "id": "one-last-warning",
+      "kind": "mistake",
+      "title": "One last warning",
+      "body_md": "Do not **stop** speaking and writing English after the exam. Language is a **habit**, not a certificate. Even **15 minutes a day** of reading, listening or speaking keeps the gains you worked for.",
+      "body_bn": "পরীক্ষার পরেও প্রতিদিন ১৫ মিনিট ইংরেজি চালিয়ে যান।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi closes the book",
+      "blocks": [
+        {
+          "id": "the-last-page",
+          "kind": "example",
+          "title": "The last page",
+          "body_md": "Rafi opens his notebook and scrolls through 90 cards. Day 1 says *Know the map of the exam.* Day 90 says *Trust your routine.* He realises that he can explain every Part to a friend."
+        },
+        {
+          "id": "the-message",
+          "kind": "example",
+          "title": "The message",
+          "body_md": "He writes a short note to himself: *I started with fear. I am finishing with a method.* He prints it and puts it in his exam bag."
+        },
+        {
+          "id": "the-feeling",
+          "kind": "tip",
+          "title": "The feeling",
+          "body_md": "A finished book feels different from an unfinished one: you can look at the whole shape of it.",
+          "body_bn": "শেষ করা বইয়ের পুরো আকার দেখা যায়।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "The learner on Day 1 and on Day 90",
+      "blocks": [
+        {
+          "id": "day-1",
+          "kind": "mistake",
+          "title": "Day 1",
+          "body_md": "\"IELTS is a mystery. I do not know where to begin. I will just practise a lot.\""
+        },
+        {
+          "id": "day-90",
+          "kind": "rule",
+          "title": "Day 90",
+          "body_md": "\"IELTS is a set of skills with routines. I know my weak points, my plan, and my notebook.\"",
+          "body_bn": "অনিশ্চয়তা থেকে পদ্ধতিতে।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Describe what you can do now that you could not do on Day 1",
+      "Plan what to do on exam day and after it",
+      "Speak for two minutes about a goal you have achieved"
+    ],
+    "warmup": {
+      "prompt": "Say aloud one thing you can do now that you could not do 90 days ago.",
+      "options": [],
+      "reveal": "It may be a skill (predicting in Listening), a habit (daily recording), or a feeling (calm in Part 2). Naming it makes the progress real."
+    },
+    "worked_example": {
+      "title": "Writing your closing note",
+      "task": "Write two sentences to yourself: where you started, and where you are now.",
+      "model": "I started IELTS preparation feeling lost and unsure. Now I have a routine for every paper and a notebook of everything I learned.",
+      "notes": [
+        "The first sentence names the start.",
+        "The second names the progress.",
+        "It is specific and honest."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Name your top two skills from the book.",
+        "hint": "Your own list.",
+        "answer": "For example: Part 2 storytelling and Task 1 overviews."
+      },
+      {
+        "prompt": "Name your top weakness to keep working on.",
+        "hint": "From your error log.",
+        "answer": "For example: articles."
+      },
+      {
+        "prompt": "What will you do after the exam?",
+        "hint": "Rest and plan.",
+        "answer": "Rest, wait for results, and continue English every day."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "Book complete",
+        "back": "You have finished all 90 days.",
+        "bn": "বই সম্পূর্ণ"
+      },
+      {
+        "front": "routine",
+        "back": "A set of steps you repeat.",
+        "bn": "নিয়মিত পদ্ধতি"
+      },
+      {
+        "front": "target band",
+        "back": "The score you aim for.",
+        "bn": "লক্ষ্য ব্যান্ড"
+      },
+      {
+        "front": "keep going",
+        "back": "Continue after the course.",
+        "bn": "চালিয়ে যান"
+      },
+      {
+        "front": "proud",
+        "back": "Pleased with an achievement.",
+        "bn": "গর্বিত"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part2",
+      "prompt": "Part 2 with one minute of notes. Cue card: \"Describe a goal you have achieved. Say what the goal was, how you worked towards it, what difficulties you met, and explain how you felt when you achieved it.\" Speak for up to two minutes. (You may talk about finishing this book.)",
+      "prep_seconds": 60,
+      "target_seconds": 110,
+      "checklist": [
+        "You used one minute of keyword notes",
+        "You told one specific story in the past tense",
+        "You described a difficulty and how you solved it",
+        "You said how you felt"
+      ],
+      "model_answer": "I would like to talk about finishing a 90-day IELTS course, which was one of the hardest goals I have set. At the beginning I felt lost, because I did not know how the exam worked. I worked on it every day, even when I was tired, and the hardest part was Task 2 writing. I remember once, when I wrote my first complete essay in forty minutes, I felt a real sense of progress. When I reached Day 90, I felt proud and calm, because I finally had a method for every part of the test.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Book complete: 90 days, six Parts, a notebook of your own. You have skills, not tricks: predict, spot traps, report data, argue clearly, speak with stories, find and fix errors, run a routine. Keep using English every day.",
+      "rule_bn": "বই সম্পূর্ণ: ৯০ দিন, ছয় পার্ট, নিজের নোটবই; দক্ষতা বজায় রাখতে প্রতিদিন ইংরেজি ব্যবহার করুন।"
+    },
+    "hook": "The book is complete. Your exam is next. Use Practice to keep your skills sharp, and good luck."
+  },
+  "question_groups": [
+    {
+      "id": "final-listening",
+      "type": "mcq",
+      "skill_tag": "Listening",
+      "variants": [
+        {
+          "stem": "After a correction, the answer is:",
+          "options": [
+            "the last version",
+            "the first version",
+            "both",
+            "neither"
+          ],
+          "answer": "the last version",
+          "explanation": "Final version.",
+          "id": "a"
+        },
+        {
+          "stem": "How often is the audio played in the exam?",
+          "options": [
+            "once",
+            "twice",
+            "three times",
+            "on demand"
+          ],
+          "answer": "once",
+          "explanation": "Once.",
+          "id": "b"
+        },
+        {
+          "stem": "\"thirTEEN\" is:",
+          "options": [
+            "13",
+            "30",
+            "3",
+            "31"
+          ],
+          "answer": "13",
+          "explanation": "Stress at the end.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "final-reading",
+      "type": "mcq",
+      "skill_tag": "Reading",
+      "variants": [
+        {
+          "stem": "Yes/No/Not Given tests:",
+          "options": [
+            "the writer's views",
+            "any fact",
+            "headings",
+            "spelling"
+          ],
+          "answer": "the writer's views",
+          "explanation": "Views.",
+          "id": "a"
+        },
+        {
+          "stem": "\"May\" in a passage means:",
+          "options": [
+            "possible, not certain",
+            "certain",
+            "impossible",
+            "a month"
+          ],
+          "answer": "possible, not certain",
+          "explanation": "Hedging.",
+          "id": "b"
+        },
+        {
+          "stem": "The time per passage is about:",
+          "options": [
+            "20 minutes",
+            "45 minutes",
+            "5 minutes",
+            "30 minutes"
+          ],
+          "answer": "20 minutes",
+          "explanation": "About a third of the hour.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "final-writing",
+      "type": "mcq",
+      "skill_tag": "Writing",
+      "variants": [
+        {
+          "stem": "A Task 1 overview has:",
+          "options": [
+            "no numbers",
+            "all numbers",
+            "opinions",
+            "reasons"
+          ],
+          "answer": "no numbers",
+          "explanation": "No numbers.",
+          "id": "a"
+        },
+        {
+          "stem": "A Task 2 conclusion has:",
+          "options": [
+            "no new ideas",
+            "a new example",
+            "a story",
+            "a question"
+          ],
+          "answer": "no new ideas",
+          "explanation": "Restate and summarise.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Dear Sir or Madam\" ends with:",
+          "options": [
+            "Yours faithfully",
+            "Yours sincerely",
+            "Love",
+            "Cheers"
+          ],
+          "answer": "Yours faithfully",
+          "explanation": "Yours faithfully.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "final-speaking",
+      "type": "mcq",
+      "skill_tag": "Speaking",
+      "variants": [
+        {
+          "stem": "Part 2 gives you:",
+          "options": [
+            "one minute of preparation",
+            "ten minutes",
+            "no time",
+            "a written task"
+          ],
+          "answer": "one minute of preparation",
+          "explanation": "One minute.",
+          "id": "a"
+        },
+        {
+          "stem": "A good Part 3 answer is:",
+          "options": [
+            "developed with reasons and contrast",
+            "one word",
+            "a list",
+            "a memorised speech"
+          ],
+          "answer": "developed with reasons and contrast",
+          "explanation": "Developed.",
+          "id": "b"
+        },
+        {
+          "stem": "When you are stuck, you can:",
+          "options": [
+            "paraphrase the word",
+            "stop",
+            "leave",
+            "laugh"
+          ],
+          "answer": "paraphrase the word",
+          "explanation": "Paraphrase.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "final-grammar",
+      "type": "mcq",
+      "skill_tag": "Grammar",
+      "variants": [
+        {
+          "stem": "\"The number of students ____ increasing.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have"
+          ],
+          "answer": "is",
+          "explanation": "Singular.",
+          "id": "a"
+        },
+        {
+          "stem": "\"I have lived here ____ 2015.\"",
+          "options": [
+            "since",
+            "for",
+            "from",
+            "at"
+          ],
+          "answer": "since",
+          "explanation": "Since.",
+          "id": "b"
+        },
+        {
+          "stem": "\"If the government invested more, traffic ____ fall.\"",
+          "options": [
+            "would",
+            "will",
+            "would have",
+            "is"
+          ],
+          "answer": "would",
+          "explanation": "Second conditional.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "final-vocabulary",
+      "type": "mcq",
+      "skill_tag": "Vocabulary",
+      "variants": [
+        {
+          "stem": "\"Tackle\" collocates with:",
+          "options": [
+            "a problem",
+            "a table",
+            "a colour",
+            "a time"
+          ],
+          "answer": "a problem",
+          "explanation": "tackle a problem.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Work-life balance\" means:",
+          "options": [
+            "the right balance between work and personal life",
+            "a type of scale",
+            "a job title",
+            "a salary"
+          ],
+          "answer": "the right balance between work and personal life",
+          "explanation": "Balance.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Renewable energy\" comes from:",
+          "options": [
+            "sources that do not run out",
+            "coal",
+            "oil",
+            "gas only"
+          ],
+          "answer": "sources that do not run out",
+          "explanation": "Sun, wind, water.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "final-method",
+      "type": "mcq",
+      "skill_tag": "Your method",
+      "variants": [
+        {
+          "stem": "The best way to improve after the exam is to:",
+          "options": [
+            "study your error log and keep using English daily",
+            "stop English",
+            "only wait",
+            "buy a new book"
+          ],
+          "answer": "study your error log and keep using English daily",
+          "explanation": "Evidence and habit.",
+          "id": "a"
+        },
+        {
+          "stem": "Speakaboo's band numbers are:",
+          "options": [
+            "practice estimates, not official scores",
+            "official scores",
+            "guaranteed",
+            "the same as the test"
+          ],
+          "answer": "practice estimates, not official scores",
+          "explanation": "Guidance only.",
+          "id": "b"
+        },
+        {
+          "stem": "Your notebook is:",
+          "options": [
+            "your own summary of the book",
+            "a bookshop",
+            "a test",
+            "a dictionary"
+          ],
+          "answer": "your own summary of the book",
+          "explanation": "Your summary.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

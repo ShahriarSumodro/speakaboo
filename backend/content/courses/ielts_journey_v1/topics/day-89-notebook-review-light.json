@@ -1,0 +1,445 @@
+{
+  "id": "day-89-notebook-review-light",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch13-exam-week",
+  "order": 5,
+  "day": 89,
+  "kind": "lesson",
+  "skill": "strategy",
+  "title": "A light day: reviewing your notebook, the whole book on ten cards",
+  "title_bn": "হালকা দিন: নোটবই পর্যালোচনা, দশটি কার্ডে পুরো বই",
+  "estimated_minutes": 30,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-is-deliberately-light",
+      "kind": "rule",
+      "title": "Today is deliberately light",
+      "body_md": "The day before the exam, your brain needs **consolidation**, not new effort. Research on memory shows that **rest and sleep** after learning help you keep it. Today you will **review**, not study: **30 minutes** of **recall** from your notebook, a **walk**, a **normal dinner**, and **early sleep**.\n\nDo **not** take a full mock. Do **not** learn new rules. **Trust** the work you have done for 88 days.",
+      "body_bn": "আজ হালকা দিন; নতুন কিছু শিখবেন না; ঘুম ও বিশ্রাম নিন।"
+    },
+    {
+      "id": "how-to-review-your-notebook-in-30-minutes",
+      "kind": "rule",
+      "title": "How to review your notebook in 30 minutes",
+      "body_md": "1. Open **My notebook** in the app (one card for every class you finished).\n2. **Cover the rule**, read only the **title**, and **say the rule aloud** from memory.\n3. Check; mark the card **easy**, **medium** or **hard**.\n4. Spend **most time on the hard cards**, **ten minutes** in total.\n5. Finish with the **ten master cards** below.\n6. **Stop**. Do not start another task.\n\nReading again is weaker than **recalling**: always try to remember **before** looking.",
+      "body_bn": "ঢেকে রেখে মনে করার চেষ্টা করুন।"
+    },
+    {
+      "id": "the-ten-master-rules-of-the-book",
+      "kind": "rule",
+      "title": "The ten master rules of the book",
+      "body_md": "1. **Listening**: read, predict, write short, last version after a correction, check spelling and word limit.\n2. **Reading**: skim for structure; copy exactly; TFNG = facts, YNNG = the writer's view; 90-second rule.\n3. **Writing Task 1**: introduction, overview without numbers, two details; select, group, compare; 150+ words.\n4. **Writing Task 2**: answer every part; clear position; one developed idea per paragraph; 250+ words; plan 5 minutes.\n5. **Speaking Part 1**: answer, reason, example; 2 to 4 sentences.\n6. **Speaking Part 2**: one minute of keywords; two-minute map; one specific story.\n7. **Speaking Part 3**: point, reason, example, contrast; speak generally; 3 to 6 sentences.\n8. **Grammar**: agreement, articles, tenses (since/for), conditionals, complex sentences, no will/would after if.\n9. **Vocabulary**: precise words, collocations, formal register, topic chunks.\n10. **Routine**: calm, one question at a time, fill every blank.",
+      "body_bn": "বইয়ের দশটি প্রধান নিয়ম।"
+    },
+    {
+      "id": "the-evening-before",
+      "kind": "rule",
+      "title": "The evening before",
+      "body_md": "- **Prepare** your bag, ID and route (Day 88).\n- **Eat** a normal dinner, avoid heavy or unfamiliar food.\n- **No screens** an hour before bed if possible.\n- **Go to sleep early**; aim for 7 to 8 hours.\n- **One sentence** to yourself: *I have a routine for every part of the test.*\n\nIf you cannot sleep, **rest quietly**; one short night does not ruin your performance as much as the worry about it.",
+      "body_bn": "ব্যাগ প্রস্তুত, হালকা খাবার, তাড়াতাড়ি ঘুম।"
+    },
+    {
+      "id": "what-not-to-do-today",
+      "kind": "mistake",
+      "title": "What not to do today",
+      "body_md": "- **A full mock test** that might lower your confidence.\n- **New grammar topics** or advanced vocabulary lists.\n- **Comparing** scores with friends.\n- **Late-night revision**.\n- **Changing your method** at the last minute.\n- **Catastrophising**: *What if I fail?* Replace it with *What is my first step?*",
+      "body_bn": "আজ নতুন মক নয়, নতুন নিয়ম নয়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's quiet day",
+      "blocks": [
+        {
+          "id": "the-review",
+          "kind": "example",
+          "title": "The review",
+          "body_md": "Rafi spends 30 minutes with his notebook, saying rules aloud with the page covered. He finds six hard cards and reviews them twice."
+        },
+        {
+          "id": "the-evening",
+          "kind": "example",
+          "title": "The evening",
+          "body_md": "He packs his bag, takes a walk, eats dinner with his family and sleeps at 9.30 pm."
+        },
+        {
+          "id": "his-feeling",
+          "kind": "tip",
+          "title": "His feeling",
+          "body_md": "He does not feel more clever, but he feels **ready and calm**.",
+          "body_bn": "বুদ্ধিমান নয়, শান্ত ও প্রস্তুত।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Cramming vs consolidating",
+      "blocks": [
+        {
+          "id": "cramming",
+          "kind": "mistake",
+          "title": "Cramming",
+          "body_md": "The learner studies until midnight, sleeps four hours, and arrives tired and anxious."
+        },
+        {
+          "id": "consolidating",
+          "kind": "rule",
+          "title": "Consolidating",
+          "body_md": "The learner reviews lightly, sleeps well, and arrives fresh. Memory and attention are both stronger.",
+          "body_bn": "ঘুম স্মৃতি মজবুত করে।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Review the notebook by recalling before reading",
+      "State the ten master rules of the book",
+      "Prepare for a calm evening and early sleep"
+    ],
+    "warmup": {
+      "prompt": "Take one minute to breathe slowly and say aloud the three most useful rules you learned in the whole book.",
+      "options": [],
+      "reveal": "Your own list will be different. The act of choosing and saying them is already a review."
+    },
+    "worked_example": {
+      "title": "A 10-minute recall run",
+      "task": "Pick any hard card from your notebook. Say the rule from memory, then check. What is the next step?",
+      "model": "If you remembered it, mark it easy; if not, repeat it twice, then check again at the end of the review.",
+      "notes": [
+        "Recall before reading.",
+        "Mark difficulty.",
+        "Repeat the hard ones."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "What is better: rereading a card or recalling it?",
+        "hint": "Memory.",
+        "answer": "Recalling"
+      },
+      {
+        "prompt": "How long should today's review last?",
+        "hint": "Light.",
+        "answer": "About 30 minutes"
+      },
+      {
+        "prompt": "Should you take a full mock today?",
+        "hint": "Confidence.",
+        "answer": "No"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "consolidation",
+        "back": "Making a memory stable, especially during sleep.",
+        "bn": "স্মৃতি দৃঢ় করা"
+      },
+      {
+        "front": "recall",
+        "back": "To remember something without looking.",
+        "bn": "মনে করা"
+      },
+      {
+        "front": "master card",
+        "back": "A summary of the most important rules.",
+        "bn": "প্রধান কার্ড"
+      },
+      {
+        "front": "confidence",
+        "back": "Belief in your ability.",
+        "bn": "আত্মবিশ্বাস"
+      },
+      {
+        "front": "rest",
+        "back": "Time without effort that helps recovery.",
+        "bn": "বিশ্রাম"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Speak for one minute: say the ten master rules of the book in your own words, one sentence each, without looking. If you forget one, say it again after checking.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You covered at least eight of the ten rules",
+        "You spoke from memory first",
+        "You checked and repeated any missing one"
+      ],
+      "model_answer": "Listening: read, predict, write short and check spelling. Reading: skim, copy exactly, and watch the writer's view in Yes, No, Not Given. Task 1: overview with no numbers. Task 2: answer every part with a clear position. Part 1: answer, reason, example. Part 2: one minute of keywords and a story. Part 3: point, reason, example, contrast. Grammar: agreement, articles, tenses. Vocabulary: precise words and collocations. Routine: stay calm and fill every blank.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "The day before the exam: light recall of the notebook (30 minutes), the ten master rules, a walk, a normal dinner, early sleep; no mock, no new rules.",
+      "rule_bn": "পরীক্ষার আগের দিন: হালকা পর্যালোচনা, ১০টি প্রধান নিয়ম, বিশ্রাম ও ঘুম।"
+    },
+    "hook": "Tomorrow is Day 90, the last page of the book."
+  },
+  "question_groups": [
+    {
+      "id": "listening-review",
+      "type": "mcq",
+      "skill_tag": "Listening in brief",
+      "variants": [
+        {
+          "stem": "After a correction in Listening, the answer is:",
+          "options": [
+            "the last version",
+            "the first version",
+            "both",
+            "neither"
+          ],
+          "answer": "the last version",
+          "explanation": "The final version.",
+          "id": "a"
+        },
+        {
+          "stem": "Before the audio you should:",
+          "options": [
+            "read the questions and predict",
+            "rest only",
+            "rewrite answers",
+            "close your eyes"
+          ],
+          "answer": "read the questions and predict",
+          "explanation": "Predict.",
+          "id": "b"
+        },
+        {
+          "stem": "If you miss an answer you should:",
+          "options": [
+            "move on at once",
+            "stay on it",
+            "stop writing",
+            "ask a repeat"
+          ],
+          "answer": "move on at once",
+          "explanation": "Protect the next one.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "reading-review",
+      "type": "mcq",
+      "skill_tag": "Reading in brief",
+      "variants": [
+        {
+          "stem": "In sentence completion you:",
+          "options": [
+            "copy exactly from the passage",
+            "use your own words",
+            "write a sentence",
+            "guess without reading"
+          ],
+          "answer": "copy exactly from the passage",
+          "explanation": "Exact words.",
+          "id": "a"
+        },
+        {
+          "stem": "Yes/No/Not Given tests:",
+          "options": [
+            "the writer's view",
+            "any fact",
+            "headings",
+            "spelling"
+          ],
+          "answer": "the writer's view",
+          "explanation": "Views.",
+          "id": "b"
+        },
+        {
+          "stem": "The 90-second rule means:",
+          "options": [
+            "move on from a question that takes longer",
+            "read for 90 seconds",
+            "answer in 90 seconds always",
+            "skip the passage"
+          ],
+          "answer": "move on from a question that takes longer",
+          "explanation": "Protect time.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "writing-review",
+      "type": "mcq",
+      "skill_tag": "Writing in brief",
+      "variants": [
+        {
+          "stem": "The Task 1 overview contains:",
+          "options": [
+            "main trends without numbers",
+            "all numbers",
+            "your opinion",
+            "reasons"
+          ],
+          "answer": "main trends without numbers",
+          "explanation": "No numbers.",
+          "id": "a"
+        },
+        {
+          "stem": "Task 2 needs at least:",
+          "options": [
+            "250 words",
+            "150 words",
+            "100 words",
+            "400 words"
+          ],
+          "answer": "250 words",
+          "explanation": "250.",
+          "id": "b"
+        },
+        {
+          "stem": "Each body paragraph has:",
+          "options": [
+            "one developed idea",
+            "many half ideas",
+            "only an example",
+            "no topic sentence"
+          ],
+          "answer": "one developed idea",
+          "explanation": "One developed idea.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "speaking-review",
+      "type": "mcq",
+      "skill_tag": "Speaking in brief",
+      "variants": [
+        {
+          "stem": "Part 1 answers follow:",
+          "options": [
+            "answer, reason, example",
+            "yes, no, maybe",
+            "name, age, city",
+            "question, repeat, stop"
+          ],
+          "answer": "answer, reason, example",
+          "explanation": "A-R-E.",
+          "id": "a"
+        },
+        {
+          "stem": "In Part 2 you have:",
+          "options": [
+            "one minute to prepare and up to two minutes to speak",
+            "no preparation",
+            "ten minutes",
+            "a written test"
+          ],
+          "answer": "one minute to prepare and up to two minutes to speak",
+          "explanation": "Prep and talk.",
+          "id": "b"
+        },
+        {
+          "stem": "In Part 3 you should:",
+          "options": [
+            "develop ideas with reasons and contrast",
+            "answer in one word",
+            "ask questions",
+            "recite"
+          ],
+          "answer": "develop ideas with reasons and contrast",
+          "explanation": "Develop.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "language-review",
+      "type": "mcq",
+      "skill_tag": "Grammar and vocabulary in brief",
+      "variants": [
+        {
+          "stem": "\"The number of cars ____ rising.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have"
+          ],
+          "answer": "is",
+          "explanation": "The number = singular.",
+          "id": "a"
+        },
+        {
+          "stem": "\"I have lived here ____ 2015.\"",
+          "options": [
+            "since",
+            "for",
+            "from",
+            "at"
+          ],
+          "answer": "since",
+          "explanation": "since + point in time.",
+          "id": "b"
+        },
+        {
+          "stem": "Best replacement for \"very important\":",
+          "options": [
+            "crucial",
+            "nice",
+            "thing",
+            "good"
+          ],
+          "answer": "crucial",
+          "explanation": "Precise.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "calm-review",
+      "type": "mcq",
+      "skill_tag": "Routine and calm",
+      "variants": [
+        {
+          "stem": "The day before the exam you should:",
+          "options": [
+            "review lightly and sleep well",
+            "take a full mock",
+            "learn new rules",
+            "avoid sleep"
+          ],
+          "answer": "review lightly and sleep well",
+          "explanation": "Consolidate.",
+          "id": "a"
+        },
+        {
+          "stem": "When nervous you should:",
+          "options": [
+            "breathe slowly and follow your routine",
+            "speak faster",
+            "leave",
+            "guess everything"
+          ],
+          "answer": "breathe slowly and follow your routine",
+          "explanation": "Routine.",
+          "id": "b"
+        },
+        {
+          "stem": "Confidence comes from:",
+          "options": [
+            "reliable routines",
+            "luck",
+            "cramming",
+            "avoiding practice"
+          ],
+          "answer": "reliable routines",
+          "explanation": "Preparation.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

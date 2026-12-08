@@ -239,7 +239,7 @@
       "skill_tag": "giving reasons",
       "variants": [
         {
-          "stem": "I live in a flat, ____ it is close to my university. (ONE WORD)",
+          "stem": "I live in a flat, ____ it is close to my university. (ONE WORD: it gives the reason)",
           "answer": "because",
           "accepted": [
             "since",

@@ -1,0 +1,527 @@
+{
+  "id": "day-86-mock-writing-speaking",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch13-exam-week",
+  "order": 2,
+  "day": 86,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Exam Week mock 2: Writing and Speaking",
+  "title_bn": "পরীক্ষা-সপ্তাহ মক ২: রাইটিং ও স্পিকিং",
+  "estimated_minutes": 75,
+  "review_status": "ai_checked",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-the-second-full-mock",
+      "kind": "rule",
+      "title": "Today: the second full mock",
+      "body_md": "**Mock 2** covers **Writing (60 minutes)** and **Speaking (11 to 14 minutes)**. Do the Writing mock first, then the Speaking mock, as in many test centres (the Speaking test may be on a different day).\n\n**Writing**: Task 1 in **20 minutes** (150+ words) and Task 2 in **40 minutes** (250+ words). Spend the time as planned: **Task 1 20 min, Task 2 40 min**; **do not** borrow minutes from Task 2 for Task 1.\n**Speaking**: all three parts, recorded.\n\nUse **Practice → Writing** and **Practice → Speaking** in this app for **AI-marked estimates**. Today's class gives you the **tasks, plans and marking checklists**.",
+      "body_bn": "আজ রাইটিং ও স্পিকিং মক; অ্যাপের প্র্যাকটিস থেকে AI মার্ক নিন।"
+    },
+    {
+      "id": "writing-mock-task-1-and-task-2-prompts",
+      "kind": "rule",
+      "title": "Writing mock: Task 1 and Task 2 prompts",
+      "body_md": "**Task 1 (Academic)**: *The table shows the percentage of households with internet access in urban and rural areas of one country between 2010 and 2024. Summarise the information.*\n**Task 2**: *Some people think that governments should spend more money on rural areas to reduce the gap between city and countryside. To what extent do you agree?*\n\n**General Training** candidates: write a letter instead of Task 1 (Day 74): *A friend is visiting your city. Write a letter to say what you can show him, what he should bring, and how he can reach you.*",
+      "body_bn": "টাস্ক ১ ও টাস্ক ২-এর প্রম্পট।"
+    },
+    {
+      "id": "marking-yourself-the-four-criteria",
+      "kind": "rule",
+      "title": "Marking yourself: the four criteria",
+      "body_md": "Be honest. After writing, tick:\n\n**Task Achievement / Response**: all parts answered; clear overview or position; key features or developed ideas.\n**Coherence and Cohesion**: clear paragraphs; natural linking; reference.\n**Lexical Resource**: precise words; collocations; few errors; no repetition.\n**Grammar**: a mix of simple and complex; accuracy; punctuation.\n\nGive each **a band (5, 6, 7)** and write **one sentence of evidence** for each. Then choose **two** things to improve on Day 87.",
+      "body_bn": "চার মানদণ্ডে নিজেকে নম্বর দিন এবং প্রমাণ লিখুন।"
+    },
+    {
+      "id": "speaking-mock-the-full-sequence",
+      "kind": "rule",
+      "title": "Speaking mock: the full sequence",
+      "body_md": "1. **Part 1** (4 to 5 minutes): topics: *your hometown, your work or studies, a hobby*.\n2. **Part 2** (3 to 4 minutes): *Describe a time when you helped someone. Say who, what you did, how they felt, and explain why you wanted to help.* One minute to prepare, up to two minutes of speech.\n3. **Part 3** (4 to 5 minutes): *Why do some people volunteer? Do you think young people help others as much as in the past? How could communities encourage more volunteering?*\n\nRecord your answers. Then listen and mark **fluency, vocabulary, grammar, pronunciation**.",
+      "body_bn": "পার্ট ১, ২, ৩ ক্রমে রেকর্ড করুন।"
+    },
+    {
+      "id": "mock-day-mistakes",
+      "kind": "mistake",
+      "title": "Mock-day mistakes",
+      "body_md": "- **Writing Task 1 for 30 minutes** and rushing Task 2.\n- **No plan** for Task 2.\n- **Speaking a memorised answer** for Part 2.\n- **Not recording** the Speaking mock.\n- **Skipping the self-mark** because it feels uncomfortable.\n- **Doing both mocks on the same tired afternoon** (split if needed).",
+      "body_bn": "টাস্ক ১-এ ৩০ মিনিট নয়; পরিকল্পনা ছাড়া লিখবেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania writes and speaks",
+      "blocks": [
+        {
+          "id": "writing",
+          "kind": "example",
+          "title": "Writing",
+          "body_md": "Tania writes Task 1 in 19 minutes with an overview that names the widening-then-narrowing gap, and Task 2 in 38 minutes with a 30-word plan. Her self-mark: Task Response 6, Coherence 7, Lexis 6, Grammar 6."
+        },
+        {
+          "id": "speaking",
+          "kind": "example",
+          "title": "Speaking",
+          "body_md": "She records Parts 1 to 3. On listening, she notices good markers but several article errors and flat intonation in Part 1."
+        },
+        {
+          "id": "the-plan",
+          "kind": "tip",
+          "title": "The plan",
+          "body_md": "Her goals for Day 87: articles and intonation.",
+          "body_bn": "দুটি লক্ষ্য: article ও intonation।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Rehearsal vs reality check",
+      "blocks": [
+        {
+          "id": "rehearsal-only",
+          "kind": "mistake",
+          "title": "Rehearsal only",
+          "body_md": "The learner skips self-marking and records nothing. The mock provides no information."
+        },
+        {
+          "id": "reality-check",
+          "kind": "rule",
+          "title": "Reality check",
+          "body_md": "The learner marks honestly, records scores, and picks two goals. The mock becomes learning.",
+          "body_bn": "প্রমাণ নিয়ে শিখুন।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Sit Writing and Speaking mocks under timing",
+      "Mark your own work against the four criteria",
+      "Choose two priorities for Day 87"
+    ],
+    "warmup": {
+      "prompt": "Before you start, write your plan for the time: Task 1 ___ minutes, Task 2 ___ minutes. Check that they total 60.",
+      "options": [],
+      "reveal": "Task 1: 20 minutes; Task 2: 40 minutes. Total 60."
+    },
+    "worked_example": {
+      "title": "Marking one criterion",
+      "task": "Your essay repeated \"good\" six times. Which criterion is affected and how would you fix it?",
+      "model": "Lexical Resource. Replace some with precise words (beneficial, valuable, effective).",
+      "notes": [
+        "The criterion is Lexical Resource.",
+        "The fix is precise synonyms.",
+        "Check again in the next essay."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "How long do you spend on Task 1 in the real test?",
+        "hint": "Part of 60.",
+        "answer": "About 20 minutes"
+      },
+      {
+        "prompt": "How many words do you need for Task 2?",
+        "hint": "Minimum.",
+        "answer": "At least 250"
+      },
+      {
+        "prompt": "Which speaking part includes one minute of preparation?",
+        "hint": "Cue card.",
+        "answer": "Part 2"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "self-mark",
+        "back": "To judge your own work against criteria.",
+        "bn": "নিজের কাজ মূল্যায়ন"
+      },
+      {
+        "front": "evidence",
+        "back": "A fact that supports your judgement.",
+        "bn": "প্রমাণ"
+      },
+      {
+        "front": "widening gap",
+        "back": "A difference that is getting bigger.",
+        "bn": "বড় হওয়া ব্যবধান"
+      },
+      {
+        "front": "volunteer",
+        "back": "To offer help without payment.",
+        "bn": "স্বেচ্ছাসেবা করা"
+      },
+      {
+        "front": "priority",
+        "back": "What is most important to do first.",
+        "bn": "অগ্রাধিকার"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Set a 40-minute timer and write a full Task 2 essay (250+ words) for: \"Some people think that governments should spend more money on rural areas to reduce the gap between city and countryside. To what extent do you agree?\" Plan for 5 minutes first. Then mark yourself on the four criteria. (Do Task 1 and the Speaking mock in the Practice tab.)",
+      "min_words": 250,
+      "checklist": [
+        "You planned for about five minutes",
+        "You gave a clear position in the introduction and conclusion",
+        "You developed two body paragraphs with examples",
+        "You wrote at least 250 words within 40 minutes",
+        "You gave yourself an honest band for each criterion"
+      ],
+      "model_answer": "In many countries, rural communities lag behind cities in income, education and services. While some argue that resources should be spent where most people live, I largely agree that governments should invest more in rural areas. Firstly, better infrastructure such as roads and internet access allows farmers and small businesses to reach wider markets, which raises incomes and slows migration to overcrowded cities. For example, improved rural roads in many regions have enabled farmers to deliver fresh produce quickly and earn more. Secondly, equal access to schools and clinics gives rural children the same opportunities as urban ones, which strengthens the national economy in the long term. It could be argued that cities generate more wealth and therefore deserve priority. However, neglecting rural areas ultimately increases pressure on cities through crowding and unemployment, so balanced spending benefits everyone. In conclusion, although cities need investment too, directing more funds to the countryside is a fair and practical way to reduce inequality.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Mock 2: Task 1 in 20 minutes, Task 2 in 40 with a plan, Speaking recorded in three parts; mark yourself on four criteria with evidence; choose two priorities for the fix day.",
+      "rule_bn": "মক ২: টাস্ক ১ ২০ মিনিট; টাস্ক ২ ৪০ মিনিট; স্পিকিং রেকর্ড; নিজেকে মূল্যায়ন।"
+    },
+    "hook": "Tomorrow is the fix day: Day 87, turning your mock mistakes into progress."
+  },
+  "question_groups": [
+    {
+      "id": "task1-table",
+      "type": "mcq",
+      "skill_tag": "Task 1: reading the table",
+      "variants": [
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Rural internet access rose from 20% to 78%.",
+            "Urban access fell between 2010 and 2024.",
+            "Rural access was higher than urban in 2020.",
+            "Urban access stayed at 55%."
+          ],
+          "answer": "Rural internet access rose from 20% to 78%.",
+          "explanation": "20 to 78.",
+          "passage": "Households with internet access (%)\n2010: Urban = 55 | Rural = 20\n2015: Urban = 70 | Rural = 35\n2020: Urban = 85 | Rural = 60\n2024: Urban = 92 | Rural = 78",
+          "id": "a"
+        },
+        {
+          "stem": "Which is the best overview?",
+          "options": [
+            "Overall, internet access rose in both areas, and the gap between urban and rural narrowed.",
+            "Urban access was 55% in 2010.",
+            "Rural areas are poor.",
+            "The table shows internet."
+          ],
+          "answer": "Overall, internet access rose in both areas, and the gap between urban and rural narrowed.",
+          "explanation": "Main trend and the narrowing gap.",
+          "passage": "Households with internet access (%)\n2010: Urban = 55 | Rural = 20\n2015: Urban = 70 | Rural = 35\n2020: Urban = 85 | Rural = 60\n2024: Urban = 92 | Rural = 78",
+          "id": "b"
+        },
+        {
+          "stem": "What was the gap in 2010 and in 2024?",
+          "options": [
+            "35 points and 14 points",
+            "20 points and 78 points",
+            "55 and 92",
+            "10 and 50"
+          ],
+          "answer": "35 points and 14 points",
+          "explanation": "55-20 = 35; 92-78 = 14.",
+          "passage": "Households with internet access (%)\n2010: Urban = 55 | Rural = 20\n2015: Urban = 70 | Rural = 35\n2020: Urban = 85 | Rural = 60\n2024: Urban = 92 | Rural = 78",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "task1-language",
+      "type": "fill",
+      "skill_tag": "Task 1: language",
+      "variants": [
+        {
+          "stem": "Rural access rose ____ 20% in 2010 to 78% in 2024. (ONE WORD)",
+          "answer": "from",
+          "explanation": "from...to.",
+          "passage": "Households with internet access (%)\n2010: Urban = 55 | Rural = 20\n2015: Urban = 70 | Rural = 35\n2020: Urban = 85 | Rural = 60\n2024: Urban = 92 | Rural = 78",
+          "id": "a"
+        },
+        {
+          "stem": "The gap ____ from 35 to 14 percentage points. (ONE WORD: verb meaning got smaller)",
+          "answer": "narrowed",
+          "accepted": [
+            "shrank",
+            "fell",
+            "decreased"
+          ],
+          "explanation": "narrowed.",
+          "passage": "Households with internet access (%)\n2010: Urban = 55 | Rural = 20\n2015: Urban = 70 | Rural = 35\n2020: Urban = 85 | Rural = 60\n2024: Urban = 92 | Rural = 78",
+          "id": "b"
+        },
+        {
+          "stem": "Urban access ____ 92% in 2024. (ONE WORD: verb for reaching a level)",
+          "answer": "reached",
+          "accepted": [
+            "hit"
+          ],
+          "explanation": "reached.",
+          "passage": "Households with internet access (%)\n2010: Urban = 55 | Rural = 20\n2015: Urban = 70 | Rural = 35\n2020: Urban = 85 | Rural = 60\n2024: Urban = 92 | Rural = 78",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "task2-prompt",
+      "type": "mcq",
+      "skill_tag": "Task 2: analysing the prompt",
+      "variants": [
+        {
+          "stem": "\"To what extent do you agree?\" is an example of:",
+          "options": [
+            "an opinion question",
+            "a problem-solution question",
+            "a map question",
+            "a process question"
+          ],
+          "answer": "an opinion question",
+          "explanation": "Opinion.",
+          "id": "a"
+        },
+        {
+          "stem": "A good position for this prompt is:",
+          "options": [
+            "I largely agree because investment in rural areas benefits the whole country.",
+            "There are many opinions.",
+            "Rural areas are nice.",
+            "It depends on many things."
+          ],
+          "answer": "I largely agree because investment in rural areas benefits the whole country.",
+          "explanation": "Clear position with reasons.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is a good body paragraph topic sentence?",
+          "options": [
+            "Better infrastructure helps rural businesses reach wider markets.",
+            "Rural areas have roads.",
+            "Roads are roads.",
+            "I like villages."
+          ],
+          "answer": "Better infrastructure helps rural businesses reach wider markets.",
+          "explanation": "A developable idea.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "writing-time",
+      "type": "mcq",
+      "skill_tag": "time plan",
+      "variants": [
+        {
+          "stem": "How long should you spend on Task 1?",
+          "options": [
+            "about 20 minutes",
+            "40 minutes",
+            "5 minutes",
+            "10 minutes"
+          ],
+          "answer": "about 20 minutes",
+          "explanation": "20.",
+          "id": "a"
+        },
+        {
+          "stem": "How long should you plan Task 2?",
+          "options": [
+            "about 5 minutes",
+            "0 minutes",
+            "15 minutes",
+            "30 minutes"
+          ],
+          "answer": "about 5 minutes",
+          "explanation": "A short plan.",
+          "id": "b"
+        },
+        {
+          "stem": "Task 2 counts:",
+          "options": [
+            "more than Task 1",
+            "less than Task 1",
+            "the same as Task 1",
+            "nothing"
+          ],
+          "answer": "more than Task 1",
+          "explanation": "Two-thirds of the Writing mark.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part2-plan",
+      "type": "mcq",
+      "skill_tag": "Part 2 notes",
+      "variants": [
+        {
+          "stem": "Cue card: \"Describe a time when you helped someone.\" Best notes?",
+          "options": [
+            "who | what I did | how they felt | why",
+            "a long paragraph",
+            "nothing",
+            "copy the card"
+          ],
+          "answer": "who | what I did | how they felt | why",
+          "explanation": "Keywords in order.",
+          "id": "a"
+        },
+        {
+          "stem": "Which structure fits the two minutes?",
+          "options": [
+            "introduce, describe, one story, why it mattered",
+            "only facts",
+            "a list of questions",
+            "a memorised speech"
+          ],
+          "answer": "introduce, describe, one story, why it mattered",
+          "explanation": "The two-minute map.",
+          "id": "b"
+        },
+        {
+          "stem": "How long can Part 2 last?",
+          "options": [
+            "up to two minutes",
+            "ten minutes",
+            "ten seconds",
+            "five minutes"
+          ],
+          "answer": "up to two minutes",
+          "explanation": "Up to two.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part3",
+      "type": "mcq",
+      "skill_tag": "Part 3 answers",
+      "variants": [
+        {
+          "stem": "Best answer to \"Why do some people volunteer?\"",
+          "options": [
+            "Mainly because it gives a sense of purpose; for instance, my cousin teaches children on weekends. That said, some do it for experience.",
+            "Because.",
+            "I do not know.",
+            "Volunteer is volunteer."
+          ],
+          "answer": "Mainly because it gives a sense of purpose; for instance, my cousin teaches children on weekends. That said, some do it for experience.",
+          "explanation": "Reason, example, contrast.",
+          "id": "a"
+        },
+        {
+          "stem": "How long should a Part 3 answer be?",
+          "options": [
+            "3 to 6 sentences",
+            "1 word",
+            "3 minutes",
+            "10 sentences"
+          ],
+          "answer": "3 to 6 sentences",
+          "explanation": "Developed.",
+          "id": "b"
+        },
+        {
+          "stem": "Which phrase gives a contrast?",
+          "options": [
+            "That said, ...",
+            "First of all, ...",
+            "For example, ...",
+            "In addition, ..."
+          ],
+          "answer": "That said, ...",
+          "explanation": "Contrast.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "self-marking",
+      "type": "mcq",
+      "skill_tag": "marking yourself",
+      "variants": [
+        {
+          "stem": "Which criterion does repetition of \"good\" affect?",
+          "options": [
+            "Lexical Resource",
+            "Pronunciation",
+            "Task Response",
+            "Spelling"
+          ],
+          "answer": "Lexical Resource",
+          "explanation": "Range of vocabulary.",
+          "id": "a"
+        },
+        {
+          "stem": "A missing overview in Task 1 affects:",
+          "options": [
+            "Task Achievement",
+            "Lexical Resource",
+            "Pronunciation",
+            "Fluency"
+          ],
+          "answer": "Task Achievement",
+          "explanation": "No overview limits Task Achievement.",
+          "id": "b"
+        },
+        {
+          "stem": "How many things should you fix next?",
+          "options": [
+            "two or three",
+            "twenty",
+            "none",
+            "all"
+          ],
+          "answer": "two or three",
+          "explanation": "Focus.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-77-85",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 84: Band 7 grammar includes:",
+          "options": [
+            "participle clauses and inversion",
+            "only simple sentences",
+            "only questions",
+            "no complex structures"
+          ],
+          "answer": "participle clauses and inversion",
+          "explanation": "Range with accuracy.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 80: a deep idea includes:",
+          "options": [
+            "cause, effect and wider consequence",
+            "only a claim",
+            "only an example",
+            "a joke"
+          ],
+          "answer": "cause, effect and wider consequence",
+          "explanation": "Level 3 idea.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 59: a conclusion has:",
+          "options": [
+            "no new ideas",
+            "new examples",
+            "a story",
+            "a question"
+          ],
+          "answer": "no new ideas",
+          "explanation": "Restate and summarise.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}
