@@ -1,3 +1,4 @@
+import { AiCheck, checkAi } from '../../src/lib/serverStatus';
 import React, { useState } from 'react';
 import { Switch, View } from 'react-native';
 import { useRouter } from 'expo-router';
@@ -39,6 +40,17 @@ export default function Me() {
   const trend = useAsync(() => api.bandTrend(), []);
   const [server, setServer] = useState(client.baseUrl);
   const [savedServer, setSavedServer] = useState(false);
+  const [aiCheck, setAiCheck] = useState<AiCheck | null>(null);
+  const [aiError, setAiError] = useState('');
+  const checkServer = async () => {
+    setAiError('');
+    setAiCheck(null);
+    try {
+      setAiCheck(checkAi(await api.health()));
+    } catch (e) {
+      setAiError(e instanceof Error ? e.message : 'Could not reach the server.');
+    }
+  };
   const [exam, setExam] = useState(profile?.exam_date ?? '');
   const [err, setErr] = useState<unknown>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -118,6 +130,19 @@ export default function Me() {
       <Stack gap={12}>
         <SectionTitle title="Account" />
         <ListRow icon="award" tone="accent" title="IELTS Pass" subtitle="Unlock the whole 90-day journey" onPress={() => router.push('/paywall')} />
+        <Card style={{ gap: 10 }}>
+          <Row style={{ justifyContent: 'space-between' }}>
+            <Txt v="title">Check the AI</Txt>
+            <Button label="Run check" variant="secondary" size="sm" icon="activity" onPress={checkServer} />
+          </Row>
+          {aiCheck ? (
+            <>
+              {aiCheck.lines.map((l) => <Txt key={l.label} v="small" soft>{l.label}: {l.value}</Txt>)}
+              {aiCheck.problems.length ? aiCheck.problems.map((p) => <Txt key={p} v="small" color={c.danger}>{p}</Txt>) : <Badge label="Voice and marking are connected" tone="success" icon="check" />}
+            </>
+          ) : null}
+          {aiError ? <Txt v="small" color={c.danger}>{aiError}</Txt> : null}
+        </Card>
         <Card style={{ gap: 12 }}>
           <Input label="Server address (for developers)" value={server} onChangeText={(v) => { setServer(v); setSavedServer(false); }} autoCapitalize="none" />
           <Row gap={10}>

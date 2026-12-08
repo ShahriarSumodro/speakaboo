@@ -2,6 +2,7 @@ import { Platform } from 'react-native';
 import { client } from './client';
 import type {
   AnswerResult,
+  Health,
   Journey,
   Profile,
   Session,
@@ -47,7 +48,7 @@ const qs = (o: Record<string, string | undefined>) => {
 
 export const api = {
   // ---- accounts
-  health: () => client.json<{ status: string }>('GET', '/api/health'),
+  health: () => client.json<Health>('GET', '/api/health'),
   deviceAuth: (device_id: string) => client.json<Session>('POST', '/api/auth/device', { device_id }),
   register: (b: { email: string; password: string; display_name?: string; device_id?: string }) => client.json<Session>('POST', '/api/auth/register', b),
   login: (email: string, password: string) => client.json<Session>('POST', '/api/auth/login', { email, password }),

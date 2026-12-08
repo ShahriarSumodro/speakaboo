@@ -43,3 +43,15 @@ describe('api client', () => {
     expect((f.mock.calls[1] as any)[1].headers.Authorization).toBe('Bearer fresh-token');
   });
 });
+
+import { checkAi } from '../src/lib/serverStatus';
+describe('checkAi', () => {
+  const real = { status: 'ok', environment: 'debug', providers: { stt: { provider: 'groq' }, llm: { provider: 'groq' }, tts: { provider: 'groq' } } };
+  it('is fine when the real providers are connected', () => expect(checkAi(real).ok).toBe(true));
+  it('flags offline test mode and mock providers', () => {
+    const r = checkAi({ ...real, environment: 'test', providers: { ...real.providers, stt: { provider: 'mock' } } });
+    expect(r.ok).toBe(false);
+    expect(r.problems[0]).toContain('offline test mode');
+    expect(r.problems.some((p) => p.includes('Voice detection'))).toBe(true);
+  });
+});

@@ -150,3 +150,9 @@ export interface Plan {
   price_bdt: number;
   description: string;
 }
+
+export interface Health {
+  status: string;
+  environment: string;
+  providers: Record<string, { provider: string; model?: string; connected?: boolean }>;
+}

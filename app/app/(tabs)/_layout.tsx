@@ -7,6 +7,7 @@ import { useAuth } from '../../src/auth';
 import { onboardingSkipped } from '../../src/lib/onboarding';
 import { Loading, Txt, Row } from '../../src/ui';
 import { Wordmark } from '../../src/ui/Brand';
+import { ServerStatus } from '../../src/features/ServerStatus';
 import { fonts, radius, space, useLayout, useTheme } from '../../src/theme';
 
 const tabs = [
@@ -76,6 +77,7 @@ export default function TabsLayout() {
     <View style={{ flex: 1, flexDirection: isWide ? 'row' : 'column', backgroundColor: c.bg }}>
       {isWide ? <Sidebar path={path} /> : null}
       <View style={{ flex: 1, paddingTop: isWide ? 0 : insets.top }}>
+        <ServerStatus />
         <Slot />
       </View>
       {isWide ? null : <BottomBar path={path} />}
