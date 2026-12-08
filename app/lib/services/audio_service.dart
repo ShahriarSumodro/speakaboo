@@ -27,6 +27,12 @@ class AudioService extends ChangeNotifier {
 
   AudioState _state = AudioState.idle;
   String? _errorMessage;
+  bool _playbackFailed = false;
+  bool _contextSet = false;
+
+  /// True when the last playAudio/playChunks call could not play any sound,
+  /// so the caller should fall back to the on-device voice.
+  bool get playbackFailed => _playbackFailed;
 
   AudioState get state => _state;
   String? get errorMessage => _errorMessage;
@@ -106,17 +112,44 @@ class AudioService extends ChangeNotifier {
     }
   }
 
+  /// Route sound to the loudspeaker with audio focus (after recording, Android
+  /// can otherwise leave output on a silent/earpiece route).
+  Future<void> _ensureAudioContext(AudioPlayer player) async {
+    if (_contextSet || kIsWeb) return;
+    try {
+      await player.setAudioContext(AudioContextConfig(
+        route: AudioContextConfigRoute.speaker,
+        focus: AudioContextConfigFocus.gain,
+        respectSilence: false,
+        stayAwake: false,
+      ).build());
+      _contextSet = true;
+    } catch (e) {
+      debugPrint('[AudioService] setAudioContext failed: $e');
+    }
+  }
+
   /// Play audio from bytes and wait until playback completes (or times out).
-  Future<void> playAudio(Uint8List audioBytes, {Duration timeout = const Duration(seconds: 20)}) async {
+  /// Returns false (and sets [playbackFailed]) if nothing could be played.
+  Future<bool> playAudio(Uint8List audioBytes, {Duration timeout = const Duration(seconds: 20)}) async {
     try {
       _state = AudioState.playing;
       notifyListeners();
 
-      final dir = await getTemporaryDirectory();
-      final path = '${dir.path}/speakaboo_playback_${DateTime.now().microsecondsSinceEpoch}.wav';
-      await File(path).writeAsBytes(audioBytes);
-
       final player = _getPlayer();
+      await _ensureAudioContext(player);
+      await player.setVolume(1.0);
+
+      final Source source;
+      if (kIsWeb) {
+        source = BytesSource(audioBytes, mimeType: 'audio/wav');
+      } else {
+        final dir = await getTemporaryDirectory();
+        final path = '${dir.path}/speakaboo_playback_${DateTime.now().microsecondsSinceEpoch}.wav';
+        await File(path).writeAsBytes(audioBytes);
+        source = DeviceFileSource(path);
+      }
+
       final completer = Completer<void>();
       late StreamSubscription<void> sub;
       sub = player.onPlayerComplete.listen((_) {
@@ -124,7 +157,7 @@ class AudioService extends ChangeNotifier {
         sub.cancel();
       });
 
-      await player.play(DeviceFileSource(path));
+      await player.play(source);
       await completer.future.timeout(
         timeout,
         onTimeout: () {
@@ -133,19 +166,25 @@ class AudioService extends ChangeNotifier {
       );
       _state = AudioState.idle;
       notifyListeners();
+      return true;
     } catch (e) {
+      debugPrint('[AudioService] playAudio failed: $e');
+      _playbackFailed = true;
       _errorMessage = 'Failed to play audio: $e';
-      _state = AudioState.error;
+      _state = AudioState.idle;
       notifyListeners();
+      return false;
     }
   }
 
   /// Play multiple WAV chunks sequentially so separate RIFF headers are respected.
+  /// If any chunk fails, [playbackFailed] is set so the caller can speak on-device.
   Future<void> playChunks(List<Uint8List> chunks) async {
+    _playbackFailed = false;
     if (chunks.isEmpty) return;
     for (final chunk in chunks) {
       if (chunk.isEmpty) continue;
-      await playAudio(chunk);
+      if (!await playAudio(chunk)) return;
     }
   }
 

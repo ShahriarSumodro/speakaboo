@@ -332,6 +332,11 @@ class ConversationProvider extends ChangeNotifier {
         notifyListeners();
 
         await audio.playChunks(audioChunks);
+        if (audio.playbackFailed && replyText.isNotEmpty) {
+          _usingOnDeviceVoice = true;
+          notifyListeners();
+          await audio.speakOnDevice(replyText);
+        }
 
         _status = ConversationStatus.ready;
         notifyListeners();
@@ -403,6 +408,11 @@ class ConversationProvider extends ChangeNotifier {
         notifyListeners();
 
         await audio.playChunks(result.audioChunks);
+        if (audio.playbackFailed && result.reply.isNotEmpty) {
+          _usingOnDeviceVoice = true;
+          notifyListeners();
+          await audio.speakOnDevice(result.reply);
+        }
 
         _status = ConversationStatus.ready;
         notifyListeners();
