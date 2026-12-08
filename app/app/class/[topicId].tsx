@@ -67,6 +67,8 @@ export default function ClassPage() {
 
   const key = steps[step];
   const lessonPages = (data.explanations.length ? data.explanations[styleIdx % data.explanations.length].blocks : data.blocks).length;
+  const answeredNow = Object.keys(correct).length;
+  const mustAnswer = key === 'practice' && answeredNow < data.questions.length;
   const forward = () => {
     stopSpeaking();
     if (key === 'lesson' && page < lessonPages - 1) setPage(page + 1);
@@ -141,7 +143,7 @@ export default function ClassPage() {
             {last ? (
               <Button label="Finish class" icon="check" onPress={() => router.replace('/journey')} />
             ) : (
-              <Button label="Next" icon="arrow-right" onPress={forward} />
+              <Button label={mustAnswer ? `Answer ${data.questions.length - answeredNow} more` : 'Next'} icon="arrow-right" disabled={mustAnswer} onPress={forward} />
             )}
           </Row>
         </View>

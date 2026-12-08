@@ -4,7 +4,7 @@ import { useRouter } from 'expo-router';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useAuth } from '../../src/auth';
 import { api, JOURNEY_COURSE_ID } from '../../src/api';
-import { useAsync } from '../../src/lib/useAsync';
+import { useAsync, useRefreshOnFocus } from '../../src/lib/useAsync';
 import { chapterOfDay, daysUntil, nextClass, partOfDay, skillIcon } from '../../src/lib/journey';
 import { TrackCard } from '../../src/features/TrackCard';
 import { Badge, Button, ErrorView, ListRow, Loading, ProgressBar, Row, Screen, Txt } from '../../src/ui';
@@ -25,6 +25,9 @@ export default function Today() {
   const progress = useAsync(() => api.progress(userId), [userId]);
   const due = useAsync(() => api.dueVocabulary(userId).catch(() => []), [userId]);
 
+  useRefreshOnFocus(journey.reload);
+  useRefreshOnFocus(progress.reload);
+  useRefreshOnFocus(due.reload);
   const j = journey.data;
   const next = j ? nextClass(j) : undefined;
   const exam = daysUntil(profile?.exam_date ?? '');

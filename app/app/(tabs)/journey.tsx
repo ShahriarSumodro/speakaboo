@@ -3,7 +3,7 @@ import { View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { Feather } from '@expo/vector-icons';
 import { api, JOURNEY_COURSE_ID } from '../../src/api';
-import { useAsync } from '../../src/lib/useAsync';
+import { useAsync, useRefreshOnFocus } from '../../src/lib/useAsync';
 import { PathDay, tapMessage } from '../../src/lib/journey';
 import { JourneyPath } from '../../src/features/JourneyPath';
 import { Button, ErrorView, Loading, ProgressBar, Row, Screen, Txt } from '../../src/ui';
@@ -13,6 +13,7 @@ export default function JourneyTab() {
   const { c, dark } = useTheme();
   const router = useRouter();
   const { data: j, error, loading, reload } = useAsync(() => api.journey(JOURNEY_COURSE_ID), []);
+  useRefreshOnFocus(reload);
   const scroller = useRef<{ scrollTo: (o: { y: number; animated: boolean }) => void } | null>(null);
   const scrolled = useRef(false);
   const [toast, setToast] = useState('');
