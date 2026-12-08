@@ -6,9 +6,9 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
 from backend.config import load_settings
-from backend.engine import group_chat
-from backend.engine.ai_quota import consume_ai_quota
-from backend.engine.auth_token import get_current_user_id, verify_user_access
+from backend.engine.talk import group_chat
+from backend.engine.account.ai_quota import consume_ai_quota
+from backend.engine.account.auth_token import get_current_user_id, verify_user_access
 from backend.providers.base import ProviderError
 from backend.providers.registry import get_ai_switchboard
 

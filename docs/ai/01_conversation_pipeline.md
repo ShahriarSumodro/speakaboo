@@ -1,4 +1,4 @@
-# Spec 01: Conversation Turn Pipeline (`backend/engine/conversation.py`)
+# Spec 01: Conversation Turn Pipeline (`backend/engine/talk/conversation.py`)
 
 ## Purpose
 Orchestrates a single user-AI speaking turn:

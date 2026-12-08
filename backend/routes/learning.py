@@ -1,28 +1,23 @@
 """
 Learning & Retention API routes.
 
-Provides endpoints for gamification, daily missions, scenarios, topic mode,
-shadowing evaluation, and spaced-repetition vocabulary notebook.
+Provides endpoints for progress (XP, streak), shadowing evaluation, the spaced-repetition
+vocabulary notebook and referrals.
 """
 
-from typing import List, Optional, Dict, Any
+from typing import List, Optional
 from fastapi import APIRouter, HTTPException, Depends, UploadFile, File, Form
 from pydantic import BaseModel
 
 from backend.repositories import get_repository
 from backend.repositories.sqlite_repo import BaseRepository
-from backend.engine.auth_token import get_current_user_id, verify_user_access
-from backend.engine.gamification import GamificationEngine
-from backend.engine.missions import MissionsEngine
-from backend.engine.scenarios import ScenarioEngine
-from backend.engine.topics import TopicEngine
-from backend.engine.shadowing import ShadowingEngine
-from backend.engine.vocabulary import VocabularyEngine
+from backend.engine.account.auth_token import get_current_user_id, verify_user_access
+from backend.engine.progress.gamification import GamificationEngine
+from backend.engine.talk.shadowing import ShadowingEngine
+from backend.engine.progress.vocabulary import VocabularyEngine
 
 router = APIRouter(prefix="/api/learning", tags=["learning"])
 
-scenario_engine = ScenarioEngine()
-topic_engine = TopicEngine()
 shadowing_engine = ShadowingEngine()
 
 
@@ -34,36 +29,6 @@ class ProgressResponse(BaseModel):
     longest_streak: int
     last_active_date: str
     streak_freeze_count: int
-
-
-class MissionResponse(BaseModel):
-    id: str
-    mission_id: str
-    title: str
-    description: str
-    type: str
-    target: float
-    current_value: float
-    xp_reward: int
-    completed: bool
-    reward_claimed: bool
-
-
-class ClaimRewardResponse(BaseModel):
-    success: bool
-    xp_earned: int
-    new_xp: int
-    new_level: int
-
-
-class ScenarioResponse(BaseModel):
-    id: str
-    title: str
-    category: str
-    description: str
-    target_turns: int
-    suggested_vocabulary: List[str]
-    difficulty: str
 
 
 class ShadowingScriptResponse(BaseModel):
@@ -139,140 +104,6 @@ async def get_progress(
     )
 
 
-@router.post("/freeze/{user_id}", response_model=ProgressResponse)
-async def add_streak_freeze(
-    user_id: str,
-    repo: BaseRepository = Depends(get_repository),
-    current_user_id: str = Depends(get_current_user_id),
-):
-    """Add a streak freeze to the user's account."""
-    verify_user_access(current_user_id, user_id)
-    engine = GamificationEngine(repo)
-    p = await engine.use_streak_freeze(user_id)
-    return ProgressResponse(
-        user_id=p.user_id,
-        xp=p.xp,
-        level=p.level,
-        current_streak=p.current_streak,
-        longest_streak=p.longest_streak,
-        last_active_date=p.last_active_date,
-        streak_freeze_count=p.streak_freeze_count,
-    )
-
-
-# --- Daily Missions ---
-
-@router.get("/missions/{user_id}", response_model=List[MissionResponse])
-async def get_missions(
-    user_id: str,
-    repo: BaseRepository = Depends(get_repository),
-    current_user_id: str = Depends(get_current_user_id),
-):
-    """Get user's daily missions and progress."""
-    verify_user_access(current_user_id, user_id)
-    engine = MissionsEngine(repo)
-    missions = await engine.get_user_missions(user_id)
-    return [MissionResponse(**m) for m in missions]
-
-
-@router.post("/missions/{user_id}/claim/{mission_id}", response_model=ClaimRewardResponse)
-async def claim_mission(
-    user_id: str,
-    mission_id: str,
-    repo: BaseRepository = Depends(get_repository),
-    current_user_id: str = Depends(get_current_user_id),
-):
-    """Claim XP reward for completed mission."""
-    verify_user_access(current_user_id, user_id)
-    engine = MissionsEngine(repo)
-    xp = await engine.claim_reward(user_id, mission_id)
-    if xp is None:
-        raise HTTPException(status_code=400, detail="Mission not completed or reward already claimed")
-
-    prog = await repo.get_progress(user_id)
-    return ClaimRewardResponse(
-        success=True,
-        xp_earned=xp,
-        new_xp=prog.xp,
-        new_level=prog.level,
-    )
-
-
-# --- Scenarios ---
-
-@router.get("/scenarios", response_model=List[ScenarioResponse])
-async def list_scenarios():
-    """List available real-life speaking scenario packs."""
-    return [
-        ScenarioResponse(
-            id=s.id,
-            title=s.title,
-            category=s.category,
-            description=s.description,
-            target_turns=s.target_turns,
-            suggested_vocabulary=s.suggested_vocabulary,
-            difficulty=s.difficulty,
-        )
-        for s in scenario_engine.list_scenarios()
-    ]
-
-
-@router.get("/scenarios/{scenario_id}", response_model=ScenarioResponse)
-async def get_scenario(scenario_id: str):
-    """Get scenario details."""
-    s = scenario_engine.get_scenario(scenario_id)
-    if not s:
-        raise HTTPException(status_code=404, detail="Scenario not found")
-    return ScenarioResponse(
-        id=s.id,
-        title=s.title,
-        category=s.category,
-        description=s.description,
-        target_turns=s.target_turns,
-        suggested_vocabulary=s.suggested_vocabulary,
-        difficulty=s.difficulty,
-    )
-
-
-@router.post("/scenarios/{scenario_id}/complete/{user_id}")
-async def complete_scenario(scenario_id: str, user_id: str, repo: BaseRepository = Depends(get_repository)):
-    """Mark scenario completed: awards XP and updates daily mission progress."""
-    s = scenario_engine.get_scenario(scenario_id)
-    if not s:
-        raise HTTPException(status_code=404, detail="Scenario not found")
-
-    gamification = GamificationEngine(repo)
-    missions = MissionsEngine(repo)
-
-    prog, xp_earned = await gamification.on_scenario_completed(user_id)
-    await missions.track_scenario_completed(user_id)
-
-    return {
-        "status": "completed",
-        "scenario_id": scenario_id,
-        "xp_earned": xp_earned,
-        "total_xp": prog.xp,
-        "level": prog.level,
-    }
-
-
-# --- Topics ---
-
-@router.get("/topics")
-async def list_topics():
-    """List conversation topics."""
-    return topic_engine.list_topics()
-
-
-@router.get("/topics/{topic_id}")
-async def get_topic(topic_id: str):
-    """Get topic details."""
-    t = topic_engine.get_topic(topic_id)
-    if not t:
-        raise HTTPException(status_code=404, detail="Topic not found")
-    return t
-
-
 # --- Shadowing Mode ---
 
 @router.get("/shadowing", response_model=List[ShadowingScriptResponse])
@@ -316,14 +147,11 @@ async def evaluate_shadowing(
     except ValueError as e:
         raise HTTPException(status_code=404, detail=str(e))
 
-    # Award XP and track mission
     gamification = GamificationEngine(repo)
-    missions = MissionsEngine(repo)
 
     prog, xp_earned = await gamification.on_shadowing_completed(
         user_id=user_id, accuracy_score=eval_result.accuracy_score
     )
-    await missions.track_shadowing_completed(user_id)
 
     return ShadowingEvaluateResponse(
         script_id=eval_result.script_id,
@@ -350,7 +178,7 @@ async def evaluate_shadowing_audio(
 ):
     """Transcribe learner audio with real STT and evaluate against the shadowing script."""
     from backend.providers.registry import get_ai_switchboard
-    from backend.engine.safety import check_content_safety
+    from backend.engine.talk.safety import check_content_safety
 
     script = shadowing_engine.get_script(script_id)
     if not script:
@@ -393,11 +221,9 @@ async def evaluate_shadowing_audio(
     xp_earned = 0
     if eval_result.accuracy_score >= 30.0:
         gamification = GamificationEngine(repo)
-        missions = MissionsEngine(repo)
         _, xp_earned = await gamification.on_shadowing_completed(
             user_id=user_id, accuracy_score=eval_result.accuracy_score
         )
-        await missions.track_shadowing_completed(user_id)
 
     return ShadowingEvaluateResponse(
         script_id=eval_result.script_id,
@@ -516,111 +342,7 @@ async def review_vocabulary_word(
     )
 
 
-# ========================================================
-# Phase 6: Retention Engine Endpoints
-# ========================================================
-
-WORD_OF_THE_DAY_POOL = [
-    {
-        "word": "Persevere",
-        "pronunciation": "/ˌpɜː.sɪˈvɪər/",
-        "definition": "To continue making an effort despite difficulties or obstacles.",
-        "bengali_meaning": "অধ্যবসায় করা / হাল না ছেড়ে চেষ্টা চালানো",
-        "example": "If you persevere with daily English practice, your speaking will become natural.",
-        "level": "intermediate",
-    },
-    {
-        "word": "Fluency",
-        "pronunciation": "/ˈfluː.ən.si/",
-        "definition": "The ability to speak or write a language easily, smoothly, and accurately.",
-        "bengali_meaning": "অনর্গল কথা বলার দক্ষতা",
-        "example": "Speaking 2 minutes every day builds real conversational fluency.",
-        "level": "beginner",
-    },
-    {
-        "word": "Nuance",
-        "pronunciation": "/ˈnjuː.ɑːns/",
-        "definition": "A subtle difference in meaning, sound, or expression.",
-        "bengali_meaning": "সূক্ষ্ম পার্থক্য বা ব্যঞ্জনা",
-        "example": "Mastering prepositions helps you express every nuance of your ideas.",
-        "level": "advanced",
-    },
-    {
-        "word": "Resilient",
-        "pronunciation": "/rɪˈzɪl.i.ənt/",
-        "definition": "Able to quickly recover from difficulties or setbacks.",
-        "bengali_meaning": "সহনশীল ও ঘুরে দাঁড়াতে সক্ষম",
-        "example": "Resilient English learners embrace mistakes as opportunities to learn.",
-        "level": "intermediate",
-    },
-    {
-        "word": "Enthusiastic",
-        "pronunciation": "/ɪnˌθjuː.ziˈæs.tɪk/",
-        "definition": "Showing intense and eager enjoyment, interest, or approval.",
-        "bengali_meaning": "উৎসাহী ও উদ্দীপ্ত",
-        "example": "Professor Anika is enthusiastic about helping you aim for Band 8!",
-        "level": "beginner",
-    },
-]
-
-
-@router.get("/word-of-the-day")
-async def get_word_of_the_day():
-    """Return daily curated word of the day with pronunciation and Bengali meaning."""
-    import datetime
-    day_of_year = datetime.datetime.now().timetuple().tm_yday
-    selected = WORD_OF_THE_DAY_POOL[day_of_year % len(WORD_OF_THE_DAY_POOL)]
-    return selected
-
-
-class RepairStreakRequest(BaseModel):
-    user_id: str
-
-
-@router.post("/streak/repair")
-async def repair_streak(
-    request: RepairStreakRequest,
-    repo: BaseRepository = Depends(get_repository),
-    current_user_id: str = Depends(get_current_user_id),
-):
-    """Repair a broken streak without guilt if learner completes a recovery session."""
-    verify_user_access(current_user_id, request.user_id)
-    prog, success = await repo.repair_streak(request.user_id)
-    if not success:
-        raise HTTPException(
-            status_code=400,
-            detail="No eligible broken streak to repair, or streak was already repaired.",
-        )
-    return {
-        "success": True,
-        "message": "Streak repaired! Welcome back to your daily habit.",
-        "current_streak": prog.current_streak,
-        "longest_streak": prog.longest_streak,
-    }
-
-
-@router.get("/weekly-recap/{user_id}")
-async def get_weekly_recap(
-    user_id: str,
-    repo: BaseRepository = Depends(get_repository),
-    current_user_id: str = Depends(get_current_user_id),
-):
-    """Get 7-day speaking minutes, words learned, streak, and level-up milestones."""
-    verify_user_access(current_user_id, user_id)
-    prog = await repo.get_progress(user_id)
-    parent_summary = await repo.get_parent_summary(user_id)
-    vocab = await repo.get_vocabulary(user_id)
-    return {
-        "user_id": user_id,
-        "streak_days": prog.current_streak,
-        "level": prog.level,
-        "xp": prog.xp,
-        "weekly_minutes": parent_summary.get("total_minutes_week", 0.0),
-        "total_words_learned": len(vocab),
-        "days_active_this_week": parent_summary.get("days_active", 1),
-        "level_up_moment": prog.xp >= 100,
-    }
-
+# --- Referrals ---
 
 class ClaimReferralRequest(BaseModel):
     referee_user_id: str

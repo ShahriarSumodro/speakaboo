@@ -10,7 +10,6 @@ import logging
 import sqlite3
 import time
 from abc import ABC, abstractmethod
-from pathlib import Path
 from typing import Optional, List, Dict, Any
 from datetime import datetime, timezone, timedelta
 
@@ -18,7 +17,7 @@ from backend.models.user import (
     User, UserProfile, AgeBand, Conversation, Turn, DailyUsage, Entitlement, MistakeLog, Plan,
 )
 from backend.models.learning import (
-    UserProgress, Mission, UserMissionProgress, VocabularyItem, SafetyFlag,
+    UserProgress, VocabularyItem, SafetyFlag,
 )
 
 logger = logging.getLogger("speakaboo.repositories")
@@ -135,14 +134,6 @@ class BaseRepository(ABC):
     @abstractmethod
     async def add_streak_freeze(self, user_id: str, count: int = 1) -> UserProgress: ...
 
-    # --- Phase 3: Missions ---
-    @abstractmethod
-    async def get_daily_missions(self, user_id: str, date: Optional[str] = None) -> List[UserMissionProgress]: ...
-    @abstractmethod
-    async def update_mission_progress(self, user_id: str, mission_type: str, increment: float, date: Optional[str] = None) -> List[UserMissionProgress]: ...
-    @abstractmethod
-    async def claim_mission_reward(self, user_id: str, mission_id: str, date: Optional[str] = None) -> Optional[int]: ...
-
     # --- Phase 3: Vocabulary Notebook ---
     @abstractmethod
     async def add_vocabulary(self, item: VocabularyItem) -> VocabularyItem: ...
@@ -228,15 +219,6 @@ class BaseRepository(ABC):
     async def get_checkpoint(self, user_id: str, session_key: str) -> Optional[Dict[str, Any]]: ...
     @abstractmethod
     async def delete_checkpoint(self, user_id: str, session_key: str) -> bool: ...
-
-
-# Default Daily Missions pool
-DEFAULT_MISSIONS = [
-    Mission(id="m_speak_3m", title="Daily Speaker", description="Speak for at least 3 minutes today", type="speak_time", target=3.0, xp_reward=50),
-    Mission(id="m_new_words_3", title="Word Explorer", description="Learn or use 3 new words", type="new_words", target=3.0, xp_reward=40),
-    Mission(id="m_complete_scene", title="Scenario Master", description="Complete 1 real-life speaking scenario", type="complete_scene", target=1.0, xp_reward=60),
-    Mission(id="m_shadowing_1", title="Echo Speaker", description="Complete 1 shadowing practice session", type="shadowing", target=1.0, xp_reward=50),
-]
 
 
 class SqliteRepository(BaseRepository):
@@ -330,19 +312,6 @@ class SqliteRepository(BaseRepository):
                 last_active_date TEXT DEFAULT '',
                 streak_freeze_count INTEGER DEFAULT 0,
                 updated_at REAL,
-                FOREIGN KEY (user_id) REFERENCES users(id)
-            );
-
-            -- Phase 3: Daily Missions Progress
-            CREATE TABLE IF NOT EXISTS user_missions (
-                id TEXT PRIMARY KEY,
-                user_id TEXT NOT NULL,
-                date TEXT NOT NULL,
-                mission_id TEXT NOT NULL,
-                current_value REAL DEFAULT 0.0,
-                completed INTEGER DEFAULT 0,
-                reward_claimed INTEGER DEFAULT 0,
-                UNIQUE(user_id, date, mission_id),
                 FOREIGN KEY (user_id) REFERENCES users(id)
             );
 
@@ -676,7 +645,6 @@ class SqliteRepository(BaseRepository):
             CREATE INDEX IF NOT EXISTS idx_daily_usage_user_date ON daily_usage(user_id, date);
             CREATE INDEX IF NOT EXISTS idx_entitlements_user ON entitlements(user_id);
             CREATE INDEX IF NOT EXISTS idx_mistakes_user ON mistake_logs(user_id);
-            CREATE INDEX IF NOT EXISTS idx_user_missions ON user_missions(user_id, date);
             CREATE INDEX IF NOT EXISTS idx_vocab_user ON vocabulary_items(user_id, next_review_date);
             CREATE INDEX IF NOT EXISTS idx_safety_flags_user ON safety_flags(user_id);
             CREATE INDEX IF NOT EXISTS idx_user_profiles_user ON user_profiles(user_id);
@@ -1074,25 +1042,6 @@ class SqliteRepository(BaseRepository):
         self._conn.commit()
         return prog
 
-    async def repair_streak(self, user_id: str) -> tuple[UserProgress, bool]:
-        """Restore lost streak without guilt if learner completes a recovery session."""
-        prog = await self.get_progress(user_id)
-        if prog.previous_streak > 1 and not prog.streak_repaired:
-            prog.current_streak = prog.previous_streak + 1
-            prog.longest_streak = max(prog.longest_streak, prog.current_streak)
-            prog.previous_streak = 0
-            prog.streak_repaired = True
-            prog.updated_at = time.time()
-            self._conn.execute(
-                """UPDATE user_progress SET current_streak = ?, longest_streak = ?, previous_streak = ?,
-                   streak_repaired = ?, updated_at = ? WHERE user_id = ?""",
-                (prog.current_streak, prog.longest_streak, prog.previous_streak,
-                 1 if prog.streak_repaired else 0, prog.updated_at, user_id),
-            )
-            self._conn.commit()
-            return prog, True
-        return prog, False
-
     async def add_streak_freeze(self, user_id: str, count: int = 1) -> UserProgress:
         prog = await self.get_progress(user_id)
         prog.streak_freeze_count += count
@@ -1237,97 +1186,6 @@ class SqliteRepository(BaseRepository):
             "freezes_earned": done,
             "rule": f"A friend counts once they finish practice in {self.REFERRAL_MIN_LESSONS} different lessons.",
         }
-
-    # ========================================================
-    # Phase 3: Daily Missions Engine
-    # ========================================================
-
-    async def get_daily_missions(
-        self, user_id: str, date: Optional[str] = None
-    ) -> List[UserMissionProgress]:
-        today = date or dhaka_today()
-
-        # Check existing missions for today
-        rows = self._conn.execute(
-            "SELECT * FROM user_missions WHERE user_id = ? AND date = ?",
-            (user_id, today),
-        ).fetchall()
-
-        if not rows:
-            # Seed default missions for today
-            seeded = []
-            for m in DEFAULT_MISSIONS:
-                ump = UserMissionProgress(user_id=user_id, date=today, mission_id=m.id)
-                self._conn.execute(
-                    """INSERT INTO user_missions (id, user_id, date, mission_id, current_value, completed, reward_claimed)
-                       VALUES (?, ?, ?, ?, ?, ?, ?)""",
-                    (ump.id, ump.user_id, ump.date, ump.mission_id, ump.current_value,
-                     1 if ump.completed else 0, 1 if ump.reward_claimed else 0),
-                )
-                seeded.append(ump)
-            self._conn.commit()
-            return seeded
-
-        return [
-            UserMissionProgress(
-                id=r["id"],
-                user_id=r["user_id"],
-                date=r["date"],
-                mission_id=r["mission_id"],
-                current_value=r["current_value"],
-                completed=bool(r["completed"]),
-                reward_claimed=bool(r["reward_claimed"]),
-            )
-            for r in rows
-        ]
-
-    async def update_mission_progress(
-        self, user_id: str, mission_type: str, increment: float, date: Optional[str] = None
-    ) -> List[UserMissionProgress]:
-        missions = await self.get_daily_missions(user_id, date)
-
-        updated = []
-        for ump in missions:
-            m_def = next((m for m in DEFAULT_MISSIONS if m.id == ump.mission_id), None)
-            if m_def and m_def.type == mission_type and not ump.completed:
-                ump.current_value += increment
-                if ump.current_value >= m_def.target:
-                    ump.completed = True
-
-                self._conn.execute(
-                    "UPDATE user_missions SET current_value = ?, completed = ? WHERE id = ?",
-                    (ump.current_value, 1 if ump.completed else 0, ump.id),
-                )
-                updated.append(ump)
-
-        if updated:
-            self._conn.commit()
-
-        return missions
-
-    async def claim_mission_reward(
-        self, user_id: str, mission_id: str, date: Optional[str] = None
-    ) -> Optional[int]:
-        today = date or dhaka_today()
-        row = self._conn.execute(
-            "SELECT * FROM user_missions WHERE user_id = ? AND date = ? AND mission_id = ?",
-            (user_id, today, mission_id),
-        ).fetchone()
-
-        if not row or not row["completed"] or row["reward_claimed"]:
-            return None
-
-        m_def = next((m for m in DEFAULT_MISSIONS if m.id == mission_id), None)
-        xp_reward = m_def.xp_reward if m_def else 50
-
-        self._conn.execute(
-            "UPDATE user_missions SET reward_claimed = 1 WHERE id = ?", (row["id"],)
-        )
-        self._conn.commit()
-
-        # Award XP to user progress
-        await self.record_activity(user_id, xp_earned=xp_reward, date=today)
-        return xp_reward
 
     # ========================================================
     # Phase 3: Vocabulary Notebook (Spaced Repetition / Leitner)
@@ -1605,7 +1463,6 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM entitlements WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM mistake_logs WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM user_progress WHERE user_id = ?", (user_id,))
-        cursor.execute("DELETE FROM user_missions WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM vocabulary_items WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM safety_flags WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM user_profiles WHERE user_id = ?", (user_id,))

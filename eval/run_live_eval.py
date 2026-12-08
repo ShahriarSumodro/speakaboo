@@ -14,8 +14,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 os.environ["TEST_MODE"] = "false"
 
-from backend.engine.ielts_speaking import evaluate_speaking_attempt  # noqa: E402
-from backend.engine.ielts_writing import WRITING_TASKS, evaluate_writing_submission  # noqa: E402
+from backend.engine.ielts.speaking import evaluate_speaking_attempt  # noqa: E402
+from backend.engine.ielts.writing import WRITING_TASKS, evaluate_writing_submission  # noqa: E402
 from backend.providers.registry import get_ai_switchboard  # noqa: E402
 
 TRAP_GIBBERISH = (

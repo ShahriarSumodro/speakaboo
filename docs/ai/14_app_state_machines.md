@@ -1,4 +1,4 @@
-# Spec 14: App State Machines (`app/lib/providers/`)
+# Spec 14: App State Machines (`app/lib/core/state/auth_provider.dart`, `app/lib/features/talk/conversation_provider.dart`)
 
 ## Purpose
 Manages authentication/connectivity (`AuthProvider`) and turn lifecycle (`ConversationProvider`).

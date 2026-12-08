@@ -2,18 +2,18 @@ import 'dart:ui' show PlatformDispatcher;
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'config/app_config.dart';
-import 'theme/speakaboo_theme.dart';
-import 'theme/theme_controller.dart';
-import 'providers/auth_provider.dart';
-import 'providers/conversation_provider.dart';
-import 'services/api_service.dart';
-import 'services/analytics_service.dart';
-import 'services/audio_service.dart';
-import 'services/notification_service.dart';
-import 'screens/main_shell.dart';
-import 'screens/onboarding_screen.dart';
-import 'widgets/dev_server_dialog.dart';
+import 'core/config/app_config.dart';
+import 'core/theme/speakaboo_theme.dart';
+import 'core/theme/theme_controller.dart';
+import 'core/state/auth_provider.dart';
+import 'features/talk/conversation_provider.dart';
+import 'core/api/api_service.dart';
+import 'core/services/analytics_service.dart';
+import 'core/services/audio_service.dart';
+import 'core/services/notification_service.dart';
+import 'app/main_shell.dart';
+import 'features/onboarding/onboarding_screen.dart';
+import 'ui/dev_server_dialog.dart';
 
 /// Speakaboo - English Speaking Companion
 ///

@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 os.environ.setdefault("TEST_MODE", "false")
 
-from backend.engine.ielts_listening import LISTENING_DATA_DIR, build_listening_part_audio, listening_audio_path  # noqa: E402
+from backend.engine.ielts.listening import LISTENING_DATA_DIR, build_listening_part_audio, listening_audio_path  # noqa: E402
 from backend.providers.base import RateLimitError  # noqa: E402
 from backend.providers.registry import get_ai_switchboard  # noqa: E402
 

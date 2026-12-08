@@ -1,4 +1,4 @@
-# Spec 02: Correction Logic (`backend/engine/correction.py`)
+# Spec 02: Correction Logic (`backend/engine/talk/correction.py`)
 
 ## Purpose
 Parses and validates the LLM's JSON turn output into `TurnResponse` and `Correction`, enforcing:

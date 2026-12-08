@@ -5,7 +5,7 @@ from typing import Any
 
 from fastapi import APIRouter, Depends
 
-from backend.engine.auth_token import get_current_user_id
+from backend.engine.account.auth_token import get_current_user_id
 from backend.repositories.sqlite_repo import dhaka_date_of
 from backend.repositories import get_repository
 

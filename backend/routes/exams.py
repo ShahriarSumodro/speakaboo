@@ -6,8 +6,8 @@ from typing import Optional
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 
-from backend.engine.auth_token import get_current_user_id, verify_user_access
-from backend.engine.exams_and_progress import (
+from backend.engine.account.auth_token import get_current_user_id, verify_user_access
+from backend.engine.ielts.exams import (
     build_my_mistakes,
     build_progress_analytics,
     evaluate_full_mock_scores,

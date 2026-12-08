@@ -13,7 +13,7 @@ from backend.config import load_settings
 from backend.repositories import get_repository
 from backend.repositories.sqlite_repo import dhaka_today
 from backend.models.user import Plan
-from backend.engine.auth_token import get_current_user_id, verify_user_access
+from backend.engine.account.auth_token import get_current_user_id, verify_user_access
 
 router = APIRouter(prefix="/api/usage", tags=["usage"])
 

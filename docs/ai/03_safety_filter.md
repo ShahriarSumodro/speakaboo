@@ -1,4 +1,4 @@
-# Spec 03: Safety Filter (`backend/engine/safety.py`)
+# Spec 03: Safety Filter (`backend/engine/talk/safety.py`)
 
 ## Purpose
 Protects learners (especially children) by filtering both user inputs and AI replies.

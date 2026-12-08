@@ -21,8 +21,8 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from backend.config import load_settings
 from backend.providers.registry import build_switchboard
-from backend.engine.conversation import ConversationEngine
-from backend.engine.characters import load_character, list_characters
+from backend.engine.talk.conversation import ConversationEngine
+from backend.engine.talk.characters import load_character, list_characters
 
 
 def create_engine(provider_type: str = "mock"):

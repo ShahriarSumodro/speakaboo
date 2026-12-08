@@ -28,30 +28,26 @@ The app works **fully standalone without the physical device**. Hardware toy sup
 
 ```
 speakaboo/
-├── app/                          # Flutter Mobile Application
+├── app/                          # Flutter app
 │   ├── lib/
-│   │   ├── config/               # Theme tokens (60-30-10), app config
-│   │   ├── services/             # ApiService, AudioService, AnalyticsService
-│   │   ├── providers/            # ConversationProvider
-│   │   ├── screens/              # Talk, Characters, Missions, Profile, Onboarding, BLE Pairing
-│   │   └── widgets/              # Animated CharacterFace, CorrectionChip, Sheets
-│   └── test/                     # Flutter widget & unit test suite
-├── backend/                      # Python FastAPI Backend
-│   ├── config.py                 # Pydantic/dataclass environment loader
-│   ├── main.py                   # FastAPI application & lifecycle hooks
-│   ├── characters/               # Companion character JSON definitions
-│   ├── providers/                # SttProvider, LlmProvider, TtsProvider, PaymentGateway
-│   ├── engine/                   # Conversation, Correction, Safety, Gamification, BLE Transport, Group Chat
-│   ├── models/                   # User, Learning, Turn, Entitlement models
-│   ├── repositories/             # SQLite / Postgres repository abstraction
-│   ├── routes/                   # REST API routes (conversation, auth, payment, privacy, etc.)
-│   ├── scripts/                  # Load test runner, AI cost estimator
-│   └── tests/                    # Comprehensive pytest suite (115+ tests)
-├── ARCHITECTURE.md               # Data flow, BLE protocol, interfaces, schemas
-├── DESIGN.md                     # UI rules, typography, gestures, accessibility
-├── DECISIONS.md                  # Log of architectural assumptions
-├── PROGRESS.md                   # Build loop tracking and test audit
-└── README.md
+│   │   ├── app/                  # Shell: Today · Journey · Practice · Me
+│   │   ├── core/                 # api/ (ApiService by area), services/, state/, config/, theme/, l10n/
+│   │   ├── data/models/          # Plain data classes
+│   │   ├── ui/                   # One widget kit (ui/kit/) + shared widgets
+│   │   └── features/             # journey, today, practice, ielts, talk, characters, vocabulary,
+│   │                             # shadowing, profile, settings, onboarding, paywall
+│   └── test/                     # Mirrors lib/ (core/, features/<area>/)
+├── backend/                      # FastAPI backend
+│   ├── routes/                   # One file per URL area
+│   ├── engine/                   # Rules: course/, ielts/, talk/, progress/, account/
+│   ├── content/                  # Learner content as data: courses/, practice/, characters/
+│   ├── providers/                # AI Plug Room (STT/LLM/TTS) + payment gateway
+│   ├── repositories/, models/    # SQLite data layer
+│   └── tests/                    # Grouped like engine/ (+ payments/, platform/)
+├── docs/                         # Architecture, module map, API contract, rules, plans
+├── scripts/                      # verify_all, check_docs, validate_content, check_answer_keys, build_listening_audio
+├── eval/                         # Live scoring evaluation
+└── AGENTS.md                     # Start here
 ```
 
 ---
@@ -221,7 +217,7 @@ Speakaboo supports an optional physical companion toy using standard Bluetooth L
 
 - **No Voice Retention**: Voice audio is converted to text in-memory and discarded immediately.
 - **COPPA & Digital Security**: No student location, school name, phone number, or photo is ever requested.
-- **Data Deletion**: Complete, irreversible user data purge available via `DELETE /api/privacy/user/{user_id}` or from the in-app Parent Dashboard.
+- **Data Deletion**: Complete, irreversible user data purge available via `DELETE /api/privacy/user/{user_id}` or from Settings in the app.
 
 ---
 

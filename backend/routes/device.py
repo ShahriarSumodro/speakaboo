@@ -24,8 +24,8 @@ import wave
 
 from fastapi import APIRouter, HTTPException, Query, WebSocket, WebSocketDisconnect
 
-from backend.engine.auth_token import verify_device_token
-from backend.engine.characters import load_character
+from backend.engine.account.auth_token import verify_device_token
+from backend.engine.talk.characters import load_character
 from backend.providers.base import ProviderError, RateLimitError
 from backend.routes.conversation import _check_entitlements_and_caps, _record_turn_metrics, get_engine
 

@@ -1,7 +1,7 @@
 """
 Course routes: the IELTS journey (90 days, one class per day) and the classes inside it.
 
-Content is read from validated JSON (zero AI cost). Variant rotation uses `engine/adaptive.py`.
+Content is read from validated JSON (zero AI cost). Variant rotation uses `engine/course/adaptive.py`.
 The only AI call here is the optional, daily-capped /explain.
 """
 
@@ -12,11 +12,11 @@ from typing import Literal, Optional
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
-from backend.engine import adaptive
-from backend.engine.ai_quota import has_active_pass
-from backend.engine.journey import build_journey_overview, day_locked
-from backend.engine.auth_token import get_current_user_id, get_optional_user_id
-from backend.engine.course_store import AUTO_GRADED, CourseStore, Topic, get_course_store, grade_variant
+from backend.engine.course import adaptive
+from backend.engine.account.ai_quota import has_active_pass
+from backend.engine.course.journey import build_journey_overview, day_locked
+from backend.engine.account.auth_token import get_current_user_id, get_optional_user_id
+from backend.engine.course.course_store import AUTO_GRADED, CourseStore, Topic, get_course_store, grade_variant
 from backend.providers.base import Message, ProviderError
 from backend.providers.registry import get_ai_switchboard
 from backend.repositories import get_repository

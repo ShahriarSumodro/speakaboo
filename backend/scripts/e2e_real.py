@@ -8,18 +8,15 @@ for Whisper STT + Qwen LLM + Orpheus TTS checks:
   2. Device auth (/api/auth/device) + Profile (/api/auth/profile)
   3. Characters list (/api/characters) + preview audio (/api/characters/examiner_tariq/preview-audio)
   4. 8 consecutive conversation turns (/api/conversation/stream-turn) with memory & reply checks
-  5. Topics (/api/learning/topics) & Scenarios (/api/learning/scenarios)
-  6. Vocabulary add & list (/api/learning/vocabulary/{user_id})
-  7. Real Shadowing (/api/learning/shadowing/evaluate-audio): target passage, wrong speech, silence
+  5. Vocabulary add & list (/api/learning/vocabulary/{user_id})
+  6. Real Shadowing (/api/learning/shadowing/evaluate-audio): target passage, wrong speech, silence
 """
 
 import argparse
 import base64
 import io
 import json
-import os
 import subprocess
-import sys
 import tempfile
 import time
 import wave
@@ -183,15 +180,7 @@ def main() -> int:
         else:
             record("Character preview audio", False, f"HTTP {rprev.status_code}: {rprev.text[:160]}")
 
-        # 4. Topics + Scenarios + Shadowing list
-        rtop = client.get("/api/learning/topics")
-        topics = rtop.json() if rtop.status_code == 200 else []
-        record("Topics list", rtop.status_code == 200 and isinstance(topics, list) and len(topics) > 0, f"count={len(topics)}")
-
-        rsc = client.get("/api/learning/scenarios")
-        scenarios = rsc.json() if rsc.status_code == 200 else []
-        record("Scenarios list", rsc.status_code == 200 and isinstance(scenarios, list) and len(scenarios) > 0, f"count={len(scenarios)}")
-
+        # 4. Shadowing list
         rshad_list = client.get("/api/learning/shadowing")
         scripts = rshad_list.json() if rshad_list.status_code == 200 else []
         if not scripts:

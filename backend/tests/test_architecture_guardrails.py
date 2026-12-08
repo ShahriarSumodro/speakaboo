@@ -32,9 +32,9 @@ def test_backend_layering_boundaries():
 
 
 def test_flutter_layering_boundaries():
-    """app/lib/models/ and app/lib/services/ must never import package:flutter/material.dart."""
+    """Data models, the API client and app services (app/lib/data/, core/api/, core/services/) never import Flutter UI."""
     violations = []
-    for layer in ("models", "services"):
+    for layer in ("data", "core/api", "core/services"):
         layer_dir = REPO_ROOT / "app" / "lib" / layer
         for dart_file in layer_dir.rglob("*.dart"):
             text = dart_file.read_text(encoding="utf-8")

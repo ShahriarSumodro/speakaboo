@@ -13,7 +13,7 @@ Still to remove when usage proves them unused: see Known Issues #6.
 - 🔒 Calibrate with 30+ examiner-marked scripts (see Known Issues #2).
 
 ## Phase 3 — Content pipeline ✅ (extraction untested on a real PDF 🔒)
-JSON format + validator + PDF→JSON tooling + sample course. Waiting on your first book (`docs/BOOK_PIPELINE.md`).
+JSON format + validator (the PDF→JSON tooling was removed later; content is written directly as course JSON).
 
 ## Phase 4 — Learn tab ✅
 Course → Chapter → Topic screens with status per topic, lesson blocks, practice questions, AI explain.
@@ -27,7 +27,7 @@ Done: mandatory `AUTH_SECRET_KEY` outside DEBUG, corrected `.env` examples.
 To do (see `docs/LAUNCH_CHECKLIST.md`): real phone test (mic/audio) 🔒 · paid Groq tier or second provider · Google Play Billing / bKash merchant account 🔒 · privacy policy URL · store listing + IELTS non-affiliation line (already in About) · Postgres/Redis when users grow · crash reporting.
 
 ## Phase 7 — Characters + physical device ⬜ (design only)
-Principles: characters are data (`backend/characters/*.json`); a new character needs zero code (tested).
+Principles: characters are data (`backend/content/characters/*.json`); a new character needs zero code (tested).
 - **Licensing:** Ross/Chandler/Barney/Ted and actor-like voices belong to studios — selling them needs a licence. Plan on *original* characters with a sitcom feel (humour style, catchphrases-in-spirit) and neutral licensed/AI voices.
 - **Device contract (to implement when hardware exists):** device ⇄ phone over BLE for pairing + Wi-Fi/WebSocket for audio. Device sends push-to-talk audio (16 kHz mono PCM chunks), receives WAV/PCM chunks + LED/state events (`idle/listening/thinking/speaking`). The existing Talk pipeline (`/api/conversation/stream-turn`) is the backend; the device is just another microphone/speaker, so no backend changes are required beyond a WebSocket audio endpoint.
 - Build order: character personality quality pass → TTS voice per character → hardware prototype (ESP32-S3 + mic + speaker) → pairing flow in the app.

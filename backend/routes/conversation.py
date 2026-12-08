@@ -8,7 +8,6 @@ Enforces character entitlement and daily practice limit checks.
 import base64
 import json
 import logging
-import os
 import time
 from typing import Optional, AsyncGenerator
 
@@ -17,9 +16,9 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
 
 from backend.config import load_settings
-from backend.engine.characters import load_character
-from backend.engine.conversation import ConversationEngine, TurnResult
-from backend.engine.correction import TurnResponse, categorize_error
+from backend.engine.talk.characters import load_character
+from backend.engine.talk.conversation import ConversationEngine, TurnResult
+from backend.engine.talk.correction import TurnResponse, categorize_error
 
 _categorize_error = categorize_error
 from backend.providers.base import ProviderError, RateLimitError
@@ -27,11 +26,9 @@ from backend.providers.registry import get_ai_switchboard
 from backend.repositories import get_repository
 from backend.models.learning import SafetyFlag
 from backend.models.user import MistakeLog
-from backend.engine.missions import MissionsEngine
-from backend.engine.vocabulary import VocabularyEngine
-from backend.engine.auth_token import get_current_user_id, verify_user_access
-from backend.engine.ai_quota import consume_ai_quota
-from backend.engine.placement import evaluate_placement
+from backend.engine.progress.vocabulary import VocabularyEngine
+from backend.engine.account.auth_token import get_current_user_id, verify_user_access
+from backend.engine.account.ai_quota import consume_ai_quota
 
 logger = logging.getLogger("speakaboo.routes.conversation")
 
@@ -100,12 +97,6 @@ class HintResponse(BaseModel):
 
 class SummaryRequest(BaseModel):
     conversation_id: str
-
-
-class PlacementRequest(BaseModel):
-    user_id: str
-    spoken_text: str
-    duration_seconds: float = 30.0
 
 
 class TurnResponseModel(BaseModel):
@@ -201,11 +192,6 @@ async def _record_turn_metrics(state, result):
                 units=float(result.llm_tokens_in + result.llm_tokens_out),
                 cost_usd=float(result.cost_usd),
             )
-
-            missions = MissionsEngine(repo)
-            await missions.track_speaking_time(state.user_id, minutes)
-            if result.response.new_words:
-                await missions.track_new_words(state.user_id, len(result.response.new_words))
 
             vocab = VocabularyEngine(repo)
             corr_dict = result.response.correction.__dict__ if result.response.correction else None
@@ -549,37 +535,6 @@ async def get_session_summary(
         logger.warning(f"Could not persist character memory: {e}")
 
     return summary
-
-
-@router.post("/placement")
-async def assess_placement(
-    request: PlacementRequest,
-    current_user_id: str = Depends(get_current_user_id),
-):
-    """Evaluate a spoken placement diagnostic and persist estimated level to profile."""
-    if request.user_id != current_user_id:
-        raise HTTPException(status_code=403, detail="Cannot update placement for another user")
-
-    result = evaluate_placement(request.spoken_text, request.duration_seconds)
-    repo = await get_repository()
-    profile = await repo.get_profile(request.user_id)
-    if not profile:
-        from backend.models.user import UserProfile
-        profile = UserProfile(user_id=request.user_id)
-    profile.level = result.level
-    await repo.save_profile(profile)
-
-    return {
-        "user_id": request.user_id,
-        "level": result.level,
-        "cefr_level": result.cefr_level,
-        "cefr_score": result.cefr_score,
-        "wpm": result.wpm,
-        "vocabulary_variety": result.vocabulary_variety,
-        "summary": result.summary,
-        "strengths": result.strengths,
-        "recommendations": result.recommendations,
-    }
 
 
 @router.get("/mistakes/{user_id}")

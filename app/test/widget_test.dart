@@ -6,30 +6,28 @@ import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:speakaboo/config/theme.dart';
-import 'package:speakaboo/services/api_service.dart';
-import 'package:speakaboo/services/audio_service.dart';
-import 'package:speakaboo/services/analytics_service.dart';
-import 'package:speakaboo/services/cache_service.dart';
-import 'package:speakaboo/providers/auth_provider.dart';
-import 'package:speakaboo/providers/conversation_provider.dart';
-import 'package:speakaboo/widgets/character_face.dart';
-import 'package:speakaboo/widgets/correction_chip.dart';
-import 'package:speakaboo/widgets/empty_state.dart';
-import 'package:speakaboo/widgets/correction_detail_sheet.dart';
-import 'package:speakaboo/widgets/hint_sheet.dart';
-import 'package:speakaboo/widgets/session_summary_sheet.dart';
-import 'package:speakaboo/models/character.dart';
-import 'package:speakaboo/models/learning_models.dart';
-import 'package:speakaboo/screens/talk_screen.dart';
-import 'package:speakaboo/screens/characters_screen.dart';
-import 'package:speakaboo/screens/character_detail_screen.dart';
-import 'package:speakaboo/screens/profile_screen.dart';
-import 'package:speakaboo/screens/main_shell.dart';
-import 'package:speakaboo/screens/shadowing_screen.dart';
-import 'package:speakaboo/screens/vocabulary_screen.dart';
-import 'package:speakaboo/screens/settings_screen.dart';
-import 'package:speakaboo/screens/diagnostics_screen.dart';
+import 'package:speakaboo/core/theme/speakaboo_theme.dart';
+import 'package:speakaboo/core/api/api_service.dart';
+import 'package:speakaboo/core/services/audio_service.dart';
+import 'package:speakaboo/core/services/analytics_service.dart';
+import 'package:speakaboo/core/services/cache_service.dart';
+import 'package:speakaboo/core/state/auth_provider.dart';
+import 'package:speakaboo/features/talk/conversation_provider.dart';
+import 'package:speakaboo/ui/kit/character_face.dart';
+import 'package:speakaboo/features/talk/correction_chip.dart';
+import 'package:speakaboo/features/talk/hint_sheet.dart';
+import 'package:speakaboo/features/talk/session_summary_sheet.dart';
+import 'package:speakaboo/data/models/character.dart';
+import 'package:speakaboo/data/models/learning_models.dart';
+import 'package:speakaboo/features/talk/talk_screen.dart';
+import 'package:speakaboo/features/characters/characters_screen.dart';
+import 'package:speakaboo/features/characters/character_detail_screen.dart';
+import 'package:speakaboo/features/profile/profile_screen.dart';
+import 'package:speakaboo/app/main_shell.dart';
+import 'package:speakaboo/features/shadowing/shadowing_screen.dart';
+import 'package:speakaboo/features/vocabulary/vocabulary_screen.dart';
+import 'package:speakaboo/features/settings/settings_screen.dart';
+import 'package:speakaboo/features/settings/diagnostics_screen.dart';
 
 class _FakeSpeakAudioService extends AudioService {
   final List<String> spoke;
@@ -500,53 +498,6 @@ void main() {
 
     await tester.scrollUntilVisible(find.text('Tomorrow Kabir has a special riddle prepared!'), 100);
     expect(find.text('Tomorrow Kabir has a special riddle prepared!'), findsOneWidget);
-  });
-
-  testWidgets('EmptyStateWidget renders icon, text, and action button',
-      (WidgetTester tester) async {
-    bool tapped = false;
-    await tester.pumpWidget(
-      MaterialApp(
-        home: Scaffold(
-          body: EmptyStateWidget(
-            icon: Icons.history,
-            title: 'No Conversations Yet',
-            message: 'Tap the button below to start your first session.',
-            actionLabel: 'Start Practice',
-            onAction: () => tapped = true,
-          ),
-        ),
-      ),
-    );
-
-    expect(find.text('No Conversations Yet'), findsOneWidget);
-    expect(find.text('Start Practice'), findsOneWidget);
-    await tester.tap(find.text('Start Practice'));
-    expect(tapped, isTrue);
-  });
-
-  testWidgets('CorrectionDetailSheet renders tip details',
-      (WidgetTester tester) async {
-    final correction = CorrectionData(
-      original: 'I goes',
-      better: 'I went',
-      reasonShort: 'Use past tense when describing completed actions.',
-    );
-
-    await tester.pumpWidget(
-      MaterialApp(
-        home: Scaffold(
-          body: CorrectionDetailSheet(correction: correction),
-        ),
-      ),
-    );
-
-    expect(find.text('Grammar & Speaking Tip'), findsOneWidget);
-    expect(find.text('"I goes"'), findsOneWidget);
-    expect(find.text('"I went"'), findsOneWidget);
-    expect(find.text('Use past tense when describing completed actions.'),
-        findsOneWidget);
-    expect(find.text('Got it!'), findsOneWidget);
   });
 
   test('Sticker Pop Light Theme has correct palette tokens and contrast', () {
@@ -1086,8 +1037,8 @@ void main() {
       if (path.startsWith('/api/debug/diagnostics/')) {
         return http.Response(jsonEncode({'ok': true, 'ms': 12.0, 'model': 'qwen', 'detail': 'ok', 'error': null}), 200);
       }
-      if (path == '/api/learning/topics') {
-        return http.Response(jsonEncode({'topics': [{'id': 't1', 'title': 'Monsoon', 'category': 'Nature', 'difficulty': 'beginner', 'starters': []}]}), 200);
+      if (path == '/api/characters/') {
+        return http.Response(jsonEncode([{'id': 'examiner_tariq', 'name': 'Examiner Tariq'}]), 200);
       }
       if (path.startsWith('/api/learning/vocabulary/u_diag') && request.method == 'POST') {
         return http.Response(jsonEncode({'id': 'v1', 'word_or_phrase': 'diagcheck'}), 200);

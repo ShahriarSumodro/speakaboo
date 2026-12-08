@@ -55,11 +55,11 @@ A fixed **daily lesson loop** of about 15 minutes, the same shape every day:
 | S2 | **Critical** | `POST /api/payment/refund` is unauthenticated. **Anyone can revoke anyone's paid pass.** | `routes/payment.py:376` |
 | S3 | **Critical** | The webhook accepts any JSON with no signature check. Once live, a forged webhook grants premium. | `routes/payment.py:306` |
 | S4 | High | `GET /entitlements/{user_id}` is readable by anyone (data leak). | `routes/payment.py:343` |
-| S5 | **High (money)** | The expensive AI routes have no auth and no per-user quota: `writing/evaluate-combined`, `speaking/evaluate`, `speaking/transcribe`, `listening/part-audio` (TTS), `conversation/start, turn, stream-turn, hint, summary`. A short script can spend the whole Groq budget. | `routes/writing_ielts.py:84`, `routes/conversation.py:340`, … |
+| S5 | **High (money)** | The expensive AI routes have no auth and no per-user quota: `writing/evaluate-combined`, `speaking/evaluate`, `speaking/transcribe`, `listening/part-audio` (TTS), `conversation/start, turn, stream-turn, hint, summary`. A short script can spend the whole Groq budget. | `routes/ielts_writing.py:84`, `routes/conversation.py:340`, … |
 | S6 | High | **Account = device ID.** Reinstalling the app or changing phones loses all progress and **paid passes**. There's no recovery, which will cause refunds, 1-star reviews and support load. It also allows unlimited new accounts, so referral rewards can be farmed. | `routes/auth.py`, `auth_storage.dart` |
 | S7 | Medium | `PAYMENT_SANDBOX_MODE` defaults to **true**. A production deploy that forgets the variable runs a fake gateway that approves payments. The default should be false in production, with startup failing loudly if it's misconfigured. | `config.py:269` |
 | S8 | Medium | Rate limits and conversation state are in memory and per process (KNOWN_ISSUES #8). They break with more than one worker. | `main.py:44` |
-| S9 | Medium | The device-token lifetime is 1 year with no revocation (ADR-002). Use shorter tokens with refresh tokens. | `engine/auth_token.py` |
+| S9 | Medium | The device-token lifetime is 1 year with no revocation (ADR-002). Use shorter tokens with refresh tokens. | `engine/account/auth_token.py` |
 | S10 | Low | `allow_headers=["*"]` with `allow_credentials=True`. Tighten it to the headers actually used. | `main.py:83-88` |
 
 ### Engineering health
@@ -99,7 +99,7 @@ A fixed **daily lesson loop** of about 15 minutes, the same shape every day:
 ## 4. The round table — where they disagreed and how it was resolved
 
 **1. "Delete Free Talk and the characters. It's an IELTS app." (T) vs "Characters are the brand and the emotional hook." (O)**
-→ **Resolved:** Keep characters, but each one gets a **job inside the learning loop**. Dr. Tariq is the examiner for mocks and band marking. Prof. Anika is the coach who runs the daily lesson. Kabir is the fluency friend for free talk, which is a reward after the daily lesson. No separate paid character unlocks at launch. The B (Builder) note: characters stay data-only (`backend/characters/*.json`).
+→ **Resolved:** Keep characters, but each one gets a **job inside the learning loop**. Dr. Tariq is the examiner for mocks and band marking. Prof. Anika is the coach who runs the daily lesson. Kabir is the fluency friend for free talk, which is a reward after the daily lesson. No separate paid character unlocks at launch. The B (Builder) note: characters stay data-only (`backend/content/characters/*.json`).
 
 **2. "Build Phase 7/8 (device, group chat, film clips) now. That's what makes it unique." (O) vs "No. Every dependency there is unresolved: hardware, licensing, cost." (B)**
 → **Resolved:** Freeze phases 7 and 8 until the product shows **D7 ≥ 20% and paying users**. Uniqueness at launch is the examiner-in-pocket.

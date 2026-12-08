@@ -14,7 +14,7 @@
    - Daily limits (Asia/Dhaka UTC+6): `FREE` = 10 min, `BASIC` (or active `plan` entitlement) = 30 min, `PREMIUM` = 120 min.
    - Locked characters allow a 120-second (2-minute) free trial before requiring unlock.
 4. **Gamification & SRS:**
-   - Streaks roll over at midnight `Asia/Dhaka` (UTC+6); 1-day miss can be saved by `streak_freeze_count`, otherwise `previous_streak` is saved for streak repair.
+   - Streaks roll over at midnight `Asia/Dhaka` (UTC+6); 1-day miss can be saved by `streak_freeze_count`, otherwise the streak restarts at 1.
    - Leitner SRS intervals: Box 1 = 1d, Box 2 = 3d, Box 3 = 7d, Box 4 = 14d, Box 5 = 30d.
 5. **Payments:**
    - Verification is idempotent on `payments.status == "completed"`.

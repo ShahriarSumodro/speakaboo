@@ -14,9 +14,9 @@ import time
 import wave
 from fastapi import APIRouter, Depends, HTTPException
 from backend.config import load_settings
-from backend.engine.auth_token import get_current_user_id
-from backend.engine.conversation import get_last_turns
-from backend.engine.correction import parse_turn_response
+from backend.engine.account.auth_token import get_current_user_id
+from backend.engine.talk.conversation import get_last_turns
+from backend.engine.talk.correction import parse_turn_response
 from backend.providers.base import Message, ProviderError
 from backend.routes.conversation import get_engine
 

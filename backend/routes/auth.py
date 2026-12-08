@@ -11,7 +11,7 @@ from pydantic import BaseModel, Field
 
 from backend.models.user import User, UserProfile, AgeBand, Plan
 from backend.repositories import get_repository
-from backend.engine.auth_token import (
+from backend.engine.account.auth_token import (
     create_device_token, get_current_user_id,
 )
 

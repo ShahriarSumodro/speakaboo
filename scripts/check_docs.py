@@ -4,7 +4,7 @@ check_docs.py — Verify that handoff documentation matches the actual codebase.
 Checks:
 1. Required handoff pack files exist (AGENTS.md, GEMINI.md, docs/*, docs/ai/*).
 2. All file paths referenced in docs/MODULE_MAP.md exist on disk.
-3. All HTTP endpoints called in app/lib/services/api_service.dart match a real
+3. All HTTP endpoints called in app/lib/core/api/*.dart (the ApiService) match a real
    @router.* endpoint in backend/routes/*.py.
 4. No swallowed errors (except: pass / catch (_) {}) in product code.
 """
@@ -61,7 +61,8 @@ def check_api_route_parity() -> list[str]:
             norm = re.sub(r"\{[^}]+\}", "{id}", prefix + m.group(1))
             be_paths.add(norm)
 
-    dart_text = (REPO_ROOT / "app" / "lib" / "services" / "api_service.dart").read_text(encoding="utf-8")
+    api_dir = REPO_ROOT / "app" / "lib" / "core" / "api"
+    dart_text = "\n".join(p.read_text(encoding="utf-8") for p in sorted(api_dir.glob("*.dart")))
     for m in re.finditer(r'Uri\.parse\(\s*["\']\$baseUrl([^"\']+)["\']', dart_text):
         path = m.group(1).split("?")[0]
         norm = re.sub(r"\$\{?[\w.]+\}?", "{id}", path)

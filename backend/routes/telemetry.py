@@ -6,10 +6,10 @@ from typing import Any, Dict, Optional
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
-from backend.engine.auth_token import get_current_user_id, verify_user_access
-from backend.engine.product_metrics import ALLOWED_EVENTS, clean_props, compute_metrics
-from backend.engine.telemetry import telemetry
-from backend.routes.studio import require_studio_owner
+from backend.engine.account.auth_token import get_current_user_id, verify_user_access
+from backend.engine.account.product_metrics import ALLOWED_EVENTS, clean_props, compute_metrics
+from backend.engine.account.telemetry import telemetry
+from backend.routes.owner import require_studio_owner
 from backend.repositories import get_repository
 from backend.repositories.sqlite_repo import BaseRepository
 

@@ -18,8 +18,8 @@ from backend.config import load_settings
 from backend.repositories import get_repository
 from backend.repositories.sqlite_repo import BaseRepository
 from backend.models.user import Entitlement
-from backend.engine.auth_token import get_current_user_id, resolve_target_user, verify_user_access
-from backend.routes.studio import require_studio_owner
+from backend.engine.account.auth_token import get_current_user_id, resolve_target_user, verify_user_access
+from backend.routes.owner import require_studio_owner
 from backend.providers.payment import (
     PASS_DURATION_DAYS,
     get_payment_gateway,

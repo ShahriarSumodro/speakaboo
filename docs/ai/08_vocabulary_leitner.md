@@ -1,4 +1,4 @@
-# Spec 08: Vocabulary & Spaced Repetition (`backend/engine/vocabulary.py`, `sqlite_repo.py`)
+# Spec 08: Vocabulary & Spaced Repetition (`backend/engine/progress/vocabulary.py`, `sqlite_repo.py`)
 
 ## Purpose
 Captures newly learned words and corrections into a per-user notebook scheduled with a 5-box Leitner spaced repetition system.

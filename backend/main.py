@@ -16,10 +16,10 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from backend.config import load_settings, validate_providers
-from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, studio, speaking_ielts, writing_ielts, listening_ielts, reading_ielts, book_ielts, exams, course, progress, group_chat, device
-from backend.engine.telemetry import telemetry
-from backend.engine.rubric_scoring import ScoringUnavailable
-from backend.engine.auth_token import assert_secret_configured
+from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, owner, ielts_speaking, ielts_writing, ielts_listening, ielts_reading, ielts_drills, exams, course, progress, group_chat, device
+from backend.engine.account.telemetry import telemetry
+from backend.engine.ielts.rubric_scoring import ScoringUnavailable
+from backend.engine.account.auth_token import assert_secret_configured
 
 # Ring buffer of last 30 HTTP requests for /api/debug/last_requests
 _last_requests: deque[dict] = deque(maxlen=30)
@@ -197,12 +197,12 @@ app.include_router(payment.router)
 app.include_router(privacy.router)
 app.include_router(debug.router)
 app.include_router(telemetry_routes.router)
-app.include_router(studio.router)
-app.include_router(speaking_ielts.router)
-app.include_router(writing_ielts.router)
-app.include_router(listening_ielts.router)
-app.include_router(reading_ielts.router)
-app.include_router(book_ielts.router)
+app.include_router(owner.router)
+app.include_router(ielts_speaking.router)
+app.include_router(ielts_writing.router)
+app.include_router(ielts_listening.router)
+app.include_router(ielts_reading.router)
+app.include_router(ielts_drills.router)
 app.include_router(exams.router)
 app.include_router(course.router)
 app.include_router(progress.router)

@@ -19,7 +19,6 @@ User stops mic -> ConversationProvider.stopRecordingAndSend()
 After each turn, `routes/conversation.py:_record_turn_metrics()` updates:
 - `daily_usage` (minutes + turns) and `character_trials` (if locked character)
 - `GamificationEngine.on_turn_completed()` (XP + Asia/Dhaka streak)
-- `MissionsEngine.track_speaking_time()` + `track_new_words()`
 - `VocabularyEngine.add_from_turn()`
 - `MistakeLog` (categorized via `categorize_error()`)
 

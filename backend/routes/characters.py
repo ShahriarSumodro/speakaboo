@@ -10,7 +10,7 @@ import logging
 from fastapi import APIRouter, HTTPException, Response
 from pydantic import BaseModel
 
-from backend.engine.characters import list_characters, load_character
+from backend.engine.talk.characters import list_characters, load_character
 from backend.providers.registry import get_ai_switchboard
 
 logger = logging.getLogger("speakaboo.routes.characters")

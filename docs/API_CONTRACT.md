@@ -1,6 +1,6 @@
 # Speakaboo — API Contract
 
-All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app/lib/services/api_service.dart`.
+All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by the app's `ApiService` (`app/lib/core/api/`, one `part` file per area).
 
 ## Health & Debug
 - `GET /health` — Server + provider health (`ok` / `degraded`)
@@ -24,17 +24,10 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 - `POST /api/conversation/stream-turn` — SSE streaming turn (`transcript`, `reply_start`, `audio_chunk`, `tts_error`, `error`, `turn_complete`)
 - `POST /api/conversation/hint` — Sentence starter, model answer, vocabulary hints
 - `POST /api/conversation/summary` — End-of-session coaching metrics & tomorrow hook
-- `POST /api/conversation/placement` — Spoken CEFR placement evaluation (A1-B2)
 - `GET /api/conversation/mistakes/{user_id}` — Top recurring mistake patterns
 
-## Learning, Gamification, Vocabulary, Shadowing (`/api/learning`)
+## Progress, Vocabulary, Shadowing, Referrals (`/api/learning`)
 - `GET /api/learning/progress/{user_id}` — XP, level, current/longest streak, freezes
-- `POST /api/learning/freeze/{user_id}` — Add streak freeze
-- `POST /api/learning/streak/repair` — Repair lost streak
-- `GET /api/learning/missions/{user_id}` — Daily missions
-- `POST /api/learning/missions/{user_id}/claim/{mission_id}` — Claim completed mission XP
-- `GET /api/learning/scenarios` / `GET /api/learning/scenarios/{scenario_id}` / `POST /api/learning/scenarios/{scenario_id}/complete/{user_id}`
-- `GET /api/learning/topics` / `GET /api/learning/topics/{topic_id}`
 - `GET /api/learning/shadowing` & `GET /api/learning/shadowing/scripts` — List scripts
 - `POST /api/learning/shadowing/evaluate` — Evaluate transcript + duration vs target script
 - `POST /api/learning/shadowing/evaluate-audio` — Transcribe recorded audio via STT & evaluate vs script
@@ -42,8 +35,6 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 - `GET /api/learning/vocabulary/{user_id}/due` — Due Leitner review cards
 - `POST /api/learning/vocabulary/{user_id}` — Add word/phrase
 - `POST /api/learning/vocabulary/{user_id}/review/{item_id}` — Submit review (`remembered: bool`)
-- `GET /api/learning/word-of-the-day` — Daily word with Bengali meaning
-- `GET /api/learning/weekly-recap/{user_id}` — 7-day recap
 - `GET /api/learning/referral/{user_id}` / `POST /api/learning/referral/claim`
 
 ## Usage (`/api/usage`)
@@ -69,7 +60,7 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 - `GET /api/reliability/checkpoint/{user_id}/{session_key}` — Load checkpoint for dropped-connection resume
 - `DELETE /api/reliability/checkpoint/{user_id}/{session_key}` — Clear checkpoint
 
-## Owner sign-in (`/api/studio`)
+## Owner sign-in (`/api/studio`, `backend/routes/owner.py`)
 - `POST /api/studio/login` — Owner login; the token unlocks payment review and metrics (`require_studio_owner`). Course content is edited as JSON in `backend/content/courses/`
 
 ## Course / IELTS journey (`/api/course`)
@@ -78,7 +69,7 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by `app
 - `POST /api/course/explain` — AI re-explanation (`simpler | example | why_wrong`), capped at 8/day per learner (auth)
 
 ## IELTS AI marking (v5 behaviour)
-- `POST /api/ielts-writing/evaluate`, `/evaluate-combined`, `POST /api/ielts-speaking/evaluate` — Rubric-based AI marking (`engine/rubric_scoring.py`). If the AI marker is unavailable the API returns **503** `{"code": "scoring_unavailable"}`; it never returns a made-up band.
+- `POST /api/ielts-writing/evaluate`, `/evaluate-combined`, `POST /api/ielts-speaking/evaluate` — Rubric-based AI marking (`engine/ielts/rubric_scoring.py`). If the AI marker is unavailable the API returns **503** `{"code": "scoring_unavailable"}`; it never returns a made-up band.
 - `POST /api/ielts-speaking/transcribe` — Multipart audio → real STT transcript + duration
 - `POST /api/ielts-listening/part-audio` — Returns `audio/wav` for one part (built once, cached on disk; Mock mode plays once)
 

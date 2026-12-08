@@ -1,4 +1,4 @@
-# Spec 05: Auth & Tokens (`backend/engine/auth_token.py`, `backend/routes/auth.py`)
+# Spec 05: Auth & Tokens (`backend/engine/account/auth_token.py`, `backend/routes/auth.py`)
 
 ## Purpose
 Device-based authentication using HMAC-SHA256 signed JWT-like bearer tokens and salted SHA-256 parent PIN hashing.

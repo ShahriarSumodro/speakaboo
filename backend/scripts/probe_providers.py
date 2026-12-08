@@ -24,7 +24,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
 from backend.config import load_settings  # noqa: E402
-from backend.engine.characters import load_character, build_system_prompt  # noqa: E402
+from backend.engine.talk.characters import load_character, build_system_prompt  # noqa: E402
 
 GROQ_BASE = "https://api.groq.com/openai/v1"
 VOICES = ("autumn", "diana", "hannah", "austin", "daniel", "troy")

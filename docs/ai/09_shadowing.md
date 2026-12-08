@@ -1,4 +1,4 @@
-# Spec 09: Shadowing Scoring (`backend/engine/shadowing.py`)
+# Spec 09: Shadowing Scoring (`backend/engine/talk/shadowing.py`)
 
 ## Purpose
 Evaluates learner shadowing attempts against curated practice scripts.
