@@ -156,3 +156,19 @@ def test_answering_a_whole_class_moves_the_learner_to_the_next_day(client: TestC
     journey = client.get(f"/api/course/{JOURNEY}/journey", headers=headers).json()
     assert journey["done_count"] == 1 and journey["next_day"] == 2
     assert journey["days"][0]["notebook"] is not None
+
+
+def test_a_later_day_cannot_be_opened_or_answered_before_the_earlier_ones(client: TestClient):
+    _, headers = _learner(client)
+    overview = client.get(f"/api/course/{JOURNEY}/journey", headers=headers).json()
+    assert [d["upcoming"] for d in overview["days"]][:3] == [False, True, True]
+    res = client.get(f"/api/course/{JOURNEY}/topics/day-04-listening-paraphrase", headers=headers)
+    assert res.status_code == 403
+    assert res.json()["detail"]["code"] == "finish_previous" and res.json()["detail"]["open_day"] == 1
+    sneaky = client.post(
+        "/api/course/answer",
+        headers=headers,
+        json={"course_id": JOURNEY, "topic_id": "day-04-listening-paraphrase", "group_id": "x", "variant_id": "y", "answer": "z"},
+    )
+    assert sneaky.status_code in (403, 404)
+    assert client.get(f"/api/course/{JOURNEY}/topics/day-01-how-ielts-works", headers=headers).status_code == 200

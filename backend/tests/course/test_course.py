@@ -117,7 +117,20 @@ def test_class_hides_answers(client):
     assert client.get(f"/api/course/{COURSE}/topics/nope").status_code == 404
 
 
+def _finish_days_before(client, auth, last_day: int):
+    """Classes are taken in order, so a learner must finish the earlier days before Day `last_day`."""
+    days = client.get(f"/api/course/{COURSE}/journey", headers=auth).json()["days"]
+    for d in (x for x in days if x["day"] < last_day):
+        topic = client.get(f"/api/course/{COURSE}/topics/{d['topic_id']}", headers=auth).json()
+        for q in topic["questions"]:
+            client.post("/api/course/answer", headers=auth, json={
+                "course_id": COURSE, "topic_id": d["topic_id"], "group_id": q["group_id"],
+                "variant_id": q["variant"]["id"], "answer": (q["variant"]["options"] or ["x"])[0], "style": topic["style"],
+            })
+
+
 def test_answer_flow_records_progress_and_rotates_variants(client, auth):
+    _finish_days_before(client, auth, 10)
     first = client.get(f"/api/course/{COURSE}/topics/{DAY10}", headers=auth).json()
     q = first["questions"][0]
     res = client.post("/api/course/answer", headers=auth, json={

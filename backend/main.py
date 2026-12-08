@@ -227,8 +227,11 @@ class _SpaFiles(StaticFiles):
         try:
             return await super().get_response(path, scope)
         except StarletteHTTPException as exc:
-            if exc.status_code == 404 and not path.replace("\\", "/").startswith("api/"):
+            is_api = path.replace("\\", "/").startswith("api/")
+            if exc.status_code == 404 and not is_api:
                 return await super().get_response("index.html", scope)
+            if is_api and exc.status_code == 405:
+                raise StarletteHTTPException(status_code=404) from exc  # an unknown API route, whatever the method
             raise
 
 

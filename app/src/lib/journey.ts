@@ -30,3 +30,38 @@ export function daysUntil(examDate: string): number | null {
   const days = Math.round((t - today) / 86400000);
   return days < 0 ? null : days;
 }
+
+/** How a day looks on the path. Classes are taken in order, so most future days are "upcoming" (not openable yet). */
+export type DayState = 'done' | 'current' | 'upcoming' | 'pass' | 'soon';
+export interface PathDay {
+  day: number;
+  state: DayState;
+  title: string;
+  minutes: number;
+  topicId: string | null;
+  kind: JourneyDay['kind'] | null;
+  skill: string;
+}
+
+export function dayState(d: JourneyDay | undefined, j: Pick<Journey, 'next_day'>): DayState {
+  if (!d) return 'soon'; // not written yet
+  if (d.done) return 'done';
+  if (d.upcoming) return 'upcoming';
+  if (d.locked) return 'pass';
+  return d.day === j.next_day ? 'current' : 'upcoming';
+}
+
+/** All days of the book, written or not, in order, with the state each one shows. */
+export function pathDays(j: Journey): PathDay[] {
+  return Array.from({ length: j.total_days }, (_, i) => {
+    const n = i + 1;
+    const d = dayOf(j, n);
+    return { day: n, state: dayState(d, j), title: d?.title ?? '', minutes: d?.minutes ?? 0, topicId: d?.topic_id ?? null, kind: d?.kind ?? null, skill: d?.skill ?? '' };
+  });
+}
+
+export function tapMessage(p: PathDay, j: Pick<Journey, 'next_day'>): string {
+  if (p.state === 'soon') return `Day ${p.day} is still being written.`;
+  if (p.state === 'upcoming') return j.next_day && j.next_day < p.day ? `Finish Day ${j.next_day} first. Classes open in order.` : 'Finish the earlier class first.';
+  return '';
+}

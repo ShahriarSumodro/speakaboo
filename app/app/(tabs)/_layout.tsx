@@ -68,13 +68,14 @@ export default function TabsLayout() {
   const { isWide } = useLayout();
   const path = usePathname();
   const { c } = useTheme();
+  const insets = useSafeAreaInsets();
   if (status === 'loading') return <Loading />;
   if (status === 'signedOut') return <Redirect href="/welcome" />;
   if (profile && !profile.onboarding_completed && !onboardingSkipped()) return <Redirect href="/onboarding" />;
   return (
     <View style={{ flex: 1, flexDirection: isWide ? 'row' : 'column', backgroundColor: c.bg }}>
       {isWide ? <Sidebar path={path} /> : null}
-      <View style={{ flex: 1 }}>
+      <View style={{ flex: 1, paddingTop: isWide ? 0 : insets.top }}>
         <Slot />
       </View>
       {isWide ? null : <BottomBar path={path} />}

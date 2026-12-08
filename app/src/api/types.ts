@@ -103,6 +103,7 @@ export interface JourneyDay {
   chapter_title: string;
   done: boolean;
   locked: boolean;
+  upcoming: boolean;
   notebook: { rule: string; rule_bn: string } | null;
 }
 export interface Journey {

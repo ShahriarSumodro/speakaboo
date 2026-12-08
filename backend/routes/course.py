@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
 
 from backend.engine.course import adaptive
 from backend.engine.account.ai_quota import has_active_pass
-from backend.engine.course.journey import build_journey_overview, day_locked
+from backend.engine.course.journey import build_journey_overview, day_locked, day_upcoming, first_open_day
 from backend.engine.account.auth_token import get_current_user_id, get_optional_user_id
 from backend.engine.course.course_store import AUTO_GRADED, CourseStore, Topic, get_course_store, grade_variant
 from backend.providers.base import Message, ProviderError
@@ -85,12 +85,30 @@ async def get_journey(course_id: str, user_id: Optional[str] = Depends(get_optio
     return build_journey_overview(course, store.journey_days(course_id), answers, has_pass)
 
 
+async def _require_earlier_days_done(course_id: str, topic: Topic, user_id: Optional[str]) -> None:
+    """Journey classes are taken in order: opening or answering a later day before the earlier ones is refused."""
+    if not user_id or topic.day is None:
+        return
+    answers = await (await get_repository()).get_course_answers(user_id, course_id)
+    open_day = first_open_day(_store().journey_days(course_id), answers)
+    if day_upcoming(topic, open_day):
+        raise HTTPException(
+            status_code=403,
+            detail={
+                "code": "finish_previous",
+                "message": f"Finish Day {open_day} first. Classes are taken in order, like the pages of a book.",
+                "open_day": open_day,
+            },
+        )
+
+
 @router.get("/{course_id}/topics/{topic_id}")
 async def get_topic(course_id: str, topic_id: str, user_id: Optional[str] = Depends(get_optional_user_id)):
     topic = _topic_or_404(course_id, topic_id)
     course = _store().get_course(course_id)
     if course is not None and course.journey is not None and topic.day is not None:
         has_pass = await has_active_pass(user_id) if user_id else False
+        await _require_earlier_days_done(course_id, topic, user_id)
         if day_locked(course, topic, has_pass):
             raise HTTPException(
                 status_code=402,
@@ -166,6 +184,7 @@ async def submit_answer(req: AnswerRequest, user_id: Optional[str] = Depends(get
     variant = next((v for v in group.variants if v.id == req.variant_id), None)
     if variant is None:
         raise HTTPException(status_code=404, detail=f"Variant '{req.variant_id}' not found")
+    await _require_earlier_days_done(req.course_id, topic, user_id)
 
     correct = grade_variant(group.type, variant, req.answer)
     attempt_no = 1

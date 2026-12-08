@@ -100,10 +100,10 @@ def test_referral_pays_only_after_three_lessons_and_cannot_be_farmed(client):
 
     topics = CourseStore().topics_of(COURSE)
     for t in topics[:3]:
-        g = next(g for g in t.question_groups if g.type in ("mcq", "tfng", "fill"))
-        client.post("/api/course/answer", headers=new_h, json={
-            "course_id": COURSE, "topic_id": t.id, "group_id": g.id, "variant_id": g.variants[0].id, "answer": "x",
-        })
+        for g in (g for g in t.question_groups if g.type in ("mcq", "tfng", "fill")):  # classes are taken in order
+            client.post("/api/course/answer", headers=new_h, json={
+                "course_id": COURSE, "topic_id": t.id, "group_id": g.id, "variant_id": g.variants[0].id, "answer": "x",
+            })
         mid = client.get(f"/api/learning/referral/{ref_id}", headers=ref_h).json()
         if t is not topics[2]:
             assert mid["referral_count"] == 0  # not yet: fewer than 3 lessons

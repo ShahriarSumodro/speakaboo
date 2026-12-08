@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Pressable, ScrollView, Switch, View } from 'react-native';
 import { Stack as RouterStack, useLocalSearchParams, useRouter } from 'expo-router';
 import { Feather } from '@expo/vector-icons';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { api, ApiError, JOURNEY_COURSE_ID, TopicContent } from '../../src/api';
 import { useAuth } from '../../src/auth';
 import { useAsync } from '../../src/lib/useAsync';
@@ -35,6 +36,10 @@ export default function ClassPage() {
   const { data, error, loading, reload } = useAsync(() => api.classContent(JOURNEY_COURSE_ID, topicId), [topicId]);
   const [step, setStep] = useState(0);
   const [correct, setCorrect] = useState<Record<string, boolean>>({});
+  const [qi, setQi] = useState(0);
+  const [styleIdx, setStyleIdx] = useState(0);
+  const [page, setPage] = useState(0);
+  const insets = useSafeAreaInsets();
 
   const steps = useMemo<StepKey[]>(() => {
     if (!data) return [];
@@ -45,9 +50,12 @@ export default function ClassPage() {
   if (loading) return <Loading label="Opening your class…" />;
   if (error) {
     const locked = error instanceof ApiError && error.status === 402;
+    const early = error instanceof ApiError && error.code === 'finish_previous';
     return (
       <View style={{ flex: 1, backgroundColor: c.bg, padding: space.lg }}>
-        {locked ? (
+        {early ? (
+          <Empty icon="lock" title="Not yet" message={error.message} action="Back to the journey" onAction={() => router.replace('/journey')} />
+        ) : locked ? (
           <Empty icon="lock" title="This class is part of the IELTS Pass" message="Part 1 (Days 1 to 14) is free. The pass unlocks the whole journey." action="See the IELTS Pass" onAction={() => router.replace('/paywall')} />
         ) : (
           <ErrorView error={error} onRetry={reload} />
@@ -58,6 +66,17 @@ export default function ClassPage() {
   if (!data) return null;
 
   const key = steps[step];
+  const lessonPages = (data.explanations.length ? data.explanations[styleIdx % data.explanations.length].blocks : data.blocks).length;
+  const forward = () => {
+    stopSpeaking();
+    if (key === 'lesson' && page < lessonPages - 1) setPage(page + 1);
+    else setStep(step + 1);
+  };
+  const back = () => {
+    stopSpeaking();
+    if (key === 'lesson' && page > 0) setPage(page - 1);
+    else if (step > 0) setStep(step - 1);
+  };
   const last = step === steps.length - 1;
   const answered = Object.keys(correct).length;
 
@@ -68,16 +87,24 @@ export default function ClassPage() {
       </View>
       {key === 'welcome' && <Welcome data={data} />}
       {key === 'warmup' && <Warmup data={data} />}
-      {key === 'lesson' && <Lesson data={data} />}
+      {key === 'lesson' && <Lesson data={data} idx={styleIdx} setIdx={setStyleIdx} page={page} setPage={setPage} />}
       {key === 'example' && <Example data={data} />}
       {key === 'guided' && <Guided data={data} />}
       {key === 'words' && <Words data={data} />}
       {key === 'practice' && (
         <Stack gap={16}>
-          <Txt soft>Answered {answered} of {data.questions.length}. Each answer is marked straight away.</Txt>
-          {data.questions.map((q, i) => (
-            <QuestionCard key={q.group_id} q={q} index={i} courseId={JOURNEY_COURSE_ID} topicId={topicId} style={data.style} onAnswered={(g, ok) => setCorrect((m) => ({ ...m, [g]: ok }))} />
-          ))}
+          <Row style={{ justifyContent: 'space-between' }}>
+            <Txt soft>Question {Math.min(qi + 1, data.questions.length)} of {data.questions.length}</Txt>
+            <Row gap={5}>
+              {data.questions.map((q, i) => (
+                <View key={q.group_id} style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: q.group_id in correct ? (correct[q.group_id] ? c.success : c.accent) : i === qi ? c.primary : c.line }} />
+              ))}
+            </Row>
+          </Row>
+          <QuestionCard key={data.questions[qi].group_id} q={data.questions[qi]} index={qi} courseId={JOURNEY_COURSE_ID} topicId={topicId} style={data.style} onAnswered={(g, ok) => setCorrect((m) => ({ ...m, [g]: ok }))} />
+          {data.questions[qi].group_id in correct && qi < data.questions.length - 1 ? (
+            <Button label="Next question" icon="arrow-right" onPress={() => setQi(qi + 1)} />
+          ) : null}
         </Stack>
       )}
       {key === 'produce' && <Produce data={data} />}
@@ -105,16 +132,16 @@ export default function ClassPage() {
         </View>
       )}
       <View style={{ flex: 1 }}>
-        <ScrollView contentContainerStyle={{ padding: isWide ? space.xxl : space.lg, paddingBottom: 140, maxWidth: 820, width: '100%', alignSelf: 'center' }} keyboardShouldPersistTaps="handled">
+        <ScrollView contentContainerStyle={{ padding: isWide ? space.xxl : space.lg, paddingBottom: 150 + insets.bottom, maxWidth: 820, width: '100%', alignSelf: 'center' }} keyboardShouldPersistTaps="handled">
           {body}
         </ScrollView>
-        <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, backgroundColor: c.bg, borderTopWidth: 1, borderTopColor: c.line, padding: space.md, alignItems: 'center' }}>
+        <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, backgroundColor: c.bg, borderTopWidth: 1, borderTopColor: c.line, padding: space.md, paddingBottom: space.md + insets.bottom, alignItems: 'center' }}>
           <Row style={{ width: '100%', maxWidth: 820, justifyContent: 'space-between' }}>
-            <Button label="Back" variant="secondary" disabled={step === 0} icon="arrow-left" onPress={() => { stopSpeaking(); setStep(step - 1); }} />
+            <Button label="Back" variant="secondary" disabled={step === 0 && page === 0} icon="arrow-left" onPress={back} />
             {last ? (
               <Button label="Finish class" icon="check" onPress={() => router.replace('/journey')} />
             ) : (
-              <Button label="Next" icon="arrow-right" onPress={() => { stopSpeaking(); setStep(step + 1); }} />
+              <Button label="Next" icon="arrow-right" onPress={forward} />
             )}
           </Row>
         </View>
@@ -172,14 +199,14 @@ function Warmup({ data }: { data: TopicContent }) {
 
 const kindTone: Record<string, 'primary' | 'accent' | 'danger' | 'success' | 'muted'> = { rule: 'primary', example: 'success', mistake: 'danger', tip: 'accent' };
 
-function Lesson({ data }: { data: TopicContent }) {
+function Lesson({ data, idx, setIdx, page, setPage }: { data: TopicContent; idx: number; setIdx: (n: number) => void; page: number; setPage: (n: number) => void }) {
   const { c } = useTheme();
   const { profile } = useAuth();
-  const [idx, setIdx] = useState(0);
   const [bn, setBn] = useState(profile?.bangla_help_enabled ?? true);
   const [reading, setReading] = useState(false);
   const styles = data.explanations.length ? data.explanations : [{ style: 'rule' as const, title: data.topic.title, blocks: data.blocks }];
   const cur = styles[idx % styles.length];
+  const b = cur.blocks[Math.min(page, cur.blocks.length - 1)];
 
   const read = async () => {
     if (reading) {
@@ -188,38 +215,41 @@ function Lesson({ data }: { data: TopicContent }) {
       return;
     }
     setReading(true);
-    await speak([cur.title, ...cur.blocks.map((b) => `${b.title}. ${speakable(b.body_md)}`)].join('. '), { rate: 0.9 });
+    await speak(`${b.title ? b.title + '. ' : ''}${speakable(b.body_md)}`, { rate: 0.9 });
     setReading(false);
+  };
+  const another = () => {
+    stopSpeaking();
+    setReading(false);
+    setPage(0);
+    setIdx((idx + 1) % styles.length);
   };
 
   return (
-    <Stack gap={16}>
-      {styles.length > 1 ? (
-        <Stack gap={8}>
-          <Txt v="small" soft>Choose how you want it explained. If one way does not click, try another.</Txt>
-          <Row gap={8} wrap>
-            {styles.map((s, i) => (
-              <Chip key={s.style} label={styleLabel(s.style)} selected={i === idx} onPress={() => { stopSpeaking(); setReading(false); setIdx(i); }} icon={s.style === 'scenario' ? 'users' : s.style === 'contrast' ? 'columns' : 'list'} />
-            ))}
-          </Row>
-        </Stack>
-      ) : null}
-      <Row gap={12} wrap style={{ justifyContent: 'space-between' }}>
-        <Button label={reading ? 'Stop reading' : 'Listen to this lesson'} icon={reading ? 'square' : 'volume-2'} variant="secondary" size="sm" onPress={read} />
+    <Stack gap={14}>
+      <Txt v="h1">{cur.title}</Txt>
+      <Row gap={6}>
+        {cur.blocks.map((blk, i) => (
+          <View key={blk.id} style={{ flex: 1, height: 5, borderRadius: 3, backgroundColor: i <= page ? c.primary : c.line }} />
+        ))}
+      </Row>
+      <Row gap={4} wrap style={{ justifyContent: 'space-between' }}>
+        <Row gap={2}>
+          <Button label={reading ? 'Stop' : 'Listen'} icon={reading ? 'square' : 'volume-2'} variant="ghost" size="sm" onPress={read} />
+          {styles.length > 1 ? <Button label="Another way" icon="refresh-cw" variant="ghost" size="sm" onPress={another} /> : null}
+        </Row>
         <Row gap={8}>
           <Txt v="small" soft>Bangla</Txt>
           <Switch value={bn} onValueChange={setBn} trackColor={{ true: c.primary, false: c.line }} thumbColor="#FFFFFF" {...({ activeThumbColor: '#FFFFFF' } as any)} />
         </Row>
       </Row>
-      <Txt v="h1">{cur.title}</Txt>
-      {cur.blocks.map((b) => (
-        <Card key={b.id} style={{ gap: 8, borderLeftWidth: 4, borderLeftColor: b.kind === 'mistake' ? c.danger : b.kind === 'tip' ? c.accent : b.kind === 'example' ? c.success : c.primary }}>
-          <Badge label={b.kind.toUpperCase()} tone={kindTone[b.kind] ?? 'muted'} />
-          {b.title ? <Txt v="title">{b.title}</Txt> : null}
-          <Markdown text={b.body_md} />
-          {bn && b.body_bn ? <Txt soft style={{ lineHeight: 24 }}>{b.body_bn}</Txt> : null}
-        </Card>
-      ))}
+      <Card style={{ gap: 12, padding: space.xl, borderLeftWidth: 4, borderLeftColor: b.kind === 'mistake' ? c.danger : b.kind === 'tip' ? c.accent : b.kind === 'example' ? c.success : c.primary }}>
+        <Badge label={b.kind.toUpperCase()} tone={kindTone[b.kind] ?? 'muted'} />
+        {b.title ? <Txt v="h2">{b.title}</Txt> : null}
+        <Markdown text={b.body_md} />
+        {bn && b.body_bn ? <Txt soft style={{ lineHeight: 24 }}>{b.body_bn}</Txt> : null}
+      </Card>
+      <Txt v="small" faint>Explained as: {styleLabel(cur.style)}. If it does not click, tap Another way.</Txt>
     </Stack>
   );
 }

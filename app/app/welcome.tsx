@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ScrollView, View } from 'react-native';
 import { useRouter } from 'expo-router';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useAuth } from '../src/auth';
 import { Button, Card, ErrorView, IconTile, Row, Stack, Txt } from '../src/ui';
@@ -16,6 +17,7 @@ const points = [
 export default function Welcome() {
   const { c } = useTheme();
   const { isWide } = useLayout();
+  const insets = useSafeAreaInsets();
   const router = useRouter();
   const { continueAsGuest } = useAuth();
   const [busy, setBusy] = useState(false);
@@ -36,7 +38,7 @@ export default function Welcome() {
 
   return (
     <ScrollView style={{ flex: 1, backgroundColor: c.bg }} contentContainerStyle={{ flexGrow: 1 }}>
-      <View style={{ width: '100%', maxWidth: 1120, alignSelf: 'center', padding: isWide ? space.xxl : space.lg, gap: isWide ? 56 : 32 }}>
+      <View style={{ width: '100%', maxWidth: 1120, alignSelf: 'center', padding: isWide ? space.xxl : space.lg, paddingTop: (isWide ? space.xxl : space.lg) + insets.top, paddingBottom: (isWide ? space.xxl : space.lg) + insets.bottom, gap: isWide ? 56 : 32 }}>
         <Row style={{ justifyContent: 'space-between' }}>
           <Wordmark />
           <Button label="Log in" variant="ghost" size="sm" onPress={() => router.push('/login')} />

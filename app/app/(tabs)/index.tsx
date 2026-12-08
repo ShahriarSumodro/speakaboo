@@ -6,7 +6,8 @@ import { useAuth } from '../../src/auth';
 import { api, JOURNEY_COURSE_ID } from '../../src/api';
 import { useAsync } from '../../src/lib/useAsync';
 import { chapterOfDay, daysUntil, nextClass, partOfDay, skillIcon } from '../../src/lib/journey';
-import { Badge, Button, Card, ErrorView, Icon, ListRow, Loading, ProgressBar, Row, Screen, SectionTitle, Stack, Txt } from '../../src/ui';
+import { TrackCard } from '../../src/features/TrackCard';
+import { Badge, Button, ErrorView, ListRow, Loading, ProgressBar, Row, Screen, Txt } from '../../src/ui';
 import { radius, space, useLayout, useTheme } from '../../src/theme';
 
 function greeting(name: string) {
@@ -88,33 +89,25 @@ export default function Today() {
       ) : journey.error && !j ? (
         <ErrorView error={journey.error} onRetry={journey.reload} />
       ) : j ? (
-        <LinearGradient colors={[c.heroFrom, c.heroTo]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ borderRadius: radius.xl, padding: isWide ? 32 : 22, gap: 16, boxShadow: '0 20px 48px rgba(43,35,128,0.30)' } as any}>
-          <Row style={{ justifyContent: 'space-between' }}>
+        <>
+          <LinearGradient colors={[c.heroFrom, c.heroTo]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ borderRadius: radius.xl, padding: isWide ? 32 : 22, gap: 14, boxShadow: '0 20px 48px rgba(43,35,128,0.30)' } as any}>
             <Txt v="label" color="rgba(255,255,255,0.72)">{eyebrow}</Txt>
-            <Txt v="small" color="rgba(255,255,255,0.8)" style={{ fontFamily: 'Inter_600SemiBold' }}>{j.done_count}/{j.total_days}</Txt>
-          </Row>
-          <ProgressBar value={j.done_count / j.total_days} tone="light" height={6} />
-          <Txt v="h1" color="#FFFFFF" style={{ fontSize: isWide ? 32 : 26, lineHeight: isWide ? 38 : 32 }}>{headline}</Txt>
-          {detail ? <Txt color="rgba(255,255,255,0.82)" style={{ lineHeight: 22 }}>{detail}</Txt> : null}
-          <Row wrap gap={10}>
-            <View style={{ alignSelf: 'flex-start' }}>
+            <Txt v="h1" color="#FFFFFF" style={{ fontSize: isWide ? 32 : 26, lineHeight: isWide ? 38 : 32 }}>{headline}</Txt>
+            {detail ? <Txt color="rgba(255,255,255,0.82)" style={{ lineHeight: 22 }}>{detail}</Txt> : null}
+            <View style={{ alignSelf: 'flex-start', marginTop: 4 }}>
               <Button label={cta} variant="accent" size="lg" icon="arrow-right" onPress={go} />
             </View>
-            <Button label="Whole journey" variant="onDark" size="lg" icon="map" onPress={() => router.navigate('/journey')} />
-          </Row>
-        </LinearGradient>
+          </LinearGradient>
+          <TrackCard j={j} onPress={() => router.navigate('/journey')} />
+        </>
       ) : null}
 
-      <View style={{ flexDirection: isWide ? 'row' : 'column', gap: space.lg }}>
-        <View style={{ flex: 1, gap: space.md }}>
-          <SectionTitle title="Keep it sharp" />
-          <ListRow icon="layers" tone="accent" title="Words to review" subtitle={(due.data?.length ?? 0) > 0 ? `${due.data!.length} saved word${due.data!.length === 1 ? '' : 's'} due today` : 'Nothing due. Your memory is up to date.'} onPress={() => router.push('/practice/words')} />
-          <ListRow icon="bookmark" title="My notebook" subtitle="One card for every class you finish" onPress={() => router.push('/notebook')} />
+      <View style={{ flexDirection: isWide ? 'row' : 'column', gap: space.md }}>
+        <View style={{ flex: 1 }}>
+          <ListRow icon="layers" tone="accent" title="Words to review" subtitle={(due.data?.length ?? 0) > 0 ? `${due.data!.length} due today` : 'All caught up'} onPress={() => router.push('/practice/words')} />
         </View>
-        <View style={{ flex: 1, gap: space.md }}>
-          <SectionTitle title="Practice a skill" action="All practice" onAction={() => router.navigate('/practice')} />
-          <ListRow icon="mic" title="Speaking" subtitle="Parts 1 to 3 with a band estimate" onPress={() => router.push('/practice/speaking')} />
-          <ListRow icon="edit-3" title="Writing" subtitle="Task 1 and Task 2, marked line by line" onPress={() => router.push('/practice/writing')} />
+        <View style={{ flex: 1 }}>
+          <ListRow icon="bookmark" title="My notebook" subtitle="A card for every class you finish" onPress={() => router.push('/notebook')} />
         </View>
       </View>
     </Screen>

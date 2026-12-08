@@ -78,8 +78,8 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by the 
 
 
 ## v6 additions
-- `GET /api/course/{course_id}/journey` (optional auth) — journey courses only: Parts/Chapters outline (all 90 days), written days with `done` / `locked`, `done_count`, `next_day`, `next_topic_id`, and the learner's notebook cards. Client: `ApiService.getJourney`
-- `GET /api/course/{course_id}/topics/{topic_id}` also returns `day`, `kind` (lesson | mixed | checkpoint) and `class_plan` (warm-up, worked example, guided steps, flashcards, produce task, notebook card, hook) for journey classes; listening variants carry `audio_script`. Journey days past `free_days` return **402** `{"detail": {"code": "pass_required", "message": ...}}` without an active IELTS Pass
+- `GET /api/course/{course_id}/journey` (optional auth) — journey courses only: Parts/Chapters outline (all 90 days), written days with `done` / `locked` / `upcoming` (an earlier class is not finished yet), `done_count`, `next_day`, `next_topic_id`, and the learner's notebook cards. Client: `ApiService.getJourney`
+- `GET /api/course/{course_id}/topics/{topic_id}` also returns `day`, `kind` (lesson | mixed | checkpoint) and `class_plan` (warm-up, worked example, guided steps, flashcards, produce task, notebook card, hook) for journey classes; listening variants carry `audio_script`. Journey days past `free_days` return **402** `{"detail": {"code": "pass_required", "message": ...}}` without an active IELTS Pass. Classes are taken in order: opening a day (or `POST /api/course/answer` for it) before every earlier written day is done returns **403** `{"detail": {"code": "finish_previous", "open_day": N, "message": ...}}`
 - `GET /api/progress/band-trend` (auth) — Speaking/Writing band estimates over time
 - `POST /api/reliability/events` (auth) — product events (allow-listed names only)
 - `GET /api/reliability/metrics` (studio owner) — D1/D7 retention and event counts

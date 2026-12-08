@@ -33,7 +33,7 @@ export default function Onboarding() {
   };
 
   return (
-    <Screen maxWidth={560}>
+    <Screen maxWidth={560} safeTop>
       <Stack gap={6}>
         <Txt v="label" color={c.primaryText}>Welcome</Txt>
         <Txt v="h1">Let's set your goal</Txt>

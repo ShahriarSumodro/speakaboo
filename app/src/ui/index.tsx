@@ -14,6 +14,7 @@ import {
   ViewStyle,
 } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Feather } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import { fonts, radius, shadow, space, useLayout, useTheme } from '../theme';
@@ -69,27 +70,34 @@ export function Screen({
   maxWidth = 880,
   padded = true,
   style,
+  safeTop = false,
+  scrollRef,
 }: {
   children: React.ReactNode;
   scroll?: boolean;
   maxWidth?: number;
   padded?: boolean;
   style?: StyleProp<ViewStyle>;
+  /** Keep content below the phone's status bar / notch (for screens without a navigation header). */
+  safeTop?: boolean;
+  scrollRef?: React.Ref<any>;
 }) {
   const { c } = useTheme();
   const { isWide } = useLayout();
+  const insets = useSafeAreaInsets();
   const inner: ViewStyle = {
     width: '100%',
     maxWidth,
     alignSelf: 'center',
     paddingHorizontal: padded ? (isWide ? space.xxl : space.lg) : 0,
-    paddingTop: isWide ? space.xxl : space.lg,
+    paddingTop: (isWide ? space.xxl : space.lg) + (safeTop ? insets.top : 0),
     paddingBottom: space.huge,
     gap: space.lg,
   };
   if (!scroll) return <View style={[{ flex: 1, backgroundColor: c.bg }, inner, style]}>{children}</View>;
   return (
     <ScrollView
+      ref={scrollRef}
       style={{ flex: 1, backgroundColor: c.bg }}
       contentContainerStyle={[inner, style]}
       keyboardShouldPersistTaps="handled"
