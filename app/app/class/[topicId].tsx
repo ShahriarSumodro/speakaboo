@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, Switch, View } from 'react-native';
 import { Stack as RouterStack, useLocalSearchParams, useRouter } from 'expo-router';
 import { Feather } from '@expo/vector-icons';
@@ -37,8 +37,10 @@ export default function ClassPage() {
   const [step, setStep] = useState(0);
   const [correct, setCorrect] = useState<Record<string, boolean>>({});
   const [qi, setQi] = useState(0);
+  const scroller = useRef<{ scrollTo: (o: { y: number; animated: boolean }) => void } | null>(null);
   const [styleIdx, setStyleIdx] = useState(0);
   const [page, setPage] = useState(0);
+  useEffect(() => { scroller.current?.scrollTo({ y: 0, animated: false }); }, [qi, step, page]);
   const insets = useSafeAreaInsets();
 
   const steps = useMemo<StepKey[]>(() => {
@@ -68,15 +70,20 @@ export default function ClassPage() {
   const key = steps[step];
   const lessonPages = (data.explanations.length ? data.explanations[styleIdx % data.explanations.length].blocks : data.blocks).length;
   const answeredNow = Object.keys(correct).length;
-  const mustAnswer = key === 'practice' && answeredNow < data.questions.length;
+  const curQ = data.questions[Math.min(qi, data.questions.length - 1)];
+  const lastQ = qi >= data.questions.length - 1;
+  // Practice is one question at a time; the single bottom button moves on once the current one is answered.
+  const mustAnswer = key === 'practice' && !!curQ && !(curQ.group_id in correct);
   const forward = () => {
     stopSpeaking();
-    if (key === 'lesson' && page < lessonPages - 1) setPage(page + 1);
+    if (key === 'practice' && !lastQ) setQi(qi + 1);
+    else if (key === 'lesson' && page < lessonPages - 1) setPage(page + 1);
     else setStep(step + 1);
   };
   const back = () => {
     stopSpeaking();
-    if (key === 'lesson' && page > 0) setPage(page - 1);
+    if (key === 'practice' && qi > 0) setQi(qi - 1);
+    else if (key === 'lesson' && page > 0) setPage(page - 1);
     else if (step > 0) setStep(step - 1);
   };
   const last = step === steps.length - 1;
@@ -104,9 +111,6 @@ export default function ClassPage() {
             </Row>
           </Row>
           <QuestionCard key={data.questions[qi].group_id} q={data.questions[qi]} index={qi} courseId={JOURNEY_COURSE_ID} topicId={topicId} style={data.style} onAnswered={(g, ok) => setCorrect((m) => ({ ...m, [g]: ok }))} />
-          {data.questions[qi].group_id in correct && qi < data.questions.length - 1 ? (
-            <Button label="Next question" icon="arrow-right" onPress={() => setQi(qi + 1)} />
-          ) : null}
         </Stack>
       )}
       {key === 'produce' && <Produce data={data} />}
@@ -134,16 +138,16 @@ export default function ClassPage() {
         </View>
       )}
       <View style={{ flex: 1 }}>
-        <ScrollView contentContainerStyle={{ padding: isWide ? space.xxl : space.lg, paddingBottom: 150 + insets.bottom, maxWidth: 820, width: '100%', alignSelf: 'center' }} keyboardShouldPersistTaps="handled">
+        <ScrollView ref={scroller as React.Ref<any>} contentContainerStyle={{ padding: isWide ? space.xxl : space.lg, paddingBottom: 150 + insets.bottom, maxWidth: 820, width: '100%', alignSelf: 'center' }} keyboardShouldPersistTaps="handled">
           {body}
         </ScrollView>
         <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, backgroundColor: c.bg, borderTopWidth: 1, borderTopColor: c.line, padding: space.md, paddingBottom: space.md + insets.bottom, alignItems: 'center' }}>
           <Row style={{ width: '100%', maxWidth: 820, justifyContent: 'space-between' }}>
-            <Button label="Back" variant="secondary" disabled={step === 0 && page === 0} icon="arrow-left" onPress={back} />
+            <Button label="Back" variant="secondary" disabled={step === 0 && page === 0 && qi === 0} icon="arrow-left" onPress={back} />
             {last ? (
               <Button label="Finish class" icon="check" onPress={() => router.replace('/journey')} />
             ) : (
-              <Button label={mustAnswer ? `Answer ${data.questions.length - answeredNow} more` : 'Next'} icon="arrow-right" disabled={mustAnswer} onPress={forward} />
+              <Button label={mustAnswer ? 'Answer to continue' : key === 'practice' && !lastQ ? 'Next question' : 'Next'} icon="arrow-right" disabled={mustAnswer} onPress={forward} />
             )}
           </Row>
         </View>

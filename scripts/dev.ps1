@@ -13,10 +13,12 @@ $python = "C:\Users\User\AppData\Local\Python\bin\python.exe"
 if (-not (Test-Path $python)) { $python = "python" }
 
 if ($Offline) { $env:TEST_MODE = "true" }
+# Review mode: every day opens in any order, so the owner can inspect all 90 classes. Remove this line to restore the locks.
+$env:REVIEW_UNLOCK_ALL = "true"
 
 Write-Host "Starting the backend on http://localhost:8000 ..." -ForegroundColor Cyan
 $backend = Start-Process -FilePath $python `
-    -ArgumentList "-m", "uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload" `
+    -ArgumentList "-m", "uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload", "--reload-include", "*.json", "--reload-dir", "backend" `
     -WorkingDirectory $repoRoot -PassThru -WindowStyle Minimized
 
 try {

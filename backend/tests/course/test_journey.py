@@ -179,3 +179,11 @@ def test_a_later_day_cannot_be_opened_or_answered_before_the_earlier_ones(client
     )
     assert sneaky.status_code in (403, 404)
     assert client.get(f"/api/course/{JOURNEY}/topics/day-01-how-ielts-works", headers=headers).status_code == 200
+
+
+def test_review_unlock_opens_every_day_in_any_order(client: TestClient, monkeypatch):
+    monkeypatch.setenv("REVIEW_UNLOCK_ALL", "true")
+    _, headers = _learner(client)
+    overview = client.get(f"/api/course/{JOURNEY}/journey", headers=headers).json()
+    assert not any(d["upcoming"] or d["locked"] for d in overview["days"])
+    assert client.get(f"/api/course/{JOURNEY}/topics/day-04-listening-paraphrase", headers=headers).status_code == 200
