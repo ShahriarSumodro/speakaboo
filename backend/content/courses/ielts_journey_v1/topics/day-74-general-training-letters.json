@@ -1,0 +1,453 @@
+{
+  "id": "day-74-general-training-letters",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch11-your-weakness-week",
+  "order": 4,
+  "day": 74,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Writing (General Training): formal, semi-formal and informal letters",
+  "title_bn": "রাইটিং (জেনারেল ট্রেনিং): আনুষ্ঠানিক, আধা-আনুষ্ঠানিক ও অনানুষ্ঠানিক চিঠি",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task",
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "who-needs-this-day",
+      "kind": "rule",
+      "title": "Who needs this day",
+      "body_md": "If you take the **IELTS Academic** test, Task 1 is a **report on data** (Days 17, 24, 31, 38, 66). If you take **General Training (GT)**, Task 1 is a **letter** of **at least 150 words** in **20 minutes**. Many candidates apply for **migration or work**, so GT is common. Academic candidates can use this day as extra writing practice in **register and purpose**.\n\nThe task gives you a **situation** and **three bullet points**. You must **cover all three** in a letter of the right **tone**.",
+      "body_bn": "GT পরীক্ষায় টাস্ক ১ হলো চিঠি, কমপক্ষে ১৫০ শব্দ, ২০ মিনিট।"
+    },
+    {
+      "id": "three-tones-three-sets-of-language",
+      "kind": "rule",
+      "title": "Three tones, three sets of language",
+      "body_md": "| | Formal | Semi-formal | Informal |\n|---|---|---|---|\n| to | someone you do not know (a manager, a company) | someone you know a little (a landlord, a teacher) | a friend or family |\n| opening | *Dear Sir or Madam,* / *Dear Mr Khan,* | *Dear Mr Khan,* | *Dear Sara,* |\n| closing | *Yours faithfully* (Dear Sir/Madam) / *Yours sincerely* (named person) | *Yours sincerely,* / *Kind regards,* | *Best wishes,* / *See you soon,* |\n| style | no contractions, polite modals | polite but friendly | contractions, phrasal verbs, chatty |",
+      "body_bn": "ধরন অনুযায়ী সম্বোধন ও সমাপ্তি বেছে নিন।"
+    },
+    {
+      "id": "structure-and-key-phrases",
+      "kind": "rule",
+      "title": "Structure and key phrases",
+      "body_md": "**Paragraph 1: the purpose**: *I am writing to complain about... / to enquire about... / to apologise for... / to invite you to...*\n**Paragraph 2: bullet 1 and 2** (details, explanation).\n**Paragraph 3: bullet 3** (what you want: a request or solution).\n**Closing sentence**: *I look forward to hearing from you. / Please let me know... / Thank you for your attention.*\n\n**Request**: *I would be grateful if you could...* / *Could you possibly...*\n**Complaint**: *I am extremely disappointed that... / This is unacceptable.* (stay polite).\n**Apology**: *I sincerely apologise for... / Please accept my apologies.*\n**Invitation (informal)**: *It would be great if you could come!*",
+      "body_bn": "উদ্দেশ্য, বিস্তারিত, অনুরোধ, সমাপ্তি।"
+    },
+    {
+      "id": "covering-every-bullet",
+      "kind": "rule",
+      "title": "Covering every bullet",
+      "body_md": "Each bullet is part of the **task**. Examiners check: **Did the writer cover all three bullets? Was the tone right? Is it clear?**\n\nPlan in two minutes: *Situation: ...; tone: formal; bullet 1 → paragraph 2; bullet 2 → paragraph 2; bullet 3 → paragraph 3.*\n\nGive **one or two details** for each bullet: a **date**, a **reason**, a **description**, or a **request**.",
+      "body_bn": "প্রতিটি বুলেট কভার করুন।"
+    },
+    {
+      "id": "common-letter-mistakes",
+      "kind": "mistake",
+      "title": "Common letter mistakes",
+      "body_md": "- **Wrong tone**: *Hi, I want my money back now!* to a manager.\n- **Wrong closing**: *Yours sincerely* with *Dear Sir or Madam* (should be *Yours faithfully*).\n- **Missing a bullet**.\n- **Too short or too long** (150 to 190 words is ideal).\n- **Contractions** in formal letters.\n- **Copying the question** as the opening line.\n- **No clear request** or closing.",
+      "body_bn": "Dear Sir or Madam → Yours faithfully।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania complains about a delayed order",
+      "blocks": [
+        {
+          "id": "the-task",
+          "kind": "example",
+          "title": "The task",
+          "body_md": "*You ordered a laptop online, but it arrived late and damaged. Write to the manager. Explain what happened, say how it affected you, and say what you want the company to do.* Tania chooses a **formal** tone."
+        },
+        {
+          "id": "the-letter",
+          "kind": "example",
+          "title": "The letter",
+          "body_md": "*Dear Sir or Madam, I am writing to complain about a laptop that I ordered on 3 March. It arrived two weeks late, and the screen was cracked. As a result, I could not complete my university assignment on time. I would be grateful if you could send a replacement or refund my money in full. I look forward to your reply. Yours faithfully, Tania Rahman.*"
+        },
+        {
+          "id": "the-check",
+          "kind": "tip",
+          "title": "The check",
+          "body_md": "Three bullets covered (what happened, effect, what she wants), formal tone, no contractions, correct closing. 100 words are enough for the main body; she adds detail to reach 160.",
+          "body_bn": "তিনটি বুলেটই কভার করা হয়েছে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Wrong tone vs right tone",
+      "blocks": [
+        {
+          "id": "wrong-tone",
+          "kind": "mistake",
+          "title": "Wrong tone",
+          "body_md": "*Hi! My laptop is rubbish and it's late. I want my money back right now or I'll tell everyone how bad you are.* Informal, rude, with contractions."
+        },
+        {
+          "id": "right-tone",
+          "kind": "rule",
+          "title": "Right tone",
+          "body_md": "*Dear Sir or Madam, I am writing to express my disappointment with a recent order. I would be grateful if you could refund my money.* Polite, formal, clear.",
+          "body_bn": "ভদ্র ও আনুষ্ঠানিক ভাষা।"
+        },
+        {
+          "id": "the-one-line-test",
+          "kind": "rule",
+          "title": "The one-line test",
+          "body_md": "Read your first sentence: **would you say this to a stranger in a suit?** If not, it is not formal enough."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Choose the right tone, opening and closing for a letter",
+      "Use phrases for complaint, request, apology and invitation",
+      "Cover three bullets in 150 to 190 words"
+    ],
+    "warmup": {
+      "prompt": "You must write to your landlord to ask him to repair the heater. Do you write \"Yours faithfully\" or \"Yours sincerely\"? (You know his name: Mr Hasan.)",
+      "options": [
+        "Yours faithfully",
+        "Yours sincerely"
+      ],
+      "reveal": "\"Yours sincerely\" because the letter begins \"Dear Mr Hasan\". With \"Dear Sir or Madam\" you use \"Yours faithfully\"."
+    },
+    "worked_example": {
+      "title": "A short semi-formal request",
+      "task": "Write the first two sentences of a letter to your teacher, Mrs Haque, asking for extra help before an exam.",
+      "model": "Dear Mrs Haque, I am writing to ask whether it would be possible to have an extra lesson before the final exam. I am finding the grammar section difficult, and I would be very grateful for your advice.",
+      "notes": [
+        "Named person: *Dear Mrs Haque*.",
+        "Purpose is clear: *I am writing to ask*.",
+        "Polite language: *would it be possible*, *I would be very grateful*."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Which closing: \"Dear Sir or Madam\"?",
+        "hint": "Unknown person.",
+        "answer": "Yours faithfully"
+      },
+      {
+        "prompt": "Rewrite politely: \"Fix my heater now.\"",
+        "hint": "Request.",
+        "answer": "I would be grateful if you could repair my heater as soon as possible."
+      },
+      {
+        "prompt": "Rewrite informally: \"I regret to inform you that I cannot attend.\"",
+        "hint": "Friend.",
+        "answer": "I'm really sorry, but I can't make it."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "Yours faithfully",
+        "back": "Closing for \"Dear Sir or Madam\".",
+        "bn": "বিনীত (অজানা ব্যক্তি)"
+      },
+      {
+        "front": "Yours sincerely",
+        "back": "Closing for \"Dear Mr Khan\".",
+        "bn": "বিনীত (নামসহ)"
+      },
+      {
+        "front": "I would be grateful if",
+        "back": "A polite request phrase.",
+        "bn": "কৃতজ্ঞ থাকব যদি"
+      },
+      {
+        "front": "apologise",
+        "back": "To say sorry.",
+        "bn": "ক্ষমা চাওয়া"
+      },
+      {
+        "front": "refund",
+        "back": "Money given back.",
+        "bn": "টাকা ফেরত"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Task: \"A friend has asked you to look after his flat while he is away. Write a letter to him. Say whether you can help, explain any problem, and suggest an alternative.\" Write 150 to 170 words in an informal tone.",
+      "min_words": 150,
+      "checklist": [
+        "You covered all three bullet points",
+        "You used an informal tone and an informal opening and closing",
+        "You wrote at least 150 words"
+      ],
+      "model_answer": "Dear Sara, Thanks for your letter! I would love to help, and I can definitely look after your flat for the first week. Unfortunately, I have exams in the second week, so I won't be able to stay overnight then. Would it be possible for your cousin to take over, or perhaps I could pop in every day to water the plants and check the post? Let me know what you think, and don't worry about anything. Have a great trip! Best wishes, Hasan.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "GT letters: pick the tone (formal: Yours faithfully with Dear Sir or Madam; semi-formal and informal); state the purpose, cover all three bullets, make a clear request, close politely; 150+ words in 20 minutes.",
+      "rule_bn": "চিঠি: ধরন বেছে নিন; তিনটি বুলেট কভার করুন; Dear Sir or Madam → Yours faithfully।"
+    },
+    "hook": "Tomorrow: repairing coherence and task response in Writing, with a full timed Task 2."
+  },
+  "question_groups": [
+    {
+      "id": "openings-and-closings",
+      "type": "mcq",
+      "skill_tag": "matching the tone",
+      "variants": [
+        {
+          "stem": "Which closing fits \"Dear Sir or Madam\"?",
+          "options": [
+            "Yours faithfully",
+            "Yours sincerely",
+            "Best wishes",
+            "Love"
+          ],
+          "answer": "Yours faithfully",
+          "explanation": "Unknown person: Yours faithfully.",
+          "id": "a"
+        },
+        {
+          "stem": "Which closing fits \"Dear Mr Khan\"?",
+          "options": [
+            "Yours sincerely",
+            "Yours faithfully",
+            "Cheers!",
+            "Love"
+          ],
+          "answer": "Yours sincerely",
+          "explanation": "Named person: Yours sincerely.",
+          "id": "b"
+        },
+        {
+          "stem": "Which opening is informal?",
+          "options": [
+            "Dear Sara,",
+            "Dear Sir or Madam,",
+            "Dear Mrs Haque,",
+            "To whom it may concern,"
+          ],
+          "answer": "Dear Sara,",
+          "explanation": "First name = informal.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "purpose-phrases",
+      "type": "mcq",
+      "skill_tag": "phrases for purposes",
+      "variants": [
+        {
+          "stem": "Which phrase begins a complaint?",
+          "options": [
+            "I am writing to complain about...",
+            "I am writing to invite you to...",
+            "I am so happy that...",
+            "See you soon!"
+          ],
+          "answer": "I am writing to complain about...",
+          "explanation": "Complaint opening.",
+          "id": "a"
+        },
+        {
+          "stem": "Which phrase is a polite request?",
+          "options": [
+            "I would be grateful if you could...",
+            "Do it now.",
+            "Give me...",
+            "You must..."
+          ],
+          "answer": "I would be grateful if you could...",
+          "explanation": "Polite request.",
+          "id": "b"
+        },
+        {
+          "stem": "Which phrase apologises formally?",
+          "options": [
+            "I sincerely apologise for...",
+            "Sorry lol.",
+            "My bad.",
+            "Whatever."
+          ],
+          "answer": "I sincerely apologise for...",
+          "explanation": "Formal apology.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "rewrite-the-tone",
+      "type": "mcq",
+      "skill_tag": "formal or informal",
+      "variants": [
+        {
+          "stem": "Which is formal?",
+          "options": [
+            "I regret to inform you that I am unable to attend.",
+            "Sorry, I can't come.",
+            "No way I can make it.",
+            "I can't be there, mate."
+          ],
+          "answer": "I regret to inform you that I am unable to attend.",
+          "explanation": "Formal.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is informal?",
+          "options": [
+            "It would be great if you could come!",
+            "I would be most grateful if you could attend.",
+            "Please be advised that the event will take place.",
+            "You are cordially invited to attend."
+          ],
+          "answer": "It would be great if you could come!",
+          "explanation": "Informal.",
+          "id": "b"
+        },
+        {
+          "stem": "Which request is suitable for a manager?",
+          "options": [
+            "I would be grateful if you could refund my money.",
+            "Give me my money back.",
+            "Money back now!",
+            "Refund me, will you?"
+          ],
+          "answer": "I would be grateful if you could refund my money.",
+          "explanation": "Polite and formal.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "bullet-coverage",
+      "type": "mcq",
+      "skill_tag": "task achievement",
+      "variants": [
+        {
+          "stem": "How many bullet points must you cover?",
+          "options": [
+            "all of them",
+            "only the first",
+            "two of three",
+            "none"
+          ],
+          "answer": "all of them",
+          "explanation": "All bullets are part of the task.",
+          "id": "a"
+        },
+        {
+          "stem": "How many words minimum for the letter?",
+          "options": [
+            "150",
+            "250",
+            "100",
+            "300"
+          ],
+          "answer": "150",
+          "explanation": "150.",
+          "id": "b"
+        },
+        {
+          "stem": "How long should you spend?",
+          "options": [
+            "about 20 minutes",
+            "40 minutes",
+            "5 minutes",
+            "60 minutes"
+          ],
+          "answer": "about 20 minutes",
+          "explanation": "Task 1 is 20 minutes.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "formal-style",
+      "type": "mcq",
+      "skill_tag": "details of style",
+      "variants": [
+        {
+          "stem": "In a formal letter you should:",
+          "options": [
+            "avoid contractions",
+            "use slang",
+            "use \"gonna\"",
+            "use many exclamations"
+          ],
+          "answer": "avoid contractions",
+          "explanation": "Write do not, cannot.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is a good final sentence of a formal letter?",
+          "options": [
+            "I look forward to hearing from you.",
+            "Bye!",
+            "That is all, thanks, bye.",
+            "Hurry up."
+          ],
+          "answer": "I look forward to hearing from you.",
+          "explanation": "Polite closing line.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is wrong?",
+          "options": [
+            "Dear Sir or Madam ... Yours sincerely",
+            "Dear Mr Khan ... Yours sincerely",
+            "Dear Sir or Madam ... Yours faithfully",
+            "Dear Sara ... Best wishes"
+          ],
+          "answer": "Dear Sir or Madam ... Yours sincerely",
+          "explanation": "Dear Sir or Madam takes Yours faithfully.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-67-73",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 73: \"very important\" can be replaced by:",
+          "options": [
+            "crucial",
+            "nice",
+            "big thing",
+            "good"
+          ],
+          "answer": "crucial",
+          "explanation": "Precise word.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 72: since 2015 needs:",
+          "options": [
+            "present perfect",
+            "past simple",
+            "future",
+            "past perfect"
+          ],
+          "answer": "present perfect",
+          "explanation": "Have lived.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 67: how many criteria in Speaking?",
+          "options": [
+            "four",
+            "two",
+            "six",
+            "ten"
+          ],
+          "answer": "four",
+          "explanation": "Four.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

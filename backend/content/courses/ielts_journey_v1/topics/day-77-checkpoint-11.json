@@ -1,0 +1,517 @@
+{
+  "id": "day-77-checkpoint-11",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch11-your-weakness-week",
+  "order": 7,
+  "day": 77,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 11: weakness week review",
+  "title_bn": "চেকপয়েন্ট ১১: দুর্বলতার সপ্তাহের রিভিউ",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar",
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "today-check-your-repairs",
+      "kind": "rule",
+      "title": "Today: check your repairs",
+      "body_md": "This checkpoint has **9 groups** from Chapter 11, **Your weakness week**: error diagnosis, grammar repair, vocabulary repair, letters, coherence and task response, and pronunciation. It is a test of **application**, not memory: you **find and fix errors**. Target **70%**.\n\nAfterwards, **recount your errors** in a new paragraph and compare with Day 71. If your top error fell, the method works.",
+      "body_bn": "যাচাইয়ের দিন: ভুল খুঁজে সারান।"
+    },
+    {
+      "id": "chapter-11-in-ten-lines",
+      "kind": "rule",
+      "title": "Chapter 11 in ten lines",
+      "body_md": "1. **Diagnose** errors by code and count them; rank the top three.\n2. **Frequency and damage** decide what to fix first.\n3. **Grammar repair**: agreement, articles, tenses (since/for), prepositions, word form, comparatives, passives, relative pronouns, run-ons.\n4. **Proofread** five times, once per error type.\n5. **Vocabulary repair**: precise words, no repetition, formal register, commonly confused words, spellings.\n6. **GT letters**: tone, opening, closing, three bullets.\n7. **Coherence and Task Response**: position, one idea per paragraph, development.\n8. **Pronunciation**: th, v/w/b, z/j, -ed, -s, no extra vowel.\n9. **Fluency**: phrases for um, chunks, shadowing.\n10. **Measure** progress by recounting the same error next time.",
+      "body_bn": "অধ্যায় ১১-এর দশটি মূল সূত্র।"
+    },
+    {
+      "id": "what-comes-next",
+      "kind": "tip",
+      "title": "What comes next",
+      "body_md": "Chapter 12, **From 6 to 7**, begins on Day 78. You will learn **precise vocabulary**, **accurate complex grammar**, **deeper ideas**, **natural speech**, and the **hard question types** in Reading and Listening. These are the features that separate Band 6 from Band 7.",
+      "body_bn": "অধ্যায় ১২: ৬ থেকে ৭।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's second count",
+      "blocks": [
+        {
+          "id": "comparing-counts",
+          "kind": "example",
+          "title": "Comparing counts",
+          "body_md": "On Day 71 Rafi counted 14 article errors in three essays. Today, in a new essay, he counts 5. His agreement errors have fallen from 9 to 3. Spelling is unchanged, so spelling is next week's goal."
+        },
+        {
+          "id": "why-it-matters",
+          "kind": "tip",
+          "title": "Why it matters",
+          "body_md": "Measuring changes his habits more than any rule.",
+          "body_bn": "গণনা অভ্যাস বদলায়।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Repairing vs hoping",
+      "blocks": [
+        {
+          "id": "hoping",
+          "kind": "mistake",
+          "title": "Hoping",
+          "body_md": "\"I will make fewer mistakes in the exam.\" No plan, no evidence."
+        },
+        {
+          "id": "repairing",
+          "kind": "rule",
+          "title": "Repairing",
+          "body_md": "\"I will proofread for articles and agreement in the last five minutes and count my errors weekly.\"",
+          "body_bn": "পরিকল্পনা ও প্রমাণ।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Find and correct common errors in a paragraph",
+      "Decide which errors to fix first",
+      "Show the repair skills in a short speaking answer"
+    ],
+    "warmup": {
+      "prompt": "Without notes, list five of the ten grammar errors from Day 72. How many can you recall?",
+      "options": [],
+      "reveal": "Agreement, articles, tenses, prepositions, word form, countable/uncountable, comparatives, passive, relative pronouns, run-ons."
+    },
+    "worked_example": {
+      "title": "Repairing a paragraph",
+      "task": "Correct: \"The number of student are increasing every year. This is because the educations is more important now. Many parent want they children to study in good university. Also, the cost is very big and it is a problem.\"",
+      "model": "The number of students is increasing every year. This is because education is more important now. Many parents want their children to study at a good university. Also, the cost is very high, which is a problem.",
+      "notes": [
+        "*the number of ... is* (agreement).",
+        "*education* is uncountable and general.",
+        "*their children*, *a good university* (pronoun, article).",
+        "*very high* collocates with cost; *which is a problem* links better."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Fix: \"Many parent want they children to study.\"",
+        "hint": "Plural and pronoun.",
+        "answer": "Many parents want their children to study."
+      },
+      {
+        "prompt": "Fix: \"I am living here since 2015.\"",
+        "hint": "Tense.",
+        "answer": "I have lived here since 2015."
+      },
+      {
+        "prompt": "Replace \"very bad\": \"Pollution is very bad.\"",
+        "hint": "Precise.",
+        "answer": "Pollution is extremely harmful."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "proofread",
+        "back": "To check for errors.",
+        "bn": "ভুল যাচাই"
+      },
+      {
+        "front": "repair",
+        "back": "To correct a problem.",
+        "bn": "মেরামত"
+      },
+      {
+        "front": "measure",
+        "back": "To find out an amount or number.",
+        "bn": "পরিমাপ"
+      },
+      {
+        "front": "consistent",
+        "back": "Always the same.",
+        "bn": "ধারাবাহিক"
+      },
+      {
+        "front": "habit",
+        "back": "Something you do regularly.",
+        "bn": "অভ্যাস"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part1",
+      "prompt": "Part 1. Answer aloud in 2 to 4 sentences each: (1) \"Do you prefer working alone or with others?\" (2) \"What do you do to relax?\" (3) \"How has your area changed in recent years?\" Use correct tenses, clear sounds and one reason in each answer.",
+      "prep_seconds": 0,
+      "target_seconds": 75,
+      "checklist": [
+        "You gave reasons and examples",
+        "Your verbs and articles are accurate",
+        "You paused only between chunks",
+        "Your -ed and -s endings were clear"
+      ],
+      "model_answer": "I prefer working with others, because we can share ideas and finish tasks faster. To relax, I usually listen to music or play football with my friends. My area has changed a lot in recent years; many new apartments have been built, and the roads are more crowded than before.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Chapter 11 summary: diagnose, rank, repair, recount. Fix grammar by rule, vocabulary by precision, writing by plan, speaking by sound and chunk. Measure progress by counting the same error again.",
+      "rule_bn": "অধ্যায় ১১: শনাক্ত, ক্রম, মেরামত, আবার গণনা।"
+    },
+    "hook": "Chapter 12, From 6 to 7, begins on Day 78 with precise vocabulary at Band 7 level."
+  },
+  "question_groups": [
+    {
+      "id": "mock-diagnose",
+      "type": "mcq",
+      "skill_tag": "error types",
+      "variants": [
+        {
+          "stem": "\"The number of students are increasing.\" The error is:",
+          "options": [
+            "agreement",
+            "article",
+            "spelling",
+            "task response"
+          ],
+          "answer": "agreement",
+          "explanation": "The number = singular.",
+          "passage": "Paragraph: \"The number of student are increasing every year. This is because the educations is more important now. Many parent want they children to study in good university. Also, the cost is very big and it is a problem.\"",
+          "id": "a"
+        },
+        {
+          "stem": "\"Many parent want they children\" has errors in:",
+          "options": [
+            "plural noun and pronoun",
+            "only spelling",
+            "only linking",
+            "only task"
+          ],
+          "answer": "plural noun and pronoun",
+          "explanation": "parents; their.",
+          "passage": "Paragraph: \"The number of student are increasing every year. This is because the educations is more important now. Many parent want they children to study in good university. Also, the cost is very big and it is a problem.\"",
+          "id": "b"
+        },
+        {
+          "stem": "\"The educations is more important\" has an error with:",
+          "options": [
+            "an uncountable noun",
+            "a preposition",
+            "a conjunction",
+            "a number"
+          ],
+          "answer": "an uncountable noun",
+          "explanation": "Education is uncountable.",
+          "passage": "Paragraph: \"The number of student are increasing every year. This is because the educations is more important now. Many parent want they children to study in good university. Also, the cost is very big and it is a problem.\"",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-grammar-repair",
+      "type": "mcq",
+      "skill_tag": "correct sentences",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "I have lived here since 2015.",
+            "I live here since 2015.",
+            "I am living here since 2015.",
+            "I lived here since 2015."
+          ],
+          "answer": "I have lived here since 2015.",
+          "explanation": "Since + present perfect.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "The information is useful.",
+            "The informations are useful.",
+            "The information are useful.",
+            "The informations is useful."
+          ],
+          "answer": "The information is useful.",
+          "explanation": "Uncountable.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "It is better to use the metro.",
+            "It is more better to use the metro.",
+            "It is gooder.",
+            "It is best more."
+          ],
+          "answer": "It is better to use the metro.",
+          "explanation": "better.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-vocabulary-repair",
+      "type": "mcq",
+      "skill_tag": "precise words",
+      "variants": [
+        {
+          "stem": "Best replacement for \"very important\":",
+          "options": [
+            "crucial",
+            "nice",
+            "big thing",
+            "good"
+          ],
+          "answer": "crucial",
+          "explanation": "Precise.",
+          "id": "a"
+        },
+        {
+          "stem": "Pollution ____ health.",
+          "options": [
+            "affects",
+            "effects",
+            "effective",
+            "affect of"
+          ],
+          "answer": "affects",
+          "explanation": "affect = verb.",
+          "id": "b"
+        },
+        {
+          "stem": "Best formal version of \"kids\":",
+          "options": [
+            "children",
+            "guys",
+            "littles",
+            "kidz"
+          ],
+          "answer": "children",
+          "explanation": "Formal noun.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-letters",
+      "type": "mcq",
+      "skill_tag": "letters",
+      "variants": [
+        {
+          "stem": "\"Dear Sir or Madam\" closes with:",
+          "options": [
+            "Yours faithfully",
+            "Yours sincerely",
+            "Love",
+            "Cheers"
+          ],
+          "answer": "Yours faithfully",
+          "explanation": "Yours faithfully.",
+          "id": "a"
+        },
+        {
+          "stem": "Which request is polite?",
+          "options": [
+            "I would be grateful if you could repair it.",
+            "Fix it now.",
+            "You must fix it.",
+            "Do it."
+          ],
+          "answer": "I would be grateful if you could repair it.",
+          "explanation": "Polite modal.",
+          "id": "b"
+        },
+        {
+          "stem": "How many words at minimum?",
+          "options": [
+            "150",
+            "250",
+            "100",
+            "300"
+          ],
+          "answer": "150",
+          "explanation": "150.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-coherence-task",
+      "type": "mcq",
+      "skill_tag": "planning and paragraphs",
+      "variants": [
+        {
+          "stem": "A good body paragraph has:",
+          "options": [
+            "one idea, developed",
+            "five ideas",
+            "only examples",
+            "no topic sentence"
+          ],
+          "answer": "one idea, developed",
+          "explanation": "One developed idea.",
+          "id": "a"
+        },
+        {
+          "stem": "Your position should appear in:",
+          "options": [
+            "introduction and conclusion",
+            "only the body",
+            "nowhere",
+            "only the title"
+          ],
+          "answer": "introduction and conclusion",
+          "explanation": "Consistent.",
+          "id": "b"
+        },
+        {
+          "stem": "How long should you plan Task 2?",
+          "options": [
+            "about 5 minutes",
+            "0 minutes",
+            "20 minutes",
+            "35 minutes"
+          ],
+          "answer": "about 5 minutes",
+          "explanation": "Short plan.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-pronunciation",
+      "type": "mcq",
+      "skill_tag": "sounds",
+      "variants": [
+        {
+          "stem": "\"worked\" ends with:",
+          "options": [
+            "/t/",
+            "/d/",
+            "/ɪd/",
+            "nothing"
+          ],
+          "answer": "/t/",
+          "explanation": "/t/.",
+          "id": "a"
+        },
+        {
+          "stem": "To say /θ/ in \"think\", the tongue is:",
+          "options": [
+            "between the teeth",
+            "behind the lips",
+            "at the back of the throat",
+            "pressed on the roof of the mouth"
+          ],
+          "answer": "between the teeth",
+          "explanation": "Tongue between teeth.",
+          "id": "b"
+        },
+        {
+          "stem": "\"school\" should be said:",
+          "options": [
+            "with s-k together",
+            "with a vowel before",
+            "with two syllables",
+            "without s"
+          ],
+          "answer": "with s-k together",
+          "explanation": "No extra vowel.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-fluency",
+      "type": "mcq",
+      "skill_tag": "fluency",
+      "variants": [
+        {
+          "stem": "Instead of \"um\" you can say:",
+          "options": [
+            "Well, let me think...",
+            "Er...",
+            "Nothing",
+            "I do not know"
+          ],
+          "answer": "Well, let me think...",
+          "explanation": "A natural phrase.",
+          "id": "a"
+        },
+        {
+          "stem": "Shadowing means:",
+          "options": [
+            "speaking along with a recording",
+            "writing the words",
+            "listening only",
+            "whispering"
+          ],
+          "answer": "speaking along with a recording",
+          "explanation": "Speak along.",
+          "id": "b"
+        },
+        {
+          "stem": "Clarity is more important than:",
+          "options": [
+            "speed",
+            "grammar",
+            "ideas",
+            "vocabulary"
+          ],
+          "answer": "speed",
+          "explanation": "Clear before fast.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-progress",
+      "type": "mcq",
+      "skill_tag": "measuring progress",
+      "variants": [
+        {
+          "stem": "The best way to know if you improved is to:",
+          "options": [
+            "count your errors again",
+            "feel good",
+            "read more rules",
+            "buy a book"
+          ],
+          "answer": "count your errors again",
+          "explanation": "Evidence.",
+          "id": "a"
+        },
+        {
+          "stem": "How many errors should you fix per week?",
+          "options": [
+            "two or three",
+            "twelve",
+            "none",
+            "every one"
+          ],
+          "answer": "two or three",
+          "explanation": "Focus.",
+          "id": "b"
+        },
+        {
+          "stem": "What should you do after correcting a paragraph?",
+          "options": [
+            "rewrite it yourself",
+            "ignore it",
+            "read it once",
+            "delete it"
+          ],
+          "answer": "rewrite it yourself",
+          "explanation": "Active rewriting.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

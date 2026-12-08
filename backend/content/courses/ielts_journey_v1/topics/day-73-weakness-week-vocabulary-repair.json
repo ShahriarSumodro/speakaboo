@@ -1,0 +1,437 @@
+{
+  "id": "day-73-weakness-week-vocabulary-repair",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch11-your-weakness-week",
+  "order": 3,
+  "day": 73,
+  "kind": "lesson",
+  "skill": "vocabulary",
+  "title": "Weakness week: vocabulary repair, from weak words to precise ones",
+  "title_bn": "দুর্বলতার সপ্তাহ: শব্দভান্ডার মেরামত, দুর্বল শব্দ থেকে নির্দিষ্ট শব্দে",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "what-lexical-resource-punishes",
+      "kind": "rule",
+      "title": "What Lexical Resource punishes",
+      "body_md": "Lexical Resource (25%) is lowered by:\n\n1. **Repetition** of the same word (*good, bad, thing, people, important* ten times).\n2. **Vague words**: *a lot of, very, nice, stuff, thing*.\n3. **Wrong word or wrong form**: *affect/effect, economic/economical*.\n4. **Wrong collocation**: *do a mistake, big pollution*.\n5. **Informal register** in writing: *kids, a lot of, gonna*.\n6. **Spelling errors** in common words.\n\nTo raise the band you do **not** need rare words; you need **accurate, precise and varied** words.",
+      "body_bn": "পুনরাবৃত্তি, অস্পষ্ট শব্দ, ভুল শব্দ, ভুল collocation, অনানুষ্ঠানিক ভাষা, বানান।"
+    },
+    {
+      "id": "upgrade-vague-words",
+      "kind": "rule",
+      "title": "Upgrade vague words",
+      "body_md": "| Weak | Precise options |\n|---|---|\n| good | beneficial, valuable, effective, positive |\n| bad | harmful, damaging, detrimental, negative |\n| very big | huge, enormous, substantial |\n| very important | crucial, essential, vital |\n| a lot of | a large number of, a great deal of, plenty of, numerous |\n| thing | factor, aspect, issue, point, element (be specific!) |\n| get | obtain, receive, become, achieve |\n| show | demonstrate, indicate, illustrate |\n\n*Bad pollution is a big problem* → *Severe pollution is a major issue.*",
+      "body_bn": "good → beneficial; very important → crucial; thing → factor।"
+    },
+    {
+      "id": "commonly-confused-words",
+      "kind": "rule",
+      "title": "Commonly confused words",
+      "body_md": "- **affect** (verb) / **effect** (noun): *Pollution affects health. It has a serious effect.*\n- **advice** (noun) / **advise** (verb).\n- **loose** (not tight) / **lose** (not win, not keep).\n- **then** (time) / **than** (comparison).\n- **its** (belonging to it) / **it's** (it is).\n- **economic** (about the economy) / **economical** (cheap to use).\n- **principal** (main, head of school) / **principle** (rule).\n- **quiet / quite**, **accept / except**, **rise / raise**.\n\nWrite each pair in your own sentence once, and it will stick.",
+      "body_bn": "affect/effect, lose/loose, then/than — এগুলো বারবার ভুল হয়।"
+    },
+    {
+      "id": "spelling-you-must-own",
+      "kind": "rule",
+      "title": "Spelling you must own",
+      "body_md": "Learn the **30 words** you misspell most. Common ones in IELTS: *accommodation, environment, government, necessary, separate, definitely, occurrence, beginning, receive, believe, achieve, library, February, Wednesday, restaurant, questionnaire, successful, advertisement, technology, knowledge, privilege, embarrass*.\n\nTechnique: **look, cover, write, check**; and **say the tricky letters** (*Wed-nes-day*).",
+      "body_bn": "নিজের সবচেয়ে ভুল হওয়া ৩০টি বানান শিখুন।"
+    },
+    {
+      "id": "register-mistakes-in-writing",
+      "kind": "mistake",
+      "title": "Register mistakes in Writing",
+      "body_md": "- **Contractions** (*don't, can't*) are avoided in formal writing: *do not*.\n- **Informal words**: *kids* → *children*, *guys* → *people*, *stuff* → *things / belongings*.\n- **Phrasal verbs** can be informal: *find out* → *discover*, *get rid of* → *eliminate*.\n- **Rhetorical questions** and **exclamations** are not suitable in Task 2.\n- **Over-formal** words used wrongly are worse than simple correct ones.",
+      "body_bn": "রচনায় সংক্ষিপ্ত রূপ ও অনানুষ্ঠানিক শব্দ এড়ান।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi upgrades a paragraph",
+      "blocks": [
+        {
+          "id": "before",
+          "kind": "example",
+          "title": "Before",
+          "body_md": "*Pollution is very bad. A lot of people get sick. The government should do things to stop it. It is a very big problem.*"
+        },
+        {
+          "id": "after",
+          "kind": "example",
+          "title": "After",
+          "body_md": "*Pollution is extremely harmful. A large number of people suffer from respiratory illnesses. The government should introduce stricter regulations to reduce it. It is a major public health issue.*"
+        },
+        {
+          "id": "what-changed",
+          "kind": "tip",
+          "title": "What changed",
+          "body_md": "Same meaning, same grammar, but each vague word became specific: *bad → harmful, get sick → suffer from illnesses, things → regulations, big problem → major issue*.",
+          "body_bn": "অস্পষ্ট শব্দকে নির্দিষ্ট শব্দে বদলান।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Repeating vs varying",
+      "blocks": [
+        {
+          "id": "repeating",
+          "kind": "mistake",
+          "title": "Repeating",
+          "body_md": "*Technology is important for education. Education needs technology. Technology helps education.* The same two words repeat."
+        },
+        {
+          "id": "varying",
+          "kind": "rule",
+          "title": "Varying",
+          "body_md": "*Technology is essential for modern education. Digital tools help teachers deliver lessons more effectively and allow learners to study independently.*",
+          "body_bn": "পুনরাবৃত্তি এড়াতে সমার্থক ও নির্দিষ্ট শব্দ।"
+        },
+        {
+          "id": "technique",
+          "kind": "rule",
+          "title": "Technique",
+          "body_md": "After writing, **circle** any word used three or more times and replace two of them."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Replace vague words with precise ones",
+      "Avoid the commonest confused words",
+      "Spell the thirty most-used IELTS words and use formal register"
+    ],
+    "warmup": {
+      "prompt": "Replace \"very good\" in this sentence with one strong word: \"This book is very good.\" Which word did you choose?",
+      "options": [],
+      "reveal": "Excellent, outstanding, superb. Strong adjectives replace \"very + weak adjective\"."
+    },
+    "worked_example": {
+      "title": "Upgrade a sentence",
+      "task": "Upgrade: \"A lot of people think that it is a very big problem and the government should do stuff.\"",
+      "model": "Many people believe that it is a major problem and that the government should take action.",
+      "notes": [
+        "*A lot of people* → *Many people*.",
+        "*very big* → *major*.",
+        "*do stuff* → *take action*."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Choose: \"Pollution (affects / effects) health.\"",
+        "hint": "Verb.",
+        "answer": "affects"
+      },
+      {
+        "prompt": "Choose: \"She is taller (then / than) her brother.\"",
+        "hint": "Comparison.",
+        "answer": "than"
+      },
+      {
+        "prompt": "Replace the informal word: \"Many kids lack books.\"",
+        "hint": "Formal.",
+        "answer": "Many children lack books."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "precise",
+        "back": "Exact and clear.",
+        "bn": "নির্দিষ্ট"
+      },
+      {
+        "front": "register",
+        "back": "How formal or informal your language is.",
+        "bn": "ভাষার ধরন (ফরমাল/ইনফরমাল)"
+      },
+      {
+        "front": "collocation",
+        "back": "Words that naturally go together.",
+        "bn": "শব্দ-জুটি"
+      },
+      {
+        "front": "detrimental",
+        "back": "Harmful.",
+        "bn": "ক্ষতিকর"
+      },
+      {
+        "front": "crucial",
+        "back": "Extremely important.",
+        "bn": "অত্যন্ত গুরুত্বপূর্ণ"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Rewrite this paragraph in precise, formal language (50 to 70 words): \"Pollution is very bad and a lot of people get sick. The government should do things to stop it. Kids are in danger, and it is a very big problem.\"",
+      "min_words": 50,
+      "checklist": [
+        "You replaced at least five vague or informal words",
+        "You kept the same meaning",
+        "You avoided contractions and informal words"
+      ],
+      "model_answer": "Pollution is extremely harmful, and a large number of people suffer from respiratory illnesses as a result. The government should introduce stricter regulations to control emissions. Children are particularly vulnerable, so this has become a major public health issue.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Vocabulary repair: replace vague words (good, bad, thing, a lot) with precise ones; avoid repetition; learn commonly confused pairs (affect/effect, than/then); keep formal register; master your top 30 spellings.",
+      "rule_bn": "শব্দভান্ডার মেরামত: অস্পষ্ট শব্দ বদলান; affect/effect; আনুষ্ঠানিক ভাষা; বানান।"
+    },
+    "hook": "Tomorrow: General Training letters, for candidates who take the GT version of the test."
+  },
+  "question_groups": [
+    {
+      "id": "upgrade-the-word",
+      "type": "mcq",
+      "skill_tag": "precise alternatives",
+      "variants": [
+        {
+          "stem": "Best replacement for \"very important\":",
+          "options": [
+            "crucial",
+            "nice",
+            "big thing",
+            "good"
+          ],
+          "answer": "crucial",
+          "explanation": "Crucial is a strong, precise word.",
+          "id": "a"
+        },
+        {
+          "stem": "Best replacement for \"a lot of people\":",
+          "options": [
+            "a large number of people",
+            "lots people",
+            "people lots",
+            "many of people"
+          ],
+          "answer": "a large number of people",
+          "explanation": "Formal quantity phrase.",
+          "id": "b"
+        },
+        {
+          "stem": "Best replacement for \"bad for health\":",
+          "options": [
+            "harmful to health",
+            "badly health",
+            "bad of health",
+            "health bad"
+          ],
+          "answer": "harmful to health",
+          "explanation": "harmful to health.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "confused-words",
+      "type": "mcq",
+      "skill_tag": "commonly confused words",
+      "variants": [
+        {
+          "stem": "Pollution ____ health.",
+          "options": [
+            "affects",
+            "effects",
+            "effectives",
+            "affect of"
+          ],
+          "answer": "affects",
+          "explanation": "affect = verb.",
+          "id": "a"
+        },
+        {
+          "stem": "She is taller ____ her brother.",
+          "options": [
+            "than",
+            "then",
+            "that",
+            "thus"
+          ],
+          "answer": "than",
+          "explanation": "than = comparison.",
+          "id": "b"
+        },
+        {
+          "stem": "He gave me good ____.",
+          "options": [
+            "advice",
+            "advise",
+            "advices",
+            "advisor"
+          ],
+          "answer": "advice",
+          "explanation": "advice = noun.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "register",
+      "type": "mcq",
+      "skill_tag": "formal writing",
+      "variants": [
+        {
+          "stem": "Which is suitable for Task 2?",
+          "options": [
+            "Children need more support.",
+            "Kids need lots of help.",
+            "Kids gonna need help.",
+            "Kids need stuff."
+          ],
+          "answer": "Children need more support.",
+          "explanation": "Formal.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is formal?",
+          "options": [
+            "do not",
+            "don't",
+            "dunno",
+            "gonna"
+          ],
+          "answer": "do not",
+          "explanation": "No contractions in formal writing.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is better in an essay?",
+          "options": [
+            "discover",
+            "find out",
+            "figure out",
+            "dig out"
+          ],
+          "answer": "discover",
+          "explanation": "Single formal verb.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "spelling",
+      "type": "fill",
+      "skill_tag": "spelling of common words",
+      "variants": [
+        {
+          "stem": "Write the word: \"a place to live or stay\" (a...ion)",
+          "answer": "accommodation",
+          "accepted": [
+            "accomodation"
+          ],
+          "explanation": "Double c, double m.",
+          "id": "a"
+        },
+        {
+          "stem": "Write the word: \"the natural world around us\" (e...ment)",
+          "answer": "environment",
+          "explanation": "en-vi-ron-ment.",
+          "id": "b"
+        },
+        {
+          "stem": "Write the word: \"needed, essential\" (n...ary)",
+          "answer": "necessary",
+          "accepted": [
+            "necesary"
+          ],
+          "explanation": "One c, two s.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "repetition",
+      "type": "mcq",
+      "skill_tag": "reducing repetition",
+      "variants": [
+        {
+          "stem": "Which version avoids repetition?",
+          "options": [
+            "Technology is essential for education; digital tools help learners study independently.",
+            "Technology is important for education. Education needs technology.",
+            "Education is technology. Technology is education.",
+            "Important technology important education."
+          ],
+          "answer": "Technology is essential for education; digital tools help learners study independently.",
+          "explanation": "Varied words.",
+          "id": "a"
+        },
+        {
+          "stem": "How can you check for repetition?",
+          "options": [
+            "circle words used three or more times",
+            "count pages",
+            "read slowly",
+            "use a bigger pen"
+          ],
+          "answer": "circle words used three or more times",
+          "explanation": "Identify and replace.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Thing\" is best replaced by:",
+          "options": [
+            "a specific noun such as factor or issue",
+            "stuff",
+            "object",
+            "one"
+          ],
+          "answer": "a specific noun such as factor or issue",
+          "explanation": "Specific nouns.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-66-72",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 72: since 2015 needs:",
+          "options": [
+            "the present perfect",
+            "the past simple",
+            "the future",
+            "the past perfect"
+          ],
+          "answer": "the present perfect",
+          "explanation": "I have lived.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 68: \"technology\" is:",
+          "options": [
+            "uncountable",
+            "always plural",
+            "a verb",
+            "an adjective"
+          ],
+          "answer": "uncountable",
+          "explanation": "Uncountable in general use.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 71: the best first step in repairing errors is to:",
+          "options": [
+            "count them by type",
+            "ignore them",
+            "buy a new book",
+            "avoid writing"
+          ],
+          "answer": "count them by type",
+          "explanation": "Diagnose.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

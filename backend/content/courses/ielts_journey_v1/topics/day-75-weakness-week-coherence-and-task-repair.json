@@ -1,0 +1,454 @@
+{
+  "id": "day-75-weakness-week-coherence-and-task-repair",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch11-your-weakness-week",
+  "order": 5,
+  "day": 75,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Weakness week: repairing coherence and task response in Task 2",
+  "title_bn": "দুর্বলতার সপ্তাহ: টাস্ক ২-এ সংগতি ও টাস্ক রেসপন্স মেরামত",
+  "estimated_minutes": 50,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task",
+    "coherence"
+  ],
+  "blocks": [
+    {
+      "id": "two-criteria-one-common-cause",
+      "kind": "rule",
+      "title": "Two criteria, one common cause",
+      "body_md": "**Task Response** and **Coherence and Cohesion** are often weak for the **same reason**: the writer **starts writing before knowing what they will argue and how the essay is organised**. The result: ideas appear in random order, paragraphs contain two or three half-developed points, and the **position** is unclear.\n\nThe repair is **planning plus paragraph discipline**: one position, two body paragraphs, each with **one idea**, **developed**.",
+      "body_bn": "অগোছালো লেখার মূল কারণ: লেখার আগে পরিকল্পনা না করা।"
+    },
+    {
+      "id": "case-study-a-band-5-body-paragraph",
+      "kind": "rule",
+      "title": "Case study: a Band 5 body paragraph",
+      "body_md": "Read the draft in the practice section. An examiner would note:\n\n- **No clear idea**: *School is good* is vague, not an argument.\n- **No development**: no why, how or example.\n- **Repetition**: *good* appears three times.\n- **Two views mixed** in one paragraph: early school, play, late start.\n- **Weak linking**: *Also*, *Some people think* with no logic.\n- **Unclear position**: it supports both early and late.\n\nBand estimate: **5 for Task Response, 5 for Coherence**.",
+      "body_bn": "এই অনুচ্ছেদে ধারণা অস্পষ্ট, সম্প্রসারণ নেই, পুনরাবৃত্তি আছে।"
+    },
+    {
+      "id": "the-repair-step-by-step",
+      "kind": "rule",
+      "title": "The repair, step by step",
+      "body_md": "1. **Choose the position first**: *Children should start school at around six or seven.*\n2. **One idea per paragraph**: Body 1 = the **early-start view** (benefits) with a short answer; Body 2 = the **late-start view** and why it is stronger.\n3. **Topic sentence** for each: *Supporters of early schooling argue that young children learn language and social skills quickly.*\n4. **Develop**: why, how, so what, example (Day 52).\n5. **Link**: *However, ...*, *This is why ...*\n6. **Check the position** appears in the introduction and conclusion in the same words.",
+      "body_bn": "অবস্থান আগে ঠিক করুন; প্রতি অনুচ্ছেদে একটি ধারণা।"
+    },
+    {
+      "id": "task-response-checklist-for-band-7",
+      "kind": "rule",
+      "title": "Task Response checklist for Band 7",
+      "body_md": "- [ ] I answered **every part** of the question.\n- [ ] My **position** is clear throughout.\n- [ ] Each body paragraph has **one main idea** and it is **developed**.\n- [ ] I have **specific, realistic examples**.\n- [ ] The conclusion **repeats my position** and adds no new ideas.\n\n**Coherence checklist**\n- [ ] Four clear paragraphs.\n- [ ] A topic sentence for each paragraph.\n- [ ] Linking is **natural**, not mechanical.\n- [ ] Pronouns and **reference words** (*this, such*) are clear.\n- [ ] No idea repeated.",
+      "body_bn": "টাস্ক রেসপন্স ও সংগতির চেকলিস্ট।"
+    },
+    {
+      "id": "why-learners-skip-the-plan",
+      "kind": "mistake",
+      "title": "Why learners skip the plan",
+      "body_md": "- *I do not have time.* A five-minute plan **saves** time because you do not rewrite.\n- *I will plan in my head.* Plans in the head are lost after the first paragraph.\n- *The topic is easy.* Easy topics are where candidates ramble.\n- *I will remember to write a conclusion.* Many forget when time is short.\n\nWrite a **plan of 30 words** every time: **position + two ideas + two examples**.",
+      "body_bn": "পাঁচ মিনিটের পরিকল্পনা সময় বাঁচায়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi rewrites the paragraph",
+      "blocks": [
+        {
+          "id": "the-new-plan",
+          "kind": "example",
+          "title": "The new plan",
+          "body_md": "Rafi's plan: *Position: start at 6 or 7. B1: early school benefits (language, friends) but pressure. B2: late start: play, emotional readiness (e.g. Finland starts at 7).*"
+        },
+        {
+          "id": "the-repaired-paragraph",
+          "kind": "example",
+          "title": "The repaired paragraph",
+          "body_md": "*Supporters of early schooling argue that young children learn language and social skills quickly. In nursery classes, for example, four-year-olds often learn to read simple words and make friends. However, formal lessons can place pressure on children who are not yet ready, which may reduce their enthusiasm for learning.*"
+        },
+        {
+          "id": "the-result",
+          "kind": "tip",
+          "title": "The result",
+          "body_md": "One idea, developed with an example, linked with *however*. Coherence and Task Response both rise.",
+          "body_bn": "একটি ধারণা, উদাহরণসহ, যুক্তিসংগত সংযোগ।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Rambling vs planned",
+      "blocks": [
+        {
+          "id": "rambling",
+          "kind": "mistake",
+          "title": "Rambling",
+          "body_md": "No plan, so the essay moves from early schooling to play to the learner's country to the writer's own childhood. The position changes halfway."
+        },
+        {
+          "id": "planned",
+          "kind": "rule",
+          "title": "Planned",
+          "body_md": "The plan gives each paragraph a job. The writer always knows what comes next and what the position is.",
+          "body_bn": "পরিকল্পনা প্রতিটি অনুচ্ছেদকে কাজ দেয়।"
+        },
+        {
+          "id": "the-rule",
+          "kind": "rule",
+          "title": "The rule",
+          "body_md": "If you cannot state your position in one sentence before writing, you are not ready to write."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Diagnose why a body paragraph is weak",
+      "Rewrite it with one idea, development and linking",
+      "Use a Task Response and Coherence checklist"
+    ],
+    "warmup": {
+      "prompt": "State your position on this in one sentence: \"Should children start school at six or seven?\"",
+      "options": [],
+      "reveal": "For example: \"I believe children should start school at around six, because younger children learn better through play.\" One clear sentence is the start of the plan."
+    },
+    "worked_example": {
+      "title": "Reading the draft",
+      "task": "Draft: \"Children should start school early. School is good. Children learn many things in school and they can read and write.\" Name two problems.",
+      "model": "The paragraph has no developed idea (school is good is vague) and repeats general words; it does not explain why or give an example.",
+      "notes": [
+        "*School is good* is too general.",
+        "There is no explanation, example or result.",
+        "Repetition (*school*, *good*) limits Lexical Resource and Coherence."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Write a topic sentence for the early-start view.",
+        "hint": "One clear idea.",
+        "answer": "Supporters of early schooling argue that young children learn language and social skills quickly."
+      },
+      {
+        "prompt": "Add an example to it.",
+        "hint": "A realistic case.",
+        "answer": "For example, in nursery classes four-year-olds often begin to read simple words."
+      },
+      {
+        "prompt": "Add a contrast to finish.",
+        "hint": "However...",
+        "answer": "However, formal lessons can pressure children who are not ready."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "coherence",
+        "back": "Logical order and flow of ideas.",
+        "bn": "সংগতি"
+      },
+      {
+        "front": "topic sentence",
+        "back": "The sentence that states a paragraph's main idea.",
+        "bn": "বিষয়-বাক্য"
+      },
+      {
+        "front": "development",
+        "back": "Explaining and supporting an idea.",
+        "bn": "সম্প্রসারণ"
+      },
+      {
+        "front": "position",
+        "back": "Your clear answer to the question.",
+        "bn": "অবস্থান"
+      },
+      {
+        "front": "ramble",
+        "back": "To write or talk without a clear point.",
+        "bn": "অগোছালোভাবে বলা"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Set a 40-minute timer. Write a full Task 2 essay (250+ words) for: \"Some people think children should start school at a very early age. Others think they should start later. Discuss both views and give your opinion.\" Make a 30-word plan first. Afterwards, use the checklists in this lesson to mark yourself.",
+      "min_words": 250,
+      "checklist": [
+        "You made a short plan before writing",
+        "You gave a clear position in the introduction and conclusion",
+        "Each body paragraph has one developed idea with an example",
+        "You wrote at least 250 words in 40 minutes"
+      ],
+      "model_answer": "It is often debated at what age children should begin formal education. While some believe early schooling gives children an advantage, others argue that a later start is healthier. I believe children should start school at around six or seven. Supporters of early schooling argue that young children learn language and social skills quickly. In nursery classes, for example, four-year-olds often begin to read simple words and make friends. However, formal lessons can place pressure on children who are not yet ready, which may reduce their enthusiasm for learning. By contrast, those who prefer a later start point out that play is essential for emotional and physical development. In countries such as Finland, where formal lessons begin at seven, children are as successful academically as those who begin earlier, and they are often more motivated. In my view, the benefits of play and emotional readiness outweigh the advantages of an early start. In conclusion, although early schooling offers some benefits, I believe a later start, around six or seven, is better for children's development and long-term learning.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Coherence and Task Response repair: choose the position, make a 30-word plan, give each body paragraph one developed idea (topic sentence, why/how, example, link), repeat the position in the conclusion.",
+      "rule_bn": "সংগতি ও টাস্ক রেসপন্স: অবস্থান, ৩০ শব্দের পরিকল্পনা, এক অনুচ্ছেদে এক ধারণা।"
+    },
+    "hook": "Tomorrow: speaking fluency and pronunciation repair, including the sounds that Bangla speakers find hardest."
+  },
+  "question_groups": [
+    {
+      "id": "diagnose-the-paragraph",
+      "type": "mcq",
+      "skill_tag": "what is wrong?",
+      "variants": [
+        {
+          "stem": "In the draft, \"School is good.\" is weak because it is:",
+          "options": [
+            "too vague and undeveloped",
+            "too long",
+            "too formal",
+            "a conclusion"
+          ],
+          "answer": "too vague and undeveloped",
+          "explanation": "No clear argument.",
+          "passage": "Prompt: Some people think children should start school at a very early age. Others think they should start later. Discuss both views and give your opinion.\n\nBody paragraph (draft): Children should start school early. School is good. Children learn many things in school and they can read and write. Also school is good for friends. Some people think children should play. Play is good. In my country many children start at six. I think start late is better because children are small.",
+          "id": "a"
+        },
+        {
+          "stem": "The draft mixes ideas. This mainly harms:",
+          "options": [
+            "Coherence and Task Response",
+            "Spelling only",
+            "Pronunciation",
+            "Handwriting"
+          ],
+          "answer": "Coherence and Task Response",
+          "explanation": "Unclear structure and position.",
+          "passage": "Prompt: Some people think children should start school at a very early age. Others think they should start later. Discuss both views and give your opinion.\n\nBody paragraph (draft): Children should start school early. School is good. Children learn many things in school and they can read and write. Also school is good for friends. Some people think children should play. Play is good. In my country many children start at six. I think start late is better because children are small.",
+          "id": "b"
+        },
+        {
+          "stem": "Which word is repeated too often in the draft?",
+          "options": [
+            "good",
+            "because",
+            "however",
+            "although"
+          ],
+          "answer": "good",
+          "explanation": "good appears many times.",
+          "passage": "Prompt: Some people think children should start school at a very early age. Others think they should start later. Discuss both views and give your opinion.\n\nBody paragraph (draft): Children should start school early. School is good. Children learn many things in school and they can read and write. Also school is good for friends. Some people think children should play. Play is good. In my country many children start at six. I think start late is better because children are small.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "best-topic-sentence",
+      "type": "mcq",
+      "skill_tag": "a clear idea",
+      "variants": [
+        {
+          "stem": "Best topic sentence for the early-start view:",
+          "options": [
+            "Supporters of early schooling argue that young children learn language and social skills quickly.",
+            "School is good for children.",
+            "Children are many.",
+            "Early school."
+          ],
+          "answer": "Supporters of early schooling argue that young children learn language and social skills quickly.",
+          "explanation": "Clear and developable.",
+          "id": "a"
+        },
+        {
+          "stem": "Best topic sentence for the late-start view:",
+          "options": [
+            "Those who prefer a later start emphasise the importance of play for emotional development.",
+            "Play is play.",
+            "Late is better.",
+            "Children play."
+          ],
+          "answer": "Those who prefer a later start emphasise the importance of play for emotional development.",
+          "explanation": "Specific idea.",
+          "id": "b"
+        },
+        {
+          "stem": "Best topic sentence for a paragraph on advantages of online study:",
+          "options": [
+            "Online study offers learners flexibility that traditional classrooms cannot match.",
+            "Online is online.",
+            "Study is good.",
+            "Learners."
+          ],
+          "answer": "Online study offers learners flexibility that traditional classrooms cannot match.",
+          "explanation": "A clear claim.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "development",
+      "type": "mcq",
+      "skill_tag": "why, how, so what",
+      "variants": [
+        {
+          "stem": "Which sentence develops \"Supporters of early schooling argue...\"?",
+          "options": [
+            "In nursery classes, for example, four-year-olds begin to read simple words.",
+            "School is good.",
+            "Children like it.",
+            "It is important."
+          ],
+          "answer": "In nursery classes, for example, four-year-olds begin to read simple words.",
+          "explanation": "A specific example.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is a \"so what\"?",
+          "options": [
+            "This may reduce their enthusiasm for learning.",
+            "Children learn.",
+            "Schools exist.",
+            "Learning is learning."
+          ],
+          "answer": "This may reduce their enthusiasm for learning.",
+          "explanation": "It shows the result.",
+          "id": "b"
+        },
+        {
+          "stem": "Which link shows contrast between two views?",
+          "options": [
+            "By contrast, ...",
+            "Also, ...",
+            "Firstly, ...",
+            "Because, ..."
+          ],
+          "answer": "By contrast, ...",
+          "explanation": "By contrast.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "position-consistency",
+      "type": "mcq",
+      "skill_tag": "staying consistent",
+      "variants": [
+        {
+          "stem": "Your position should appear:",
+          "options": [
+            "in the introduction and the conclusion",
+            "only in the conclusion",
+            "in the middle only",
+            "nowhere"
+          ],
+          "answer": "in the introduction and the conclusion",
+          "explanation": "Clear and consistent.",
+          "id": "a"
+        },
+        {
+          "stem": "Changing your position halfway through is:",
+          "options": [
+            "a serious problem for Task Response",
+            "a strength",
+            "required",
+            "harmless"
+          ],
+          "answer": "a serious problem for Task Response",
+          "explanation": "It confuses the reader.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is a clear position?",
+          "options": [
+            "I believe children should start school at about six.",
+            "There are many ideas about schools.",
+            "Children are children.",
+            "Some people think this and others think that."
+          ],
+          "answer": "I believe children should start school at about six.",
+          "explanation": "Direct answer.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "type": "mcq",
+      "skill_tag": "why plan",
+      "variants": [
+        {
+          "stem": "How long should a Task 2 plan take?",
+          "options": [
+            "about 5 minutes",
+            "0 minutes",
+            "20 minutes",
+            "35 minutes"
+          ],
+          "answer": "about 5 minutes",
+          "explanation": "A short plan saves time.",
+          "id": "a"
+        },
+        {
+          "stem": "A good plan contains:",
+          "options": [
+            "position, two ideas, two examples",
+            "the whole essay",
+            "only the title",
+            "nothing"
+          ],
+          "answer": "position, two ideas, two examples",
+          "explanation": "Skeleton of the essay.",
+          "id": "b"
+        },
+        {
+          "stem": "If you cannot state your position in one sentence before writing, you should:",
+          "options": [
+            "clarify it first",
+            "start anyway",
+            "change topic",
+            "write two positions"
+          ],
+          "answer": "clarify it first",
+          "explanation": "Decide first.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-68-74",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 74: \"Dear Sir or Madam\" takes:",
+          "options": [
+            "Yours faithfully",
+            "Yours sincerely",
+            "Love",
+            "Best wishes"
+          ],
+          "answer": "Yours faithfully",
+          "explanation": "Yours faithfully.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 52: PEEL stands for:",
+          "options": [
+            "Point, Explanation, Example, Link",
+            "Plan, Edit, End, Learn",
+            "Paragraph, Essay, End, Line",
+            "Position, Evidence, Excuse, Lesson"
+          ],
+          "answer": "Point, Explanation, Example, Link",
+          "explanation": "PEEL.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 59: a conclusion has:",
+          "options": [
+            "no new ideas",
+            "new examples",
+            "a story",
+            "a question"
+          ],
+          "answer": "no new ideas",
+          "explanation": "Restate and summarise.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

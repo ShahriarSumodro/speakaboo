@@ -1,0 +1,474 @@
+{
+  "id": "day-72-weakness-week-grammar-repair",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch11-your-weakness-week",
+  "order": 2,
+  "day": 72,
+  "kind": "lesson",
+  "skill": "grammar",
+  "title": "Weakness week: grammar repair, the ten errors that hold back Band 6",
+  "title_bn": "দুর্বলতার সপ্তাহ: ব্যাকরণ মেরামত, ব্যান্ড ৬ আটকে রাখা দশটি ভুল",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "the-ten-most-common-errors-in-band-6-scripts",
+      "kind": "rule",
+      "title": "The ten most common errors in Band 6 scripts",
+      "body_md": "1. **Subject-verb agreement** (*the number of people are*).\n2. **Articles** (*she is teacher*).\n3. **Tenses** (*I live here since 2015*).\n4. **Prepositions** (*depend of*, *interested on*).\n5. **Word form** (*peoples, informations, economic* instead of *economy*).\n6. **Countable/uncountable** (*many informations, an advice*).\n7. **Comparatives and superlatives** (*more better, most easiest*).\n8. **Passive voice** (*the road was built by* vs *was build*).\n9. **Relative pronouns** (*the man which*).\n10. **Run-ons and fragments** (*It is expensive, many people buy it.*).\n\nToday we repair all ten in short, targeted drills.",
+      "body_bn": "ব্যান্ড ৬ আটকে রাখা সবচেয়ে সাধারণ দশটি ব্যাকরণ ভুল।"
+    },
+    {
+      "id": "tense-repair-rules",
+      "kind": "rule",
+      "title": "Tense repair rules",
+      "body_md": "- **since / for + period up to now** → **present perfect**: *I have lived here since 2015.*\n- **a finished time** (*yesterday, in 2010, last year*) → **past simple**: *I moved here in 2015.*\n- **already / yet / just / ever / never** → **present perfect**.\n- **if + present** (first conditional), **if + past** (second): Day 47.\n- **Reporting past events**: keep the **same past tense** through the paragraph.\n- **Time clauses** (*when, as soon as, after*) use **present**, not *will*, for the future: *When I arrive, I will call you.*",
+      "body_bn": "since/for → present perfect; yesterday → past simple।"
+    },
+    {
+      "id": "preposition-and-word-form-repair",
+      "kind": "rule",
+      "title": "Preposition and word form repair",
+      "body_md": "**Prepositions**: *depend on, interested in, good at, afraid of, different from, responsible for, married to, arrive in/at, on Monday, in June, at night, in the morning, at the weekend.*\n\n**Word form**: *people* (not *peoples*), *information* (not *informations*), *economy / economic / economically*, *success / successful / successfully*, *important / importance*. Use the **suffix** to check: *-tion, -ment, -ness* are nouns; *-ful, -ous, -ive* are adjectives; *-ly* adverbs.",
+      "body_bn": "সঠিক preposition ও শব্দের রূপ।"
+    },
+    {
+      "id": "comparison-passive-and-relative-repair",
+      "kind": "rule",
+      "title": "Comparison, passive and relative repair",
+      "body_md": "- **Comparatives**: *better* (not *more better*), *easier* (not *more easy*), *the most important* (not *the most important of the all*).\n- **Quantifiers**: *much/little + uncountable*, *many/few + plural*. *a lot of* works for both.\n- **Passive**: *be + past participle*: *The bridge was built in 1990* (not *was build*).\n- **Relative pronouns**: *who* (people), *which/that* (things), *whose*, *where*. *The student who won...*",
+      "body_bn": "more better ভুল; was built (build নয়); who বনাম which।"
+    },
+    {
+      "id": "how-to-proofread-for-these-ten",
+      "kind": "mistake",
+      "title": "How to proofread for these ten",
+      "body_md": "Proofread **five times**, once for each of your top five error types, in the **last five minutes**. Do not try to find everything in one reading.\n\n**Read backwards** sentence by sentence for grammar, so that you notice form, not meaning. **Read aloud** (in your head) for agreement and articles: *the number of people **is*** sounds right when the rule is clear.",
+      "body_bn": "একসাথে সব ভুল খুঁজবেন না; একবারে একটি ধরন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania repairs a paragraph",
+      "blocks": [
+        {
+          "id": "the-draft",
+          "kind": "example",
+          "title": "The draft",
+          "body_md": "Tania writes: *I am living in Dhaka since 2015. The number of cars are increasing and informations about buses are difficult to find. It is more better to use metro, which it is faster.*"
+        },
+        {
+          "id": "the-repair",
+          "kind": "example",
+          "title": "The repair",
+          "body_md": "*I have lived in Dhaka since 2015. The number of cars is increasing, and information about buses is difficult to find. It is better to use the metro, which is faster.* Six errors fixed: tense, agreement ×2, uncountable, comparative, extra pronoun."
+        },
+        {
+          "id": "the-method",
+          "kind": "tip",
+          "title": "The method",
+          "body_md": "She fixed them by **type**, not by reading once: first tense, then agreement, then comparatives.",
+          "body_bn": "ধরন অনুযায়ী একবারে একটি সংশোধন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Guessing vs rule-based repair",
+      "blocks": [
+        {
+          "id": "guessing",
+          "kind": "mistake",
+          "title": "Guessing",
+          "body_md": "The learner changes words until the sentence \"sounds right\". Many corrections are wrong because their ear is not yet trained."
+        },
+        {
+          "id": "rule-based",
+          "kind": "rule",
+          "title": "Rule-based",
+          "body_md": "The learner uses the rule: *since + present perfect*, *the number of + singular*, *information = uncountable*. Each correction is certain.",
+          "body_bn": "নিয়ম জানা থাকলে নিশ্চিত সংশোধন।"
+        },
+        {
+          "id": "your-task",
+          "kind": "rule",
+          "title": "Your task",
+          "body_md": "Choose your **top three** from Day 71 and master the rule for each."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Repair the ten commonest grammar errors using rules",
+      "Proofread by error type",
+      "Use since/for with present perfect and keep tense consistent"
+    ],
+    "warmup": {
+      "prompt": "Correct aloud: \"I am living here since 2015.\" Which rule did you use?",
+      "options": [],
+      "reveal": "\"I have lived here since 2015.\" Rule: since + point in time → present perfect."
+    },
+    "worked_example": {
+      "title": "Repair a short paragraph",
+      "task": "Correct: \"Informations about jobs are easy to find. It is more easy to apply online. I am working here since 2018.\"",
+      "model": "Information about jobs is easy to find. It is easier to apply online. I have worked here since 2018.",
+      "notes": [
+        "Information is uncountable: *is*.",
+        "*easier* is the comparative of easy.",
+        "*since 2018* needs the present perfect."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Fix: \"The road was build in 1990.\"",
+        "hint": "Past participle.",
+        "answer": "The road was built in 1990."
+      },
+      {
+        "prompt": "Fix: \"He is interested on music.\"",
+        "hint": "Preposition.",
+        "answer": "He is interested in music."
+      },
+      {
+        "prompt": "Fix: \"The man which lives next door is a doctor.\"",
+        "hint": "People.",
+        "answer": "The man who lives next door is a doctor."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "present perfect",
+        "back": "have/has + past participle for time up to now.",
+        "bn": "বর্তমান সম্পূর্ণ"
+      },
+      {
+        "front": "word form",
+        "back": "The noun, verb, adjective or adverb form of a word.",
+        "bn": "শব্দের রূপ"
+      },
+      {
+        "front": "comparative",
+        "back": "A form that compares: better, easier.",
+        "bn": "তুলনামূলক রূপ"
+      },
+      {
+        "front": "passive",
+        "back": "be + past participle.",
+        "bn": "কর্মবাচ্য"
+      },
+      {
+        "front": "run-on sentence",
+        "back": "Two sentences joined without correct punctuation.",
+        "bn": "বিরামচিহ্নহীন যুক্ত বাক্য"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write a paragraph of 60 words about your city or work. Then proofread it five times (agreement, articles, tenses, prepositions, word form) and write the number of errors you found and fixed.",
+      "min_words": 60,
+      "checklist": [
+        "Your paragraph is at least 50 words",
+        "You proofread for specific error types",
+        "You corrected at least two errors"
+      ],
+      "model_answer": "My city has changed a lot since 2010. The number of cars has increased, and traffic is heavier than before. Public transport is better now, but it is still crowded. Many people have moved here for work, so rents are higher. I fixed three errors: agreement, tense and a missing article.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Grammar repair: since/for + present perfect; the number of = singular; information/advice uncountable; better (not more better); was built; who for people; fix by error type, not by one reading.",
+      "rule_bn": "ব্যাকরণ মেরামত: since + present perfect; the number of = একবচন; information অগণনীয়; better; was built।"
+    },
+    "hook": "Tomorrow: vocabulary repair, replacing weak words with precise ones."
+  },
+  "question_groups": [
+    {
+      "id": "tenses",
+      "type": "mcq",
+      "skill_tag": "tense repair",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "I have lived here since 2015.",
+            "I live here since 2015.",
+            "I am living here since 2015.",
+            "I lived here since 2015."
+          ],
+          "answer": "I have lived here since 2015.",
+          "explanation": "Since + present perfect.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "She moved to Dhaka in 2018.",
+            "She has moved to Dhaka in 2018.",
+            "She is moving to Dhaka in 2018.",
+            "She moves to Dhaka in 2018."
+          ],
+          "answer": "She moved to Dhaka in 2018.",
+          "explanation": "A finished time: past simple.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "When I arrive, I will call you.",
+            "When I will arrive, I will call you.",
+            "When I arrived, I will call you.",
+            "When I arriving, I call you."
+          ],
+          "answer": "When I arrive, I will call you.",
+          "explanation": "Present after when.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "prepositions",
+      "type": "fill",
+      "skill_tag": "preposition repair",
+      "variants": [
+        {
+          "stem": "She is interested ____ architecture. (ONE WORD)",
+          "answer": "in",
+          "explanation": "interested in.",
+          "id": "a"
+        },
+        {
+          "stem": "The result depends ____ the weather. (ONE WORD)",
+          "answer": "on",
+          "explanation": "depends on.",
+          "id": "b"
+        },
+        {
+          "stem": "He is good ____ solving problems. (ONE WORD)",
+          "answer": "at",
+          "explanation": "good at.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "word-form",
+      "type": "mcq",
+      "skill_tag": "word form",
+      "variants": [
+        {
+          "stem": "Choose the correct word: \"The ____ is growing quickly.\"",
+          "options": [
+            "economy",
+            "economic",
+            "economically",
+            "economist"
+          ],
+          "answer": "economy",
+          "explanation": "A noun is needed.",
+          "id": "a"
+        },
+        {
+          "stem": "Choose the correct word: \"She is a very ____ student.\"",
+          "options": [
+            "successful",
+            "success",
+            "successfully",
+            "succeed"
+          ],
+          "answer": "successful",
+          "explanation": "An adjective is needed.",
+          "id": "b"
+        },
+        {
+          "stem": "Choose the correct word: \"Many ____ use the metro.\"",
+          "options": [
+            "people",
+            "peoples",
+            "peopled",
+            "peopling"
+          ],
+          "answer": "people",
+          "explanation": "People is already plural.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "comparison-passive-relative",
+      "type": "mcq",
+      "skill_tag": "comparison, passive, relative",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "It is better to use the metro.",
+            "It is more better to use the metro.",
+            "It is best to use the more metro.",
+            "It is gooder to use the metro."
+          ],
+          "answer": "It is better to use the metro.",
+          "explanation": "better.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "The bridge was built in 1990.",
+            "The bridge was build in 1990.",
+            "The bridge built in 1990.",
+            "The bridge is build in 1990."
+          ],
+          "answer": "The bridge was built in 1990.",
+          "explanation": "Past participle built.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "The student who won the prize is my cousin.",
+            "The student which won the prize is my cousin.",
+            "The student whose won the prize is my cousin.",
+            "The student whom won the prize is my cousin."
+          ],
+          "answer": "The student who won the prize is my cousin.",
+          "explanation": "who for people.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "countable-and-agreement",
+      "type": "mcq",
+      "skill_tag": "uncountable and agreement",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Information about jobs is easy to find.",
+            "Informations about jobs are easy to find.",
+            "Information about jobs are easy to find.",
+            "Informations about jobs is easy to find."
+          ],
+          "answer": "Information about jobs is easy to find.",
+          "explanation": "Uncountable singular.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "The number of cars is increasing.",
+            "The number of cars are increasing.",
+            "A number of cars is increasing.",
+            "The numbers of cars is increasing."
+          ],
+          "answer": "The number of cars is increasing.",
+          "explanation": "The number = singular.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "She gave me some good advice.",
+            "She gave me a good advice.",
+            "She gave me good advices.",
+            "She gave me many advice."
+          ],
+          "answer": "She gave me some good advice.",
+          "explanation": "Advice is uncountable.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "run-ons",
+      "type": "mcq",
+      "skill_tag": "punctuation of sentences",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "It is expensive, but many people buy it.",
+            "It is expensive, many people buy it.",
+            "It is expensive many people buy it.",
+            "It is expensive but, many people buy it."
+          ],
+          "answer": "It is expensive, but many people buy it.",
+          "explanation": "Comma + but.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is NOT a complete sentence?",
+          "options": [
+            "Because the exam was difficult.",
+            "The exam was difficult.",
+            "Many students failed.",
+            "Because it was difficult, many failed."
+          ],
+          "answer": "Because the exam was difficult.",
+          "explanation": "A fragment.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Traffic is heavy; however, many people drive.",
+            "Traffic is heavy, however many people drive.",
+            "Traffic is heavy however, many people drive.",
+            "Traffic is heavy however many people drive."
+          ],
+          "answer": "Traffic is heavy; however, many people drive.",
+          "explanation": "Semicolon before however.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-65-71",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 71: the first step in diagnosing errors is to:",
+          "options": [
+            "mark and count them by type",
+            "ignore them",
+            "only read the correction",
+            "rewrite the topic"
+          ],
+          "answer": "mark and count them by type",
+          "explanation": "Evidence first.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 26: \"She is ____ engineer.\"",
+          "options": [
+            "an",
+            "a",
+            "the",
+            "no article"
+          ],
+          "answer": "an",
+          "explanation": "engineer begins with a vowel sound.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 19: \"Everyone ____ a plan.\"",
+          "options": [
+            "has",
+            "have",
+            "are having",
+            "having"
+          ],
+          "answer": "has",
+          "explanation": "Everyone is singular.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

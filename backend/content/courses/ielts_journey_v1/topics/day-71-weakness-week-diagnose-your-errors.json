@@ -1,0 +1,453 @@
+{
+  "id": "day-71-weakness-week-diagnose-your-errors",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch11-your-weakness-week",
+  "order": 1,
+  "day": 71,
+  "kind": "lesson",
+  "skill": "strategy",
+  "title": "Weakness week: find and rank your own errors",
+  "title_bn": "দুর্বলতার সপ্তাহ: নিজের ভুল খুঁজে বের করুন",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar",
+    "vocabulary",
+    "coherence",
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "the-most-efficient-study-in-the-whole-book",
+      "kind": "rule",
+      "title": "The most efficient study in the whole book",
+      "body_md": "From today the course turns from teaching **new** skills to **repairing your own**. Studies of language learners show that the fastest gains come from **finding your most frequent errors and fixing them one by one**. A learner who corrects the same three mistakes in every essay can move up **half a band** in two weeks.\n\nThis week has one aim: **know your errors, rank them, fix the top ones.**",
+      "body_bn": "দ্রুততম উন্নতি আসে নিজের সবচেয়ে বেশি পুনরাবৃত্ত ভুল সারালে।"
+    },
+    {
+      "id": "the-four-error-families",
+      "kind": "rule",
+      "title": "The four error families",
+      "body_md": "Match every mistake to a criterion:\n\n1. **Grammar** (Grammatical Range and Accuracy): tense, agreement, articles, prepositions, word order, singular/plural, run-ons.\n2. **Vocabulary** (Lexical Resource): wrong word, wrong form, wrong collocation, repetition, spelling, too informal.\n3. **Coherence** (Coherence and Cohesion): no paragraphs, weak linking, unclear reference, a missing topic sentence, repeated ideas.\n4. **Task** (Task Response / Achievement): not all parts answered, no clear position, undeveloped ideas, no overview, too short.",
+      "body_bn": "চারটি ভুলের পরিবার: ব্যাকরণ, শব্দভান্ডার, সংগতি, টাস্ক।"
+    },
+    {
+      "id": "how-to-build-your-error-log",
+      "kind": "rule",
+      "title": "How to build your error log",
+      "body_md": "1. Take **3 pieces of your recent writing** (Task 2, Task 1) or **transcripts** of your speaking.\n2. **Mark every error** with a short code: **T** tense, **SV** agreement, **A** article, **P** preposition, **WF** word form, **WC** word choice, **C** collocation, **SP** spelling, **LINK** linking, **TR** task response.\n3. **Count** each code.\n4. **Rank** the top 3.\n5. Write **one correct example** for each in your notebook.\n6. **Check** in your next piece: did the top 3 fall?",
+      "body_bn": "কোড দিয়ে ভুল চিহ্নিত করুন, গুনুন, শীর্ষ ৩টি বেছে নিন।"
+    },
+    {
+      "id": "prioritise-frequency-times-damage",
+      "kind": "rule",
+      "title": "Prioritise: frequency times damage",
+      "body_md": "Not all errors cost the same:\n\n- **Frequent and basic** (articles, agreement, tense): fix first, they appear in every sentence.\n- **Errors that block meaning** (wrong word that changes the idea): fix next.\n- **Rare, advanced errors**: leave for later.\n- **Spelling** of common words: fix by learning the 30 words you misspell most.\n\nTarget **two or three** errors per week. If you try to fix twelve, you fix none.",
+      "body_bn": "যেগুলো বেশি ঘটে ও বেশি ক্ষতি করে সেগুলো আগে ঠিক করুন।"
+    },
+    {
+      "id": "ways-learners-waste-this-week",
+      "kind": "mistake",
+      "title": "Ways learners waste this week",
+      "body_md": "- Saying \"my grammar is bad\" **without evidence**.\n- **Fixing one essay** and not looking for patterns.\n- Choosing **too many** goals.\n- **Not rewriting**: reading a correction is not the same as writing it correctly yourself.\n- Ignoring errors in **speaking** because \"they disappear\".",
+      "body_bn": "প্রমাণ ছাড়া \"আমার ব্যাকরণ খারাপ\" বলবেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi reads his own essay",
+      "blocks": [
+        {
+          "id": "the-marked-paragraph",
+          "kind": "example",
+          "title": "The marked paragraph",
+          "body_md": "Rafi marks: *Nowadays many peoples (WF) use phone (A) for study. The phone is very usefull (SP) because student (SV) can find information quick (WF).* He finds 8 errors in 5 lines."
+        },
+        {
+          "id": "the-count",
+          "kind": "example",
+          "title": "The count",
+          "body_md": "Over three essays he counts: articles 14, agreement 9, spelling 7, word form 6. The top three are **articles, agreement, word form**."
+        },
+        {
+          "id": "the-plan",
+          "kind": "tip",
+          "title": "The plan",
+          "body_md": "This week he will focus on articles (Day 26) and agreement (Day 19), and review word forms (Day 61). He knows exactly what to practise.",
+          "body_bn": "অনুশীলনের পরিকল্পনা স্পষ্ট।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Vague vs specific diagnosis",
+      "blocks": [
+        {
+          "id": "vague",
+          "kind": "mistake",
+          "title": "Vague",
+          "body_md": "\"I need to improve my English.\" No action follows."
+        },
+        {
+          "id": "specific",
+          "kind": "rule",
+          "title": "Specific",
+          "body_md": "\"I miss articles in about 14 places per essay. This week I will do the Day 26 practice and proofread for articles last.\" Clear and measurable.",
+          "body_bn": "নির্দিষ্ট লক্ষ্য = অগ্রগতি।"
+        },
+        {
+          "id": "measuring",
+          "kind": "rule",
+          "title": "Measuring",
+          "body_md": "In the next essay, count articles again. If 14 falls to 6, the method works."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Classify errors into grammar, vocabulary, coherence and task",
+      "Build an error log with codes and counts",
+      "Choose the top two or three errors to fix this week"
+    ],
+    "warmup": {
+      "prompt": "Think of the last mistake someone corrected for you in writing or speaking. Which family does it belong to?",
+      "options": [],
+      "reveal": "If it was a missing \"the\" or \"-s\", it is grammar. If it was the wrong word, it is vocabulary. If it was a missing paragraph or link, it is coherence. If you did not answer the question, it is task."
+    },
+    "worked_example": {
+      "title": "Marking a sample",
+      "task": "Mark the errors in: \"Nowadays many peoples use phone for study. The phone is very usefull because student can find information quick. However, some teacher says phones makes students lazy. In my opinion I am agree with this because they are not concentrate in the class.\" with codes.",
+      "model": "peoples (WF/SV), phone (A), usefull (SP), student (SV/A), quick (WF), teacher says (SV), phones makes (SV), I am agree (WC/grammar), not concentrate (grammar: do not concentrate).",
+      "notes": [
+        "*peoples* should be *people* (word form).",
+        "*usefull* is a spelling error.",
+        "*I am agree* should be *I agree*.",
+        "The most frequent type is subject-verb agreement and articles."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Which family is \"I am agree\"?",
+        "hint": "It is a verb pattern.",
+        "answer": "Grammar (a verb error)."
+      },
+      {
+        "prompt": "Which family is an essay with no conclusion?",
+        "hint": "Structure.",
+        "answer": "Coherence/Task Response."
+      },
+      {
+        "prompt": "You found 14 article errors and 3 spelling errors. Which do you fix first?",
+        "hint": "Frequency.",
+        "answer": "Articles."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "error log",
+        "back": "A list of your mistakes with counts.",
+        "bn": "ভুলের তালিকা"
+      },
+      {
+        "front": "diagnose",
+        "back": "To find the cause of a problem.",
+        "bn": "সমস্যা শনাক্ত করা"
+      },
+      {
+        "front": "pattern",
+        "back": "Something that repeats.",
+        "bn": "ধরন/ছক"
+      },
+      {
+        "front": "priority",
+        "back": "What should be done first.",
+        "bn": "অগ্রাধিকার"
+      },
+      {
+        "front": "proofread",
+        "back": "To check writing for errors.",
+        "bn": "ভুল যাচাই করা"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Take any paragraph you wrote in this course (or write a new one of 60 words about your city). Mark each error with a code (A, SV, T, P, WF, WC, SP) and write the top two error types you found, with one corrected example each.",
+      "min_words": 40,
+      "checklist": [
+        "You marked at least three errors with codes",
+        "You named your top two error types",
+        "You wrote one corrected example for each"
+      ],
+      "model_answer": "Errors: A (missing \"the\" before \"city centre\"), SV (\"traffic are\"), WF (\"peoples\"). Top two: articles and subject-verb agreement. Corrections: \"the city centre is crowded\"; \"traffic is heavy\".",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Weakness week: mark your errors by code (T, SV, A, P, WF, WC, SP, LINK, TR), count them, rank the top 3 by frequency and damage, fix two or three per week and recheck in the next piece of writing.",
+      "rule_bn": "ভুলের কোড, গণনা, শীর্ষ ৩টি; সপ্তাহে ২-৩টি সারান।"
+    },
+    "hook": "Tomorrow: grammar repair, the ten errors that appear most in Band 6 scripts."
+  },
+  "question_groups": [
+    {
+      "id": "classify-errors",
+      "type": "mcq",
+      "skill_tag": "grammar, vocabulary, coherence or task?",
+      "variants": [
+        {
+          "stem": "\"Many peoples use phones.\" The error is mainly:",
+          "options": [
+            "vocabulary / word form",
+            "task response",
+            "coherence",
+            "pronunciation"
+          ],
+          "answer": "vocabulary / word form",
+          "explanation": "*peoples* is a word form error.",
+          "id": "a"
+        },
+        {
+          "stem": "An essay that answers only one of two questions has an error in:",
+          "options": [
+            "task response",
+            "pronunciation",
+            "spelling",
+            "articles"
+          ],
+          "answer": "task response",
+          "explanation": "Not answering all parts.",
+          "id": "b"
+        },
+        {
+          "stem": "\"However\" used in every sentence is a problem of:",
+          "options": [
+            "coherence and cohesion",
+            "tense",
+            "articles",
+            "spelling"
+          ],
+          "answer": "coherence and cohesion",
+          "explanation": "Mechanical linking.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "identify-the-error",
+      "type": "mcq",
+      "skill_tag": "what is wrong?",
+      "variants": [
+        {
+          "stem": "\"The information are useful.\" The error is:",
+          "options": [
+            "subject-verb agreement",
+            "article",
+            "spelling",
+            "task"
+          ],
+          "answer": "subject-verb agreement",
+          "explanation": "Information is singular.",
+          "id": "a"
+        },
+        {
+          "stem": "\"She is teacher at school.\" The error is:",
+          "options": [
+            "missing article",
+            "agreement",
+            "tense",
+            "spelling"
+          ],
+          "answer": "missing article",
+          "explanation": "a teacher.",
+          "id": "b"
+        },
+        {
+          "stem": "\"I am agree with this.\" The error is:",
+          "options": [
+            "verb pattern (am agree)",
+            "article",
+            "spelling",
+            "linking"
+          ],
+          "answer": "verb pattern (am agree)",
+          "explanation": "I agree.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "prioritise",
+      "type": "mcq",
+      "skill_tag": "what to fix first",
+      "variants": [
+        {
+          "stem": "Which error should you fix FIRST?",
+          "options": [
+            "one that appears in almost every sentence",
+            "one that appeared once",
+            "a very rare advanced one",
+            "none"
+          ],
+          "answer": "one that appears in almost every sentence",
+          "explanation": "Frequency matters.",
+          "id": "a"
+        },
+        {
+          "stem": "How many errors should you target in one week?",
+          "options": [
+            "two or three",
+            "twelve",
+            "none",
+            "all of them"
+          ],
+          "answer": "two or three",
+          "explanation": "Focus.",
+          "id": "b"
+        },
+        {
+          "stem": "Which gives the most evidence of progress?",
+          "options": [
+            "counting the same error type in your next essay",
+            "feeling better",
+            "reading a correction",
+            "buying a book"
+          ],
+          "answer": "counting the same error type in your next essay",
+          "explanation": "Measure it.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "rewrite-it",
+      "type": "mcq",
+      "skill_tag": "choose the corrected sentence",
+      "variants": [
+        {
+          "stem": "Correct: \"Student can find information quick.\"",
+          "options": [
+            "Students can find information quickly.",
+            "Student can finds information quick.",
+            "Students can find quick information quickly.",
+            "The student can finds information quick."
+          ],
+          "answer": "Students can find information quickly.",
+          "explanation": "Plural noun and adverb.",
+          "id": "a"
+        },
+        {
+          "stem": "Correct: \"Phone is very usefull.\"",
+          "options": [
+            "Phones are very useful.",
+            "Phone are very usefull.",
+            "Phones is very useful.",
+            "The phones is very useful."
+          ],
+          "answer": "Phones are very useful.",
+          "explanation": "Agreement and spelling.",
+          "id": "b"
+        },
+        {
+          "stem": "Correct: \"They are not concentrate in the class.\"",
+          "options": [
+            "They do not concentrate in class.",
+            "They not concentrate in the class.",
+            "They are not concentrating in the class.",
+            "They does not concentrate."
+          ],
+          "answer": "They do not concentrate in class.",
+          "explanation": "Verb pattern.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "using-the-log",
+      "type": "mcq",
+      "skill_tag": "method",
+      "variants": [
+        {
+          "stem": "After you mark errors, the next step is to:",
+          "options": [
+            "count each type",
+            "throw the paper away",
+            "only read it",
+            "ask for a new topic"
+          ],
+          "answer": "count each type",
+          "explanation": "Counting shows the pattern.",
+          "id": "a"
+        },
+        {
+          "stem": "Reading a correction is:",
+          "options": [
+            "not enough; you must write it correctly yourself",
+            "enough",
+            "harmful",
+            "impossible"
+          ],
+          "answer": "not enough; you must write it correctly yourself",
+          "explanation": "Active rewriting fixes habits.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is the most useful goal?",
+          "options": [
+            "\"I will check articles last in each essay this week.\"",
+            "\"I will improve my English.\"",
+            "\"I will be perfect.\"",
+            "\"I will never make mistakes.\""
+          ],
+          "answer": "\"I will check articles last in each essay this week.\"",
+          "explanation": "Specific and measurable.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-64-70",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 66: an overview in Task 1 has:",
+          "options": [
+            "no numbers",
+            "all numbers",
+            "opinions",
+            "reasons"
+          ],
+          "answer": "no numbers",
+          "explanation": "No numbers.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 59: a conclusion has:",
+          "options": [
+            "no new ideas",
+            "a new example",
+            "a story",
+            "a question"
+          ],
+          "answer": "no new ideas",
+          "explanation": "Restate and summarise.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 61: \"homework\" is:",
+          "options": [
+            "uncountable",
+            "countable",
+            "a verb",
+            "plural"
+          ],
+          "answer": "uncountable",
+          "explanation": "No plural.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

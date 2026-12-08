@@ -1,0 +1,454 @@
+{
+  "id": "day-76-weakness-week-fluency-pronunciation-repair",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch11-your-weakness-week",
+  "order": 6,
+  "day": 76,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "Weakness week: fluency and pronunciation repair for Bangla speakers",
+  "title_bn": "দুর্বলতার সপ্তাহ: বাংলাভাষীদের জন্য ফ্লুয়েন্সি ও উচ্চারণ মেরামত",
+  "estimated_minutes": 50,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "two-criteria-50-of-your-speaking-mark",
+      "kind": "rule",
+      "title": "Two criteria, 50% of your Speaking mark",
+      "body_md": "**Fluency and Coherence** and **Pronunciation** together are **half** of your Speaking band. Candidates often practise vocabulary and grammar only, because they are easier to study. Yet a small number of **repeated sound problems** and **hesitation habits** can hold a Band 7 speaker at 6.\n\nToday you diagnose and repair both, with practice that **fits Bangla speakers**. These are **tendencies**, not rules for everyone; record yourself and test which apply to you.",
+      "body_bn": "ফ্লুয়েন্সি ও উচ্চারণ মিলে স্পিকিং-এর অর্ধেক নম্বর।"
+    },
+    {
+      "id": "sounds-that-often-need-work",
+      "kind": "rule",
+      "title": "Sounds that often need work",
+      "body_md": "- **/θ/ and /ð/** (*think, three, this, that*): put the **tongue tip lightly between the teeth** and blow air: *think* (not *tink*), *this* (not *dis*).\n- **/v/ vs /b/ vs /w/** (*very, berry, wary*): for **/v/**, the **upper teeth touch the lower lip**; for **/w/**, the lips round and do **not** touch the teeth: *very* ≠ *berry*, *vest* ≠ *west*.\n- **/z/ vs /dʒ/** (*zoo, Joe; zeal, jeal*): /z/ is a buzz of air; /dʒ/ has a stop at the start.\n- **/æ/ vs /e/** (*bad* vs *bed*): open the mouth wider for *bad*.\n- **Final consonants**: *worked* /t/, *played* /d/, *wanted* /ɪd/; **plural -s**: *books* /s/, *bags* /z/, *buses* /ɪz/.",
+      "body_bn": "th, v/w/b, z/j, a/e এবং শেষের ব্যঞ্জনধ্বনি অনুশীলন করুন।"
+    },
+    {
+      "id": "consonant-clusters-and-the-extra-vowel",
+      "kind": "rule",
+      "title": "Consonant clusters and the extra vowel",
+      "body_md": "Many Bangla speakers add a vowel before or inside English consonant clusters: *school* → *ischool*, *street* → *istreet*, *film* → *filim*, *sport* → *isport*.\n\nFix: say the cluster **as one sound**: *s-k-ool*, *s-t-reet*. Practise: **speak, spring, stress, strict, plan, drink, films, months.** Practise slowly then at speed; record and listen.",
+      "body_bn": "school-কে ischool বলবেন না; s ও k একসাথে বলুন।"
+    },
+    {
+      "id": "fluency-repair",
+      "kind": "rule",
+      "title": "Fluency repair",
+      "body_md": "**Hesitation** is lowered by **preparation and habit**, not by speaking faster:\n\n- Replace **um/er** with **a short phrase**: *Well..., Let me think..., The thing is...*\n- Do **not repeat words** (*I I I think*): restart the **whole chunk**.\n- **Chunk and breathe** (Day 25).\n- **Shadowing**: play a short native recording and **speak along** at the same speed, 5 minutes a day.\n- **Record 2 minutes** of free speech daily; mark every pause longer than 2 seconds.\n- **Practise common topics** until the content does not slow you down.",
+      "body_bn": "দ্রুত বলার চেয়ে ছোট বাক্যাংশ ও অভ্যাস গুরুত্বপূর্ণ।"
+    },
+    {
+      "id": "what-not-to-do",
+      "kind": "mistake",
+      "title": "What not to do",
+      "body_md": "- **Do not try to imitate** a foreign accent. Clear, consistent pronunciation of **your own accent** can score Band 7 or 8.\n- **Do not speed up** to sound fluent: unclear fast speech lowers the score.\n- **Do not ignore** intonation and stress (Day 25).\n- **Do not practise** only silently: **speaking aloud** is the practice.\n- **Do not fix ten sounds at once**; choose **two**.",
+      "body_bn": "ইংরেজ বা আমেরিকান উচ্চারণ নকল করার দরকার নেই; স্পষ্টতা জরুরি।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania records herself",
+      "blocks": [
+        {
+          "id": "the-recording",
+          "kind": "example",
+          "title": "The recording",
+          "body_md": "Tania records a one-minute answer. Listening back, she notices *think* sounds like *tink*, *very* like *bery*, and *school* like *ischool*. She also hears four \"um\"s."
+        },
+        {
+          "id": "the-fix",
+          "kind": "example",
+          "title": "The fix",
+          "body_md": "She chooses two sounds: /θ/ and /v/. Every day she says ten words with each sound in front of a mirror and replaces *um* with *well, let me think*."
+        },
+        {
+          "id": "the-result",
+          "kind": "tip",
+          "title": "The result",
+          "body_md": "In two weeks her friend says, *I can understand you the first time now.* The score impact is on Pronunciation and Fluency together.",
+          "body_bn": "দুই সপ্তাহে স্পষ্টতা বেড়েছে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Fast and unclear vs steady and clear",
+      "blocks": [
+        {
+          "id": "fast-and-unclear",
+          "kind": "mistake",
+          "title": "Fast and unclear",
+          "body_md": "The learner speaks quickly to impress, swallows word endings, and the examiner asks them to repeat several times."
+        },
+        {
+          "id": "steady-and-clear",
+          "kind": "rule",
+          "title": "Steady and clear",
+          "body_md": "The learner speaks at a natural pace, pronounces endings (*-ed, -s*), and stresses key words. The examiner understands easily.",
+          "body_bn": "স্পষ্ট ও স্থির গতি ভালো।"
+        },
+        {
+          "id": "the-target",
+          "kind": "rule",
+          "title": "The target",
+          "body_md": "Clarity first, speed second. Natural pace is about 130 to 160 words per minute."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Identify your own two most important sound problems",
+      "Pronounce -ed and -s endings and consonant clusters clearly",
+      "Use fluency habits: chunking, shadowing, short phrases instead of um"
+    ],
+    "warmup": {
+      "prompt": "Say aloud: \"think, three, this, that\" twice. Is your tongue between your teeth for each?",
+      "options": [],
+      "reveal": "If not, place the tongue tip lightly between the teeth and blow air for *think*, and add voice for *this*."
+    },
+    "worked_example": {
+      "title": "Diagnosing one recording",
+      "task": "You hear yourself say \"Tree thousand\" for \"three thousand\" and \"dis is good\" for \"this is good\". Which sound needs work and what is the fix?",
+      "model": "The /θ/ and /ð/ sounds. Put the tongue between the teeth and blow air: three, this.",
+      "notes": [
+        "*Tree* replaces *three*: /θ/ became /t/.",
+        "*dis* replaces *this*: /ð/ became /d/.",
+        "The tongue position is the fix."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "How do you say the -ed in \"worked\"?",
+        "hint": "Unvoiced consonant before it.",
+        "answer": "/t/: \"workt\""
+      },
+      {
+        "prompt": "How do you say \"school\" without an extra vowel?",
+        "hint": "One cluster.",
+        "answer": "s-k-ool, as one sound at the start"
+      },
+      {
+        "prompt": "Replace \"um\" with a phrase.",
+        "hint": "Buy time.",
+        "answer": "Well, let me think..."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "minimal pair",
+        "back": "Two words that differ by one sound: think/sink.",
+        "bn": "এক ধ্বনির তফাত"
+      },
+      {
+        "front": "shadowing",
+        "back": "Speaking along with a recording.",
+        "bn": "শ্যাডোইং"
+      },
+      {
+        "front": "cluster",
+        "back": "Two or three consonants together: str, sch.",
+        "bn": "ব্যঞ্জনগুচ্ছ"
+      },
+      {
+        "front": "voiced / unvoiced",
+        "back": "With or without vibration of the vocal cords.",
+        "bn": "ঘোষ/অঘোষ"
+      },
+      {
+        "front": "intelligible",
+        "back": "Easy to understand.",
+        "bn": "সহজবোধ্য"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Record yourself saying these pairs aloud: think/sink, three/tree, very/berry, vest/west, school, street, worked, played, wanted. Then record a 45-second answer to \"Describe your daily routine.\" Listen and note two sounds to practise this week.",
+      "prep_seconds": 0,
+      "target_seconds": 45,
+      "checklist": [
+        "You said each minimal pair clearly and differently",
+        "You pronounced -ed and clusters carefully",
+        "You noted two sounds to practise"
+      ],
+      "model_answer": "I usually wake up at six. Then I think about my day while I have breakfast. I worked at the school for three years, and I wanted to learn more about teaching. On weekdays I take the bus to work, and on weekends I play football with friends.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Pronunciation and fluency repair: tongue between teeth for th; v touches teeth and lip; no extra vowel in school/street; pronounce -ed and -s endings; replace um with a phrase; shadow, record and fix two sounds at a time; clarity over speed.",
+      "rule_bn": "উচ্চারণ ও ফ্লুয়েন্সি: th, v, ক্লাস্টার, -ed/-s; \"um\" নয়, বাক্যাংশ; স্পষ্টতা আগে।"
+    },
+    "hook": "Tomorrow is Checkpoint 11, the end of your weakness week and a review of the repair skills."
+  },
+  "question_groups": [
+    {
+      "id": "which-word",
+      "type": "mcq",
+      "skill_tag": "hearing minimal pairs",
+      "variants": [
+        {
+          "stem": "Listen. Which word do you hear?",
+          "options": [
+            "think",
+            "sink",
+            "tink",
+            "fink"
+          ],
+          "answer": "think",
+          "explanation": "The word begins with /θ/.",
+          "audio_script": "think",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Which word do you hear?",
+          "options": [
+            "very",
+            "berry",
+            "wary",
+            "fairy"
+          ],
+          "answer": "very",
+          "explanation": "The word begins with /v/.",
+          "audio_script": "very",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Which word do you hear?",
+          "options": [
+            "bad",
+            "bed",
+            "bud",
+            "bid"
+          ],
+          "answer": "bad",
+          "explanation": "The vowel is /æ/.",
+          "audio_script": "bad",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "ed-endings",
+      "type": "mcq",
+      "skill_tag": "pronouncing -ed",
+      "variants": [
+        {
+          "stem": "How is \"worked\" pronounced at the end?",
+          "options": [
+            "/t/",
+            "/d/",
+            "/ɪd/",
+            "silent"
+          ],
+          "answer": "/t/",
+          "explanation": "After an unvoiced sound: /t/.",
+          "id": "a"
+        },
+        {
+          "stem": "How is \"played\" pronounced at the end?",
+          "options": [
+            "/d/",
+            "/t/",
+            "/ɪd/",
+            "silent"
+          ],
+          "answer": "/d/",
+          "explanation": "After a voiced sound: /d/.",
+          "id": "b"
+        },
+        {
+          "stem": "How is \"wanted\" pronounced at the end?",
+          "options": [
+            "/ɪd/",
+            "/t/",
+            "/d/",
+            "silent"
+          ],
+          "answer": "/ɪd/",
+          "explanation": "After t or d: /ɪd/.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "plural-s",
+      "type": "mcq",
+      "skill_tag": "pronouncing -s",
+      "variants": [
+        {
+          "stem": "How is the \"s\" in \"books\" pronounced?",
+          "options": [
+            "/s/",
+            "/z/",
+            "/ɪz/",
+            "silent"
+          ],
+          "answer": "/s/",
+          "explanation": "After an unvoiced sound: /s/.",
+          "id": "a"
+        },
+        {
+          "stem": "How is the \"s\" in \"bags\" pronounced?",
+          "options": [
+            "/z/",
+            "/s/",
+            "/ɪz/",
+            "silent"
+          ],
+          "answer": "/z/",
+          "explanation": "After a voiced sound: /z/.",
+          "id": "b"
+        },
+        {
+          "stem": "How is the ending of \"buses\" pronounced?",
+          "options": [
+            "/ɪz/",
+            "/s/",
+            "/z/",
+            "silent"
+          ],
+          "answer": "/ɪz/",
+          "explanation": "After s sounds: /ɪz/.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "clusters",
+      "type": "mcq",
+      "skill_tag": "no extra vowel",
+      "variants": [
+        {
+          "stem": "Which is the correct way to start \"school\"?",
+          "options": [
+            "s-k together, no vowel before",
+            "a vowel first: is-",
+            "a vowel in the middle",
+            "drop the s"
+          ],
+          "answer": "s-k together, no vowel before",
+          "explanation": "No extra vowel.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct for \"street\"?",
+          "options": [
+            "s-t-r together",
+            "is-treet",
+            "sit-reet",
+            "seet"
+          ],
+          "answer": "s-t-r together",
+          "explanation": "A three-consonant cluster.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct for \"film\"?",
+          "options": [
+            "one syllable",
+            "fi-lim",
+            "fil-im",
+            "fi-lem"
+          ],
+          "answer": "one syllable",
+          "explanation": "Do not add a vowel.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fluency-habits",
+      "type": "mcq",
+      "skill_tag": "repairing hesitation",
+      "variants": [
+        {
+          "stem": "Instead of \"um\", it is better to say:",
+          "options": [
+            "Well, let me think...",
+            "Er... er...",
+            "Silence",
+            "I do not know"
+          ],
+          "answer": "Well, let me think...",
+          "explanation": "A natural phrase.",
+          "id": "a"
+        },
+        {
+          "stem": "What is shadowing?",
+          "options": [
+            "speaking along with a recording",
+            "writing a summary",
+            "copying a text",
+            "listening silently"
+          ],
+          "answer": "speaking along with a recording",
+          "explanation": "Speaking along.",
+          "id": "b"
+        },
+        {
+          "stem": "How many sounds should you fix at once?",
+          "options": [
+            "two",
+            "ten",
+            "all",
+            "none"
+          ],
+          "answer": "two",
+          "explanation": "Focus on two.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-69-75",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 75: a good body paragraph has:",
+          "options": [
+            "one developed idea",
+            "five undeveloped ideas",
+            "only a story",
+            "no topic sentence"
+          ],
+          "answer": "one developed idea",
+          "explanation": "One developed idea.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 74: informal letters use:",
+          "options": [
+            "contractions and a friendly tone",
+            "Yours faithfully",
+            "Dear Sir or Madam",
+            "no greeting"
+          ],
+          "answer": "contractions and a friendly tone",
+          "explanation": "Informal tone.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 25: stressed words in a sentence are:",
+          "options": [
+            "content words",
+            "every word",
+            "articles",
+            "none"
+          ],
+          "answer": "content words",
+          "explanation": "Content words.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}
