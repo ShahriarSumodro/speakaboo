@@ -1,0 +1,549 @@
+{
+  "id": "day-49-checkpoint-7",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch07-having-an-opinion",
+  "order": 7,
+  "day": 49,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 7: Chapter 7 review",
+  "title_bn": "চেকপয়েন্ট ৭: অধ্যায় ৭ রিভিউ",
+  "estimated_minutes": 35,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-a-mini-mock-for-days-43-to-48",
+      "kind": "rule",
+      "title": "Today: a mini mock for Days 43 to 48",
+      "body_md": "This checkpoint has **9 groups** from Chapter 7, **Having an opinion**: Listening discussions, Yes/No/Not Given, Task 2 types, Part 3 answers, conditionals, and family and society vocabulary. **No new teaching.** Aim for **70%**.",
+      "body_bn": "নতুন কিছু শেখানো নেই; যাচাইয়ের দিন।"
+    },
+    {
+      "id": "chapter-7-in-ten-lines",
+      "kind": "rule",
+      "title": "Chapter 7 in ten lines",
+      "body_md": "1. **Section 3**: track speakers by name; opinions vs decisions; the idea after *but* is final.\n2. **Yes/No/Not Given**: the writer's view; separate it from others' views.\n3. **Hedging**: *may, seems* make a claim weaker.\n4. **Task 2 types**: opinion, discussion, advantages/disadvantages, problems/solutions, two-part.\n5. **Answer every part** of the question; plan in five minutes.\n6. **Part 3**: point, reason, example, link; 3 to 6 sentences; speak about people in general.\n7. **Modals** (*might, could*) to speculate.\n8. **Conditionals**: first (real), second (hypothetical), third (past); never will/would after if.\n9. **Family vocabulary**: extended family, generation gap, bring up, support network.\n10. **Balanced language**: although, while, on the one hand.",
+      "body_bn": "অধ্যায় ৭-এর দশটি মূল সূত্র।"
+    },
+    {
+      "id": "what-comes-next",
+      "kind": "tip",
+      "title": "What comes next",
+      "body_md": "Chapter 8, **Building an argument**, starts tomorrow: following an argument in Listening, summary completion in Reading, body paragraphs in Task 2, then versus now in Part 3, and linking without overdoing it.",
+      "body_bn": "আগামীকাল অধ্যায় ৮।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's halfway point",
+      "blocks": [
+        {
+          "id": "halfway-through-the-book",
+          "kind": "example",
+          "title": "Halfway through the book",
+          "body_md": "Day 49 is the middle of the journey. Rafi looks back at his first Part 1 answer and listens to a recording of it. He hears how much clearer his answers are now."
+        },
+        {
+          "id": "why-this-matters",
+          "kind": "tip",
+          "title": "Why this matters",
+          "body_md": "Looking back shows progress that day-to-day practice hides.",
+          "body_bn": "পিছনে তাকালে অগ্রগতি স্পষ্ট হয়।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Feeling vs measuring progress",
+      "blocks": [
+        {
+          "id": "feeling-only",
+          "kind": "mistake",
+          "title": "Feeling only",
+          "body_md": "\"I do not feel better.\" Progress is slow and invisible day to day."
+        },
+        {
+          "id": "measuring",
+          "kind": "rule",
+          "title": "Measuring",
+          "body_md": "Compare today's answer to Day 6 or Day 12. Notice the new connectors, collocations and structures.",
+          "body_bn": "আগের উত্তরের সাথে তুলনা করুন।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Show what you remember from Chapter 7",
+      "Find your two weakest groups",
+      "Answer a Part 3 question with a developed answer"
+    ],
+    "warmup": {
+      "prompt": "Without notes, say the structure of a developed Part 3 answer (four steps).",
+      "options": [],
+      "reveal": "Point, reason, example, link (or contrast). Three to six sentences."
+    },
+    "worked_example": {
+      "title": "Reviewing a Task 2 prompt",
+      "task": "Prompt: \"Some people think older people should live with their children. Others think they should live independently. Discuss both views and give your opinion.\" What type is it and what must you include?",
+      "model": "It is a discussion question: both views, and your opinion, with a clear position.",
+      "notes": [
+        "*Discuss both views* needs two body paragraphs.",
+        "*Give your opinion* needs a clear position.",
+        "The plan should include an example in each paragraph."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "\"I am not convinced\" means:",
+        "hint": "Doubtful or sure?",
+        "answer": "doubtful"
+      },
+      {
+        "prompt": "Choose: \"If I (had / would have) more time, I would study abroad.\"",
+        "hint": "Second conditional.",
+        "answer": "had"
+      },
+      {
+        "prompt": "Add a contrast to: \"Cities offer jobs.\"",
+        "hint": "That said...",
+        "answer": "That said, living costs are high."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "halfway",
+        "back": "At the middle point.",
+        "bn": "মাঝামাঝি"
+      },
+      {
+        "front": "progress",
+        "back": "Improvement over time.",
+        "bn": "অগ্রগতি"
+      },
+      {
+        "front": "compare",
+        "back": "To look at differences and similarities.",
+        "bn": "তুলনা করা"
+      },
+      {
+        "front": "develop",
+        "back": "To explain in more detail.",
+        "bn": "বিস্তৃত করা"
+      },
+      {
+        "front": "verdict",
+        "back": "A final judgement.",
+        "bn": "রায়/সিদ্ধান্ত"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Part 3. Answer aloud for about one minute: \"Do you think families are as close today as in the past?\" Use point, reason, example, and a contrast, plus at least one conditional or modal.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You gave a clear point and a reason",
+        "You included an example",
+        "You used a contrast and a conditional or modal",
+        "You spoke about families in general"
+      ],
+      "model_answer": "I would say they are close in a different way. In the past, relatives often lived in the same house, whereas nowadays many families are spread across cities or countries. For example, my uncle works in Dubai and we talk every week on video call. If families did not have technology, they might feel much more distant. So I think closeness has changed rather than disappeared.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Chapter 7 summary: track speakers; the writer's view in YNNG; answer every part of a Task 2 prompt; develop Part 3 answers; use conditionals correctly; use family vocabulary and balanced language.",
+      "rule_bn": "অধ্যায় ৭: বক্তা চিনুন; লেখকের মত; Task 2 এর প্রতিটি অংশ; Part 3 বিস্তৃত করুন; কন্ডিশনাল।"
+    },
+    "hook": "Chapter 8, Building an argument, begins on Day 50 with following an argument in Listening."
+  },
+  "question_groups": [
+    {
+      "id": "mock-discussion-who",
+      "type": "mcq",
+      "skill_tag": "listening: who says what",
+      "variants": [
+        {
+          "stem": "Who wants to base the presentation on the survey?",
+          "options": [
+            "Lina",
+            "Omar",
+            "Both",
+            "Neither"
+          ],
+          "answer": "Lina",
+          "explanation": "Lina proposes the survey.",
+          "audio_script": "Lina: I think we should base our presentation on the survey results. Omar: I am not convinced. The results are quite dull. What about interviews with students? Lina: That is a fair point, but we only have three days. Omar: All right, in that case let us use the survey, and add one short quotation from a student. Lina: Perfect.",
+          "id": "a"
+        },
+        {
+          "stem": "Who is not convinced about the survey?",
+          "options": [
+            "Omar",
+            "Lina",
+            "Both",
+            "Neither"
+          ],
+          "answer": "Omar",
+          "explanation": "Omar says \"I am not convinced\".",
+          "audio_script": "Lina: I think we should base our presentation on the survey results. Omar: I am not convinced. The results are quite dull. What about interviews with students? Lina: That is a fair point, but we only have three days. Omar: All right, in that case let us use the survey, and add one short quotation from a student. Lina: Perfect.",
+          "id": "b"
+        },
+        {
+          "stem": "Who has a field trip on Wednesday?",
+          "options": [
+            "Jack",
+            "Emma",
+            "The tutor",
+            "Nobody"
+          ],
+          "answer": "Jack",
+          "explanation": "Jack has a field trip.",
+          "audio_script": "Tutor: Have you chosen a date for the presentation? Emma: We were thinking of Wednesday. Jack: Wednesday is no good for me, I have a field trip. How about Thursday? Emma: Thursday is fine. At what time? Tutor: Ten o'clock is free. Jack: Ten is perfect.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-discussion-decision",
+      "type": "mcq",
+      "skill_tag": "listening: the decision",
+      "variants": [
+        {
+          "stem": "What do Lina and Omar decide?",
+          "options": [
+            "Use the survey and add one quotation",
+            "Interview students only",
+            "Use no survey",
+            "Postpone the task"
+          ],
+          "answer": "Use the survey and add one quotation",
+          "explanation": "They use the survey and add one short quotation.",
+          "audio_script": "Lina: I think we should base our presentation on the survey results. Omar: I am not convinced. The results are quite dull. What about interviews with students? Lina: That is a fair point, but we only have three days. Omar: All right, in that case let us use the survey, and add one short quotation from a student. Lina: Perfect.",
+          "id": "a"
+        },
+        {
+          "stem": "When will the presentation be?",
+          "options": [
+            "Thursday at ten",
+            "Wednesday at ten",
+            "Thursday at two",
+            "Friday morning"
+          ],
+          "answer": "Thursday at ten",
+          "explanation": "Wednesday is rejected; Thursday at ten is agreed.",
+          "audio_script": "Tutor: Have you chosen a date for the presentation? Emma: We were thinking of Wednesday. Jack: Wednesday is no good for me, I have a field trip. How about Thursday? Emma: Thursday is fine. At what time? Tutor: Ten o'clock is free. Jack: Ten is perfect.",
+          "id": "b"
+        },
+        {
+          "stem": "Why does Lina reject interviews?",
+          "options": [
+            "They only have three days",
+            "They are too long",
+            "They are too cheap",
+            "They are against the rules"
+          ],
+          "answer": "They only have three days",
+          "explanation": "\"we only have three days\".",
+          "audio_script": "Lina: I think we should base our presentation on the survey results. Omar: I am not convinced. The results are quite dull. What about interviews with students? Lina: That is a fair point, but we only have three days. Omar: All right, in that case let us use the survey, and add one short quotation from a student. Lina: Perfect.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-yn-ng",
+      "type": "ynng",
+      "skill_tag": "reading: Yes / No / Not Given",
+      "variants": [
+        {
+          "stem": "The writer believes open-plan offices encourage teamwork.",
+          "answer": "NO",
+          "explanation": "\"I doubt they achieve it\".",
+          "passage": "Is Silence Golden?\n\nOpen-plan offices were meant to encourage teamwork, but I doubt they achieve it. In my experience, employees wear headphones to escape the noise, and conversations that once happened across a desk now take place by message. Some managers claim that open plans save money, and that may be true, but a tired and distracted workforce is expensive too. I am not arguing for a return to closed offices. A sensible compromise would be quiet rooms that people can use when they need to concentrate.",
+          "id": "a"
+        },
+        {
+          "stem": "The writer suggests creating quiet rooms.",
+          "answer": "YES",
+          "explanation": "\"A sensible compromise would be quiet rooms\".",
+          "passage": "Is Silence Golden?\n\nOpen-plan offices were meant to encourage teamwork, but I doubt they achieve it. In my experience, employees wear headphones to escape the noise, and conversations that once happened across a desk now take place by message. Some managers claim that open plans save money, and that may be true, but a tired and distracted workforce is expensive too. I am not arguing for a return to closed offices. A sensible compromise would be quiet rooms that people can use when they need to concentrate.",
+          "id": "b"
+        },
+        {
+          "stem": "The writer works in an open-plan office now.",
+          "answer": "NOT GIVEN",
+          "explanation": "The text says \"in my experience\" but does not say where the writer works now.",
+          "passage": "Is Silence Golden?\n\nOpen-plan offices were meant to encourage teamwork, but I doubt they achieve it. In my experience, employees wear headphones to escape the noise, and conversations that once happened across a desk now take place by message. Some managers claim that open plans save money, and that may be true, but a tired and distracted workforce is expensive too. I am not arguing for a return to closed offices. A sensible compromise would be quiet rooms that people can use when they need to concentrate.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-whose-view",
+      "type": "mcq",
+      "skill_tag": "reading: whose view?",
+      "variants": [
+        {
+          "stem": "\"Open plans save money.\" Whose view is this?",
+          "options": [
+            "Some managers",
+            "The writer",
+            "Employees",
+            "Researchers"
+          ],
+          "answer": "Some managers",
+          "explanation": "\"Some managers claim\".",
+          "passage": "Is Silence Golden?\n\nOpen-plan offices were meant to encourage teamwork, but I doubt they achieve it. In my experience, employees wear headphones to escape the noise, and conversations that once happened across a desk now take place by message. Some managers claim that open plans save money, and that may be true, but a tired and distracted workforce is expensive too. I am not arguing for a return to closed offices. A sensible compromise would be quiet rooms that people can use when they need to concentrate.",
+          "id": "a"
+        },
+        {
+          "stem": "\"A tired and distracted workforce is expensive.\" Whose view is this?",
+          "options": [
+            "The writer",
+            "Some managers",
+            "The employees",
+            "The company"
+          ],
+          "answer": "The writer",
+          "explanation": "The writer says so.",
+          "passage": "Is Silence Golden?\n\nOpen-plan offices were meant to encourage teamwork, but I doubt they achieve it. In my experience, employees wear headphones to escape the noise, and conversations that once happened across a desk now take place by message. Some managers claim that open plans save money, and that may be true, but a tired and distracted workforce is expensive too. I am not arguing for a return to closed offices. A sensible compromise would be quiet rooms that people can use when they need to concentrate.",
+          "id": "b"
+        },
+        {
+          "stem": "\"That may be true\" shows the writer is:",
+          "options": [
+            "cautious about the managers' claim",
+            "certain it is true",
+            "certain it is false",
+            "angry"
+          ],
+          "answer": "cautious about the managers' claim",
+          "explanation": "May = hedging.",
+          "passage": "Is Silence Golden?\n\nOpen-plan offices were meant to encourage teamwork, but I doubt they achieve it. In my experience, employees wear headphones to escape the noise, and conversations that once happened across a desk now take place by message. Some managers claim that open plans save money, and that may be true, but a tired and distracted workforce is expensive too. I am not arguing for a return to closed offices. A sensible compromise would be quiet rooms that people can use when they need to concentrate.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-task2-types",
+      "type": "mcq",
+      "skill_tag": "writing: Task 2 types",
+      "variants": [
+        {
+          "stem": "\"Discuss both views and give your opinion\" is a:",
+          "options": [
+            "discussion question",
+            "process question",
+            "map question",
+            "table question"
+          ],
+          "answer": "discussion question",
+          "explanation": "Discussion.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Do the advantages outweigh the disadvantages?\" needs:",
+          "options": [
+            "both sides and a verdict",
+            "only advantages",
+            "only opinion",
+            "no examples"
+          ],
+          "answer": "both sides and a verdict",
+          "explanation": "Outweigh needs a verdict.",
+          "id": "b"
+        },
+        {
+          "stem": "The minimum length for Task 2 is:",
+          "options": [
+            "250 words",
+            "150 words",
+            "100 words",
+            "500 words"
+          ],
+          "answer": "250 words",
+          "explanation": "250 words.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-conditionals",
+      "type": "mcq",
+      "skill_tag": "grammar: conditionals",
+      "variants": [
+        {
+          "stem": "If the government ____ more, traffic would fall.",
+          "options": [
+            "invested",
+            "invests",
+            "will invest",
+            "would invest"
+          ],
+          "answer": "invested",
+          "explanation": "Second conditional.",
+          "id": "a"
+        },
+        {
+          "stem": "If it rains tomorrow, we ____ at home.",
+          "options": [
+            "will stay",
+            "would stay",
+            "stayed",
+            "stay would"
+          ],
+          "answer": "will stay",
+          "explanation": "First conditional.",
+          "id": "b"
+        },
+        {
+          "stem": "____ you study, you will fail.",
+          "options": [
+            "Unless",
+            "If not unless",
+            "Because",
+            "While"
+          ],
+          "answer": "Unless",
+          "explanation": "Unless = if not.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-part3",
+      "type": "mcq",
+      "skill_tag": "speaking: Part 3",
+      "variants": [
+        {
+          "stem": "A good Part 3 answer is about:",
+          "options": [
+            "3 to 6 sentences",
+            "1 word",
+            "2 minutes",
+            "10 sentences"
+          ],
+          "answer": "3 to 6 sentences",
+          "explanation": "Developed but short.",
+          "id": "a"
+        },
+        {
+          "stem": "Which phrase gives a contrast?",
+          "options": [
+            "That said, ...",
+            "First of all, ...",
+            "For example, ...",
+            "In conclusion, ..."
+          ],
+          "answer": "That said, ...",
+          "explanation": "That said contrasts.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is general rather than personal?",
+          "options": [
+            "People in general tend to...",
+            "I like...",
+            "My friend and I...",
+            "Yesterday I..."
+          ],
+          "answer": "People in general tend to...",
+          "explanation": "Generalising language.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-family-vocab",
+      "type": "mcq",
+      "skill_tag": "vocabulary: family and society",
+      "variants": [
+        {
+          "stem": "A \"nuclear family\" is:",
+          "options": [
+            "parents and children only",
+            "a very big family",
+            "a scientific term",
+            "a type of school"
+          ],
+          "answer": "parents and children only",
+          "explanation": "Nuclear = small household.",
+          "id": "a"
+        },
+        {
+          "stem": "\"To bring up\" a child is to:",
+          "options": [
+            "raise and teach",
+            "lift",
+            "forget",
+            "shout at"
+          ],
+          "answer": "raise and teach",
+          "explanation": "Raise.",
+          "id": "b"
+        },
+        {
+          "stem": "\"A support network\" is:",
+          "options": [
+            "people who help you",
+            "a computer network",
+            "a bus route",
+            "a shop"
+          ],
+          "answer": "people who help you",
+          "explanation": "People who help.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-test-skills",
+      "type": "mcq",
+      "skill_tag": "test skills",
+      "variants": [
+        {
+          "stem": "In Section 3 the final decision usually comes after:",
+          "options": [
+            "but or in that case",
+            "by the way",
+            "hello",
+            "for example"
+          ],
+          "answer": "but or in that case",
+          "explanation": "Decision language.",
+          "id": "a"
+        },
+        {
+          "stem": "In Yes/No/Not Given, \"No\" means:",
+          "options": [
+            "the writer says the opposite",
+            "the text is silent",
+            "the statement agrees",
+            "a fact"
+          ],
+          "answer": "the writer says the opposite",
+          "explanation": "No = contradiction.",
+          "id": "b"
+        },
+        {
+          "stem": "\"May\" in an opinion text shows:",
+          "options": [
+            "hedging",
+            "certainty",
+            "a date",
+            "a question"
+          ],
+          "answer": "hedging",
+          "explanation": "May is cautious.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

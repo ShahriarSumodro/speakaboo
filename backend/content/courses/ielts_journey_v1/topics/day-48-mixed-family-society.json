@@ -1,0 +1,420 @@
+{
+  "id": "day-48-mixed-family-society",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch07-having-an-opinion",
+  "order": 6,
+  "day": 48,
+  "kind": "mixed",
+  "skill": "vocabulary",
+  "title": "Mixed day: Family and society, across all four skills",
+  "title_bn": "মিক্সড ডে: পরিবার ও সমাজ, চার দক্ষতায়",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "why-this-topic-matters",
+      "kind": "rule",
+      "title": "Why this topic matters",
+      "body_md": "**Family, relationships and social change** are very common in Task 2 (*Should older people live with their children? Are families weaker today?*), in Speaking Part 1 and 2 (*Tell me about your family. Describe a family member.*), and in Reading texts about households, ageing and childhood. You know this world personally; today you learn the **precise English** for it.",
+      "body_bn": "পরিবার ও সমাজ নিয়ে আপনার অভিজ্ঞতা আছে; আজ ইংরেজি শব্দ শিখুন।"
+    },
+    {
+      "id": "core-vocabulary-in-chunks",
+      "kind": "rule",
+      "title": "Core vocabulary in chunks",
+      "body_md": "- **an extended family, a nuclear family, a single-parent household, to bring up children, to raise a family**\n- **the generation gap, to get on well with, to look after elderly relatives, to rely on, family values, family ties**\n- **an ageing population, life expectancy, a support network, to live independently, to move out**\n- **social change, traditional values, a sense of belonging, community spirit, peer pressure, to conform to**",
+      "body_bn": "পরিবার ও সমাজ সম্পর্কিত শব্দগুচ্ছ।"
+    },
+    {
+      "id": "structures-for-opinions-and-arguments",
+      "kind": "rule",
+      "title": "Structures for opinions and arguments",
+      "body_md": "Use today's grammar:\n\n- **Conditionals**: *If older people lived with their children, they would feel less lonely.* (Day 47)\n- **Complex sentences**: *Although many young couples want privacy, the cost of housing makes it difficult.* (Day 40)\n- **Hedging**: *This may weaken traditional support networks.*\n- **Balanced contrast**: *While extended families offer support, nuclear families offer privacy.*\n- **Generalising**: *In many societies, it is common for...*",
+      "body_bn": "আগের দিনের ব্যাকরণ এখানে কাজে লাগান।"
+    },
+    {
+      "id": "describing-a-family-member-for-part-2",
+      "kind": "rule",
+      "title": "Describing a family member for Part 2",
+      "body_md": "Follow the structure from Day 32: introduce, describe (looks and character), one specific story, why they matter. Use **character adjectives** (*generous, strict, supportive, easy-going*) and **relationship phrases** (*I look up to him*, *we are very close*, *we get on well*, *she brought me up*).",
+      "body_bn": "পার্ট ২ কাঠামো আবার কাজে লাগান।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- *My family is consisting of five members.* → *My family consists of five people* (no continuous).\n- *We are five in my family.* → *There are five of us in my family.*\n- *I live with my family since my birth.* → *I have lived with my family all my life.*\n- *The old peoples need care.* → *Elderly people need care.* (*people* is already plural)\n- *Both of my parents is working.* → *are working.*",
+      "body_bn": "consists of (continuous নয়); elderly people।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania talks about her grandmother",
+      "blocks": [
+        {
+          "id": "listening",
+          "kind": "example",
+          "title": "Listening",
+          "body_md": "Tania hears a family counsellor: *The workshop for grandparents is on Tuesday, not Monday... starting at half past four.* She writes **Tuesday** and **4.30** after the correction (Day 15)."
+        },
+        {
+          "id": "reading",
+          "kind": "example",
+          "title": "Reading",
+          "body_md": "In the text about three generations she reads *Sociologists suggest the trend may weaken...* For *The trend has already weakened support networks* the answer is **NOT GIVEN/FALSE-type**: *may* is only a possibility."
+        },
+        {
+          "id": "speaking",
+          "kind": "example",
+          "title": "Speaking",
+          "body_md": "Her Part 2 answer: *I would like to talk about my grandmother, who brought me up while my parents were working. She is generous and strict at the same time...*",
+          "body_bn": "পরিবারের একজন সম্পর্কে বলার ধরন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "General vs precise family language",
+      "blocks": [
+        {
+          "id": "general",
+          "kind": "mistake",
+          "title": "General",
+          "body_md": "*Old people stay alone now and young people are not careful about them.*"
+        },
+        {
+          "id": "precise",
+          "kind": "rule",
+          "title": "Precise",
+          "body_md": "*Many elderly people now live alone, because younger generations are increasingly moving out to find work, which may weaken traditional support networks.*",
+          "body_bn": "নির্দিষ্ট ভাষা = উচ্চ ব্যান্ড।"
+        },
+        {
+          "id": "your-target",
+          "kind": "rule",
+          "title": "Your target",
+          "body_md": "Use **three** chunks from today in one answer and one conditional sentence."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use ten family and social change chunks correctly",
+      "Handle a listening correction and a reading text on household trends",
+      "Use a conditional and a complex sentence in a family-related answer"
+    ],
+    "warmup": {
+      "prompt": "Say aloud: \"In my family, ...\". Use \"consists of\" or \"there are ... of us\" and one adjective for a relative.",
+      "options": [],
+      "reveal": "Example: \"There are six of us in my family. My grandmother, who is very generous, lives with us.\""
+    },
+    "worked_example": {
+      "title": "A family sentence in two registers",
+      "task": "Say a sentence about elderly people for Speaking, and a formal version for Writing, using \"support network\".",
+      "model": "Speaking: A lot of older people rely on their families, so if they live alone they can feel really cut off. Writing: Elderly people often depend on family support networks, so living alone may increase their isolation.",
+      "notes": [
+        "Speaking uses simple linking and *a lot of*.",
+        "Writing uses *depend on*, *support networks*, *may increase*.",
+        "Both include a conditional idea."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Fix: \"My family is consisting of five members.\"",
+        "hint": "Stative verb.",
+        "answer": "My family consists of five people."
+      },
+      {
+        "prompt": "Choose: \"Elderly people (needs / need) care.\"",
+        "hint": "Plural subject.",
+        "answer": "need"
+      },
+      {
+        "prompt": "Complete: \"If grandparents lived nearby, children ____ more support.\" (would have / will have)",
+        "hint": "Second conditional.",
+        "answer": "would have"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "extended family",
+        "back": "A family with grandparents, aunts, uncles and cousins living together or nearby.",
+        "bn": "যৌথ পরিবার"
+      },
+      {
+        "front": "nuclear family",
+        "back": "Parents and their children only.",
+        "bn": "একক পরিবার"
+      },
+      {
+        "front": "generation gap",
+        "back": "Differences of attitude between age groups.",
+        "bn": "প্রজন্মের ব্যবধান"
+      },
+      {
+        "front": "bring up",
+        "back": "To care for and teach a child.",
+        "bn": "লালন-পালন করা"
+      },
+      {
+        "front": "support network",
+        "back": "People who help you in difficult times.",
+        "bn": "সহায়তা কাঠামো"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part2",
+      "prompt": "Talk for about one minute: \"Describe a member of your family you admire. Say who it is, what they are like, and why you admire them.\" Use at least two family chunks and one story.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You used two family chunks",
+        "You told one short story",
+        "You said why you admire the person"
+      ],
+      "model_answer": "I would like to talk about my grandmother, who brought me up while my parents were working. She is generous but strict, and we are very close. I remember once, when I was ill, she stayed awake all night beside me. That is why I look up to her so much.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Family and society: chunks (extended/nuclear family, generation gap, bring up, support network); the verb consist of; elderly people; hedge predictions with may; use conditionals and complex sentences.",
+      "rule_bn": "পরিবার ও সমাজ: chunk; consists of; elderly people; may দিয়ে নরম দাবি।"
+    },
+    "hook": "Tomorrow is Checkpoint 7, the end of Chapter 7 and a review of Days 43 to 48."
+  },
+  "question_groups": [
+    {
+      "id": "family-vocabulary",
+      "type": "mcq",
+      "skill_tag": "topic vocabulary",
+      "variants": [
+        {
+          "stem": "An \"extended family\" includes:",
+          "options": [
+            "grandparents, aunts, uncles and cousins",
+            "only parents and children",
+            "only friends",
+            "neighbours"
+          ],
+          "answer": "grandparents, aunts, uncles and cousins",
+          "explanation": "Extended = wider family.",
+          "id": "a"
+        },
+        {
+          "stem": "\"To bring up children\" means:",
+          "options": [
+            "to care for and teach them",
+            "to carry them upstairs",
+            "to mention them",
+            "to adopt a hobby"
+          ],
+          "answer": "to care for and teach them",
+          "explanation": "Bring up = raise.",
+          "id": "b"
+        },
+        {
+          "stem": "The \"generation gap\" is:",
+          "options": [
+            "differences between age groups",
+            "a gap in the wall",
+            "the age of a parent",
+            "a type of school"
+          ],
+          "answer": "differences between age groups",
+          "explanation": "Different attitudes between generations.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "listen-counsellor",
+      "type": "fill",
+      "skill_tag": "listening: workshop details",
+      "variants": [
+        {
+          "stem": "Listen. The workshop is on ____ (ONE WORD)",
+          "answer": "Tuesday",
+          "accepted": [
+            "tuesday"
+          ],
+          "explanation": "Monday is corrected to Tuesday.",
+          "audio_script": "The workshop for grandparents is on Monday... no, sorry, I have it wrong. It is on Tuesday, starting at half past four.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. It starts at ____ (a time)",
+          "answer": "4.30",
+          "accepted": [
+            "4:30",
+            "half past four",
+            "16.30",
+            "430"
+          ],
+          "explanation": "Half past four.",
+          "audio_script": "The workshop for grandparents is on Monday... no, sorry, I have it wrong. It is on Tuesday, starting at half past four.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. The workshop room is on floor number ____ (A NUMBER)",
+          "answer": "3",
+          "accepted": [
+            "three",
+            "third",
+            "3rd"
+          ],
+          "explanation": "Third floor.",
+          "audio_script": "You will find the room on the third floor, next to the lift.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "read-three-generations",
+      "type": "tfng",
+      "skill_tag": "reading: true / false / not given",
+      "variants": [
+        {
+          "stem": "Children in extended families were more likely to speak two languages at home.",
+          "answer": "TRUE",
+          "explanation": "The researchers found this.",
+          "passage": "Three Generations, One House\n\nIn Bangladesh and many other countries, it is common for grandparents, parents and children to live under one roof. Researchers who studied 400 such households found that children in extended families spent more time with adults and were more likely to speak two languages at home. However, many young couples now prefer to live independently, citing privacy and the cost of larger homes as reasons. Sociologists suggest that the trend may weaken traditional support networks, especially for older people, who often rely on family rather than on public services. Others argue that technology can help families stay close even when they live apart.",
+          "id": "a"
+        },
+        {
+          "stem": "Young couples who live independently report greater happiness.",
+          "answer": "NOT GIVEN",
+          "explanation": "The text gives their reasons, not their happiness.",
+          "passage": "Three Generations, One House\n\nIn Bangladesh and many other countries, it is common for grandparents, parents and children to live under one roof. Researchers who studied 400 such households found that children in extended families spent more time with adults and were more likely to speak two languages at home. However, many young couples now prefer to live independently, citing privacy and the cost of larger homes as reasons. Sociologists suggest that the trend may weaken traditional support networks, especially for older people, who often rely on family rather than on public services. Others argue that technology can help families stay close even when they live apart.",
+          "id": "b"
+        },
+        {
+          "stem": "Children in extended families spent less time with adults than other children.",
+          "answer": "FALSE",
+          "explanation": "They spent MORE time with adults.",
+          "passage": "Three Generations, One House\n\nIn Bangladesh and many other countries, it is common for grandparents, parents and children to live under one roof. Researchers who studied 400 such households found that children in extended families spent more time with adults and were more likely to speak two languages at home. However, many young couples now prefer to live independently, citing privacy and the cost of larger homes as reasons. Sociologists suggest that the trend may weaken traditional support networks, especially for older people, who often rely on family rather than on public services. Others argue that technology can help families stay close even when they live apart.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "write-family-sentences",
+      "type": "fill",
+      "skill_tag": "writing: structures",
+      "variants": [
+        {
+          "stem": "If older people lived with their children, they ____ feel less lonely. (ONE WORD)",
+          "answer": "would",
+          "explanation": "Second conditional.",
+          "id": "a"
+        },
+        {
+          "stem": "Elderly people often rely ____ family rather than public services. (ONE WORD)",
+          "answer": "on",
+          "explanation": "rely on.",
+          "id": "b"
+        },
+        {
+          "stem": "My family ____ of five people. (ONE WORD: verb)",
+          "answer": "consists",
+          "accepted": [
+            "consisted"
+          ],
+          "explanation": "consist of is a stative verb.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "speak-family-answers",
+      "type": "mcq",
+      "skill_tag": "speaking: stronger family answers",
+      "variants": [
+        {
+          "stem": "Which is the strongest Part 2 sentence?",
+          "options": [
+            "I remember once, when I was ill, my grandmother stayed awake all night beside me.",
+            "My grandmother is good.",
+            "I love her.",
+            "She is old."
+          ],
+          "answer": "I remember once, when I was ill, my grandmother stayed awake all night beside me.",
+          "explanation": "A specific story.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is the strongest Part 3 answer: \"Are families closer today?\"",
+          "options": [
+            "In some ways, yes, because technology keeps people in touch, but busy lives may mean less time together.",
+            "Yes.",
+            "No.",
+            "I do not know family."
+          ],
+          "answer": "In some ways, yes, because technology keeps people in touch, but busy lives may mean less time together.",
+          "explanation": "Two sides with a modal.",
+          "id": "b"
+        },
+        {
+          "stem": "Which phrase shows a close relationship?",
+          "options": [
+            "We get on very well",
+            "We got on a train",
+            "We go on well bus",
+            "We get well on"
+          ],
+          "answer": "We get on very well",
+          "explanation": "get on well with someone.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-41-47",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 47: \"If the government invested more, traffic ____ fall.\"",
+          "options": [
+            "would",
+            "will",
+            "would have",
+            "is"
+          ],
+          "answer": "would",
+          "explanation": "Second conditional.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 44: for Yes/No/Not Given, you judge:",
+          "options": [
+            "the writer's view",
+            "any fact",
+            "the title",
+            "your own view"
+          ],
+          "answer": "the writer's view",
+          "explanation": "The writer's view.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 43: in a discussion the decision usually follows:",
+          "options": [
+            "but / in that case",
+            "by the way",
+            "for example",
+            "hello"
+          ],
+          "answer": "but / in that case",
+          "explanation": "Decision language.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

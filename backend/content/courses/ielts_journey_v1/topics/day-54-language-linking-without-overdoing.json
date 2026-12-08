@@ -1,0 +1,439 @@
+{
+  "id": "day-54-language-linking-without-overdoing",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch08-building-an-argument",
+  "order": 5,
+  "day": 54,
+  "kind": "lesson",
+  "skill": "grammar",
+  "title": "Language: linking ideas without overdoing it",
+  "title_bn": "ভাষা: সংযোজক, কিন্তু বাড়াবাড়ি নয়",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "coherence",
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "what-coherence-and-cohesion-really-test",
+      "kind": "rule",
+      "title": "What Coherence and Cohesion really test",
+      "body_md": "**Coherence** means the ideas are in a **logical order**. **Cohesion** means the **language links** the ideas smoothly. Many learners think more linking words means a higher band. **It does not.** Examiners penalise **mechanical** use: *Firstly, ... Secondly, ... Moreover, ... Furthermore, ... In addition, ...* at the start of every sentence.\n\nBand 7 uses a **range** of cohesive devices **appropriately**, with **some** over- or under-use. Band 8 uses them **naturally and rarely** notices them.",
+      "body_bn": "বেশি সংযোজক = বেশি ব্যান্ড নয়। স্বাভাবিক ব্যবহার জরুরি।"
+    },
+    {
+      "id": "the-toolkit-by-meaning",
+      "kind": "rule",
+      "title": "The toolkit by meaning",
+      "body_md": "| Function | Examples |\n|---|---|\n| addition | also, in addition, besides, as well as |\n| contrast | however, although, whereas, but, on the other hand |\n| reason | because, since, as, due to, owing to |\n| result | so, therefore, as a result, consequently, which means that |\n| example | for example, for instance, such as, a case in point |\n| sequence | first, then, after that, finally |\n| concession | admittedly, even so, nevertheless |\n| summary | overall, in short, to conclude |",
+      "body_bn": "অর্থ অনুযায়ী সংযোজক বেছে নিন।"
+    },
+    {
+      "id": "link-inside-sentences-not-only-at-the-start",
+      "kind": "rule",
+      "title": "Link INSIDE sentences, not only at the start",
+      "body_md": "The most natural cohesion is **within the sentence**:\n\n- With **conjunctions**: *Although public transport is cheap, many people still drive.*\n- With **relative clauses**: *Many people drive, which increases congestion.*\n- With **participles**: *Having lost their jobs, many workers moved to cities.*\n\nUsing a **linker at the start** of every sentence sounds robotic. Aim for **one linker at the start of a sentence in every two or three**, and use **other devices** in between.",
+      "body_bn": "বাক্যের ভেতরেও সংযোগ ঘটান।"
+    },
+    {
+      "id": "reference-and-substitution-the-invisible-glue",
+      "kind": "rule",
+      "title": "Reference and substitution: the invisible glue",
+      "body_md": "Avoid repeating nouns by using **reference words**:\n\n- **this / that / these / those**: *Many people drive. **This** increases congestion.*\n- **it / they / such**: *Governments should invest. **Such** investment would reduce pollution.*\n- **the former / the latter**, **the same**, **one / ones**.\n- **Synonyms**: *cars... vehicles... private transport.*\n\nA reader moves smoothly when each sentence picks up an idea from the one before.",
+      "body_bn": "this, such, the latter — পুনরাবৃত্তি এড়াতে।"
+    },
+    {
+      "id": "punctuation-and-misuse",
+      "kind": "mistake",
+      "title": "Punctuation and misuse",
+      "body_md": "- ***However*** at the start of a sentence needs a comma: *However, many people disagree.* In the middle: *Many people, however, disagree.*\n- **Do not** join two sentences with *however*: *It is expensive, however it is popular.* ✗ → *It is expensive; however, it is popular.* or *It is expensive, but it is popular.*\n- **On the contrary** is not *on the other hand*.\n- **Moreover** needs something to add to: do not use it for a new idea.\n- Starting every sentence with a linker.",
+      "body_bn": "However এর আগে সেমিকোলন বা পূর্ণচ্ছেদ; কমা নয়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania reduces her linkers",
+      "blocks": [
+        {
+          "id": "too-many",
+          "kind": "example",
+          "title": "Too many",
+          "body_md": "Tania's first draft: *Firstly, cars are expensive. Secondly, they cause pollution. Moreover, they cause accidents. Furthermore, parking is difficult. In addition, traffic is heavy.* Every sentence begins with a linker, so the paragraph sounds like a list."
+        },
+        {
+          "id": "natural",
+          "kind": "example",
+          "title": "Natural",
+          "body_md": "*Cars are expensive to buy and maintain, and they cause pollution, which damages health. They are also involved in many accidents. Although owners value convenience, parking is difficult and traffic is heavy, so a car can save less time than expected.* Linking happens inside sentences through *and*, *which*, *although* and *so*."
+        },
+        {
+          "id": "the-change",
+          "kind": "tip",
+          "title": "The change",
+          "body_md": "Same ideas, fewer linkers at the start, more variety. It reads like a thought, not a list.",
+          "body_bn": "একই ধারণা; কম সংযোজক; স্বাভাবিক প্রবাহ।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Mechanical vs natural",
+      "blocks": [
+        {
+          "id": "mechanical",
+          "kind": "mistake",
+          "title": "Mechanical",
+          "body_md": "*Firstly, technology is useful. Secondly, it saves time. Thirdly, it helps students. In conclusion, technology is good.*"
+        },
+        {
+          "id": "natural",
+          "kind": "rule",
+          "title": "Natural",
+          "body_md": "*Technology is useful because it saves time and helps students find information quickly. This is particularly valuable in education, where access to resources can improve results.*",
+          "body_bn": "সংযোজক কম, ভাবের যোগসূত্র বেশি।"
+        },
+        {
+          "id": "the-rule-of-thumb",
+          "kind": "rule",
+          "title": "The rule of thumb",
+          "body_md": "If you can remove a linker and the logic still works, remove it. Use linkers where the **relationship is not obvious**."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Choose the right linker for contrast, reason, result and example",
+      "Link ideas inside sentences with although, which and so",
+      "Use this, such and synonyms to avoid repetition"
+    ],
+    "warmup": {
+      "prompt": "Rewrite with one linker inside the sentence: \"Cars are convenient. They cause pollution.\" (use although)",
+      "options": [],
+      "reveal": "\"Although cars are convenient, they cause pollution.\" The link is inside the sentence and the logic is clear."
+    },
+    "worked_example": {
+      "title": "From a list to a paragraph",
+      "task": "Improve: \"Firstly, online learning is flexible. Secondly, it is cheap. Moreover, it allows study at home. Furthermore, it saves travel.\"",
+      "model": "Online learning is flexible and cheap because students can study at home and save on travel. This convenience makes education accessible to those with jobs or families.",
+      "notes": [
+        "Ideas are combined with *and* and *because*.",
+        "*This convenience* is a reference phrase that links to the previous sentence.",
+        "There are fewer linkers, but the logic is clearer."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Choose: \"It is expensive; ____, it is popular.\" (however / because)",
+        "hint": "Contrast.",
+        "answer": "however"
+      },
+      {
+        "prompt": "Replace the repeated noun: \"Cars cause pollution. Cars harm health.\" Use \"which\".",
+        "hint": "Relative clause.",
+        "answer": "Cars cause pollution, which harms health."
+      },
+      {
+        "prompt": "Punctuate: \"It is expensive however it is popular.\"",
+        "hint": "Two clauses.",
+        "answer": "It is expensive; however, it is popular."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "cohesion",
+        "back": "How ideas are linked by language.",
+        "bn": "সংযোগ"
+      },
+      {
+        "front": "reference word",
+        "back": "A word like this, such, those that points back.",
+        "bn": "সূচক শব্দ"
+      },
+      {
+        "front": "mechanical",
+        "back": "Used without thought, in a repeated way.",
+        "bn": "যান্ত্রিক"
+      },
+      {
+        "front": "consequently",
+        "back": "As a result.",
+        "bn": "ফলে"
+      },
+      {
+        "front": "nevertheless",
+        "back": "In spite of that.",
+        "bn": "তা সত্ত্বেও"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Rewrite this paragraph so that it sounds natural (use at least one although, one which, and one this/such reference): \"Firstly, cities are crowded. Secondly, cities are noisy. Moreover, cities are expensive. Furthermore, cities are polluted.\"",
+      "min_words": 40,
+      "checklist": [
+        "You combined at least two ideas into one sentence",
+        "You used although, which and this/such",
+        "You reduced the linkers at the start of sentences"
+      ],
+      "model_answer": "Cities are crowded and noisy, which makes daily life stressful. Although they offer jobs, living there is expensive. This high cost, together with pollution, leads many people to consider moving to quieter towns.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Linking: use a range of devices, mostly inside sentences (although, which, so, because); use this/such/synonyms for reference; do not start every sentence with Firstly/Moreover; punctuate however correctly.",
+      "rule_bn": "সংযোজক: বাক্যের ভেতরে (although, which); this/such; প্রতি বাক্যে Moreover নয়।"
+    },
+    "hook": "Tomorrow is a Mixed day on Money and consumers."
+  },
+  "question_groups": [
+    {
+      "id": "choose-the-linker",
+      "type": "mcq",
+      "skill_tag": "meaning of linkers",
+      "variants": [
+        {
+          "stem": "Cars are convenient. ____, they cause pollution.",
+          "options": [
+            "However",
+            "Therefore",
+            "For example",
+            "Because"
+          ],
+          "answer": "However",
+          "explanation": "Contrast.",
+          "id": "a"
+        },
+        {
+          "stem": "Prices rose sharply. ____, fewer people bought cars.",
+          "options": [
+            "As a result",
+            "However",
+            "On the other hand",
+            "Although"
+          ],
+          "answer": "As a result",
+          "explanation": "Result.",
+          "id": "b"
+        },
+        {
+          "stem": "Many cities have problems. ____, Dhaka suffers from traffic.",
+          "options": [
+            "For example",
+            "However",
+            "Because",
+            "Therefore"
+          ],
+          "answer": "For example",
+          "explanation": "Example.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "punctuation",
+      "type": "mcq",
+      "skill_tag": "however and friends",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "It is expensive; however, it is popular.",
+            "It is expensive, however it is popular.",
+            "It is expensive however, it is popular.",
+            "It is expensive however it is popular."
+          ],
+          "answer": "It is expensive; however, it is popular.",
+          "explanation": "Semicolon or full stop before however.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "However, many people disagree.",
+            "However many people disagree.",
+            "However; many people disagree.",
+            "However: many people disagree."
+          ],
+          "answer": "However, many people disagree.",
+          "explanation": "Comma after However at the start.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "Many people, however, disagree.",
+            "Many people however disagree.",
+            "Many people however; disagree.",
+            "Many however people, disagree."
+          ],
+          "answer": "Many people, however, disagree.",
+          "explanation": "Commas around however in the middle.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "inside-the-sentence",
+      "type": "mcq",
+      "skill_tag": "natural cohesion",
+      "variants": [
+        {
+          "stem": "Which is the most natural?",
+          "options": [
+            "Although cars are convenient, they cause pollution.",
+            "Firstly, cars are convenient. Secondly, they cause pollution.",
+            "Cars are convenient. Cars cause pollution. Cars are many.",
+            "Moreover, cars. Furthermore, pollution."
+          ],
+          "answer": "Although cars are convenient, they cause pollution.",
+          "explanation": "Linking inside the sentence.",
+          "id": "a"
+        },
+        {
+          "stem": "Which joins ideas best?",
+          "options": [
+            "Many people drive, which increases congestion.",
+            "Many people drive. Moreover. Congestion.",
+            "Many people drive in addition congestion.",
+            "Congestion many people drive."
+          ],
+          "answer": "Many people drive, which increases congestion.",
+          "explanation": "A relative clause.",
+          "id": "b"
+        },
+        {
+          "stem": "Which avoids repeating \"pollution\"?",
+          "options": [
+            "Cars cause pollution. This harms health.",
+            "Cars cause pollution. Pollution harms health. Pollution is bad.",
+            "Cars. Pollution. Pollution.",
+            "Pollution cars cause pollution."
+          ],
+          "answer": "Cars cause pollution. This harms health.",
+          "explanation": "Reference with this.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "reference-words",
+      "type": "fill",
+      "skill_tag": "this, such, which",
+      "variants": [
+        {
+          "stem": "Many people drive; ____ increases congestion. (ONE WORD)",
+          "answer": "this",
+          "accepted": [
+            "which"
+          ],
+          "explanation": "This refers back to the previous idea.",
+          "id": "a"
+        },
+        {
+          "stem": "Governments should invest in rail. ____ investment would reduce pollution. (ONE WORD)",
+          "answer": "Such",
+          "accepted": [
+            "This",
+            "That"
+          ],
+          "explanation": "Such investment.",
+          "id": "b"
+        },
+        {
+          "stem": "Cars cause pollution, ____ damages health. (ONE WORD)",
+          "answer": "which",
+          "explanation": "which refers to the whole idea.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "overuse-check",
+      "type": "mcq",
+      "skill_tag": "how many linkers?",
+      "variants": [
+        {
+          "stem": "Which paragraph sounds most natural?",
+          "options": [
+            "Technology saves time and gives access to information, which benefits students. However, it can distract them.",
+            "Firstly, technology. Secondly, technology. Moreover, technology. Furthermore, technology.",
+            "In addition, technology. In addition, students. In addition, time.",
+            "Technology therefore moreover however."
+          ],
+          "answer": "Technology saves time and gives access to information, which benefits students. However, it can distract them.",
+          "explanation": "Mixed devices, not mechanical.",
+          "id": "a"
+        },
+        {
+          "stem": "How often should you start a sentence with a linker?",
+          "options": [
+            "sometimes, not in every sentence",
+            "in every sentence",
+            "never",
+            "only the last sentence"
+          ],
+          "answer": "sometimes, not in every sentence",
+          "explanation": "Moderation.",
+          "id": "b"
+        },
+        {
+          "stem": "Band 8 candidates use cohesive devices:",
+          "options": [
+            "naturally, without drawing attention",
+            "in every line",
+            "never",
+            "only at the end"
+          ],
+          "answer": "naturally, without drawing attention",
+          "explanation": "Natural flow.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-47-53",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 53: \"used to\" is followed by:",
+          "options": [
+            "a base verb",
+            "an -ing form",
+            "a past participle",
+            "a noun only"
+          ],
+          "answer": "a base verb",
+          "explanation": "used to + base verb.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 52: a topic sentence states the:",
+          "options": [
+            "main idea",
+            "example",
+            "conclusion",
+            "title"
+          ],
+          "answer": "main idea",
+          "explanation": "Main idea.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 40: \"Although..., but\" is:",
+          "options": [
+            "wrong",
+            "correct",
+            "formal",
+            "academic"
+          ],
+          "answer": "wrong",
+          "explanation": "Never both.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

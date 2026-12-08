@@ -1,0 +1,426 @@
+{
+  "id": "day-44-reading-yes-no-not-given",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch07-having-an-opinion",
+  "order": 2,
+  "day": 44,
+  "kind": "lesson",
+  "skill": "reading",
+  "title": "Reading: Yes, No, Not Given (the writer's views)",
+  "title_bn": "রিডিং: Yes, No, Not Given (লেখকের মতামত)",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "the-difference-from-true-false-not-given",
+      "kind": "rule",
+      "title": "The difference from True / False / Not Given",
+      "body_md": "**True/False/Not Given** tests **facts**: *does the text say this is true?*\n**Yes/No/Not Given** tests the **writer's opinions and claims**:\n\n- **YES**: the statement **agrees** with the writer's view or claim.\n- **NO**: the statement **contradicts** the writer's view.\n- **NOT GIVEN**: it is **impossible to say** what the writer thinks about this.\n\nIt is used for **opinion passages**: arguments, editorials, discussions. The passage will contain **other people's views** too: you must decide **whose** view it is.",
+      "body_bn": "Yes/No/NG লেখকের মতামত যাচাই করে, শুধু তথ্য নয়।"
+    },
+    {
+      "id": "the-method",
+      "kind": "rule",
+      "title": "The method",
+      "body_md": "1. Read the statement and underline **who** holds the view (*the writer*, *the author*), and the **key words**.\n2. Scan for the **topic** in the passage.\n3. Read the **writer's own words**: *I think, in my view, my claim is, this is a mistake, I am not convinced.*\n4. Separate the **writer's view** from **others' views** (*some teachers argue, many parents assume, critics say*).\n5. Decide: **agrees = YES, contradicts = NO, no clear opinion = NOT GIVEN**.",
+      "body_bn": "লেখকের নিজের কথা আর অন্যদের মত আলাদা করুন।"
+    },
+    {
+      "id": "opinion-vocabulary",
+      "kind": "rule",
+      "title": "Opinion vocabulary",
+      "body_md": "**Strength**: *argue, claim, insist, believe, doubt, suspect, suggest, assume, recommend*\n**Hedging**: *may, might, perhaps, seems, appears, tends to, to some extent*\n**Attitude**: *serious mistake, regrettable, welcome, encouraging, worrying*\n\n*That may be so* means **the writer does not fully accept it**. *This is a serious mistake* shows **strong disagreement**. Hedging words matter: *homework may help* is weaker than *homework helps*.",
+      "body_bn": "may, seems, tends to — দুর্বল দাবি; mistake, essential — শক্তিশালী।"
+    },
+    {
+      "id": "the-traps",
+      "kind": "mistake",
+      "title": "The traps",
+      "body_md": "- **Other people's opinions** presented as the writer's: *Some teachers argue that homework teaches discipline* is **not** the writer's view.\n- **Fact vs opinion**: do not answer Yes/No for a plain fact; the writer's attitude is the target.\n- **Not Given vs No**: **No** needs a **contradiction**. If the writer never mentions it, it is **Not Given**.\n- **Using your own opinion**: you may agree with the statement, but the writer may not.",
+      "body_bn": "আপনার মত নয়; লেখকের মত খুঁজুন।"
+    },
+    {
+      "id": "timing-and-practice",
+      "kind": "tip",
+      "title": "Timing and practice",
+      "body_md": "Allow **1 to 1.5 minutes** per statement. This is among the hardest question types, so practise with **editorials and opinion articles**. After each practice, write for every answer **the exact words** that prove it.",
+      "body_bn": "প্রতিটি উত্তরের প্রমাণ বাক্য লিখে রাখুন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Professor Anika's debate",
+      "blocks": [
+        {
+          "id": "whose-view",
+          "kind": "example",
+          "title": "Whose view?",
+          "body_md": "Professor Anika reads a paragraph and asks Rafi: *Does the writer think homework teaches discipline?* Rafi finds *Some teachers argue that homework teaches discipline. That may be so, but...* He answers: *The teachers say so. The writer is not fully convinced.*"
+        },
+        {
+          "id": "yes-no-or-not-given",
+          "kind": "example",
+          "title": "Yes, No or Not Given",
+          "body_md": "For *The writer wants to ban homework*, Rafi finds *I am not suggesting that homework should be banned*: **NO**. For *The writer wants parents to help with homework*, he finds nothing: **NOT GIVEN**."
+        },
+        {
+          "id": "her-tip",
+          "kind": "tip",
+          "title": "Her tip",
+          "body_md": "*If the writer is silent, it is Not Given. If the writer says the opposite, it is No.*",
+          "body_bn": "চুপ থাকলে NG; উল্টো বললে NO।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Whose opinion?",
+      "blocks": [
+        {
+          "id": "confusing-the-voices",
+          "kind": "mistake",
+          "title": "Confusing the voices",
+          "body_md": "*Some teachers argue that homework teaches discipline.* A learner answers YES to *The writer thinks homework teaches discipline*. But the writer says only *that may be so* and offers other ways to learn discipline."
+        },
+        {
+          "id": "separating-the-voices",
+          "kind": "rule",
+          "title": "Separating the voices",
+          "body_md": "The teachers' claim is reported. The writer's own view starts at *That may be so, but*. The statement is therefore not simply YES: it is not the writer's clear belief.",
+          "body_bn": "অন্যের মত ও লেখকের মত আলাদা।"
+        },
+        {
+          "id": "quick-test",
+          "kind": "rule",
+          "title": "Quick test",
+          "body_md": "Ask: **Can I put the writer's name in front of this sentence and the text still agrees?** If yes: YES. If the text says the opposite: NO. If you cannot tell: NOT GIVEN."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Tell Yes/No/Not Given from True/False/Not Given",
+      "Separate the writer's view from reported views",
+      "Use hedging words to judge the strength of a claim"
+    ],
+    "warmup": {
+      "prompt": "The writer says: \"Homework may help older pupils.\" Is \"Homework definitely helps older pupils\" a YES?",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "reveal": "Probably NO or NOT GIVEN, because *may* is weaker than *definitely*. Words of strength change the answer."
+    },
+    "worked_example": {
+      "title": "Three statements",
+      "task": "Use the Homework passage. (1) The writer thinks schools should set less homework. (2) The writer wants homework to be banned completely. (3) The writer believes parents should help with homework.",
+      "model": "(1) YES  (2) NO  (3) NOT GIVEN",
+      "notes": [
+        "(1) \"My claim is simpler: schools should set less homework\": YES.",
+        "(2) \"I am not suggesting that homework should be banned\": NO.",
+        "(3) Parents' help is never discussed as the writer's view: NOT GIVEN."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "\"Many parents assume homework builds good habits.\" Is this the writer's view?",
+        "hint": "Who assumes?",
+        "answer": "No, it is the parents' view; the writer says \"I am not convinced\"."
+      },
+      {
+        "prompt": "The text says \"This is a serious mistake.\" The statement says \"The writer disapproves of cutting library budgets.\" Answer?",
+        "hint": "Strong negative attitude.",
+        "answer": "YES"
+      },
+      {
+        "prompt": "What is the difference between NO and NOT GIVEN?",
+        "hint": "Contradiction vs silence.",
+        "answer": "NO = the writer says the opposite; NOT GIVEN = the writer does not say."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "the writer's view",
+        "back": "What the author personally believes.",
+        "bn": "লেখকের মতামত"
+      },
+      {
+        "front": "claim",
+        "back": "A statement that something is true, often without proof.",
+        "bn": "দাবি"
+      },
+      {
+        "front": "argue",
+        "back": "To give reasons to support a view.",
+        "bn": "যুক্তি দেওয়া"
+      },
+      {
+        "front": "hedge",
+        "back": "To make a statement weaker with words like may or seems.",
+        "bn": "দাবি নরম করা"
+      },
+      {
+        "front": "contradict",
+        "back": "To say the opposite.",
+        "bn": "বিরোধিতা করা"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write two statements about the Libraries passage: one the writer would agree with (YES) and one the writer would reject (NO). Then add the exact words from the passage that prove each.",
+      "min_words": 30,
+      "checklist": [
+        "Your YES statement agrees with the passage",
+        "Your NO statement contradicts the passage",
+        "You quoted proof for both"
+      ],
+      "model_answer": "YES: The writer believes closing libraries harms families (proof: \"This is a serious mistake\" and \"children lose a quiet room\"). NO: The writer thinks everything is available to everyone online (proof: \"this ignores the people who have no internet at home\").",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Yes/No/Not Given: the writer's own view. YES = agrees; NO = contradicts; NOT GIVEN = no clear view. Separate the writer from others, and notice hedging words (may, seems).",
+      "rule_bn": "Yes/No/NG: লেখকের মত; YES = একমত; NO = বিরোধী; NG = অস্পষ্ট; অন্যের মত আলাদা।"
+    },
+    "hook": "Tomorrow in Writing: the four main kinds of Task 2 essay, and how to recognise which one you have."
+  },
+  "question_groups": [
+    {
+      "id": "writer-views-homework",
+      "type": "ynng",
+      "skill_tag": "Yes / No / Not Given (homework)",
+      "variants": [
+        {
+          "stem": "The writer thinks schools should set less homework.",
+          "answer": "YES",
+          "explanation": "\"My claim is simpler: schools should set less homework\".",
+          "passage": "Homework: Time to Rethink?\n\nEach evening, millions of children sit at kitchen tables completing worksheets, and many parents assume that this routine builds good habits. I am not convinced. Several studies suggest that for primary pupils, homework has little effect on exam results, and that the benefits for older pupils appear only when tasks are short and focused. Some teachers argue that homework teaches discipline. That may be so, but discipline can also be learned from sport, music or chores at home, without the stress that excessive homework creates.\n\nI am not suggesting that homework should be banned. Practice is essential in subjects such as mathematics and languages. My claim is simpler: schools should set less homework, make it purposeful, and trust children to rest. A tired child learns nothing.",
+          "id": "a"
+        },
+        {
+          "stem": "The writer wants homework to be banned completely.",
+          "answer": "NO",
+          "explanation": "\"I am not suggesting that homework should be banned\".",
+          "passage": "Homework: Time to Rethink?\n\nEach evening, millions of children sit at kitchen tables completing worksheets, and many parents assume that this routine builds good habits. I am not convinced. Several studies suggest that for primary pupils, homework has little effect on exam results, and that the benefits for older pupils appear only when tasks are short and focused. Some teachers argue that homework teaches discipline. That may be so, but discipline can also be learned from sport, music or chores at home, without the stress that excessive homework creates.\n\nI am not suggesting that homework should be banned. Practice is essential in subjects such as mathematics and languages. My claim is simpler: schools should set less homework, make it purposeful, and trust children to rest. A tired child learns nothing.",
+          "id": "b"
+        },
+        {
+          "stem": "The writer believes parents should help children with their homework.",
+          "answer": "NOT GIVEN",
+          "explanation": "The writer does not give a view on parental help.",
+          "passage": "Homework: Time to Rethink?\n\nEach evening, millions of children sit at kitchen tables completing worksheets, and many parents assume that this routine builds good habits. I am not convinced. Several studies suggest that for primary pupils, homework has little effect on exam results, and that the benefits for older pupils appear only when tasks are short and focused. Some teachers argue that homework teaches discipline. That may be so, but discipline can also be learned from sport, music or chores at home, without the stress that excessive homework creates.\n\nI am not suggesting that homework should be banned. Practice is essential in subjects such as mathematics and languages. My claim is simpler: schools should set less homework, make it purposeful, and trust children to rest. A tired child learns nothing.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "writer-views-libraries",
+      "type": "ynng",
+      "skill_tag": "Yes / No / Not Given (libraries)",
+      "variants": [
+        {
+          "stem": "The writer thinks cutting library budgets is a mistake.",
+          "answer": "YES",
+          "explanation": "\"This is a serious mistake.\"",
+          "passage": "Public libraries are often treated as a luxury that councils can cut when money is short. This is a serious mistake. A library is one of the few places where anyone can read, study or use a computer without paying, and for many families it is the only such place. When a branch closes, children lose a quiet room to do their homework in, and older residents lose a reason to leave the house. Some councillors argue that everything is available online. But this ignores the people who have no internet at home.",
+          "id": "a"
+        },
+        {
+          "stem": "The writer believes everything is available to everyone online.",
+          "answer": "NO",
+          "explanation": "\"this ignores the people who have no internet at home\".",
+          "passage": "Public libraries are often treated as a luxury that councils can cut when money is short. This is a serious mistake. A library is one of the few places where anyone can read, study or use a computer without paying, and for many families it is the only such place. When a branch closes, children lose a quiet room to do their homework in, and older residents lose a reason to leave the house. Some councillors argue that everything is available online. But this ignores the people who have no internet at home.",
+          "id": "b"
+        },
+        {
+          "stem": "The writer has used a public library recently.",
+          "answer": "NOT GIVEN",
+          "explanation": "The text says nothing about the writer's own use.",
+          "passage": "Public libraries are often treated as a luxury that councils can cut when money is short. This is a serious mistake. A library is one of the few places where anyone can read, study or use a computer without paying, and for many families it is the only such place. When a branch closes, children lose a quiet room to do their homework in, and older residents lose a reason to leave the house. Some councillors argue that everything is available online. But this ignores the people who have no internet at home.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "whose-view",
+      "type": "mcq",
+      "skill_tag": "separating the voices",
+      "variants": [
+        {
+          "stem": "\"Homework teaches discipline.\" Whose view is this in the Homework passage?",
+          "options": [
+            "Some teachers",
+            "The writer",
+            "Primary pupils",
+            "The studies"
+          ],
+          "answer": "Some teachers",
+          "explanation": "\"Some teachers argue that homework teaches discipline\".",
+          "passage": "Homework: Time to Rethink?\n\nEach evening, millions of children sit at kitchen tables completing worksheets, and many parents assume that this routine builds good habits. I am not convinced. Several studies suggest that for primary pupils, homework has little effect on exam results, and that the benefits for older pupils appear only when tasks are short and focused. Some teachers argue that homework teaches discipline. That may be so, but discipline can also be learned from sport, music or chores at home, without the stress that excessive homework creates.\n\nI am not suggesting that homework should be banned. Practice is essential in subjects such as mathematics and languages. My claim is simpler: schools should set less homework, make it purposeful, and trust children to rest. A tired child learns nothing.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Practice is essential in mathematics and languages.\" Whose view is this?",
+          "options": [
+            "The writer",
+            "Some teachers",
+            "Parents",
+            "Councillors"
+          ],
+          "answer": "The writer",
+          "explanation": "The writer states this directly.",
+          "passage": "Homework: Time to Rethink?\n\nEach evening, millions of children sit at kitchen tables completing worksheets, and many parents assume that this routine builds good habits. I am not convinced. Several studies suggest that for primary pupils, homework has little effect on exam results, and that the benefits for older pupils appear only when tasks are short and focused. Some teachers argue that homework teaches discipline. That may be so, but discipline can also be learned from sport, music or chores at home, without the stress that excessive homework creates.\n\nI am not suggesting that homework should be banned. Practice is essential in subjects such as mathematics and languages. My claim is simpler: schools should set less homework, make it purposeful, and trust children to rest. A tired child learns nothing.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Everything is available online.\" Whose view is this in the Libraries passage?",
+          "options": [
+            "Some councillors",
+            "The writer",
+            "Families",
+            "Older residents"
+          ],
+          "answer": "Some councillors",
+          "explanation": "\"Some councillors argue that everything is available online\".",
+          "passage": "Public libraries are often treated as a luxury that councils can cut when money is short. This is a serious mistake. A library is one of the few places where anyone can read, study or use a computer without paying, and for many families it is the only such place. When a branch closes, children lose a quiet room to do their homework in, and older residents lose a reason to leave the house. Some councillors argue that everything is available online. But this ignores the people who have no internet at home.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "yn-vs-tf",
+      "type": "mcq",
+      "skill_tag": "which task is it?",
+      "variants": [
+        {
+          "stem": "Which task asks about the writer's opinion?",
+          "options": [
+            "Yes / No / Not Given",
+            "True / False / Not Given",
+            "Sentence completion",
+            "Matching headings"
+          ],
+          "answer": "Yes / No / Not Given",
+          "explanation": "YNNG = opinions.",
+          "id": "a"
+        },
+        {
+          "stem": "Which task asks whether a fact matches the text?",
+          "options": [
+            "True / False / Not Given",
+            "Yes / No / Not Given",
+            "Matching headings",
+            "Summary completion"
+          ],
+          "answer": "True / False / Not Given",
+          "explanation": "TFNG = facts.",
+          "id": "b"
+        },
+        {
+          "stem": "\"NO\" in Yes/No/Not Given means:",
+          "options": [
+            "the writer says the opposite",
+            "the text is silent",
+            "the statement agrees",
+            "the statement is a fact"
+          ],
+          "answer": "the writer says the opposite",
+          "explanation": "No = contradiction.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "opinion-strength",
+      "type": "mcq",
+      "skill_tag": "hedging and strength",
+      "variants": [
+        {
+          "stem": "Which is the WEAKEST claim?",
+          "options": [
+            "Homework may help older pupils.",
+            "Homework helps older pupils.",
+            "Homework always helps older pupils.",
+            "Homework is essential for older pupils."
+          ],
+          "answer": "Homework may help older pupils.",
+          "explanation": "\"may\" is a hedge.",
+          "id": "a"
+        },
+        {
+          "stem": "\"That may be so\" means the writer:",
+          "options": [
+            "does not fully accept it",
+            "strongly agrees",
+            "strongly disagrees",
+            "has not read it"
+          ],
+          "answer": "does not fully accept it",
+          "explanation": "A cautious, partial acceptance.",
+          "id": "b"
+        },
+        {
+          "stem": "\"This is a serious mistake\" shows:",
+          "options": [
+            "strong disapproval",
+            "neutral opinion",
+            "agreement",
+            "no opinion"
+          ],
+          "answer": "strong disapproval",
+          "explanation": "Strong negative attitude.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-37-43",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 43: the final decision in a discussion often follows:",
+          "options": [
+            "but / in that case",
+            "for example",
+            "by the way",
+            "firstly"
+          ],
+          "answer": "but / in that case",
+          "explanation": "The idea after but is usually final.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 37: in matching information, you first:",
+          "options": [
+            "map each paragraph in a few words",
+            "translate the passage",
+            "guess",
+            "read only the last paragraph"
+          ],
+          "answer": "map each paragraph in a few words",
+          "explanation": "A paragraph map speeds things up.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 10: when the text is silent, True/False/Not Given gives:",
+          "options": [
+            "NOT GIVEN",
+            "FALSE",
+            "TRUE",
+            "NO"
+          ],
+          "answer": "NOT GIVEN",
+          "explanation": "Silence = NOT GIVEN.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

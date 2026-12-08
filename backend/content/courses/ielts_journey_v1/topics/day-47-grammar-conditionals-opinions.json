@@ -1,0 +1,438 @@
+{
+  "id": "day-47-grammar-conditionals-opinions",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch07-having-an-opinion",
+  "order": 5,
+  "day": 47,
+  "kind": "lesson",
+  "skill": "grammar",
+  "title": "Grammar: conditionals for opinions and arguments",
+  "title_bn": "ব্যাকরণ: মতামত ও যুক্তির জন্য কন্ডিশনাল",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "why-conditionals-matter-in-task-2-and-part-3",
+      "kind": "rule",
+      "title": "Why conditionals matter in Task 2 and Part 3",
+      "body_md": "Conditionals let you **argue about results**: *if governments invested in public transport, congestion would fall.* They show a **range of structures** (Band 7) and let you discuss **real, possible and imaginary** situations with precision.\n\nThere are four main types. Learn the **form**, then the **job** each does.",
+      "body_bn": "কন্ডিশনাল দিয়ে ফলাফল নিয়ে যুক্তি দেওয়া যায়।"
+    },
+    {
+      "id": "the-four-types",
+      "kind": "rule",
+      "title": "The four types",
+      "body_md": "| Type | Form | Use |\n|---|---|---|\n| **Zero** | if + present, present | general truths: *If you heat ice, it melts.* |\n| **First** | if + present, will + verb | real, possible future: *If prices rise, fewer people will buy.* |\n| **Second** | if + past, would + verb | unreal / unlikely present or future: *If I had more time, I would study abroad.* |\n| **Third** | if + past perfect, would have + V3 | imagined past: *If she had studied harder, she would have passed.* |\n\n**Mixed**: *If I had studied medicine, I would be a doctor now.*",
+      "body_bn": "প্রথম ধরনে will, দ্বিতীয় ধরনে would; if-এর পরে never will/would।"
+    },
+    {
+      "id": "which-type-for-which-opinion",
+      "kind": "rule",
+      "title": "Which type for which opinion?",
+      "body_md": "- **A realistic prediction:** *If cities build more cycle lanes, more people will cycle.* (first)\n- **A hypothetical solution / opinion:** *If governments banned private cars in city centres, air quality would improve.* (second)\n- **A criticism of the past:** *If the authorities had acted earlier, the damage would have been less.* (third)\n- **A rule or fact:** *If people exercise regularly, they live longer.* (zero)\n\n**Second conditional** is the most useful for **recommendations** in essays and Part 3.",
+      "body_bn": "সুপারিশের জন্য দ্বিতীয় কন্ডিশনাল সবচেয়ে কাজের।"
+    },
+    {
+      "id": "other-words-and-the-formal-forms",
+      "kind": "rule",
+      "title": "Other words and the formal forms",
+      "body_md": "- **unless** = if... not: *Unless governments act, pollution will worsen.*\n- **provided (that) / as long as** = only if: *Students will succeed provided that they study regularly.*\n- **in case**, **otherwise**\n- **Formal inversion** (no *if*): *Should governments fail to act...*; *Were the government to ban cars...*; *Had she known..., she would have...*\n\nUse **one inversion** in a Band 7 essay if it fits.",
+      "body_bn": "unless, provided that, should/were/had (inversion)।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- **will in the if-clause**: *If it will rain, we will stay.* ✗ → *If it rains, we will stay.*\n- **would in the if-clause**: *If I would have money, I would travel.* ✗ → *If I had money, I would travel.*\n- **Mixing the types**: *If I studied harder, I will pass.* ✗ → *would pass*.\n- **was / were**: *If I were you,...* (formal) is better than *If I was you*.\n- Using *unless* with a negative: *unless you do not study* ✗ → *unless you study*.",
+      "body_bn": "if-এর পরে will/would নয়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi argues with conditionals",
+      "blocks": [
+        {
+          "id": "task-2-sentence",
+          "kind": "example",
+          "title": "Task 2 sentence",
+          "body_md": "In his essay on traffic, Rafi writes: *If the government invested more in public transport, fewer people would drive to work.* He uses the second conditional for a recommendation and a likely result."
+        },
+        {
+          "id": "in-part-3",
+          "kind": "example",
+          "title": "In Part 3",
+          "body_md": "The examiner asks: *What would happen if everyone worked from home?* Rafi says: *If everyone worked from home, cities would be quieter, but people might feel isolated.* Second conditional again, plus a modal *might* (Day 46)."
+        },
+        {
+          "id": "the-check",
+          "kind": "tip",
+          "title": "The check",
+          "body_md": "Rafi underlines the verbs: *invested ... would drive*. The if-clause is **past**, the result has **would**. The rule is consistent, so the sentence is correct.",
+          "body_bn": "if-clause = past; result = would + verb।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Mixed up vs consistent",
+      "blocks": [
+        {
+          "id": "mixed-up",
+          "kind": "mistake",
+          "title": "Mixed up",
+          "body_md": "*If governments will invest more, traffic would reduce. If people would use buses, pollution will fall.* Every conditional has the wrong tense pattern."
+        },
+        {
+          "id": "consistent",
+          "kind": "rule",
+          "title": "Consistent",
+          "body_md": "*If governments invested more, traffic would reduce. If people used buses, pollution would fall.* (second) Or: *If governments invest more, traffic will reduce.* (first)",
+          "body_bn": "ধরন ঠিক রেখে সাজান।"
+        },
+        {
+          "id": "decision-rule",
+          "kind": "rule",
+          "title": "Decision rule",
+          "body_md": "Ask: **Is it a real possibility (first) or an imagined / unlikely situation (second)?** Then use the matching pattern from start to end."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Form zero, first, second and third conditionals correctly",
+      "Choose the right type for a prediction or a recommendation",
+      "Use unless and provided that, and avoid will/would in the if-clause"
+    ],
+    "warmup": {
+      "prompt": "Finish aloud: \"If I had one million taka, I ...\". Which tense follows \"if\"?",
+      "options": [
+        "present",
+        "past",
+        "will"
+      ],
+      "reveal": "Past simple: \"If I had... I would...\". This is the second conditional for an imaginary situation."
+    },
+    "worked_example": {
+      "title": "Choosing the type",
+      "task": "Write two sentences about public transport: one real prediction and one hypothetical recommendation.",
+      "model": "First: If the metro opens next year, thousands of commuters will save time. Second: If the government built more metro lines, traffic would fall significantly.",
+      "notes": [
+        "First conditional: present in the if-clause, *will* in the result.",
+        "Second conditional: past in the if-clause, *would* in the result.",
+        "Both avoid will/would in the if-clause."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Fix: \"If it will rain, we will stay home.\"",
+        "hint": "No will in the if-clause.",
+        "answer": "If it rains, we will stay home."
+      },
+      {
+        "prompt": "Complete (second): \"If I ____ (be) the minister, I ____ (build) more schools.\"",
+        "hint": "were; would build.",
+        "answer": "were ... would build"
+      },
+      {
+        "prompt": "Rewrite with unless: \"If you do not study, you will fail.\"",
+        "hint": "Unless = if not.",
+        "answer": "Unless you study, you will fail."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "conditional",
+        "back": "A sentence with if that shows a condition and result.",
+        "bn": "শর্তযুক্ত বাক্য"
+      },
+      {
+        "front": "unless",
+        "back": "If ... not.",
+        "bn": "যদি না"
+      },
+      {
+        "front": "provided that",
+        "back": "Only if.",
+        "bn": "শর্ত থাকে যে"
+      },
+      {
+        "front": "hypothetical",
+        "back": "Imagined; not real.",
+        "bn": "কাল্পনিক"
+      },
+      {
+        "front": "inversion",
+        "back": "Putting the verb before the subject (Should you need help...).",
+        "bn": "শব্দক্রম উল্টানো"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write four conditional sentences about a problem in your city (traffic, pollution, housing): one first conditional, one second conditional, one with \"unless\", and one third conditional about the past.",
+      "min_words": 40,
+      "checklist": [
+        "You wrote all four types",
+        "The if-clause has no will or would",
+        "Your sentences make sense about your city"
+      ],
+      "model_answer": "If the new metro line opens, many commuters will save time. If the government built more affordable flats, fewer families would live in slums. Unless cities improve public transport, traffic will keep getting worse. If the authorities had planned drainage earlier, the floods would have been less serious.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Conditionals: first = if + present, will; second = if + past, would (best for recommendations); third = if + past perfect, would have; never will/would in the if-clause; unless = if not.",
+      "rule_bn": "কন্ডিশনাল: প্রথম, দ্বিতীয়, তৃতীয়; if-এর পরে will/would নয়; unless = if not।"
+    },
+    "hook": "Tomorrow is a Mixed day on Family and society."
+  },
+  "question_groups": [
+    {
+      "id": "choose-the-form",
+      "type": "mcq",
+      "skill_tag": "conditional forms",
+      "variants": [
+        {
+          "stem": "If the government ____ more in public transport, traffic would fall.",
+          "options": [
+            "invested",
+            "invests",
+            "will invest",
+            "would invest"
+          ],
+          "answer": "invested",
+          "explanation": "Second conditional: past in the if-clause.",
+          "id": "a"
+        },
+        {
+          "stem": "If it rains tomorrow, we ____ the trip.",
+          "options": [
+            "will cancel",
+            "would cancel",
+            "cancelled",
+            "cancel would"
+          ],
+          "answer": "will cancel",
+          "explanation": "First conditional: will in the result.",
+          "id": "b"
+        },
+        {
+          "stem": "If she ____ harder, she would have passed.",
+          "options": [
+            "had studied",
+            "studied",
+            "has studied",
+            "would study"
+          ],
+          "answer": "had studied",
+          "explanation": "Third conditional: past perfect.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fix-the-if-clause",
+      "type": "mcq",
+      "skill_tag": "no will or would after if",
+      "variants": [
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "If I had more time, I would study abroad.",
+            "If I would have more time, I would study abroad.",
+            "If I will have more time, I would study abroad.",
+            "If I have had more time, I would study abroad."
+          ],
+          "answer": "If I had more time, I would study abroad.",
+          "explanation": "If + past, would.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "If prices rise, fewer people will buy.",
+            "If prices will rise, fewer people will buy.",
+            "If prices would rise, fewer people will buy.",
+            "If prices rose, fewer people will buy."
+          ],
+          "answer": "If prices rise, fewer people will buy.",
+          "explanation": "If + present, will.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "If I were you, I would apologise.",
+            "If I would be you, I would apologise.",
+            "If I will be you, I apologise.",
+            "If I am you, I would apologise."
+          ],
+          "answer": "If I were you, I would apologise.",
+          "explanation": "If I were you.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "unless-and-provided",
+      "type": "fill",
+      "skill_tag": "unless, provided that",
+      "variants": [
+        {
+          "stem": "____ governments act, pollution will get worse. (ONE WORD: if not)",
+          "answer": "Unless",
+          "explanation": "Unless = if not.",
+          "id": "a"
+        },
+        {
+          "stem": "Students will succeed ____ that they study regularly. (ONE WORD)",
+          "answer": "provided",
+          "accepted": [
+            "as long"
+          ],
+          "explanation": "provided that = only if.",
+          "id": "b"
+        },
+        {
+          "stem": "You will fail ____ you study. (ONE WORD: if not)",
+          "answer": "unless",
+          "explanation": "unless you study = if you do not study.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "which-type-for-which-job",
+      "type": "mcq",
+      "skill_tag": "choosing the type",
+      "variants": [
+        {
+          "stem": "A realistic prediction for next year uses the:",
+          "options": [
+            "first conditional",
+            "third conditional",
+            "zero conditional",
+            "past simple only"
+          ],
+          "answer": "first conditional",
+          "explanation": "First conditional for real future possibilities.",
+          "id": "a"
+        },
+        {
+          "stem": "A hypothetical recommendation uses the:",
+          "options": [
+            "second conditional",
+            "first conditional",
+            "zero conditional",
+            "future perfect"
+          ],
+          "answer": "second conditional",
+          "explanation": "Second conditional for imagined situations.",
+          "id": "b"
+        },
+        {
+          "stem": "A regret or criticism about the past uses the:",
+          "options": [
+            "third conditional",
+            "first conditional",
+            "zero conditional",
+            "second conditional"
+          ],
+          "answer": "third conditional",
+          "explanation": "Third conditional for imagined past.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "inversion",
+      "type": "mcq",
+      "skill_tag": "formal forms",
+      "variants": [
+        {
+          "stem": "\"Were the government to ban cars, air quality would improve.\" means the same as:",
+          "options": [
+            "If the government banned cars, air quality would improve.",
+            "If the government bans cars, air quality improves.",
+            "The government banned cars.",
+            "Air quality improved when cars were banned."
+          ],
+          "answer": "If the government banned cars, air quality would improve.",
+          "explanation": "Were + to = formal second conditional.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Should you need help, please ask.\" means:",
+          "options": [
+            "If you need help, please ask.",
+            "You must need help.",
+            "You needed help.",
+            "Help is not needed."
+          ],
+          "answer": "If you need help, please ask.",
+          "explanation": "Should = formal first conditional.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Had she known, she would have helped.\" means:",
+          "options": [
+            "If she had known, she would have helped.",
+            "She knows and helps.",
+            "She did not help because she knew.",
+            "She will help."
+          ],
+          "answer": "If she had known, she would have helped.",
+          "explanation": "Had = formal third conditional.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-40-46",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 46: a good Part 3 answer has about:",
+          "options": [
+            "3 to 6 sentences",
+            "1 word",
+            "2 minutes",
+            "ten sentences"
+          ],
+          "answer": "3 to 6 sentences",
+          "explanation": "Develop ideas.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 40: \"Although..., but\" is:",
+          "options": [
+            "wrong",
+            "correct",
+            "formal",
+            "required"
+          ],
+          "answer": "wrong",
+          "explanation": "Never both.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 45: Task 2 needs at least:",
+          "options": [
+            "250 words",
+            "150 words",
+            "300 words",
+            "400 words"
+          ],
+          "answer": "250 words",
+          "explanation": "250 words.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

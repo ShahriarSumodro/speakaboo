@@ -1,0 +1,450 @@
+{
+  "id": "day-50-listening-following-an-argument",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch08-building-an-argument",
+  "order": 1,
+  "day": 50,
+  "kind": "lesson",
+  "skill": "listening",
+  "title": "Listening: following an argument",
+  "title_bn": "লিসেনিং: যুক্তির ধারা অনুসরণ",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "why-arguments-are-hard-to-follow",
+      "kind": "rule",
+      "title": "Why arguments are hard to follow",
+      "body_md": "In Sections 3 and 4 speakers do not simply **give facts**; they **build an argument**: *claim → reason → evidence → objection → conclusion*. The answer is often in the **logic**, not in a single word. A speaker may **state** a view, **quote** someone else, **reject** it, and **finish** with a qualified conclusion. If you lose the structure, all the details sound the same.",
+      "body_bn": "যুক্তির কাঠামো: দাবি → কারণ → প্রমাণ → আপত্তি → সিদ্ধান্ত।"
+    },
+    {
+      "id": "the-parts-of-an-argument",
+      "kind": "rule",
+      "title": "The parts of an argument",
+      "body_md": "- **Claim**: *I think..., The main point is...*\n- **Reason**: *because, since, due to, the reason is...*\n- **Evidence**: *for example, a study found, in one trial...*\n- **Counter-argument**: *some people say..., it might be argued..., however...*\n- **Rebuttal**: *but, yet, that overlooks..., this is only true if...*\n- **Conclusion**: *so, therefore, overall, in the end, I would conclude...*\n\nWhen you hear a **counter-argument**, expect a **rebuttal** next. The speaker's **own view** is usually in the rebuttal or the conclusion.",
+      "body_bn": "আপত্তির পর সাধারণত খণ্ডন আসে; বক্তার নিজের মত সেখানে।"
+    },
+    {
+      "id": "opinion-language-and-attitude",
+      "kind": "rule",
+      "title": "Opinion language and attitude",
+      "body_md": "**Certainty:** *definitely, clearly, without doubt, I am convinced*\n**Caution:** *probably, it seems, I suspect, I am inclined to think, cautiously optimistic*\n**Doubt:** *I doubt, I am not sure, I am sceptical, I am not convinced*\n**Qualifying:** *to some extent, up to a point, in most cases, it depends*\n\nA question may ask **what the speaker feels** (*sceptical, optimistic, cautious*) or **what the speaker concludes**. Listen to the **tone words**, not just the nouns.",
+      "body_bn": "cautiously optimistic মানে আশাবাদী কিন্তু সতর্ক।"
+    },
+    {
+      "id": "method-for-notes-and-multiple-choice",
+      "kind": "rule",
+      "title": "Method for notes and multiple choice",
+      "body_md": "1. Mark **each claim and each counter-argument** with a short word: *claim / but / so*.\n2. Notice **who** holds which view: the speaker or someone being quoted?\n3. In **MCQ**, remember Day 29: the correct option is the **final** view.\n4. Questions about **purpose** (*why does the speaker mention the study?*) ask what the evidence **supports** or **limits**.",
+      "body_bn": "দাবি, আপত্তি ও সিদ্ধান্ত নোটে চিহ্নিত করুন।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- Writing the **counter-argument** as the speaker's own view.\n- Missing a **qualification**: *up to a point* changes the answer.\n- Choosing an option with a **stronger** word than the speaker used (*convinced* instead of *cautiously optimistic*).\n- Not noticing **limits**: *only a few hundred people* limits the evidence.",
+      "body_bn": "বক্তার নিজের মত ও উদ্ধৃত মত আলাদা করুন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Professor Anika on the four-day week",
+      "blocks": [
+        {
+          "id": "the-argument",
+          "kind": "example",
+          "title": "The argument",
+          "body_md": "Professor Anika says: *There is some evidence for a four-day week; employees reported less stress. However, only a few hundred people took part, so we cannot generalise.*"
+        },
+        {
+          "id": "rafi-s-notes",
+          "kind": "example",
+          "title": "Rafi's notes",
+          "body_md": "Rafi writes *claim: less stress; but: small trial; so: need more study*. When asked *What is the professor's overall view?* he writes: **cautiously optimistic, needs more evidence**."
+        },
+        {
+          "id": "the-signal-words",
+          "kind": "tip",
+          "title": "The signal words",
+          "body_md": "The professor never said *I am sure*. Words like *some evidence* and *I would like to see a larger study* show caution, which is the answer.",
+          "body_bn": "ভাষার সুর থেকেই মনোভাব বোঝা যায়।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Catching words vs following logic",
+      "blocks": [
+        {
+          "id": "catching-words",
+          "kind": "mistake",
+          "title": "Catching words",
+          "body_md": "The learner hears *less stress* and *happier* and ticks the option \"The professor is sure that a four-day week works\". The professor did not say that."
+        },
+        {
+          "id": "following-logic",
+          "kind": "rule",
+          "title": "Following logic",
+          "body_md": "The learner notes *evidence, but small, so need more*. The correct option is: *the professor wants more evidence before deciding*.",
+          "body_bn": "যুক্তির ধাপ ধরে চলুন।"
+        },
+        {
+          "id": "training",
+          "kind": "rule",
+          "title": "Training",
+          "body_md": "After each recording, say the argument in three short sentences: **the claim, the problem with it, the conclusion**."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Identify claims, counter-arguments and conclusions in a talk",
+      "Separate the speaker's view from views they report",
+      "Notice caution and certainty words"
+    ],
+    "warmup": {
+      "prompt": "You hear: \"Some people say this works, but that overlooks the cost.\" Which part shows the speaker's own view?",
+      "options": [
+        "Some people say this works",
+        "that overlooks the cost"
+      ],
+      "reveal": "The second part: after the counter-argument *Some people say...* the speaker gives a rebuttal, which shows their own view."
+    },
+    "worked_example": {
+      "title": "Reading an argument",
+      "task": "Audio: \"In one trial employees reported less stress. However, only a few hundred people took part, and most were office workers. So I would like to see a larger study.\" What is the speaker's conclusion?",
+      "model": "More evidence is needed before the results can be accepted.",
+      "notes": [
+        "*In one trial...* is the evidence.",
+        "*However...* introduces the limit.",
+        "*So I would like to see a larger study* is the conclusion."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "\"I am inclined to think it will work, but I could be wrong.\" The speaker is:",
+        "hint": "Certain or cautious?",
+        "answer": "cautiously positive"
+      },
+      {
+        "prompt": "\"It might be argued that...\" introduces a:",
+        "hint": "Own view or reported view?",
+        "answer": "counter-argument (not necessarily the speaker's)"
+      },
+      {
+        "prompt": "\"So\" or \"therefore\" usually introduces a:",
+        "hint": "Reason or conclusion?",
+        "answer": "conclusion"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "claim",
+        "back": "A statement that something is true.",
+        "bn": "দাবি"
+      },
+      {
+        "front": "counter-argument",
+        "back": "An argument against a claim.",
+        "bn": "পাল্টা যুক্তি"
+      },
+      {
+        "front": "rebuttal",
+        "back": "A reply that shows an argument is wrong.",
+        "bn": "খণ্ডন"
+      },
+      {
+        "front": "sceptical",
+        "back": "Doubting that something is true.",
+        "bn": "সন্দিহান"
+      },
+      {
+        "front": "cautiously optimistic",
+        "back": "Hopeful but careful.",
+        "bn": "সতর্ক আশাবাদী"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Give a 40-second spoken argument about a topic you care about (for example, working from home). State your claim, give a reason, mention one counter-argument, then reply to it and conclude.",
+      "prep_seconds": 0,
+      "target_seconds": 40,
+      "checklist": [
+        "You stated a clear claim",
+        "You gave a reason",
+        "You mentioned and answered a counter-argument",
+        "You finished with a conclusion"
+      ],
+      "model_answer": "I think working from home is better for most people. The main reason is that it saves hours of travel every day. Some people say it makes teamwork harder, and that is true to a point, but video meetings solve much of that problem. So overall I believe it is a positive change.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Following an argument: claim, reason, evidence, counter-argument, rebuttal, conclusion. The speaker's own view comes in the rebuttal or the conclusion. Notice caution words and limits to evidence.",
+      "rule_bn": "যুক্তি: দাবি, কারণ, প্রমাণ, পাল্টা যুক্তি, খণ্ডন, সিদ্ধান্ত; সতর্ক শব্দ খেয়াল করুন।"
+    },
+    "hook": "Tomorrow in Reading: summary completion, where you fill gaps in a summary of the passage."
+  },
+  "question_groups": [
+    {
+      "id": "lecture-notes-heat",
+      "type": "fill",
+      "skill_tag": "listening: note completion",
+      "variants": [
+        {
+          "stem": "Listen. Cause 1: ____ absorb heat during the day (ONE WORD)",
+          "answer": "concrete",
+          "accepted": [
+            "asphalt",
+            "materials"
+          ],
+          "explanation": "Materials such as concrete and asphalt absorb heat.",
+          "passage": "Lecture notes: Why cities are hotter\n- Cause 1: ____ absorb heat during the day\n- Cause 2: fewer ____ to cool the air\n- Solution: painting roofs ____",
+          "audio_script": "Today I want to explain why cities are often several degrees hotter than the countryside around them. There are two main causes. First, materials such as concrete and asphalt absorb heat during the day and release it slowly at night. Second, cities have fewer trees, and trees cool the air by releasing water vapour. Some cities have therefore started painting roofs white, because white surfaces reflect sunlight. Although this helps, researchers say it is not enough without more green space.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Cause 2: fewer ____ to cool the air (ONE WORD)",
+          "answer": "trees",
+          "explanation": "Cities have fewer trees.",
+          "passage": "Lecture notes: Why cities are hotter\n- Cause 1: ____ absorb heat during the day\n- Cause 2: fewer ____ to cool the air\n- Solution: painting roofs ____",
+          "audio_script": "Today I want to explain why cities are often several degrees hotter than the countryside around them. There are two main causes. First, materials such as concrete and asphalt absorb heat during the day and release it slowly at night. Second, cities have fewer trees, and trees cool the air by releasing water vapour. Some cities have therefore started painting roofs white, because white surfaces reflect sunlight. Although this helps, researchers say it is not enough without more green space.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Solution: painting roofs ____ (ONE WORD)",
+          "answer": "white",
+          "explanation": "Some cities paint roofs white.",
+          "passage": "Lecture notes: Why cities are hotter\n- Cause 1: ____ absorb heat during the day\n- Cause 2: fewer ____ to cool the air\n- Solution: painting roofs ____",
+          "audio_script": "Today I want to explain why cities are often several degrees hotter than the countryside around them. There are two main causes. First, materials such as concrete and asphalt absorb heat during the day and release it slowly at night. Second, cities have fewer trees, and trees cool the air by releasing water vapour. Some cities have therefore started painting roofs white, because white surfaces reflect sunlight. Although this helps, researchers say it is not enough without more green space.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "professor-view",
+      "type": "mcq",
+      "skill_tag": "the speaker's view",
+      "variants": [
+        {
+          "stem": "What is the professor's overall attitude to the four-day week?",
+          "options": [
+            "Cautiously optimistic",
+            "Completely convinced",
+            "Totally opposed",
+            "Uninterested"
+          ],
+          "answer": "Cautiously optimistic",
+          "explanation": "\"cautiously optimistic\" and wants a larger study.",
+          "audio_script": "Interviewer: Some people say that working four days a week would make everyone happier. Professor: Well, there is some evidence for that. In one trial, employees reported less stress. However, the trial involved only a few hundred people, and most of them worked in offices. So we cannot say yet that the results would apply to nurses or builders. Interviewer: So you are not convinced? Professor: I am cautiously optimistic, but I would like to see a much larger study before I draw firm conclusions.",
+          "id": "a"
+        },
+        {
+          "stem": "Why does the professor mention that few people took part?",
+          "options": [
+            "To show the evidence is limited",
+            "To prove it works",
+            "To criticise the interviewer",
+            "To end the interview"
+          ],
+          "answer": "To show the evidence is limited",
+          "explanation": "It is a limit on the evidence.",
+          "audio_script": "Interviewer: Some people say that working four days a week would make everyone happier. Professor: Well, there is some evidence for that. In one trial, employees reported less stress. However, the trial involved only a few hundred people, and most of them worked in offices. So we cannot say yet that the results would apply to nurses or builders. Interviewer: So you are not convinced? Professor: I am cautiously optimistic, but I would like to see a much larger study before I draw firm conclusions.",
+          "id": "b"
+        },
+        {
+          "stem": "What would the professor like to see?",
+          "options": [
+            "A much larger study",
+            "A shorter week",
+            "A ban on offices",
+            "No more studies"
+          ],
+          "answer": "A much larger study",
+          "explanation": "\"a much larger study\".",
+          "audio_script": "Interviewer: Some people say that working four days a week would make everyone happier. Professor: Well, there is some evidence for that. In one trial, employees reported less stress. However, the trial involved only a few hundred people, and most of them worked in offices. So we cannot say yet that the results would apply to nurses or builders. Interviewer: So you are not convinced? Professor: I am cautiously optimistic, but I would like to see a much larger study before I draw firm conclusions.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "parts-of-argument",
+      "type": "mcq",
+      "skill_tag": "recognising the parts",
+      "variants": [
+        {
+          "stem": "\"Some people say..., but...\" The speaker's own view comes:",
+          "options": [
+            "after \"but\"",
+            "before \"say\"",
+            "in the first word",
+            "nowhere"
+          ],
+          "answer": "after \"but\"",
+          "explanation": "The rebuttal follows the counter-argument.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Therefore\" usually introduces:",
+          "options": [
+            "a conclusion",
+            "an example",
+            "a question",
+            "a counter-argument"
+          ],
+          "answer": "a conclusion",
+          "explanation": "Therefore = conclusion.",
+          "id": "b"
+        },
+        {
+          "stem": "\"A study found that...\" introduces:",
+          "options": [
+            "evidence",
+            "a conclusion",
+            "a greeting",
+            "a question"
+          ],
+          "answer": "evidence",
+          "explanation": "Evidence.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "certainty-words",
+      "type": "mcq",
+      "skill_tag": "strength of opinion",
+      "variants": [
+        {
+          "stem": "Which shows the strongest certainty?",
+          "options": [
+            "I am convinced",
+            "I suspect",
+            "it seems",
+            "perhaps"
+          ],
+          "answer": "I am convinced",
+          "explanation": "Convinced = very sure.",
+          "id": "a"
+        },
+        {
+          "stem": "Which shows doubt?",
+          "options": [
+            "I am not convinced",
+            "I am certain",
+            "clearly",
+            "without doubt"
+          ],
+          "answer": "I am not convinced",
+          "explanation": "Not convinced = doubt.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Up to a point\" means the speaker:",
+          "options": [
+            "partly agrees",
+            "agrees fully",
+            "disagrees fully",
+            "has no view"
+          ],
+          "answer": "partly agrees",
+          "explanation": "A qualification.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "limits-of-evidence",
+      "type": "mcq",
+      "skill_tag": "what evidence shows",
+      "variants": [
+        {
+          "stem": "A study of only 100 people mainly shows:",
+          "options": [
+            "limited evidence",
+            "proof for everyone",
+            "nothing",
+            "a law"
+          ],
+          "answer": "limited evidence",
+          "explanation": "Small sample = limited evidence.",
+          "id": "a"
+        },
+        {
+          "stem": "\"This is only true if...\" introduces:",
+          "options": [
+            "a condition",
+            "a greeting",
+            "a number",
+            "an example"
+          ],
+          "answer": "a condition",
+          "explanation": "It limits the claim.",
+          "id": "b"
+        },
+        {
+          "stem": "\"It overlooks...\" means:",
+          "options": [
+            "it ignores something important",
+            "it looks over",
+            "it repeats",
+            "it celebrates"
+          ],
+          "answer": "it ignores something important",
+          "explanation": "Overlook = fail to consider.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-43-49",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 43: opinions and decisions in a discussion are:",
+          "options": [
+            "different things",
+            "the same",
+            "both facts",
+            "both questions"
+          ],
+          "answer": "different things",
+          "explanation": "A suggestion is not a decision.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 47: if + past, would + verb is the:",
+          "options": [
+            "second conditional",
+            "first conditional",
+            "zero conditional",
+            "third conditional"
+          ],
+          "answer": "second conditional",
+          "explanation": "Second conditional.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 44: \"may\" is a:",
+          "options": [
+            "hedge",
+            "fact",
+            "date",
+            "question"
+          ],
+          "answer": "hedge",
+          "explanation": "Hedging.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

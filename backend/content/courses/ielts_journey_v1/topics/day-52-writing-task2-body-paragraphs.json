@@ -1,0 +1,446 @@
+{
+  "id": "day-52-writing-task2-body-paragraphs",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch08-building-an-argument",
+  "order": 3,
+  "day": 52,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Writing Task 2: body paragraphs that develop an idea",
+  "title_bn": "রাইটিং টাস্ক ২: ধারণা বিস্তৃত করে মূল অনুচ্ছেদ",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task",
+    "coherence"
+  ],
+  "blocks": [
+    {
+      "id": "the-body-paragraph-is-where-the-band-is-decided",
+      "kind": "rule",
+      "title": "The body paragraph is where the band is decided",
+      "body_md": "Examiners read the **two body paragraphs** most carefully. This is where **Task Response** (developed ideas), **Coherence** (logical progression) and **Lexical/Grammatical range** are shown. A weak body paragraph states an idea and **stops**. A strong one **develops** it.\n\nEach body paragraph should be about **90 to 120 words** and focus on **one main idea**.",
+      "body_bn": "মূল অংশই ব্যান্ড ঠিক করে। প্রতি অনুচ্ছেদে একটি ধারণা, প্রায় ৯০-১২০ শব্দ।"
+    },
+    {
+      "id": "the-peel-structure",
+      "kind": "rule",
+      "title": "The PEEL structure",
+      "body_md": "**P – Point**: the **topic sentence** that states the main idea.\n**E – Explanation**: *why* or *how* the point is true.\n**E – Example**: a **specific** case, fact, or realistic situation.\n**L – Link**: connect back to the question or to the next idea.\n\n*Working from home saves time.* **(P)** *Employees who no longer commute can use the extra hours for rest or family, which improves their well-being.* **(E)** *For instance, Dhaka workers spend about two hours a day travelling.* **(E)** *This suggests remote work could return a tenth of their day.* **(L)**",
+      "body_bn": "P-E-E-L: বিষয়, ব্যাখ্যা, উদাহরণ, সংযোগ।"
+    },
+    {
+      "id": "developing-the-idea-why-how-so-what",
+      "kind": "rule",
+      "title": "Developing the idea: Why? How? So what?",
+      "body_md": "After you write the point, ask yourself three questions:\n\n- **Why** is this true?\n- **How** does it happen?\n- **So what**? What is the **result** or **consequence**?\n\nEach answer is a sentence. *Remote work saves time (point). Why? No commute. How? The extra hours can be used for rest. So what? Better well-being and productivity.* This is how you reach 100 words without repeating.",
+      "body_bn": "কেন, কীভাবে, তাতে কী ফল — এই তিন প্রশ্ন ভাবুন।"
+    },
+    {
+      "id": "good-examples",
+      "kind": "rule",
+      "title": "Good examples",
+      "body_md": "- **Specific beats vague**: *a survey of Dhaka workers found...* is stronger than *many people say...*.\n- You can use a **real example** (a country, a study, a city) or a **realistic one** (*for instance, a mother with two children can...*). You do **not** need exact statistics. **Never invent a fake statistic that sounds like a study.** Use cautious language: *it is estimated that..., many commuters in cities such as Dhaka spend hours in traffic*.\n- Introduce with **for example, for instance, such as, a case in point is**.",
+      "body_bn": "নির্দিষ্ট উদাহরণ ভালো; বানোয়াট পরিসংখ্যান নয়।"
+    },
+    {
+      "id": "common-weaknesses",
+      "kind": "mistake",
+      "title": "Common weaknesses",
+      "body_md": "- **Point only**: one sentence, no development.\n- **Two ideas** in one paragraph, so neither is developed.\n- **A list**: *Firstly... Secondly... Thirdly...* with one line each.\n- **Repeating** the same idea in different words.\n- **Personal story that is irrelevant** or has no link to the question.\n- **No link** to the question: the paragraph drifts.",
+      "body_bn": "এক অনুচ্ছেদে একটি ধারণা।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's weak and strong paragraph",
+      "blocks": [
+        {
+          "id": "the-weak-version",
+          "kind": "example",
+          "title": "The weak version",
+          "body_md": "Rafi writes: *Online learning is good. It is useful for students. Many students like it. It is the future.* Four short sentences, one idea repeated."
+        },
+        {
+          "id": "applying-peel",
+          "kind": "example",
+          "title": "Applying PEEL",
+          "body_md": "*Online learning offers students flexibility. Learners can study at their own pace and repeat difficult lessons, which is impossible in a crowded classroom. For example, a working adult in Chattogram can attend an evening lecture recorded the day before. This flexibility makes education accessible to people who would otherwise be unable to study.*"
+        },
+        {
+          "id": "the-change",
+          "kind": "tip",
+          "title": "The change",
+          "body_md": "The second paragraph has a point, an explanation, an example and a link. It is also longer and richer, but not longer because of repetition: every sentence adds something.",
+          "body_bn": "প্রতিটি বাক্য নতুন কিছু যোগ করে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Repeating vs developing",
+      "blocks": [
+        {
+          "id": "repeating",
+          "kind": "mistake",
+          "title": "Repeating",
+          "body_md": "*Social media is bad for teenagers. It is harmful for young people. It causes problems for teens. It is not good for youth.* Four sentences, one idea, no development."
+        },
+        {
+          "id": "developing",
+          "kind": "rule",
+          "title": "Developing",
+          "body_md": "*Social media can harm teenagers' sleep. Many teens scroll late into the night, and tired students find it harder to concentrate the next day. A school counsellor might notice, for instance, that students who stay online until midnight arrive late and unfocused. Over time, this can lower their grades.*",
+          "body_bn": "পুনরাবৃত্তি নয়; কারণ-ফল-উদাহরণ।"
+        },
+        {
+          "id": "the-test",
+          "kind": "rule",
+          "title": "The test",
+          "body_md": "Delete any sentence that does not answer **why, how, so what, or for example**. If nothing is left, you were repeating."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Write a topic sentence for one clear idea",
+      "Develop it with why, how, so what and a specific example",
+      "Link the paragraph back to the question"
+    ],
+    "warmup": {
+      "prompt": "Read: \"Cars should be banned from city centres.\" Say one reason, then say WHY it is true in a second sentence.",
+      "options": [],
+      "reveal": "Example: \"Banning cars would cut pollution. This is because vehicles are the main source of exhaust fumes in crowded areas.\" The second sentence explains, which is the beginning of development."
+    },
+    "worked_example": {
+      "title": "Labelling a paragraph",
+      "task": "Label P, E, E, L in: \"One advantage of working from home is that it saves a great deal of time. Employees who no longer commute can use the extra hours for rest or family, which improves their well-being and, in turn, their work. For instance, a survey of Dhaka office workers found that people spent an average of two hours a day travelling. This suggests that remote work could give them back almost a tenth of their waking day.\"",
+      "model": "P: One advantage ... saves time. E: Employees ... improves their well-being and, in turn, their work. E: For instance, ... Dhaka office workers ... two hours. L: This suggests ... almost a tenth of their waking day.",
+      "notes": [
+        "The first sentence is the point.",
+        "The second explains why and gives a consequence.",
+        "The third is a specific example.",
+        "The last links back with a result."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Write a point (topic sentence) for: \"Public transport should be free.\"",
+        "hint": "One clear idea.",
+        "answer": "Free public transport would make cities less congested."
+      },
+      {
+        "prompt": "Add the explanation: \"...because ...\"",
+        "hint": "Why would it help?",
+        "answer": "...because more people would leave their cars at home."
+      },
+      {
+        "prompt": "Add an example starting \"For instance\".",
+        "hint": "A realistic case.",
+        "answer": "For instance, a student who now drives could take the bus to university every day."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "topic sentence",
+        "back": "The sentence that states a paragraph's main idea.",
+        "bn": "বিষয়-বাক্য"
+      },
+      {
+        "front": "PEEL",
+        "back": "Point, Explanation, Example, Link.",
+        "bn": "PEEL কাঠামো"
+      },
+      {
+        "front": "in turn",
+        "back": "As a result of the previous point.",
+        "bn": "ফলস্বরূপ"
+      },
+      {
+        "front": "a case in point",
+        "back": "A good example of what you just said.",
+        "bn": "একটি উদাহরণ"
+      },
+      {
+        "front": "consequently",
+        "back": "As a result.",
+        "bn": "ফলে"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write one body paragraph (80 to 100 words) for: \"Some people think that all university students should do voluntary work in their community. Do you agree or disagree?\" Use PEEL: point, explanation, example, link.",
+      "min_words": 80,
+      "checklist": [
+        "The first sentence states one clear idea",
+        "You explained why or how",
+        "You gave a specific, realistic example",
+        "You linked back to the question"
+      ],
+      "model_answer": "One reason why students should do voluntary work is that it builds practical skills. Working with a community project teaches teamwork, communication and responsibility, which lectures alone cannot provide. For instance, a student who helps run a free health camp learns to organise people and solve problems under pressure. These skills make graduates more employable, so voluntary work benefits both students and society.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Body paragraph: one idea, PEEL (point, explanation, example, link); ask why, how, so what; use specific, realistic examples without inventing fake statistics; about 90 to 120 words.",
+      "rule_bn": "মূল অনুচ্ছেদ: একটি ধারণা, PEEL; কেন, কীভাবে, ফল; নির্দিষ্ট উদাহরণ।"
+    },
+    "hook": "Tomorrow in Speaking: then versus now, the Part 3 questions about change."
+  },
+  "question_groups": [
+    {
+      "id": "label-the-parts",
+      "type": "mcq",
+      "skill_tag": "recognising PEEL",
+      "variants": [
+        {
+          "stem": "In the paragraph about working from home, \"For instance, a survey of Dhaka workers found...\" is the:",
+          "options": [
+            "example",
+            "point",
+            "link",
+            "conclusion of the essay"
+          ],
+          "answer": "example",
+          "explanation": "For instance introduces the example.",
+          "passage": "One advantage of working from home is that it saves a great deal of time. Employees who no longer commute can use the extra hours for rest or family, which improves their well-being and, in turn, their work. For instance, a survey of Dhaka office workers found that people spent an average of two hours a day travelling. This suggests that remote work could give them back almost a tenth of their waking day.",
+          "id": "a"
+        },
+        {
+          "stem": "\"One advantage of working from home is that it saves a great deal of time.\" is the:",
+          "options": [
+            "point (topic sentence)",
+            "example",
+            "link",
+            "explanation"
+          ],
+          "answer": "point (topic sentence)",
+          "explanation": "The first sentence states the idea.",
+          "passage": "One advantage of working from home is that it saves a great deal of time. Employees who no longer commute can use the extra hours for rest or family, which improves their well-being and, in turn, their work. For instance, a survey of Dhaka office workers found that people spent an average of two hours a day travelling. This suggests that remote work could give them back almost a tenth of their waking day.",
+          "id": "b"
+        },
+        {
+          "stem": "\"This suggests that remote work could give them back almost a tenth of their waking day.\" is the:",
+          "options": [
+            "link",
+            "point",
+            "example",
+            "introduction"
+          ],
+          "answer": "link",
+          "explanation": "It connects the example to the main idea.",
+          "passage": "One advantage of working from home is that it saves a great deal of time. Employees who no longer commute can use the extra hours for rest or family, which improves their well-being and, in turn, their work. For instance, a survey of Dhaka office workers found that people spent an average of two hours a day travelling. This suggests that remote work could give them back almost a tenth of their waking day.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "best-topic-sentence",
+      "type": "mcq",
+      "skill_tag": "a clear topic sentence",
+      "variants": [
+        {
+          "stem": "Which is the best topic sentence for a paragraph on exercise?",
+          "options": [
+            "Regular exercise improves both physical and mental health.",
+            "Exercise is a topic.",
+            "Many people do things.",
+            "I will write about exercise."
+          ],
+          "answer": "Regular exercise improves both physical and mental health.",
+          "explanation": "Clear idea that can be developed.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is the best topic sentence for a paragraph on online shopping?",
+          "options": [
+            "Online shopping saves consumers both time and money.",
+            "Shopping is shopping.",
+            "Some people like phones.",
+            "This paragraph is about shops."
+          ],
+          "answer": "Online shopping saves consumers both time and money.",
+          "explanation": "A clear claim.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is the best topic sentence for a paragraph on public libraries?",
+          "options": [
+            "Public libraries give everyone free access to knowledge.",
+            "Libraries have books.",
+            "There are libraries.",
+            "My library is near."
+          ],
+          "answer": "Public libraries give everyone free access to knowledge.",
+          "explanation": "A developed-able idea.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "develop-or-repeat",
+      "type": "mcq",
+      "skill_tag": "why, how, so what",
+      "variants": [
+        {
+          "stem": "Which sentence DEVELOPS the point \"Cars cause pollution\"?",
+          "options": [
+            "Exhaust fumes contain gases that damage air quality, which affects children's breathing.",
+            "Cars are bad for pollution.",
+            "Pollution is made by cars.",
+            "Cars make dirty air."
+          ],
+          "answer": "Exhaust fumes contain gases that damage air quality, which affects children's breathing.",
+          "explanation": "It explains how and gives a consequence.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is the best example for \"Remote work saves time\"?",
+          "options": [
+            "For instance, many commuters in Dhaka spend two hours a day in traffic.",
+            "Remote work is time.",
+            "Time is important.",
+            "I like to work."
+          ],
+          "answer": "For instance, many commuters in Dhaka spend two hours a day in traffic.",
+          "explanation": "A realistic, specific example.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is a \"so what\" sentence?",
+          "options": [
+            "As a result, workers have more energy for their families.",
+            "Workers work.",
+            "The office is a place.",
+            "First point."
+          ],
+          "answer": "As a result, workers have more energy for their families.",
+          "explanation": "It states the result.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "linking-phrases",
+      "type": "fill",
+      "skill_tag": "phrases for examples and results",
+      "variants": [
+        {
+          "stem": "____ instance, a student can learn from home. (ONE WORD)",
+          "answer": "For",
+          "accepted": [
+            "for"
+          ],
+          "explanation": "For instance.",
+          "id": "a"
+        },
+        {
+          "stem": "Employees save time; ____ turn, they work better. (ONE WORD)",
+          "answer": "in",
+          "accepted": [
+            "In"
+          ],
+          "explanation": "in turn.",
+          "id": "b"
+        },
+        {
+          "stem": "Crowded buses delay workers. ____ result, many arrive late. (ONE WORD)",
+          "answer": "As",
+          "accepted": [
+            "as"
+          ],
+          "explanation": "As a result.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "avoid-fake-statistics",
+      "type": "mcq",
+      "skill_tag": "honest examples",
+      "variants": [
+        {
+          "stem": "Which example is honest and safe?",
+          "options": [
+            "Many commuters in cities such as Dhaka spend hours in traffic every day.",
+            "A 2024 Oxford study of exactly 12,347 people proved this.",
+            "Everyone knows 99% agree.",
+            "Scientists never disagree."
+          ],
+          "answer": "Many commuters in cities such as Dhaka spend hours in traffic every day.",
+          "explanation": "General and realistic; it does not invent a study.",
+          "id": "a"
+        },
+        {
+          "stem": "Why should you avoid inventing statistics?",
+          "options": [
+            "They can look false and add nothing real",
+            "Examiners love them",
+            "They are required",
+            "They shorten the essay"
+          ],
+          "answer": "They can look false and add nothing real",
+          "explanation": "Examiners judge relevance and credibility.",
+          "id": "b"
+        },
+        {
+          "stem": "A realistic example can be:",
+          "options": [
+            "a typical situation such as a student who...",
+            "a lie with numbers",
+            "a song",
+            "a joke"
+          ],
+          "answer": "a typical situation such as a student who...",
+          "explanation": "A typical case is acceptable.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-45-51",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 45: a discussion question needs:",
+          "options": [
+            "both views and your opinion",
+            "only your opinion",
+            "only one view",
+            "a story"
+          ],
+          "answer": "both views and your opinion",
+          "explanation": "All parts.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 47: \"Unless governments act\" means:",
+          "options": [
+            "if governments do not act",
+            "if governments act",
+            "because they act",
+            "although they act"
+          ],
+          "answer": "if governments do not act",
+          "explanation": "Unless = if not.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 51: in summary completion you first:",
+          "options": [
+            "read the whole summary",
+            "guess",
+            "copy the passage",
+            "skip it"
+          ],
+          "answer": "read the whole summary",
+          "explanation": "Read the summary.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

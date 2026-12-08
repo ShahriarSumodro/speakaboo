@@ -1,0 +1,443 @@
+{
+  "id": "day-53-speaking-part3-then-vs-now",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch08-building-an-argument",
+  "order": 4,
+  "day": 53,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "Speaking Part 3: then versus now, change and comparison",
+  "title_bn": "স্পিকিং পার্ট ৩: আগে ও এখন, পরিবর্তন ও তুলনা",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar",
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "the-most-common-part-3-question-shape",
+      "kind": "rule",
+      "title": "The most common Part 3 question shape",
+      "body_md": "Many Part 3 questions ask about **change**: *How has education changed? Do people travel more than in the past? What will cities be like in 50 years?* Your answer needs **tense control** and **comparison language**, which examiners use to separate Band 6 from Band 7.\n\nThree time frames:\n\n1. **The past**: *used to, in the past, years ago, when my parents were young*\n2. **The present**: *nowadays, these days, at the moment, currently*\n3. **The future**: *will, might, is likely to, I imagine that..., in the next decade*",
+      "body_bn": "পরিবর্তনের প্রশ্ন: অতীত, বর্তমান ও ভবিষ্যৎ।"
+    },
+    {
+      "id": "tenses-for-change",
+      "kind": "rule",
+      "title": "Tenses for change",
+      "body_md": "- **used to + verb**: a past habit that no longer happens. *People used to write letters.* (not *used to writing*)\n- **past simple**: finished past facts. *My grandfather walked to school.*\n- **present perfect**: change up to now. *Life has become much faster.* / *Technology has changed the way we shop.*\n- **present simple / continuous**: now. *Most people use their phones. More people are working remotely.*\n- **will / might / be going to**: predictions. *Cities will probably become more crowded.*",
+      "body_bn": "used to, past simple, present perfect, will — এই চারটি কাল।"
+    },
+    {
+      "id": "comparison-language",
+      "kind": "rule",
+      "title": "Comparison language",
+      "body_md": "**Comparing then and now:** *Compared with the past, ... / In contrast to the past, ... / Whereas in the past ..., nowadays ...*\n**Size of change:** *dramatically, significantly, slightly, a lot / much more convenient, far less common*\n**Cause of change:** *mainly because of..., thanks to..., as a result of..., due to...*\n**Judging the change:** *on the whole it is positive, but..., the downside is..., I think it is a mixed blessing.*",
+      "body_bn": "Compared with the past, whereas, thanks to, a mixed blessing।"
+    },
+    {
+      "id": "a-model-answer",
+      "kind": "rule",
+      "title": "A model answer",
+      "body_md": "Q: *How has the way people communicate changed?*\n\n*Dramatically, I would say. In the past people used to write letters or wait for a phone call, whereas nowadays we send messages instantly. This has happened mainly thanks to smartphones. On the whole it is positive, because families can stay in touch easily, although some people say conversations have become less personal. In the future, I imagine video calls will be even more realistic.*\n\nThis uses **past, present, perfect and future**, a **comparison**, a **cause**, and a **judgement**.",
+      "body_bn": "একটি উত্তরে চার কাল, তুলনা, কারণ ও মূল্যায়ন।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- *People used to going to the market.* → *used to go* (base verb).\n- *In the past people write letters.* → *wrote / used to write*.\n- *Life is changing since 2010.* → *has changed since 2010*.\n- *Nowadays people are using phones very much.* → *use phones a lot*.\n- *Compare to the past, ...* → *Compared with / to the past, ...*\n- One tense only, so no sense of **change**.",
+      "body_bn": "used to + base verb; since + present perfect।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi compares his school days",
+      "blocks": [
+        {
+          "id": "the-question",
+          "kind": "example",
+          "title": "The question",
+          "body_md": "The examiner asks: *Are schools different now from when your parents were children?* Rafi starts: *Definitely. When my father was a boy, students used to sit on the floor and share one textbook.*"
+        },
+        {
+          "id": "now-and-cause",
+          "kind": "example",
+          "title": "Now and cause",
+          "body_md": "*Nowadays most classrooms have desks and some have screens. This is mainly thanks to government investment.* Then the judgement: *On the whole it is a big improvement, though some children still lack basic books.*"
+        },
+        {
+          "id": "why-it-works",
+          "kind": "tip",
+          "title": "Why it works",
+          "body_md": "Four moves: past (*used to*), present (*nowadays*), cause (*thanks to*), judgement (*on the whole*). The answer feels complete and natural.",
+          "body_bn": "অতীত → বর্তমান → কারণ → মূল্যায়ন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Without tense change vs with it",
+      "blocks": [
+        {
+          "id": "one-tense",
+          "kind": "mistake",
+          "title": "One tense",
+          "body_md": "*Schools are better. Students have desks. There are teachers. It is good.* Everything is present simple, so there is no sense of comparison or change."
+        },
+        {
+          "id": "with-change",
+          "kind": "rule",
+          "title": "With change",
+          "body_md": "*Schools have improved a lot. In the past students used to share books, whereas now most have their own. This is largely due to investment, so overall it is a positive change.*",
+          "body_bn": "কালের পরিবর্তন দেখালে তুলনা পরিষ্কার হয়।"
+        },
+        {
+          "id": "practice",
+          "kind": "rule",
+          "title": "Practice",
+          "body_md": "Take any topic (food, transport, shopping, school) and say **one sentence about the past**, **one about now**, and **one about the future**."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use used to, past simple, present perfect and future forms to describe change",
+      "Use comparison and cause language in Part 3",
+      "Give a judgement of a change in one sentence"
+    ],
+    "warmup": {
+      "prompt": "Say two sentences about transport in your city: one with \"In the past, people used to...\", one with \"Nowadays...\".",
+      "options": [],
+      "reveal": "For example: \"In the past people used to travel by rickshaw. Nowadays many people use ride-sharing apps.\" These two sentences already show change."
+    },
+    "worked_example": {
+      "title": "One change in four moves",
+      "task": "Q: \"How has shopping changed in your country?\" Answer in four moves.",
+      "model": "In the past, people used to go to the local market every day. Nowadays many order groceries on their phones, mainly because of faster delivery apps. On the whole it is convenient, although small shops may suffer.",
+      "notes": [
+        "*used to go* shows the past habit.",
+        "*Nowadays... order* gives the present.",
+        "*mainly because of* gives the cause.",
+        "*On the whole it is convenient, although...* is the judgement."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Fix: \"In the past people writing letters.\"",
+        "hint": "Past habit.",
+        "answer": "In the past people used to write letters."
+      },
+      {
+        "prompt": "Complete: \"Technology ____ (change) the way we study.\"",
+        "hint": "Present perfect.",
+        "answer": "has changed"
+      },
+      {
+        "prompt": "Add a judgement to: \"Online shopping is popular.\"",
+        "hint": "On the whole...",
+        "answer": "On the whole it is convenient, though it may harm small shops."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "used to",
+        "back": "A past habit that has stopped.",
+        "bn": "আগে ... করতাম"
+      },
+      {
+        "front": "nowadays",
+        "back": "At the present time (compared with the past).",
+        "bn": "আজকাল"
+      },
+      {
+        "front": "thanks to",
+        "back": "Because of (something good).",
+        "bn": "এর কল্যাণে"
+      },
+      {
+        "front": "a mixed blessing",
+        "back": "Something with both good and bad effects.",
+        "bn": "ভালো-মন্দ মেশানো বিষয়"
+      },
+      {
+        "front": "on the whole",
+        "back": "Considering everything.",
+        "bn": "মোটের ওপর"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Part 3. Answer aloud for about 50 seconds: \"How has the way people spend their free time changed in your country over the last few decades?\" Use used to, nowadays, a cause, and a judgement.",
+      "prep_seconds": 0,
+      "target_seconds": 50,
+      "checklist": [
+        "You used \"used to\" for the past",
+        "You used nowadays or the present perfect for now",
+        "You gave a cause",
+        "You gave a judgement"
+      ],
+      "model_answer": "In the past, people used to spend their free time with neighbours, playing games or chatting in the evening. Nowadays many people stay at home and watch videos on their phones, mainly because of cheap internet. On the whole I think it is a mixed blessing: it is entertaining, but people have fewer face-to-face conversations. In the future I imagine it will become even more individual.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Then versus now: used to + base verb (past habit), nowadays/present perfect (now), will/might (future); compare with whereas, cause with thanks to, judge with on the whole.",
+      "rule_bn": "আগে বনাম এখন: used to; present perfect; whereas, thanks to, on the whole।"
+    },
+    "hook": "Tomorrow in Language: linking without overdoing it, the difference between natural flow and robotic connectors."
+  },
+  "question_groups": [
+    {
+      "id": "past-habit-forms",
+      "type": "mcq",
+      "skill_tag": "used to and past simple",
+      "variants": [
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "People used to write letters.",
+            "People used to writing letters.",
+            "People use to writing letters.",
+            "People are used to write letters."
+          ],
+          "answer": "People used to write letters.",
+          "explanation": "used to + base verb.",
+          "id": "a"
+        },
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "My grandfather walked to school every day.",
+            "My grandfather walks to school every day when he was young.",
+            "My grandfather has walked to school when he was young.",
+            "My grandfather is walking to school years ago."
+          ],
+          "answer": "My grandfather walked to school every day.",
+          "explanation": "Finished past: past simple.",
+          "id": "b"
+        },
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "Life has become much faster since 2000.",
+            "Life became much faster since 2000.",
+            "Life is becoming faster since 2000.",
+            "Life becomes faster since 2000."
+          ],
+          "answer": "Life has become much faster since 2000.",
+          "explanation": "Since + present perfect.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "change-comparison-language",
+      "type": "mcq",
+      "skill_tag": "comparing then and now",
+      "variants": [
+        {
+          "stem": "Which phrase compares past and present?",
+          "options": [
+            "Compared with the past, ...",
+            "Because of reason, ...",
+            "Firstly, ...",
+            "By the way, ..."
+          ],
+          "answer": "Compared with the past, ...",
+          "explanation": "Compared with = comparison.",
+          "id": "a"
+        },
+        {
+          "stem": "Which phrase gives a cause of change?",
+          "options": [
+            "mainly thanks to",
+            "a bit later",
+            "in conclusion",
+            "on the other hand"
+          ],
+          "answer": "mainly thanks to",
+          "explanation": "Thanks to = cause.",
+          "id": "b"
+        },
+        {
+          "stem": "Which phrase gives an overall judgement?",
+          "options": [
+            "On the whole,",
+            "For instance,",
+            "At first,",
+            "Besides,"
+          ],
+          "answer": "On the whole,",
+          "explanation": "On the whole = overall.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fill-the-forms",
+      "type": "fill",
+      "skill_tag": "completing the tense",
+      "variants": [
+        {
+          "stem": "Technology ____ (change) the way we shop. (present perfect)",
+          "answer": "has changed",
+          "accepted": [
+            "has transformed"
+          ],
+          "explanation": "has changed.",
+          "id": "a"
+        },
+        {
+          "stem": "In the past, people ____ to travel by boat. (ONE WORD)",
+          "answer": "used",
+          "explanation": "used to travel.",
+          "id": "b"
+        },
+        {
+          "stem": "____ people use phones for most things. (ONE WORD: at the present time)",
+          "answer": "Nowadays",
+          "accepted": [
+            "Today",
+            "These days"
+          ],
+          "explanation": "Nowadays.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "best-change-answer",
+      "type": "mcq",
+      "skill_tag": "choosing the best answer",
+      "variants": [
+        {
+          "stem": "Q: \"How has transport changed?\" Which is best?",
+          "options": [
+            "In the past people used to travel by rickshaw, whereas nowadays many use apps, which is mainly thanks to smartphones. On the whole it is more convenient.",
+            "Transport is good.",
+            "Rickshaw. Phone.",
+            "Changed."
+          ],
+          "answer": "In the past people used to travel by rickshaw, whereas nowadays many use apps, which is mainly thanks to smartphones. On the whole it is more convenient.",
+          "explanation": "Past, present, cause and judgement.",
+          "id": "a"
+        },
+        {
+          "stem": "Q: \"How will cities change?\" Which is best?",
+          "options": [
+            "I imagine they will become more crowded, although better public transport might help.",
+            "Cities.",
+            "Yes.",
+            "I do not like."
+          ],
+          "answer": "I imagine they will become more crowded, although better public transport might help.",
+          "explanation": "Prediction with modals.",
+          "id": "b"
+        },
+        {
+          "stem": "Q: \"Is the change positive?\" Which is best?",
+          "options": [
+            "On the whole yes, though there are downsides, such as less privacy.",
+            "Good.",
+            "Bad.",
+            "Maybe."
+          ],
+          "answer": "On the whole yes, though there are downsides, such as less privacy.",
+          "explanation": "A balanced judgement.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "avoid-the-error",
+      "type": "mcq",
+      "skill_tag": "common errors",
+      "variants": [
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "Life has changed a lot since 2010.",
+            "Life is changing a lot since 2010.",
+            "Life changed since 2010.",
+            "Life changes since 2010."
+          ],
+          "answer": "Life has changed a lot since 2010.",
+          "explanation": "Since + present perfect.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "Compared with the past, people travel more.",
+            "Compare to the past, people travel more.",
+            "Comparing the past, people travel more.",
+            "Compared of the past, people travel more."
+          ],
+          "answer": "Compared with the past, people travel more.",
+          "explanation": "Compared with/to.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "People use phones a lot nowadays.",
+            "People are using phones very much nowadays.",
+            "People using phones many nowadays.",
+            "People uses phones lot."
+          ],
+          "answer": "People use phones a lot nowadays.",
+          "explanation": "Natural phrasing.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-46-52",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 52: in PEEL the \"E\" stands for:",
+          "options": [
+            "Explanation and Example",
+            "Essay and End",
+            "English and Examiner",
+            "Evidence only"
+          ],
+          "answer": "Explanation and Example",
+          "explanation": "Explanation, Example.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 46: Part 3 answers are about:",
+          "options": [
+            "3 to 6 sentences",
+            "1 word",
+            "2 minutes",
+            "10 sentences"
+          ],
+          "answer": "3 to 6 sentences",
+          "explanation": "Develop ideas.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 47: \"If + past, would\" is the:",
+          "options": [
+            "second conditional",
+            "zero conditional",
+            "first conditional",
+            "third conditional"
+          ],
+          "answer": "second conditional",
+          "explanation": "Second conditional.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

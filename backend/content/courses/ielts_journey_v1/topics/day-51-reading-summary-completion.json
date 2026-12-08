@@ -1,0 +1,449 @@
+{
+  "id": "day-51-reading-summary-completion",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch08-building-an-argument",
+  "order": 2,
+  "day": 51,
+  "kind": "lesson",
+  "skill": "reading",
+  "title": "Reading: summary completion",
+  "title_bn": "রিডিং: সারাংশ সম্পূর্ণ করা",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "what-the-task-is",
+      "kind": "rule",
+      "title": "What the task is",
+      "body_md": "You read a **summary** of part of the passage with **gaps**. You fill each gap with words from the passage, or you choose from a **word box**. The summary **paraphrases** the passage in the **same order**.\n\nTwo versions:\n\n1. **Words from the passage**: the instruction gives a limit (*NO MORE THAN TWO WORDS*), and the answer is **exactly** in the text.\n2. **Word box**: a list of words (more words than gaps); you choose the one that fits the **meaning and grammar**.",
+      "body_bn": "সারাংশ অনুচ্ছেদের ক্রমেই থাকে; ফাঁকা জায়গায় অনুচ্ছেদের শব্দ বা বাক্সের শব্দ বসাতে হয়।"
+    },
+    {
+      "id": "the-method",
+      "kind": "rule",
+      "title": "The method",
+      "body_md": "1. **Read the whole summary first** to understand the topic and the logic. Do not fill gaps yet.\n2. Find the **part of the passage** the summary covers (use the title and first sentence of the summary).\n3. For each gap, **predict the word type** (noun, verb, adjective, number).\n4. **Scan** for the keywords around the gap, read the passage sentence, and find the **missing word**.\n5. **Check**: does the word fit the **grammar** and the **meaning**? Is it within the **word limit**? Spelled **exactly**?\n6. For a **word box**: cross out words you use; look for **traps** (the wrong form: *commute / commuting*).",
+      "body_bn": "প্রথমে পুরো সারাংশ পড়ুন, তারপর একটি একটি ফাঁকা পূরণ করুন।"
+    },
+    {
+      "id": "using-grammar-and-logic",
+      "kind": "rule",
+      "title": "Using grammar and logic",
+      "body_md": "The summary sentence must be **grammatically correct**:\n\n- *a ____ model* needs a **noun or adjective** (*hybrid*).\n- *rent smaller ____* needs a **plural noun** (*premises*).\n- *missed the ____ of senior colleagues* needs a **noun** (*guidance*).\n\n**Logic** helps too: *and that ____ stayed steady* needs something that can *stay steady*: *productivity*.\n\nWhen using a word box, **grammar often eliminates** two or three words at once.",
+      "body_bn": "ব্যাকরণ ও যুক্তি ব্যবহার করে অপশন বাদ দিন।"
+    },
+    {
+      "id": "paraphrase-and-order",
+      "kind": "rule",
+      "title": "Paraphrase and order",
+      "body_md": "The summary uses **different words** from the passage: *many tasks could be done at home* = *many tasks could be done just as well from a kitchen table*. The gaps are usually **the key information words** (nouns, numbers).\n\nGaps come **in the order of the passage**, so after you find answer 1, the answer to 2 is **after it**. This keeps you from searching the whole text again.",
+      "body_bn": "ফাঁকা জায়গাগুলো অনুচ্ছেদের ক্রমে আসে।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- Writing **a word that sounds right** but is not in the passage (summary-from-passage version).\n- **Wrong word form** from a box: *commute* instead of *commuting*.\n- **Too many words**: *the hybrid model* when only one word is allowed.\n- **Not reading the summary first**, so the logic is missed.\n- **Using a word twice**: in a word box, each word is usually used once.",
+      "body_bn": "বাক্সের শব্দ সাধারণত একবারই ব্যবহার হয়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania uses grammar to choose",
+      "blocks": [
+        {
+          "id": "the-box",
+          "kind": "example",
+          "title": "The box",
+          "body_md": "Tania has the box: *guidance, hybrid, premises, productivity, recruits, spontaneous, commuting*. The gap *rent smaller ____* needs a plural noun. *Premises* and *recruits* are plural nouns. *Recruits* does not fit *rent*. She scans the passage: *rent smaller premises*. **Premises**."
+        },
+        {
+          "id": "another-gap",
+          "kind": "example",
+          "title": "Another gap",
+          "body_md": "*a ____ model*: *hybrid*. The passage says *adopted a hybrid model*. Tania ticks it and crosses it out in the box."
+        },
+        {
+          "id": "two-checks",
+          "kind": "tip",
+          "title": "Two checks",
+          "body_md": "She checks **meaning** (does it make sense?) and **form** (does it fit the grammar?). If both are right, the answer is almost certainly right.",
+          "body_bn": "অর্থ ও ব্যাকরণ — দুটোই মিলিয়ে নিন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Filling in vs reading first",
+      "blocks": [
+        {
+          "id": "filling-in-first",
+          "kind": "mistake",
+          "title": "Filling in first",
+          "body_md": "The learner starts at gap 1 and searches the passage for hours without understanding what the summary says. A wrong guess early affects later gaps."
+        },
+        {
+          "id": "reading-first",
+          "kind": "rule",
+          "title": "Reading first",
+          "body_md": "The learner reads the summary: *remote work, firms found it worked, young staff missed guidance, hybrid model, cheaper offices.* Now every gap has a clear idea, and the search is short.",
+          "body_bn": "আগে সারাংশ পড়লে অনুসন্ধান সহজ হয়।"
+        },
+        {
+          "id": "the-reminder",
+          "kind": "rule",
+          "title": "The reminder",
+          "body_md": "The summary is the **map**; the passage is the **territory**. Study the map before you walk."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Read a summary first and predict each gap",
+      "Use grammar and logic to choose from a word box",
+      "Copy answers exactly and obey the word limit"
+    ],
+    "warmup": {
+      "prompt": "Read: \"Many firms have adopted a ____ model.\" What word type is needed? Predict three possible words.",
+      "options": [],
+      "reveal": "An adjective or noun that describes a type of model: *hybrid, flexible, remote*. Predicting before you scan keeps you focused."
+    },
+    "worked_example": {
+      "title": "Two gaps",
+      "task": "Use the Remote Work passage and the summary. What are gaps (2) and (3)?",
+      "model": "(2) guidance  (3) hybrid",
+      "notes": [
+        "(2) *missed the ____ of senior colleagues*: passage says *miss the guidance of senior colleagues*.",
+        "(3) *introduced a ____ model*: passage says *adopted a hybrid model*.",
+        "Both are single words copied exactly."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Gap: \"and that ____ stayed steady.\" What word type?",
+        "hint": "It stays steady: a thing, a noun.",
+        "answer": "A noun: productivity."
+      },
+      {
+        "prompt": "Box words: commute, commuting. \"workers value the time saved by not ____\" Which fits?",
+        "hint": "After \"not\" with \"by\": -ing form.",
+        "answer": "commuting"
+      },
+      {
+        "prompt": "The summary says \"rent smaller ____\". Singular or plural?",
+        "hint": "Smaller + noun.",
+        "answer": "plural: premises"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "summary",
+        "back": "A short version of the main points.",
+        "bn": "সারাংশ"
+      },
+      {
+        "front": "word box",
+        "back": "A list of words to choose from.",
+        "bn": "শব্দ বাক্স"
+      },
+      {
+        "front": "hybrid",
+        "back": "A mix of two things.",
+        "bn": "মিশ্র"
+      },
+      {
+        "front": "premises",
+        "back": "A building and the land it stands on.",
+        "bn": "প্রাঙ্গণ/ভবন"
+      },
+      {
+        "front": "productivity",
+        "back": "How much work is done in a given time.",
+        "bn": "উৎপাদনশীলতা"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write a three-sentence summary of this text (in your own words): \"Cities are building more cycle lanes to reduce traffic. A survey found that cycling to work rose by a third in two years. However, some drivers complain that the lanes have made roads narrower and congestion worse.\"",
+      "min_words": 30,
+      "checklist": [
+        "You covered the three main points in your own words",
+        "You paraphrased rather than copied",
+        "Your three sentences are in the same order as the text"
+      ],
+      "model_answer": "Many cities have built extra cycle lanes to cut traffic. As a result, the number of people cycling to work has increased by about a third. Some motorists say, however, that narrower roads have made congestion worse.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Summary completion: read the summary first; predict each gap; scan in order; copy exactly or choose from the box using meaning and grammar; check the word limit and word form.",
+      "rule_bn": "সারাংশ পূরণ: আগে সারাংশ পড়ুন; ব্যাকরণ ও অর্থ মেলান; সঠিক রূপ ব্যবহার করুন।"
+    },
+    "hook": "Tomorrow in Writing: body paragraphs, the engine of every Task 2 essay."
+  },
+  "question_groups": [
+    {
+      "id": "summary-from-passage",
+      "type": "fill",
+      "skill_tag": "summary completion (no box)",
+      "variants": [
+        {
+          "stem": "Summary gap (1): ____ stayed steady. (ONE WORD)",
+          "answer": "productivity",
+          "explanation": "Passage: \"Productivity... remained steady\".",
+          "passage": "The Rise of Remote Work\n\nBefore 2020, only about one in twenty employees in most countries worked from home regularly. When offices closed during the pandemic, companies that had been reluctant to allow remote work discovered that many tasks could be done just as well from a kitchen table. Productivity, according to several surveys, remained steady and in some cases improved.\n\nYet the change has not suited everyone. Younger employees, who often live in small shared flats, report that they miss the guidance of senior colleagues, and managers worry that new recruits learn less when they are not in the same room. Many firms have therefore adopted a hybrid model, in which staff spend two or three days in the office and the rest at home. Employers say this keeps costs down because they can rent smaller premises, while workers value the time they save by not commuting. The main disadvantage, researchers note, is that spontaneous conversations, which often lead to new ideas, become less frequent.\n\nSummary: Before 2020 only about one in twenty employees worked from home. During the pandemic, firms found that many tasks could be done at home and that (1) ____ stayed steady. However, younger employees said they missed the (2) ____ of senior colleagues. As a result, many companies introduced a (3) ____ model, and this allows employers to rent smaller (4) ____.",
+          "id": "a"
+        },
+        {
+          "stem": "Summary gap (2): missed the ____ of senior colleagues. (ONE WORD)",
+          "answer": "guidance",
+          "explanation": "Passage: \"miss the guidance of senior colleagues\".",
+          "passage": "The Rise of Remote Work\n\nBefore 2020, only about one in twenty employees in most countries worked from home regularly. When offices closed during the pandemic, companies that had been reluctant to allow remote work discovered that many tasks could be done just as well from a kitchen table. Productivity, according to several surveys, remained steady and in some cases improved.\n\nYet the change has not suited everyone. Younger employees, who often live in small shared flats, report that they miss the guidance of senior colleagues, and managers worry that new recruits learn less when they are not in the same room. Many firms have therefore adopted a hybrid model, in which staff spend two or three days in the office and the rest at home. Employers say this keeps costs down because they can rent smaller premises, while workers value the time they save by not commuting. The main disadvantage, researchers note, is that spontaneous conversations, which often lead to new ideas, become less frequent.\n\nSummary: Before 2020 only about one in twenty employees worked from home. During the pandemic, firms found that many tasks could be done at home and that (1) ____ stayed steady. However, younger employees said they missed the (2) ____ of senior colleagues. As a result, many companies introduced a (3) ____ model, and this allows employers to rent smaller (4) ____.",
+          "id": "b"
+        },
+        {
+          "stem": "Summary gap (3): introduced a ____ model. (ONE WORD)",
+          "answer": "hybrid",
+          "explanation": "Passage: \"adopted a hybrid model\".",
+          "passage": "The Rise of Remote Work\n\nBefore 2020, only about one in twenty employees in most countries worked from home regularly. When offices closed during the pandemic, companies that had been reluctant to allow remote work discovered that many tasks could be done just as well from a kitchen table. Productivity, according to several surveys, remained steady and in some cases improved.\n\nYet the change has not suited everyone. Younger employees, who often live in small shared flats, report that they miss the guidance of senior colleagues, and managers worry that new recruits learn less when they are not in the same room. Many firms have therefore adopted a hybrid model, in which staff spend two or three days in the office and the rest at home. Employers say this keeps costs down because they can rent smaller premises, while workers value the time they save by not commuting. The main disadvantage, researchers note, is that spontaneous conversations, which often lead to new ideas, become less frequent.\n\nSummary: Before 2020 only about one in twenty employees worked from home. During the pandemic, firms found that many tasks could be done at home and that (1) ____ stayed steady. However, younger employees said they missed the (2) ____ of senior colleagues. As a result, many companies introduced a (3) ____ model, and this allows employers to rent smaller (4) ____.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "summary-with-box",
+      "type": "mcq",
+      "skill_tag": "summary completion (word box)",
+      "variants": [
+        {
+          "stem": "Choose from the box for: \"employers can rent smaller ____\". Box: guidance, hybrid, premises, productivity, recruits, spontaneous, commuting",
+          "options": [
+            "guidance",
+            "hybrid",
+            "premises",
+            "productivity",
+            "recruits",
+            "spontaneous",
+            "commuting"
+          ],
+          "answer": "premises",
+          "explanation": "Passage: \"they can rent smaller premises\".",
+          "passage": "The Rise of Remote Work\n\nBefore 2020, only about one in twenty employees in most countries worked from home regularly. When offices closed during the pandemic, companies that had been reluctant to allow remote work discovered that many tasks could be done just as well from a kitchen table. Productivity, according to several surveys, remained steady and in some cases improved.\n\nYet the change has not suited everyone. Younger employees, who often live in small shared flats, report that they miss the guidance of senior colleagues, and managers worry that new recruits learn less when they are not in the same room. Many firms have therefore adopted a hybrid model, in which staff spend two or three days in the office and the rest at home. Employers say this keeps costs down because they can rent smaller premises, while workers value the time they save by not commuting. The main disadvantage, researchers note, is that spontaneous conversations, which often lead to new ideas, become less frequent.",
+          "id": "a"
+        },
+        {
+          "stem": "Choose from the box for: \"conversations that are ____ become less frequent\". Box: guidance, hybrid, premises, productivity, recruits, spontaneous, commuting",
+          "options": [
+            "guidance",
+            "hybrid",
+            "premises",
+            "productivity",
+            "recruits",
+            "spontaneous",
+            "commuting"
+          ],
+          "answer": "spontaneous",
+          "explanation": "Passage: \"spontaneous conversations... become less frequent\".",
+          "passage": "The Rise of Remote Work\n\nBefore 2020, only about one in twenty employees in most countries worked from home regularly. When offices closed during the pandemic, companies that had been reluctant to allow remote work discovered that many tasks could be done just as well from a kitchen table. Productivity, according to several surveys, remained steady and in some cases improved.\n\nYet the change has not suited everyone. Younger employees, who often live in small shared flats, report that they miss the guidance of senior colleagues, and managers worry that new recruits learn less when they are not in the same room. Many firms have therefore adopted a hybrid model, in which staff spend two or three days in the office and the rest at home. Employers say this keeps costs down because they can rent smaller premises, while workers value the time they save by not commuting. The main disadvantage, researchers note, is that spontaneous conversations, which often lead to new ideas, become less frequent.",
+          "id": "b"
+        },
+        {
+          "stem": "Choose from the box for: \"workers value the time saved by not ____\". Box: guidance, hybrid, premises, productivity, recruits, spontaneous, commuting",
+          "options": [
+            "guidance",
+            "hybrid",
+            "premises",
+            "productivity",
+            "recruits",
+            "spontaneous",
+            "commuting"
+          ],
+          "answer": "commuting",
+          "explanation": "Passage: \"the time they save by not commuting\".",
+          "passage": "The Rise of Remote Work\n\nBefore 2020, only about one in twenty employees in most countries worked from home regularly. When offices closed during the pandemic, companies that had been reluctant to allow remote work discovered that many tasks could be done just as well from a kitchen table. Productivity, according to several surveys, remained steady and in some cases improved.\n\nYet the change has not suited everyone. Younger employees, who often live in small shared flats, report that they miss the guidance of senior colleagues, and managers worry that new recruits learn less when they are not in the same room. Many firms have therefore adopted a hybrid model, in which staff spend two or three days in the office and the rest at home. Employers say this keeps costs down because they can rent smaller premises, while workers value the time they save by not commuting. The main disadvantage, researchers note, is that spontaneous conversations, which often lead to new ideas, become less frequent.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "predict-the-word-type",
+      "type": "mcq",
+      "skill_tag": "grammar and logic",
+      "variants": [
+        {
+          "stem": "\"Staff spend two or three days in the office under a ____ model.\" Word type?",
+          "options": [
+            "adjective",
+            "verb",
+            "adverb",
+            "number"
+          ],
+          "answer": "adjective",
+          "explanation": "It describes the model.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Employers can rent smaller ____.\" Word type?",
+          "options": [
+            "plural noun",
+            "verb",
+            "adjective",
+            "adverb"
+          ],
+          "answer": "plural noun",
+          "explanation": "After smaller, a plural noun.",
+          "id": "b"
+        },
+        {
+          "stem": "\"The time saved by not ____\" Word form?",
+          "options": [
+            "-ing form",
+            "past form",
+            "base noun",
+            "adjective"
+          ],
+          "answer": "-ing form",
+          "explanation": "After \"by not\" use -ing.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-in-summary",
+      "type": "mcq",
+      "skill_tag": "matching summary to passage",
+      "variants": [
+        {
+          "stem": "Summary: \"Firms found that many jobs could be done at home.\" Which passage sentence matches?",
+          "options": [
+            "...discovered that many tasks could be done just as well from a kitchen table.",
+            "Productivity remained steady.",
+            "Many firms adopted a hybrid model.",
+            "Employers say this keeps costs down."
+          ],
+          "answer": "...discovered that many tasks could be done just as well from a kitchen table.",
+          "explanation": "Tasks done from home = from a kitchen table.",
+          "passage": "The Rise of Remote Work\n\nBefore 2020, only about one in twenty employees in most countries worked from home regularly. When offices closed during the pandemic, companies that had been reluctant to allow remote work discovered that many tasks could be done just as well from a kitchen table. Productivity, according to several surveys, remained steady and in some cases improved.\n\nYet the change has not suited everyone. Younger employees, who often live in small shared flats, report that they miss the guidance of senior colleagues, and managers worry that new recruits learn less when they are not in the same room. Many firms have therefore adopted a hybrid model, in which staff spend two or three days in the office and the rest at home. Employers say this keeps costs down because they can rent smaller premises, while workers value the time they save by not commuting. The main disadvantage, researchers note, is that spontaneous conversations, which often lead to new ideas, become less frequent.",
+          "id": "a"
+        },
+        {
+          "stem": "Summary: \"New staff may learn less when they are not in the office.\" Which matches?",
+          "options": [
+            "...new recruits learn less when they are not in the same room.",
+            "Staff spend two or three days at home.",
+            "Workers value the time they save.",
+            "Researchers note a disadvantage."
+          ],
+          "answer": "...new recruits learn less when they are not in the same room.",
+          "explanation": "Same idea, different words.",
+          "passage": "The Rise of Remote Work\n\nBefore 2020, only about one in twenty employees in most countries worked from home regularly. When offices closed during the pandemic, companies that had been reluctant to allow remote work discovered that many tasks could be done just as well from a kitchen table. Productivity, according to several surveys, remained steady and in some cases improved.\n\nYet the change has not suited everyone. Younger employees, who often live in small shared flats, report that they miss the guidance of senior colleagues, and managers worry that new recruits learn less when they are not in the same room. Many firms have therefore adopted a hybrid model, in which staff spend two or three days in the office and the rest at home. Employers say this keeps costs down because they can rent smaller premises, while workers value the time they save by not commuting. The main disadvantage, researchers note, is that spontaneous conversations, which often lead to new ideas, become less frequent.",
+          "id": "b"
+        },
+        {
+          "stem": "Summary: \"Informal chats are less common.\" Which matches?",
+          "options": [
+            "...spontaneous conversations... become less frequent.",
+            "Employees miss guidance.",
+            "Costs are lower.",
+            "Productivity improved."
+          ],
+          "answer": "...spontaneous conversations... become less frequent.",
+          "explanation": "Informal chats = spontaneous conversations.",
+          "passage": "The Rise of Remote Work\n\nBefore 2020, only about one in twenty employees in most countries worked from home regularly. When offices closed during the pandemic, companies that had been reluctant to allow remote work discovered that many tasks could be done just as well from a kitchen table. Productivity, according to several surveys, remained steady and in some cases improved.\n\nYet the change has not suited everyone. Younger employees, who often live in small shared flats, report that they miss the guidance of senior colleagues, and managers worry that new recruits learn less when they are not in the same room. Many firms have therefore adopted a hybrid model, in which staff spend two or three days in the office and the rest at home. Employers say this keeps costs down because they can rent smaller premises, while workers value the time they save by not commuting. The main disadvantage, researchers note, is that spontaneous conversations, which often lead to new ideas, become less frequent.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "method-check",
+      "type": "mcq",
+      "skill_tag": "what to do first",
+      "variants": [
+        {
+          "stem": "What should you do FIRST in a summary completion task?",
+          "options": [
+            "Read the whole summary",
+            "Search the passage for gap 1",
+            "Guess all answers",
+            "Copy the last line"
+          ],
+          "answer": "Read the whole summary",
+          "explanation": "Understand the summary first.",
+          "id": "a"
+        },
+        {
+          "stem": "In a word-box task, you usually:",
+          "options": [
+            "use each word once, with spare words left",
+            "use every word",
+            "use any word twice",
+            "ignore the box"
+          ],
+          "answer": "use each word once, with spare words left",
+          "explanation": "There are extra words.",
+          "id": "b"
+        },
+        {
+          "stem": "The gaps come:",
+          "options": [
+            "in the order of the passage",
+            "in random order",
+            "in reverse order",
+            "only in the last paragraph"
+          ],
+          "answer": "in the order of the passage",
+          "explanation": "Order helps.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-44-50",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 44: in Yes/No/Not Given you judge:",
+          "options": [
+            "the writer's opinion",
+            "any fact",
+            "the title",
+            "your opinion"
+          ],
+          "answer": "the writer's opinion",
+          "explanation": "The writer's view.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 50: the speaker's own view often comes:",
+          "options": [
+            "in the rebuttal or conclusion",
+            "in the greeting",
+            "in the first word",
+            "never"
+          ],
+          "answer": "in the rebuttal or conclusion",
+          "explanation": "After the counter-argument.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 16: in sentence completion, you copy:",
+          "options": [
+            "exactly from the passage",
+            "a similar word",
+            "your own idea",
+            "two sentences"
+          ],
+          "answer": "exactly from the passage",
+          "explanation": "Exactly.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

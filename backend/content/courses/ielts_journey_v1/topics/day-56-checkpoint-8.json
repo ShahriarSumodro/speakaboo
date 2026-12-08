@@ -1,0 +1,588 @@
+{
+  "id": "day-56-checkpoint-8",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch08-building-an-argument",
+  "order": 7,
+  "day": 56,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 8: Part 4 (Ideas and argument) complete",
+  "title_bn": "চেকপয়েন্ট ৮: পার্ট ৪ (ধারণা ও যুক্তি) সম্পন্ন",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-a-mini-mock-for-the-end-of-part-4",
+      "kind": "rule",
+      "title": "Today: a mini mock for the end of Part 4",
+      "body_md": "You have finished **Part 4: Ideas and argument** (Days 43 to 56). This checkpoint has **10 groups** from Days 50 to 55 plus selected skills from earlier in the Part, and a **Part 3 answer** marked against the descriptors.\n\nAim for **70%**. The pace of the course now changes: **Part 5** trains **speed and stamina**.",
+      "body_bn": "পার্ট ৪ শেষ। পরের পার্টে গতি ও ধৈর্য।"
+    },
+    {
+      "id": "part-4-in-twelve-lines",
+      "kind": "rule",
+      "title": "Part 4 in twelve lines",
+      "body_md": "1. **Section 3**: track speakers; suggestions vs decisions; but / in that case.\n2. **Following an argument**: claim, reason, evidence, counter-argument, rebuttal, conclusion.\n3. **Yes/No/Not Given**: the writer's view; separate others' views; hedging.\n4. **Summary completion**: read the summary first; grammar and logic; word box.\n5. **Task 2 types**: five question types; answer every part.\n6. **Body paragraphs**: PEEL; why, how, so what; realistic examples.\n7. **Part 3**: point, reason, example, link; 3 to 6 sentences.\n8. **Then vs now**: used to, present perfect, nowadays, on the whole.\n9. **Conditionals**: first, second, third; no will/would after if.\n10. **Linking**: inside sentences; this, such, which; do not overuse linkers.\n11. **Topic vocabulary**: family, money, media, health.\n12. **Caution words** (may, tend to) make claims credible.",
+      "body_bn": "পার্ট ৪-এর বারোটি মূল সূত্র।"
+    },
+    {
+      "id": "what-comes-next",
+      "kind": "tip",
+      "title": "What comes next",
+      "body_md": "Part 5, **Speed and stamina**, begins on Day 57. You now know the skills; the next fourteen days train **time pressure**: Listening Sections 1 and 2 timed, Reading Passage 1 timed, Task 2 introductions and conclusions in time, Part 2 with one minute of preparation, topic words, and full test sections.",
+      "body_bn": "পার্ট ৫: সময়ের চাপে অনুশীলন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania before the second half",
+      "blocks": [
+        {
+          "id": "two-parts-left",
+          "kind": "example",
+          "title": "Two parts left",
+          "body_md": "At the end of Part 4, Tania has used about 56 days. She adds this checkpoint to her chart and plans to practise timed tasks every day."
+        },
+        {
+          "id": "the-shift",
+          "kind": "tip",
+          "title": "The shift",
+          "body_md": "Understanding a skill is different from performing it in time. Now it is time to train **both**.",
+          "body_bn": "বোঝা ও সময়ে করা আলাদা দক্ষতা।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Knowing vs doing in time",
+      "blocks": [
+        {
+          "id": "knowing-only",
+          "kind": "mistake",
+          "title": "Knowing only",
+          "body_md": "A learner knows the method but takes 25 minutes for a Reading passage in the exam."
+        },
+        {
+          "id": "doing-in-time",
+          "kind": "rule",
+          "title": "Doing in time",
+          "body_md": "The learner practises the same method with a timer, so the steps become automatic and fit within the time.",
+          "body_bn": "সময় ধরে অনুশীলন করলে পদ্ধতি স্বয়ংক্রিয় হয়।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Show what you remember from Part 4",
+      "Plan the timed practice of Part 5",
+      "Give a developed Part 3 answer using change and comparison language"
+    ],
+    "warmup": {
+      "prompt": "Without notes, name the parts of an argument in order. How many can you list?",
+      "options": [],
+      "reveal": "Claim, reason, evidence, counter-argument, rebuttal, conclusion."
+    },
+    "worked_example": {
+      "title": "Planning timed practice",
+      "task": "You will practise Reading Passage 1 every day for a week. Write a plan.",
+      "model": "Day 1 to 3: use the full method with a 20-minute limit. Day 4 to 5: 18 minutes. Day 6 to 7: 17 minutes and review mistakes by type.",
+      "notes": [
+        "The limit reduces gradually.",
+        "Mistakes are reviewed by type.",
+        "The method does not change; only the speed does."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Which linker shows result: however, therefore, although?",
+        "hint": "Cause and effect.",
+        "answer": "therefore"
+      },
+      {
+        "prompt": "Use used to: \"In the past people wrote letters.\"",
+        "hint": "Past habit.",
+        "answer": "In the past people used to write letters."
+      },
+      {
+        "prompt": "Choose: \"If I had more time, I (would/will) study abroad.\"",
+        "hint": "Second conditional.",
+        "answer": "would"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "stamina",
+        "back": "The ability to keep working for a long time.",
+        "bn": "সহনশীলতা"
+      },
+      {
+        "front": "timed practice",
+        "back": "Practice with a clock.",
+        "bn": "সময়সহ অনুশীলন"
+      },
+      {
+        "front": "automatic",
+        "back": "Done without thinking.",
+        "bn": "স্বয়ংক্রিয়"
+      },
+      {
+        "front": "milestone",
+        "back": "A key point in a journey.",
+        "bn": "মাইলফলক"
+      },
+      {
+        "front": "review by type",
+        "back": "Group mistakes by kind so you can fix them.",
+        "bn": "ধরন অনুযায়ী ভুল বিশ্লেষণ"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Part 3. Answer aloud for about one minute: \"How has the way people work changed in the last twenty years, and do you think the change is positive?\" Use used to, nowadays, a cause, a conditional or modal, and a judgement.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You described the past and the present",
+        "You gave a cause",
+        "You used a conditional or modal",
+        "You gave a judgement"
+      ],
+      "model_answer": "In the past, most people used to work in an office from nine to five. Nowadays many people work from home or choose flexible hours, mainly thanks to technology. On the whole I think it is positive, because people save time, although some workers feel isolated. If companies provided more support, I think the balance would improve.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Part 4 summary: argue with claim, reason, evidence and rebuttal; read the writer's view; develop PEEL paragraphs; compare then and now; use conditionals and natural linking. Next: speed and stamina.",
+      "rule_bn": "পার্ট ৪ সারাংশ: যুক্তি, লেখকের মত, PEEL, আগে-এখন, কন্ডিশনাল ও স্বাভাবিক সংযোগ।"
+    },
+    "hook": "Part 5, Speed and stamina, begins on Day 57 with timed Listening Sections 1 and 2."
+  },
+  "question_groups": [
+    {
+      "id": "mock-lecture-notes",
+      "type": "fill",
+      "skill_tag": "listening: Section 4 notes",
+      "variants": [
+        {
+          "stem": "Listen. About ____ languages are spoken today (A NUMBER)",
+          "answer": "7,000",
+          "accepted": [
+            "7000",
+            "seven thousand"
+          ],
+          "explanation": "Around seven thousand.",
+          "passage": "Lecture notes: Endangered languages\n- About ____ languages are spoken today\n- One language disappears about every ____ weeks\n- Main cause: young people switch to a ____ language",
+          "audio_script": "Today I want to look at endangered languages. There are around seven thousand languages spoken in the world today, but linguists estimate that one of them disappears roughly every two weeks. The main cause is not force but choice: young people often switch to a more widely spoken language because it offers better jobs. Some communities are responding with recording projects, which store stories and songs before the last speakers are gone.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. One language disappears about every ____ weeks (A NUMBER)",
+          "answer": "2",
+          "accepted": [
+            "two"
+          ],
+          "explanation": "Roughly every two weeks.",
+          "passage": "Lecture notes: Endangered languages\n- About ____ languages are spoken today\n- One language disappears about every ____ weeks\n- Main cause: young people switch to a ____ language",
+          "audio_script": "Today I want to look at endangered languages. There are around seven thousand languages spoken in the world today, but linguists estimate that one of them disappears roughly every two weeks. The main cause is not force but choice: young people often switch to a more widely spoken language because it offers better jobs. Some communities are responding with recording projects, which store stories and songs before the last speakers are gone.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Young people switch to a ____ language (THREE WORDS)",
+          "answer": "more widely spoken",
+          "accepted": [
+            "widely spoken",
+            "more widely-spoken"
+          ],
+          "explanation": "They switch to a more widely spoken language.",
+          "passage": "Lecture notes: Endangered languages\n- About ____ languages are spoken today\n- One language disappears about every ____ weeks\n- Main cause: young people switch to a ____ language",
+          "audio_script": "Today I want to look at endangered languages. There are around seven thousand languages spoken in the world today, but linguists estimate that one of them disappears roughly every two weeks. The main cause is not force but choice: young people often switch to a more widely spoken language because it offers better jobs. Some communities are responding with recording projects, which store stories and songs before the last speakers are gone.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-argument",
+      "type": "mcq",
+      "skill_tag": "listening: argument structure",
+      "variants": [
+        {
+          "stem": "\"Some people say it works, but that overlooks the cost.\" The speaker's own view is:",
+          "options": [
+            "it overlooks the cost",
+            "it works",
+            "it is cheap",
+            "nobody says it"
+          ],
+          "answer": "it overlooks the cost",
+          "explanation": "The rebuttal after but.",
+          "id": "a"
+        },
+        {
+          "stem": "\"A study found that...\" introduces:",
+          "options": [
+            "evidence",
+            "a conclusion",
+            "a greeting",
+            "a rebuttal"
+          ],
+          "answer": "evidence",
+          "explanation": "Evidence.",
+          "id": "b"
+        },
+        {
+          "stem": "\"I am cautiously optimistic\" means:",
+          "options": [
+            "hopeful but careful",
+            "certain",
+            "against it",
+            "uninterested"
+          ],
+          "answer": "hopeful but careful",
+          "explanation": "Careful hope.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-summary",
+      "type": "fill",
+      "skill_tag": "reading: summary completion",
+      "variants": [
+        {
+          "stem": "Summary gap (1): long exposure linked to higher ____. (NO MORE THAN TWO WORDS)",
+          "answer": "blood pressure",
+          "explanation": "Paragraph: \"higher blood pressure\".",
+          "passage": "Cities and Silence\n\nNoise is one of the most common complaints in modern cities, yet it is rarely treated as a serious health issue. Studies in several countries have linked long exposure to traffic noise with sleep problems and higher blood pressure. Some cities have introduced quiet zones near hospitals and schools, and a few have reduced speed limits at night. Planners say that planting trees along busy roads can lower noise slightly, but the most effective measure is to reduce the number of vehicles. Critics of such measures argue that they may harm local shops by discouraging drivers from stopping.\n\nSummary: Noise is a common complaint in cities, and long exposure has been linked to sleep problems and higher (1) ____. Some cities have introduced (2) ____ near hospitals and schools. Planners say trees can help slightly, but the most effective step is to reduce the number of (3) ____.",
+          "id": "a"
+        },
+        {
+          "stem": "Summary gap (2): introduced ____ near hospitals and schools. (NO MORE THAN TWO WORDS)",
+          "answer": "quiet zones",
+          "accepted": [
+            "quiet zone"
+          ],
+          "explanation": "Passage: \"quiet zones near hospitals and schools\".",
+          "passage": "Cities and Silence\n\nNoise is one of the most common complaints in modern cities, yet it is rarely treated as a serious health issue. Studies in several countries have linked long exposure to traffic noise with sleep problems and higher blood pressure. Some cities have introduced quiet zones near hospitals and schools, and a few have reduced speed limits at night. Planners say that planting trees along busy roads can lower noise slightly, but the most effective measure is to reduce the number of vehicles. Critics of such measures argue that they may harm local shops by discouraging drivers from stopping.\n\nSummary: Noise is a common complaint in cities, and long exposure has been linked to sleep problems and higher (1) ____. Some cities have introduced (2) ____ near hospitals and schools. Planners say trees can help slightly, but the most effective step is to reduce the number of (3) ____.",
+          "id": "b"
+        },
+        {
+          "stem": "Summary gap (3): reduce the number of ____. (ONE WORD)",
+          "answer": "vehicles",
+          "explanation": "Passage: \"reduce the number of vehicles\".",
+          "passage": "Cities and Silence\n\nNoise is one of the most common complaints in modern cities, yet it is rarely treated as a serious health issue. Studies in several countries have linked long exposure to traffic noise with sleep problems and higher blood pressure. Some cities have introduced quiet zones near hospitals and schools, and a few have reduced speed limits at night. Planners say that planting trees along busy roads can lower noise slightly, but the most effective measure is to reduce the number of vehicles. Critics of such measures argue that they may harm local shops by discouraging drivers from stopping.\n\nSummary: Noise is a common complaint in cities, and long exposure has been linked to sleep problems and higher (1) ____. Some cities have introduced (2) ____ near hospitals and schools. Planners say trees can help slightly, but the most effective step is to reduce the number of (3) ____.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-whose-view",
+      "type": "mcq",
+      "skill_tag": "reading: whose view?",
+      "variants": [
+        {
+          "stem": "\"Measures may harm local shops.\" Whose view is this?",
+          "options": [
+            "Critics of the measures",
+            "The planners",
+            "The writer",
+            "Hospitals"
+          ],
+          "answer": "Critics of the measures",
+          "explanation": "\"Critics... argue\".",
+          "passage": "Cities and Silence\n\nNoise is one of the most common complaints in modern cities, yet it is rarely treated as a serious health issue. Studies in several countries have linked long exposure to traffic noise with sleep problems and higher blood pressure. Some cities have introduced quiet zones near hospitals and schools, and a few have reduced speed limits at night. Planners say that planting trees along busy roads can lower noise slightly, but the most effective measure is to reduce the number of vehicles. Critics of such measures argue that they may harm local shops by discouraging drivers from stopping.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Planting trees can lower noise slightly.\" Whose view is this?",
+          "options": [
+            "Planners",
+            "Critics",
+            "Shopkeepers",
+            "Drivers"
+          ],
+          "answer": "Planners",
+          "explanation": "\"Planners say\".",
+          "passage": "Cities and Silence\n\nNoise is one of the most common complaints in modern cities, yet it is rarely treated as a serious health issue. Studies in several countries have linked long exposure to traffic noise with sleep problems and higher blood pressure. Some cities have introduced quiet zones near hospitals and schools, and a few have reduced speed limits at night. Planners say that planting trees along busy roads can lower noise slightly, but the most effective measure is to reduce the number of vehicles. Critics of such measures argue that they may harm local shops by discouraging drivers from stopping.",
+          "id": "b"
+        },
+        {
+          "stem": "The writer calls noise \"rarely treated as a serious health issue\". This shows the writer:",
+          "options": [
+            "thinks noise is under-estimated",
+            "thinks noise is harmless",
+            "is neutral",
+            "is a planner"
+          ],
+          "answer": "thinks noise is under-estimated",
+          "explanation": "The writer believes it deserves more attention.",
+          "passage": "Cities and Silence\n\nNoise is one of the most common complaints in modern cities, yet it is rarely treated as a serious health issue. Studies in several countries have linked long exposure to traffic noise with sleep problems and higher blood pressure. Some cities have introduced quiet zones near hospitals and schools, and a few have reduced speed limits at night. Planners say that planting trees along busy roads can lower noise slightly, but the most effective measure is to reduce the number of vehicles. Critics of such measures argue that they may harm local shops by discouraging drivers from stopping.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-peel",
+      "type": "mcq",
+      "skill_tag": "writing: body paragraphs",
+      "variants": [
+        {
+          "stem": "Which is the best topic sentence?",
+          "options": [
+            "Regular exercise improves both physical and mental health.",
+            "Exercise is common.",
+            "People do exercise.",
+            "I will talk about exercise."
+          ],
+          "answer": "Regular exercise improves both physical and mental health.",
+          "explanation": "A clear, developable idea.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is an example?",
+          "options": [
+            "For instance, many office workers in Dhaka spend hours in traffic every day.",
+            "Traffic is a problem.",
+            "This is important.",
+            "In conclusion, traffic."
+          ],
+          "answer": "For instance, many office workers in Dhaka spend hours in traffic every day.",
+          "explanation": "Specific and realistic.",
+          "id": "b"
+        },
+        {
+          "stem": "Which question helps develop an idea?",
+          "options": [
+            "So what is the result?",
+            "Who is the examiner?",
+            "What is the time?",
+            "Where is the exit?"
+          ],
+          "answer": "So what is the result?",
+          "explanation": "Result adds depth.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-linking",
+      "type": "mcq",
+      "skill_tag": "writing: linking",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "It is expensive; however, it is popular.",
+            "It is expensive, however it is popular.",
+            "It is expensive however, it is popular.",
+            "It is expensive however it is popular."
+          ],
+          "answer": "It is expensive; however, it is popular.",
+          "explanation": "Correct punctuation.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sounds most natural?",
+          "options": [
+            "Although cars are convenient, they cause pollution.",
+            "Firstly, cars. Secondly, cars. Moreover, cars.",
+            "Cars; and; but.",
+            "Cars therefore however."
+          ],
+          "answer": "Although cars are convenient, they cause pollution.",
+          "explanation": "Link inside the sentence.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Such investment\" refers back to:",
+          "options": [
+            "an earlier idea",
+            "the next sentence",
+            "nothing",
+            "the title"
+          ],
+          "answer": "an earlier idea",
+          "explanation": "Reference.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-conditionals",
+      "type": "mcq",
+      "skill_tag": "grammar: conditionals",
+      "variants": [
+        {
+          "stem": "If the government ____ more, traffic would fall.",
+          "options": [
+            "invested",
+            "invests",
+            "will invest",
+            "would invest"
+          ],
+          "answer": "invested",
+          "explanation": "Second conditional.",
+          "id": "a"
+        },
+        {
+          "stem": "____ governments act, pollution will worsen.",
+          "options": [
+            "Unless",
+            "Because",
+            "While",
+            "Despite"
+          ],
+          "answer": "Unless",
+          "explanation": "Unless = if not.",
+          "id": "b"
+        },
+        {
+          "stem": "If she ____ harder, she would have passed.",
+          "options": [
+            "had studied",
+            "studied",
+            "has studied",
+            "would study"
+          ],
+          "answer": "had studied",
+          "explanation": "Third conditional.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-then-now",
+      "type": "mcq",
+      "skill_tag": "speaking: change",
+      "variants": [
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "People used to write letters.",
+            "People used to writing letters.",
+            "People use to writing letters.",
+            "People are used to write letters."
+          ],
+          "answer": "People used to write letters.",
+          "explanation": "used to + base verb.",
+          "id": "a"
+        },
+        {
+          "stem": "Which shows change up to now?",
+          "options": [
+            "Life has become faster.",
+            "Life becomes faster in 1990.",
+            "Life will become faster yesterday.",
+            "Life is becoming fast since."
+          ],
+          "answer": "Life has become faster.",
+          "explanation": "Present perfect.",
+          "id": "b"
+        },
+        {
+          "stem": "Which gives an overall judgement?",
+          "options": [
+            "On the whole,",
+            "For instance,",
+            "Firstly,",
+            "Besides,"
+          ],
+          "answer": "On the whole,",
+          "explanation": "Overall.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-vocabulary",
+      "type": "mcq",
+      "skill_tag": "vocabulary: money, family, media",
+      "variants": [
+        {
+          "stem": "\"Impulse buying\" is:",
+          "options": [
+            "unplanned buying",
+            "saving",
+            "paying tax",
+            "working"
+          ],
+          "answer": "unplanned buying",
+          "explanation": "Unplanned.",
+          "id": "a"
+        },
+        {
+          "stem": "A \"support network\" is:",
+          "options": [
+            "people who help you",
+            "a bus route",
+            "a computer game",
+            "a tax"
+          ],
+          "answer": "people who help you",
+          "explanation": "People.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Misinformation\" means:",
+          "options": [
+            "wrong information",
+            "a bank",
+            "an app",
+            "a loan"
+          ],
+          "answer": "wrong information",
+          "explanation": "Wrong information.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-test-skills",
+      "type": "mcq",
+      "skill_tag": "test skills",
+      "variants": [
+        {
+          "stem": "In summary completion you first:",
+          "options": [
+            "read the whole summary",
+            "guess",
+            "copy the passage",
+            "skip"
+          ],
+          "answer": "read the whole summary",
+          "explanation": "Understand it first.",
+          "id": "a"
+        },
+        {
+          "stem": "In Section 3, the final decision often follows:",
+          "options": [
+            "but or in that case",
+            "for example",
+            "hello",
+            "finally"
+          ],
+          "answer": "but or in that case",
+          "explanation": "Decision language.",
+          "id": "b"
+        },
+        {
+          "stem": "A Task 2 answer needs at least:",
+          "options": [
+            "250 words",
+            "150 words",
+            "100 words",
+            "400 words"
+          ],
+          "answer": "250 words",
+          "explanation": "250 words.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

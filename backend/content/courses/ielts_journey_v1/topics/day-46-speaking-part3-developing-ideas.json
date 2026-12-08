@@ -1,0 +1,448 @@
+{
+  "id": "day-46-speaking-part3-developing-ideas",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch07-having-an-opinion",
+  "order": 4,
+  "day": 46,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "Speaking Part 3: developing your ideas",
+  "title_bn": "স্পিকিং পার্ট ৩: ভাবকে বিস্তৃত করা",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "what-part-3-is",
+      "kind": "rule",
+      "title": "What Part 3 is",
+      "body_md": "Part 3 lasts **4 to 5 minutes**. The examiner asks **abstract questions about society** linked to your Part 2 topic: *Why do some people prefer to travel alone? How has tourism changed? What should governments do?* The questions are harder than Part 1, and the examiner is checking whether you can **discuss ideas**, **compare**, **speculate** and **explain**, which is where **Band 7 and 8** are won.\n\nA good answer is **3 to 6 sentences** (about 30 to 50 seconds), not one line and not a speech.",
+      "body_bn": "পার্ট ৩: সমাজ নিয়ে বিমূর্ত প্রশ্ন; ৩-৬টি বাক্যে উত্তর।"
+    },
+    {
+      "id": "the-pattern-point-reason-example-link",
+      "kind": "rule",
+      "title": "The pattern: Point, Reason, Example, Link",
+      "body_md": "1. **Point**: answer clearly. *I think it varies, but in general...*\n2. **Reason**: *This is because...*\n3. **Example**: *For instance, in my country...* / *A friend of mine...*\n4. **Link or contrast**: *However, ... / That said, ... / This could also mean...*\n\nQ: *Do you think people read less than in the past?*\nA: **P:** *I would say yes, in general.* **R:** *This is mainly because people now get information from their phones.* **E:** *For instance, my younger cousins hardly ever open a book.* **L:** *That said, they read a lot online, so perhaps they simply read differently.*",
+      "body_bn": "বিষয় → কারণ → উদাহরণ → বৈপরীত্য।"
+    },
+    {
+      "id": "language-for-different-question-types",
+      "kind": "rule",
+      "title": "Language for different question types",
+      "body_md": "- **Opinion**: *I tend to think..., In my view..., I am inclined to believe...*\n- **Cause**: *The main reason is..., This is largely due to...*\n- **Comparison (then vs now)**: *Compared with the past..., In the past people used to..., Nowadays...*\n- **Prediction**: *I imagine that..., It is likely that..., In the future it might...*\n- **Advantages/problems**: *One benefit is..., A potential drawback is...*\n- **Generalising**: *Most people..., Generally speaking..., In my country...*",
+      "body_bn": "প্রশ্নের ধরন অনুযায়ী বাক্যাংশ নির্বাচন করুন।"
+    },
+    {
+      "id": "extending-with-two-sides-and-speculation",
+      "kind": "rule",
+      "title": "Extending with two sides and speculation",
+      "body_md": "High scorers show **balance and flexibility**:\n\n- **Two sides**: *On the one hand..., on the other hand...* / *For some people... whereas for others...*\n- **Speculating**: *It might be that..., I suppose it could...*\n- **Conceding**: *Admittedly..., Of course..., That is true, but...*\n- **Giving a general view then an example**: *In general... for instance...*\n\nUse **modal verbs** (*may, might, could, would*) to sound thoughtful, not certain.",
+      "body_bn": "মডাল ক্রিয়া (might, could) দিয়ে চিন্তাশীল শোনান।"
+    },
+    {
+      "id": "what-limits-the-score",
+      "kind": "mistake",
+      "title": "What limits the score",
+      "body_md": "- **One-sentence answers**: *Yes, I think so.* The examiner has to keep asking.\n- **Only personal answers** to society questions: *I like...* when the question is about *people in general*.\n- **Memorised lists** of opinions.\n- **Over-long answers**: two minutes on one question.\n- **No examples** or only the same example each time.",
+      "body_bn": "এক বাক্যে থামবেন না; সমাজের প্রশ্নে সাধারণ উত্তর দিন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania practises a Part 3 answer",
+      "blocks": [
+        {
+          "id": "the-short-version",
+          "kind": "example",
+          "title": "The short version",
+          "body_md": "The examiner asks: *Why do people travel?* Tania says: *To relax.* The examiner nods and waits."
+        },
+        {
+          "id": "the-developed-version",
+          "kind": "example",
+          "title": "The developed version",
+          "body_md": "*There are probably several reasons. Some people travel to relax, which is understandable given how stressful city life can be. Others want to experience different cultures; for instance, my cousin spent a month in Japan just to learn about its food and traditions. That said, many people travel simply because it has become fashionable on social media.*"
+        },
+        {
+          "id": "the-difference",
+          "kind": "tip",
+          "title": "The difference",
+          "body_md": "The second answer is 5 sentences and 45 seconds: a general point, a reason, an example, and a contrast. It shows ideas, range and grammar all at once.",
+          "body_bn": "পাঁচটি বাক্য, ৪৫ সেকেন্ড।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Personal vs general",
+      "blocks": [
+        {
+          "id": "personal-only",
+          "kind": "mistake",
+          "title": "Personal only",
+          "body_md": "Q: *Why do young people use social media so much?* A: *I use it every day because I like to talk to my friends.* It is about the speaker, not about young people."
+        },
+        {
+          "id": "general-then-personal",
+          "kind": "rule",
+          "title": "General then personal",
+          "body_md": "*Young people tend to use it for a sense of belonging and entertainment. In my own experience, it is the easiest way to stay in touch with friends who live far away.*",
+          "body_bn": "আগে সাধারণ, পরে নিজের অভিজ্ঞতা।"
+        },
+        {
+          "id": "training",
+          "kind": "rule",
+          "title": "Training",
+          "body_md": "Use the phrase *people in general* in your answer once per question until it becomes automatic."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Develop an answer with point, reason, example and link",
+      "Use language for opinion, cause, comparison and prediction",
+      "Give general answers about society rather than only personal ones"
+    ],
+    "warmup": {
+      "prompt": "Answer aloud in one breath: \"Why do people watch television?\" Did you give a reason and an example?",
+      "options": [],
+      "reveal": "A developed answer might be: \"Mainly to relax after work. For example, my parents watch the news every evening. That said, many young people prefer streaming.\""
+    },
+    "worked_example": {
+      "title": "Building a Part 3 answer",
+      "task": "Question: \"How has the way people shop changed in your country?\" Build a four-part answer.",
+      "model": "Point: Online shopping has grown enormously. Reason: It is convenient and often cheaper. Example: For instance, my aunt now orders groceries from her phone. Link: That said, many people still prefer to touch fabric before buying clothes, so shops have not disappeared.",
+      "notes": [
+        "Point answers directly.",
+        "Reason explains.",
+        "Example makes it real.",
+        "Link adds balance with *That said*."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Add a reason: \"I think children spend too much time on screens.\"",
+        "hint": "This is because...",
+        "answer": "This is because many parents are busy and use phones to keep children quiet."
+      },
+      {
+        "prompt": "Add a contrast to: \"Cities offer more jobs.\"",
+        "hint": "However / That said...",
+        "answer": "That said, living costs are usually much higher."
+      },
+      {
+        "prompt": "Make it general: \"I like public parks.\"",
+        "hint": "People in general...",
+        "answer": "People in general benefit from public parks, since they offer free green space."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "develop an idea",
+        "back": "To explain and support it with reasons and examples.",
+        "bn": "ভাব বিস্তৃত করা"
+      },
+      {
+        "front": "that said",
+        "back": "A phrase that adds a contrasting point.",
+        "bn": "তবুও/সেটা বলে"
+      },
+      {
+        "front": "generally speaking",
+        "back": "A phrase that introduces a general view.",
+        "bn": "সাধারণভাবে বলতে গেলে"
+      },
+      {
+        "front": "I tend to think",
+        "back": "A gentle way to give an opinion.",
+        "bn": "আমার মনে হয়"
+      },
+      {
+        "front": "it is likely that",
+        "back": "A phrase for a prediction.",
+        "bn": "সম্ভবত"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Part 3. Answer aloud for 40 to 50 seconds: \"Why do some people prefer to live in the city while others prefer the countryside?\" Use point, reason, example, and a contrast.",
+      "prep_seconds": 0,
+      "target_seconds": 50,
+      "checklist": [
+        "You gave a clear point",
+        "You gave a reason and an example",
+        "You used a contrast phrase (that said, however, on the other hand)",
+        "You spoke generally about people, not only yourself"
+      ],
+      "model_answer": "I think it depends on what people value. City life offers more jobs and entertainment, which is why many young people move there. For example, my cousin left our village to work in Dhaka because there were no opportunities at home. On the other hand, many older people prefer the countryside, since it is quieter and healthier. So I suppose it comes down to age and priorities.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Part 3: develop each answer in 3 to 6 sentences: point, reason, example, link/contrast. Speak about people in general, use modals to speculate, and use phrases for opinion, cause, comparison and prediction.",
+      "rule_bn": "পার্ট ৩: ৩-৬ বাক্যে বিস্তৃত করুন: বিষয়, কারণ, উদাহরণ, তুলনা।"
+    },
+    "hook": "Tomorrow in Language: conditionals for opinions, the grammar of \"if\" in arguments."
+  },
+  "question_groups": [
+    {
+      "id": "best-developed-answer",
+      "type": "mcq",
+      "skill_tag": "choosing the best answer",
+      "variants": [
+        {
+          "stem": "Q: \"Why do people travel?\" Which answer is best?",
+          "options": [
+            "Some travel to relax, others to experience new cultures; for instance, my cousin visited Japan for its food. That said, many simply follow trends online.",
+            "To relax.",
+            "I travel.",
+            "Travel good."
+          ],
+          "answer": "Some travel to relax, others to experience new cultures; for instance, my cousin visited Japan for its food. That said, many simply follow trends online.",
+          "explanation": "Developed, with reasons, example and a contrast.",
+          "id": "a"
+        },
+        {
+          "stem": "Q: \"Is technology making people lonely?\" Which answer is best?",
+          "options": [
+            "It might be, in some ways. People may talk less face to face, although apps also help families stay in touch.",
+            "No.",
+            "Technology is technology.",
+            "I have a phone."
+          ],
+          "answer": "It might be, in some ways. People may talk less face to face, although apps also help families stay in touch.",
+          "explanation": "Two sides, with modals.",
+          "id": "b"
+        },
+        {
+          "stem": "Q: \"How can schools improve?\" Which answer is best?",
+          "options": [
+            "One idea is smaller classes, because teachers could give more attention to each student. For example, my cousin's school did this and results improved.",
+            "Better.",
+            "School is school.",
+            "Teachers are good."
+          ],
+          "answer": "One idea is smaller classes, because teachers could give more attention to each student. For example, my cousin's school did this and results improved.",
+          "explanation": "Idea, reason and example.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "question-type-language",
+      "type": "mcq",
+      "skill_tag": "matching language to questions",
+      "variants": [
+        {
+          "stem": "Which phrase fits a comparison question (\"then vs now\")?",
+          "options": [
+            "In the past people used to... whereas nowadays...",
+            "I like football.",
+            "First, second, third.",
+            "Maybe not."
+          ],
+          "answer": "In the past people used to... whereas nowadays...",
+          "explanation": "Then-versus-now language.",
+          "id": "a"
+        },
+        {
+          "stem": "Which phrase fits a prediction question?",
+          "options": [
+            "It is likely that in the future...",
+            "Yesterday I went...",
+            "I am a student.",
+            "Because of reason."
+          ],
+          "answer": "It is likely that in the future...",
+          "explanation": "Prediction language.",
+          "id": "b"
+        },
+        {
+          "stem": "Which phrase fits a cause question?",
+          "options": [
+            "This is largely due to...",
+            "I have never been.",
+            "In the morning...",
+            "My brother is tall."
+          ],
+          "answer": "This is largely due to...",
+          "explanation": "Cause language.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "speculate-with-modals",
+      "type": "fill",
+      "skill_tag": "modal verbs",
+      "variants": [
+        {
+          "stem": "It ____ be that young people simply read differently. (ONE WORD: possibility)",
+          "answer": "might",
+          "accepted": [
+            "may",
+            "could"
+          ],
+          "explanation": "might = possibility.",
+          "id": "a"
+        },
+        {
+          "stem": "I think cities ____ become even more crowded in the future. (ONE WORD)",
+          "answer": "will",
+          "accepted": [
+            "may",
+            "might",
+            "could"
+          ],
+          "explanation": "will for prediction.",
+          "id": "b"
+        },
+        {
+          "stem": "Technology ____ make life easier, but it also has drawbacks. (ONE WORD)",
+          "answer": "can",
+          "accepted": [
+            "could",
+            "may"
+          ],
+          "explanation": "can/could show general possibility.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "general-not-personal",
+      "type": "mcq",
+      "skill_tag": "speaking about people in general",
+      "variants": [
+        {
+          "stem": "Q: \"Why do young people use social media?\" Which is more suitable for Part 3?",
+          "options": [
+            "Young people tend to use it to stay connected and for entertainment.",
+            "I use it every day.",
+            "I like my friends.",
+            "Social media is my hobby."
+          ],
+          "answer": "Young people tend to use it to stay connected and for entertainment.",
+          "explanation": "General answer to a general question.",
+          "id": "a"
+        },
+        {
+          "stem": "Which phrase starts a general answer?",
+          "options": [
+            "People in general tend to...",
+            "My cat is...",
+            "Yesterday I...",
+            "In my bag..."
+          ],
+          "answer": "People in general tend to...",
+          "explanation": "Generalising language.",
+          "id": "b"
+        },
+        {
+          "stem": "Best use of a personal example is to:",
+          "options": [
+            "support a general point",
+            "replace the whole answer",
+            "avoid the question",
+            "end the test"
+          ],
+          "answer": "support a general point",
+          "explanation": "Examples support ideas.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "how-long",
+      "type": "mcq",
+      "skill_tag": "length of answers",
+      "variants": [
+        {
+          "stem": "A good Part 3 answer is about:",
+          "options": [
+            "3 to 6 sentences",
+            "1 word",
+            "10 minutes",
+            "one phrase"
+          ],
+          "answer": "3 to 6 sentences",
+          "explanation": "30 to 50 seconds.",
+          "id": "a"
+        },
+        {
+          "stem": "If you finish after one sentence, the examiner will probably:",
+          "options": [
+            "ask another question or wait",
+            "give a high mark",
+            "stop the test",
+            "translate"
+          ],
+          "answer": "ask another question or wait",
+          "explanation": "A short answer shows little.",
+          "id": "b"
+        },
+        {
+          "stem": "A balanced answer usually contains:",
+          "options": [
+            "a contrast such as that said or on the other hand",
+            "only one view",
+            "no examples",
+            "no reasons"
+          ],
+          "answer": "a contrast such as that said or on the other hand",
+          "explanation": "Contrast shows range.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-39-45",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 45: for \"Discuss both views and give your opinion\" you need:",
+          "options": [
+            "both views and your opinion",
+            "only your opinion",
+            "only one view",
+            "a poem"
+          ],
+          "answer": "both views and your opinion",
+          "explanation": "All parts.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 39: when stuck, you can:",
+          "options": [
+            "paraphrase the word",
+            "stay silent",
+            "stop",
+            "leave"
+          ],
+          "answer": "paraphrase the word",
+          "explanation": "Describe it.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 40: \"who\" is used for:",
+          "options": [
+            "people",
+            "places",
+            "things only",
+            "times"
+          ],
+          "answer": "people",
+          "explanation": "who = people.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

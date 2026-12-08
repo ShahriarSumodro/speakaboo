@@ -1,0 +1,453 @@
+{
+  "id": "day-45-writing-task2-essay-types",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch07-having-an-opinion",
+  "order": 3,
+  "day": 45,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Writing Task 2: the essay types and what each one needs",
+  "title_bn": "রাইটিং টাস্ক ২: প্রবন্ধের ধরন ও প্রতিটির চাহিদা",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "task-2-at-a-glance",
+      "kind": "rule",
+      "title": "Task 2 at a glance",
+      "body_md": "**Task 2** is worth **two-thirds** of the Writing score. You write **at least 250 words** in about **40 minutes** in response to a **statement or question** on a general topic (education, technology, environment, work, society).\n\nFour criteria, each **25%**:\n\n- **Task Response**: did you answer **all parts** of the question with a clear position and developed ideas?\n- **Coherence and Cohesion**: logical paragraphs, linking, reference.\n- **Lexical Resource**: range and precision of vocabulary.\n- **Grammatical Range and Accuracy**: variety and control.",
+      "body_bn": "টাস্ক ২ লেখার ২/৩ নম্বর। কমপক্ষে ২৫০ শব্দ, প্রায় ৪০ মিনিট।"
+    },
+    {
+      "id": "the-five-question-types",
+      "kind": "rule",
+      "title": "The five question types",
+      "body_md": "1. **Opinion (agree/disagree):** *Some people think... To what extent do you agree or disagree?* Give **your** position and defend it.\n2. **Discussion + opinion:** *Some people think A. Others think B. Discuss both views and give your own opinion.* Present **both** views and then **your view**.\n3. **Advantages and disadvantages:** *What are the advantages and disadvantages? / Do the advantages outweigh the disadvantages?* Cover both; if asked *outweigh*, give a verdict.\n4. **Problem and solution (causes and solutions):** *What problems does this cause? What can be done?* Name problems/causes **and** solutions.\n5. **Two-part (direct) questions:** *Why is this happening? Is it a positive or negative development?* Answer each question separately.",
+      "body_bn": "পাঁচ ধরনের প্রশ্ন: মতামত, দুই দিক, সুবিধা-অসুবিধা, সমস্যা-সমাধান, দুটি প্রশ্ন।"
+    },
+    {
+      "id": "the-golden-rule-answer-every-part",
+      "kind": "rule",
+      "title": "The golden rule: answer EVERY part",
+      "body_md": "Many candidates lose Task Response marks not because their English is weak, but because they **do not answer the question that was asked**. Before planning, **underline every instruction**:\n\n- *Discuss both views* → **two** body paragraphs, one for each view.\n- *Give your own opinion* → a **clear position** in the introduction and conclusion.\n- *To what extent* → a position that may be **fully or partly** agreeing, but must be **clear**.\n- *Causes and solutions* → both.\n\nA brilliant essay that answers half the question can score only **Band 5** in Task Response.",
+      "body_bn": "প্রশ্নের প্রতিটি অংশের উত্তর দিন।"
+    },
+    {
+      "id": "a-flexible-structure-4-paragraphs",
+      "kind": "rule",
+      "title": "A flexible structure: 4 paragraphs",
+      "body_md": "**Introduction** (2 sentences): paraphrase the topic + **thesis**.\n**Body 1**: main idea, explanation, example.\n**Body 2**: second idea (or the other view), explanation, example.\n**Conclusion** (2 sentences): restate the position and summarise.\n\nTotal ~ 260 to 290 words. Spend **5 minutes planning**, **30 minutes writing**, **5 minutes checking**. Plan with keywords:\n\n*Topic: ... | Position: ... | B1: idea + example | B2: idea + example*",
+      "body_bn": "পরিকল্পনা ৫ মিনিট, লেখা ৩০ মিনিট, যাচাই ৫ মিনিট।"
+    },
+    {
+      "id": "costly-mistakes",
+      "kind": "mistake",
+      "title": "Costly mistakes",
+      "body_md": "- **No clear position** (*it depends* with no verdict).\n- **Answering a different question** because the topic is familiar.\n- **Memorised introductions** that do not match the prompt.\n- **Fewer than 250 words** (penalised).\n- **Ideas with no examples**: *Technology is useful because it is useful.*\n- **No conclusion** because time ran out. Plan for it.",
+      "body_bn": "ফাঁদ: স্পষ্ট অবস্থান না থাকা, ২৫০ শব্দের কম, উদাহরণ না দেওয়া।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi reads a question like a detective",
+      "blocks": [
+        {
+          "id": "underline-the-instructions",
+          "kind": "example",
+          "title": "Underline the instructions",
+          "body_md": "The prompt says: *Some people believe that children should start school at a very early age. Others think they should start later. Discuss both views and give your own opinion.* Rafi underlines: **both views**, **own opinion**."
+        },
+        {
+          "id": "his-plan",
+          "kind": "example",
+          "title": "His plan",
+          "body_md": "*Intro: topic + position (later start). B1: early start: more learning, social skills (e.g. nursery children learn letters). B2: later start: play, health, emotional readiness (e.g. Finland starts at 7). Conclusion: later is better but quality matters.* Four lines, five minutes."
+        },
+        {
+          "id": "the-result",
+          "kind": "tip",
+          "title": "The result",
+          "body_md": "His essay answers every part of the question with a clear position, so Task Response is protected before he writes a single sentence of the essay.",
+          "body_bn": "পরিকল্পনা করলে প্রশ্নের প্রতিটি অংশ ধরা পড়ে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Topic essay vs answer to the question",
+      "blocks": [
+        {
+          "id": "topic-essay",
+          "kind": "mistake",
+          "title": "Topic essay",
+          "body_md": "The prompt asks *Do the advantages of online learning outweigh the disadvantages?* The learner writes everything they know about online learning, with no verdict on which side is bigger."
+        },
+        {
+          "id": "answer",
+          "kind": "rule",
+          "title": "Answer",
+          "body_md": "*Although online learning has some drawbacks, such as isolation, I believe the advantages, particularly flexibility and lower cost, outweigh them.* A clear position that answers the word **outweigh**.",
+          "body_bn": "প্রশ্নের শব্দ ধরে উত্তর দিন।"
+        },
+        {
+          "id": "check",
+          "kind": "rule",
+          "title": "Check",
+          "body_md": "Re-read the prompt at the **end of your introduction** and again before your conclusion: *have I answered it?*"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Identify the five Task 2 question types",
+      "Underline every instruction in a prompt",
+      "Plan a four-paragraph answer in five minutes"
+    ],
+    "warmup": {
+      "prompt": "Read: \"Some people think that museums should be free for everyone. To what extent do you agree?\" Which type is it, and what must your answer include?",
+      "options": [
+        "Opinion",
+        "Problem and solution",
+        "Discussion"
+      ],
+      "reveal": "Opinion (agree/disagree). It must include a **clear position** (full or partial agreement) with reasons and examples."
+    },
+    "worked_example": {
+      "title": "Reading a prompt",
+      "task": "Prompt: \"In many cities traffic is getting worse. What problems does this cause, and what can be done?\" Underline the instructions and make a plan.",
+      "model": "Type: problem and solution. Instructions: problems; what can be done (solutions). Plan: Intro: traffic worsening + thesis. B1: problems (lost time, pollution) + example. B2: solutions (better public transport, congestion charge) + example. Conclusion: summary.",
+      "notes": [
+        "*problems* and *what can be done* are two instructions.",
+        "The plan has one body paragraph for each.",
+        "Each body has an idea and an example."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Which type? \"Do the advantages of working from home outweigh the disadvantages?\"",
+        "hint": "Look at outweigh.",
+        "answer": "Advantages and disadvantages (with a verdict)."
+      },
+      {
+        "prompt": "How many body paragraphs does \"Discuss both views and give your opinion\" need?",
+        "hint": "One per view.",
+        "answer": "Two (one for each view), with your opinion in the introduction and conclusion."
+      },
+      {
+        "prompt": "You wrote 210 words. What is the problem?",
+        "hint": "Word count.",
+        "answer": "It is below 250 words, so Task Response is penalised."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "Task Response",
+        "back": "How well you answer all parts of the question.",
+        "bn": "প্রশ্নের উত্তর"
+      },
+      {
+        "front": "thesis",
+        "back": "Your main position, stated clearly.",
+        "bn": "মূল অবস্থান"
+      },
+      {
+        "front": "outweigh",
+        "back": "To be greater or more important than.",
+        "bn": "ছাপিয়ে যাওয়া"
+      },
+      {
+        "front": "to what extent",
+        "back": "How far do you agree? (full or partial)",
+        "bn": "কতটা"
+      },
+      {
+        "front": "body paragraph",
+        "back": "A paragraph that develops one main idea.",
+        "bn": "মূল অংশের অনুচ্ছেদ"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Choose one prompt and write a plan only (no essay): \"Some people think that children should learn a foreign language from a young age. To what extent do you agree?\" Include your position, two body ideas with an example each, and a conclusion line.",
+      "min_words": 30,
+      "checklist": [
+        "You stated a clear position",
+        "You planned two body paragraphs with examples",
+        "You wrote keywords, not a full essay"
+      ],
+      "model_answer": "Position: agree. Intro: topic + agree (earlier is better). B1: young brains learn sounds and grammar naturally (e.g. children in bilingual families). B2: confidence and future jobs (e.g. English opens opportunities). Conclusion: early learning is beneficial if lessons are enjoyable.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Task 2: 250+ words in 40 minutes; identify the type (opinion, discussion, advantages/disadvantages, problem/solution, two-part); underline every instruction; give a clear position; answer every part; plan in five minutes.",
+      "rule_bn": "টাস্ক ২: ধরন চিনুন; প্রতিটি নির্দেশনা আন্ডারলাইন করুন; স্পষ্ট অবস্থান; সব অংশের উত্তর।"
+    },
+    "hook": "Tomorrow in Speaking: Part 3, how to develop an idea instead of giving a one-line answer."
+  },
+  "question_groups": [
+    {
+      "id": "identify-the-type",
+      "type": "mcq",
+      "skill_tag": "recognising the question",
+      "variants": [
+        {
+          "stem": "\"To what extent do you agree or disagree?\" is an example of:",
+          "options": [
+            "an opinion question",
+            "a problem-solution question",
+            "a process question",
+            "a table question"
+          ],
+          "answer": "an opinion question",
+          "explanation": "Agree/disagree = opinion.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Discuss both views and give your own opinion.\" is:",
+          "options": [
+            "a discussion question",
+            "an opinion question only",
+            "a two-part direct question only",
+            "a map question"
+          ],
+          "answer": "a discussion question",
+          "explanation": "Both views plus opinion.",
+          "id": "b"
+        },
+        {
+          "stem": "\"What problems does this cause, and what can be done?\" is:",
+          "options": [
+            "problem and solution",
+            "agree/disagree",
+            "discussion",
+            "advantages only"
+          ],
+          "answer": "problem and solution",
+          "explanation": "Problems and solutions.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "what-must-it-include",
+      "type": "mcq",
+      "skill_tag": "required parts",
+      "variants": [
+        {
+          "stem": "For \"Discuss both views and give your opinion\" you need:",
+          "options": [
+            "two views and your own opinion",
+            "only your opinion",
+            "only one view",
+            "a list of facts"
+          ],
+          "answer": "two views and your own opinion",
+          "explanation": "All three parts.",
+          "id": "a"
+        },
+        {
+          "stem": "For \"Do the advantages outweigh the disadvantages?\" you need:",
+          "options": [
+            "both sides and a verdict",
+            "only advantages",
+            "only disadvantages",
+            "no opinion"
+          ],
+          "answer": "both sides and a verdict",
+          "explanation": "Outweigh asks for a verdict.",
+          "id": "b"
+        },
+        {
+          "stem": "For \"Why is this happening? Is it positive or negative?\" you need:",
+          "options": [
+            "answers to both questions",
+            "only the first",
+            "only the second",
+            "a description"
+          ],
+          "answer": "answers to both questions",
+          "explanation": "Two direct questions.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "best-thesis",
+      "type": "mcq",
+      "skill_tag": "a clear position",
+      "variants": [
+        {
+          "stem": "Prompt: \"Should university education be free?\" Best thesis?",
+          "options": [
+            "I strongly believe university education should be free, because it widens access and benefits society.",
+            "University education is a topic that many people discuss.",
+            "There are many opinions about university.",
+            "It depends on many things."
+          ],
+          "answer": "I strongly believe university education should be free, because it widens access and benefits society.",
+          "explanation": "Clear position plus reasons.",
+          "id": "a"
+        },
+        {
+          "stem": "Prompt: \"Do advantages of social media outweigh disadvantages?\" Best thesis?",
+          "options": [
+            "Although social media has drawbacks, I believe its advantages outweigh them.",
+            "Social media is popular.",
+            "Some like it, some do not.",
+            "I will talk about social media."
+          ],
+          "answer": "Although social media has drawbacks, I believe its advantages outweigh them.",
+          "explanation": "A verdict on outweigh.",
+          "id": "b"
+        },
+        {
+          "stem": "Prompt: \"Is it a positive or negative development?\" Best thesis?",
+          "options": [
+            "In my view this is a mainly positive development.",
+            "This is a development.",
+            "Development is happening.",
+            "I do not know."
+          ],
+          "answer": "In my view this is a mainly positive development.",
+          "explanation": "A clear answer.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "timing-and-length",
+      "type": "mcq",
+      "skill_tag": "time and words",
+      "variants": [
+        {
+          "stem": "The minimum length for Task 2 is:",
+          "options": [
+            "250 words",
+            "150 words",
+            "100 words",
+            "400 words"
+          ],
+          "answer": "250 words",
+          "explanation": "Task 2 needs 250 words.",
+          "id": "a"
+        },
+        {
+          "stem": "A good time plan for Task 2 (40 min) is:",
+          "options": [
+            "5 planning, 30 writing, 5 checking",
+            "0 planning, 40 writing",
+            "20 planning, 20 writing",
+            "35 planning, 5 writing"
+          ],
+          "answer": "5 planning, 30 writing, 5 checking",
+          "explanation": "Planning protects the score.",
+          "id": "b"
+        },
+        {
+          "stem": "Task 2 is worth ____ of the Writing score.",
+          "options": [
+            "two-thirds",
+            "one-third",
+            "half",
+            "all"
+          ],
+          "answer": "two-thirds",
+          "explanation": "Task 2 counts double Task 1.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "error-spotting",
+      "type": "mcq",
+      "skill_tag": "the costliest mistakes",
+      "variants": [
+        {
+          "stem": "Which mistake costs the most in Task Response?",
+          "options": [
+            "not answering the question that was asked",
+            "one spelling error",
+            "a short conclusion",
+            "using a comma"
+          ],
+          "answer": "not answering the question that was asked",
+          "explanation": "Answering a different question is serious.",
+          "id": "a"
+        },
+        {
+          "stem": "An essay of 200 words will:",
+          "options": [
+            "be penalised",
+            "be fine",
+            "get a bonus",
+            "be ignored"
+          ],
+          "answer": "be penalised",
+          "explanation": "Under 250 words is penalised.",
+          "id": "b"
+        },
+        {
+          "stem": "A memorised introduction that does not match the prompt is:",
+          "options": [
+            "risky",
+            "always good",
+            "required",
+            "a bonus"
+          ],
+          "answer": "risky",
+          "explanation": "It may be off-topic.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-38-44",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 40: \"Although it is expensive, many people buy it.\" uses:",
+          "options": [
+            "a complex sentence",
+            "a simple sentence",
+            "a fragment",
+            "a comma splice"
+          ],
+          "answer": "a complex sentence",
+          "explanation": "Dependent clause + main clause.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 44: YES in Yes/No/Not Given means the statement:",
+          "options": [
+            "agrees with the writer",
+            "is a fact",
+            "contradicts the writer",
+            "is not mentioned"
+          ],
+          "answer": "agrees with the writer",
+          "explanation": "Yes = agrees with the writer's view.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 38: a process description uses:",
+          "options": [
+            "the passive",
+            "future tense only",
+            "questions",
+            "direct speech"
+          ],
+          "answer": "the passive",
+          "explanation": "Passive for stages.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

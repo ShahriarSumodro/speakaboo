@@ -1,0 +1,457 @@
+{
+  "id": "day-43-listening-discussions-section-3",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch07-having-an-opinion",
+  "order": 1,
+  "day": 43,
+  "kind": "lesson",
+  "skill": "listening",
+  "title": "Listening: discussions and speaker opinions (Section 3)",
+  "title_bn": "লিসেনিং: আলোচনা ও বক্তার মতামত (সেকশন ৩)",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "what-section-3-is",
+      "kind": "rule",
+      "title": "What Section 3 is",
+      "body_md": "Section 3 is a **conversation between two to four speakers**, usually **students and a tutor**, discussing an assignment, a project, a presentation or feedback. The topic is academic but the language is everyday. The questions test **who thinks what**, **what is decided**, and **why**.\n\nIt is harder than Section 1 because speakers **interrupt, change their minds, agree partly and disagree politely**.",
+      "body_bn": "সেকশন ৩: ছাত্র-শিক্ষকের আলোচনা; কে কী ভাবে ও কী সিদ্ধান্ত হলো।"
+    },
+    {
+      "id": "track-who-is-speaking",
+      "kind": "rule",
+      "title": "Track who is speaking",
+      "body_md": "Before the audio, note the **names and roles** printed in the instructions (*Maya, Tom, tutor*). While listening, write **a short note by each name**: *M: survey; T: teachers*. When speakers swap, move to the other name at once.\n\nMost wrong answers come from **giving one speaker's opinion to another**. Questions such as *Which student suggests...?* test this exactly.",
+      "body_bn": "প্রতিটি নামের পাশে সংক্ষিপ্ত নোট রাখুন।"
+    },
+    {
+      "id": "the-language-of-opinion-and-agreement",
+      "kind": "rule",
+      "title": "The language of opinion and agreement",
+      "body_md": "- **Proposing:** *I think we should..., Why don't we..., What about...?, Shall we...?*\n- **Agreeing:** *Exactly, That is a good idea, You may be right, That works, Fair enough.*\n- **Partly agreeing:** *That is a fair point, but..., I see what you mean, but...*\n- **Disagreeing politely:** *I am not sure, I am not convinced, The problem with that is..., I would rather...*\n- **Deciding:** *All right, let us go with..., In that case..., So we agreed to...*\n\nThe **decision** usually comes **after** a *but* or *in that case*.",
+      "body_bn": "fair point, but... এর পরে আসল মত বা সিদ্ধান্ত আসে।"
+    },
+    {
+      "id": "opinion-or-fact-and-what-is-decided",
+      "kind": "rule",
+      "title": "Opinion or fact, and what is decided",
+      "body_md": "Ask two questions all the time:\n\n1. **Is this an opinion or a fact?** (*I think* and *it seems* = opinion.)\n2. **Is it only a suggestion or the final decision?** (*Let us do it* and *we agreed* = decision.)\n\nA suggestion that is **not accepted** is a **distractor**, exactly as in Day 29.",
+      "body_bn": "প্রস্তাব ও সিদ্ধান্ত আলাদা করুন।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- Assigning **Tom's idea to Maya**.\n- Choosing the **first suggestion** instead of the final decision.\n- Missing **hedging**: *I suppose we could...* is weaker than *We must...*.\n- Stopping to think after a missed answer, so losing the next one.\n- Not using the **30 seconds** to read the questions and options.",
+      "body_bn": "প্রথম প্রস্তাব নয়; চূড়ান্ত সিদ্ধান্ত খুঁজুন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi listens to a group project",
+      "blocks": [
+        {
+          "id": "who-says-what",
+          "kind": "example",
+          "title": "Who says what",
+          "body_md": "Rafi writes *M* and *T* on his paper. Maya proposes a survey. Tom disagrees and proposes interviews. Maya says *that is a fair point, but...* and returns to the survey. Rafi writes *M: survey; T: interviews*."
+        },
+        {
+          "id": "the-decision",
+          "kind": "example",
+          "title": "The decision",
+          "body_md": "Tom finally says *all right, ten questions at most*. Rafi realises the **decision** is to do a **short survey**. Interviews were suggested but dropped."
+        },
+        {
+          "id": "his-trick",
+          "kind": "tip",
+          "title": "His trick",
+          "body_md": "Rafi underlines the word *but* in his notes. The idea after *but* is almost always the final one.",
+          "body_bn": "\"but\" এর পরের ভাবটিই প্রায় সবসময় চূড়ান্ত।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Mixing up speakers vs tracking them",
+      "blocks": [
+        {
+          "id": "mixing-up",
+          "kind": "mistake",
+          "title": "Mixing up",
+          "body_md": "The learner hears an idea and writes it for whoever spoke last. Two speakers with similar views get mixed up, and the answers are wrong."
+        },
+        {
+          "id": "tracking",
+          "kind": "rule",
+          "title": "Tracking",
+          "body_md": "The learner notes the name beside each idea, even in two words. When the question asks *Who...?*, the answer is on the page.",
+          "body_bn": "নাম লিখে রাখুন।"
+        },
+        {
+          "id": "practice",
+          "kind": "rule",
+          "title": "Practice",
+          "body_md": "Listen to a short conversation and write one note per speaker. Then check with the script, and notice where you swapped them."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Track who says what in a group discussion",
+      "Recognise agreement, partial agreement and disagreement",
+      "Find the final decision and ignore rejected suggestions"
+    ],
+    "warmup": {
+      "prompt": "You hear: \"That is a fair point, but teachers are very busy.\" Does the speaker agree?",
+      "options": [
+        "Fully",
+        "Partly",
+        "Not at all"
+      ],
+      "reveal": "Partly. *That is a fair point, but...* accepts something and then gives a different view. The important part comes after *but*."
+    },
+    "worked_example": {
+      "title": "Following one discussion",
+      "task": "Audio (Maya and Tom): Maya wants a survey; Tom prefers teacher interviews; Maya says teachers are busy and returns to the survey; Tom agrees on ten questions. What is decided?",
+      "model": "They will do a short survey of ten questions.",
+      "notes": [
+        "Maya proposes a survey (idea 1).",
+        "Tom proposes interviews (idea 2, rejected).",
+        "*That is a fair point, but...* leads back to the survey.",
+        "Tom's *All right, ten questions at most* confirms the decision."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "\"I am not convinced\" means the speaker:",
+        "hint": "Think: confident or doubtful?",
+        "answer": "doubts or disagrees"
+      },
+      {
+        "prompt": "\"What about Friday afternoon?\" is a:",
+        "hint": "Suggestion or decision?",
+        "answer": "suggestion"
+      },
+      {
+        "prompt": "\"In that case, let us go with the survey.\" is a:",
+        "hint": "Suggestion or decision?",
+        "answer": "decision"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "fair point",
+        "back": "A reasonable idea that you accept partly.",
+        "bn": "যুক্তিসঙ্গত কথা"
+      },
+      {
+        "front": "I am not convinced",
+        "back": "I do not believe it yet.",
+        "bn": "আমি এখনো নিশ্চিত নই"
+      },
+      {
+        "front": "I would rather",
+        "back": "I prefer.",
+        "bn": "আমি বরং চাই"
+      },
+      {
+        "front": "suggestion",
+        "back": "An idea offered for others to consider.",
+        "bn": "প্রস্তাব"
+      },
+      {
+        "front": "decision",
+        "back": "A choice that has been made.",
+        "bn": "সিদ্ধান্ত"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Role-play with yourself: be two students deciding how to present a project. Say one student's suggestion, the other's disagreement (\"I am not convinced...\"), a partial agreement (\"That is a fair point, but...\"), and the final decision.",
+      "prep_seconds": 0,
+      "target_seconds": 45,
+      "checklist": [
+        "You used a suggestion, a disagreement and a decision",
+        "You used \"fair point, but\" or \"I am not convinced\"",
+        "The decision came last"
+      ],
+      "model_answer": "Anna: I would prefer a poster. Ravi: I am not convinced, because a poster does not let us explain the results. Anna: That is a fair point, but a slide show takes longer. Ravi: In that case, let us do slides and print one page as a handout. Anna: All right.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Section 3: note each speaker by name; opinions are not decisions; the idea after \"but\" or \"in that case\" is usually final; rejected suggestions are distractors.",
+      "rule_bn": "সেকশন ৩: বক্তার নাম ধরে নোট; \"but\" এর পরের মত চূড়ান্ত; বাতিল প্রস্তাব ফাঁদ।"
+    },
+    "hook": "Tomorrow in Reading: Yes, No, Not Given, the opinion version of True, False, Not Given."
+  },
+  "question_groups": [
+    {
+      "id": "who-says-what",
+      "type": "mcq",
+      "skill_tag": "tracking speakers",
+      "variants": [
+        {
+          "stem": "Who wants to use a survey?",
+          "options": [
+            "Maya",
+            "Tom",
+            "Both",
+            "Neither"
+          ],
+          "answer": "Maya",
+          "explanation": "Maya proposes the survey; Tom suggests interviews.",
+          "audio_script": "Maya: I think we should survey students about their study habits. Tom: I am not sure. Surveys take ages to organise. Why not interview three teachers instead? Maya: That is a fair point, but teachers are very busy this month. Let us do the survey, but keep it short. Tom: All right, ten questions at most.",
+          "id": "a"
+        },
+        {
+          "stem": "Who prefers a slide presentation?",
+          "options": [
+            "Ravi",
+            "Anna",
+            "The tutor",
+            "Nobody"
+          ],
+          "answer": "Ravi",
+          "explanation": "Ravi says a slide presentation would be better.",
+          "audio_script": "Tutor: So, have you decided how to present your project? Anna: I would prefer a poster, because it is easy to prepare. Ravi: Honestly, I am not convinced. A poster does not let us explain the results. A slide presentation would be better. Anna: Hmm. You may be right, since we have a lot of graphs. Ravi: Exactly. We can print one page as a handout. Tutor: That sounds like a good plan.",
+          "id": "b"
+        },
+        {
+          "stem": "Who has a seminar on Thursday?",
+          "options": [
+            "Ken",
+            "Sara",
+            "Both",
+            "Neither"
+          ],
+          "answer": "Ken",
+          "explanation": "Ken has a seminar until five on Thursday.",
+          "audio_script": "Sara: Shall we meet on Thursday to write the report? Ken: I have a seminar until five on Thursday. Friday morning is better for me. Sara: Friday morning is no good for me; I have a lab. What about Friday afternoon? Ken: Yes, that works. Let us say two o'clock in the library. Sara: Perfect. I will book a room.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "final-decision",
+      "type": "mcq",
+      "skill_tag": "what is decided",
+      "variants": [
+        {
+          "stem": "What do Maya and Tom decide to do?",
+          "options": [
+            "A short survey",
+            "Interview teachers",
+            "Both",
+            "Nothing"
+          ],
+          "answer": "A short survey",
+          "explanation": "They agree on a survey of ten questions.",
+          "audio_script": "Maya: I think we should survey students about their study habits. Tom: I am not sure. Surveys take ages to organise. Why not interview three teachers instead? Maya: That is a fair point, but teachers are very busy this month. Let us do the survey, but keep it short. Tom: All right, ten questions at most.",
+          "id": "a"
+        },
+        {
+          "stem": "What do Anna and Ravi decide?",
+          "options": [
+            "Slides plus a printed handout",
+            "A poster only",
+            "A video",
+            "A written report"
+          ],
+          "answer": "Slides plus a printed handout",
+          "explanation": "Slides, with one printed page as a handout.",
+          "audio_script": "Tutor: So, have you decided how to present your project? Anna: I would prefer a poster, because it is easy to prepare. Ravi: Honestly, I am not convinced. A poster does not let us explain the results. A slide presentation would be better. Anna: Hmm. You may be right, since we have a lot of graphs. Ravi: Exactly. We can print one page as a handout. Tutor: That sounds like a good plan.",
+          "id": "b"
+        },
+        {
+          "stem": "When and where do Sara and Ken agree to meet?",
+          "options": [
+            "Friday at two in the library",
+            "Thursday afternoon",
+            "Friday morning",
+            "Saturday in the lab"
+          ],
+          "answer": "Friday at two in the library",
+          "explanation": "Thursday and Friday morning fail; Friday at two in the library works.",
+          "audio_script": "Sara: Shall we meet on Thursday to write the report? Ken: I have a seminar until five on Thursday. Friday morning is better for me. Sara: Friday morning is no good for me; I have a lab. What about Friday afternoon? Ken: Yes, that works. Let us say two o'clock in the library. Sara: Perfect. I will book a room.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "opinion-language",
+      "type": "mcq",
+      "skill_tag": "meaning of phrases",
+      "variants": [
+        {
+          "stem": "\"I am not convinced\" means:",
+          "options": [
+            "I do not believe it yet",
+            "I agree completely",
+            "I am confused about directions",
+            "I am finished"
+          ],
+          "answer": "I do not believe it yet",
+          "explanation": "Not convinced = doubtful.",
+          "id": "a"
+        },
+        {
+          "stem": "\"That is a fair point, but...\" means the speaker:",
+          "options": [
+            "partly agrees",
+            "fully agrees",
+            "completely disagrees",
+            "has no opinion"
+          ],
+          "answer": "partly agrees",
+          "explanation": "It accepts something, then gives another view.",
+          "id": "b"
+        },
+        {
+          "stem": "\"I would rather work in the library\" means:",
+          "options": [
+            "I prefer the library",
+            "I must work in the library",
+            "I dislike the library",
+            "I cannot work"
+          ],
+          "answer": "I prefer the library",
+          "explanation": "Would rather = prefer.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "suggestion-or-decision",
+      "type": "mcq",
+      "skill_tag": "suggestion vs decision",
+      "variants": [
+        {
+          "stem": "\"Why don't we meet on Friday?\" is a:",
+          "options": [
+            "suggestion",
+            "decision",
+            "disagreement",
+            "question about the past"
+          ],
+          "answer": "suggestion",
+          "explanation": "Why don't we = suggestion.",
+          "id": "a"
+        },
+        {
+          "stem": "\"All right, let us go with the survey.\" is a:",
+          "options": [
+            "decision",
+            "suggestion",
+            "question",
+            "rejection"
+          ],
+          "answer": "decision",
+          "explanation": "Let us go with = decision.",
+          "id": "b"
+        },
+        {
+          "stem": "Which phrase usually comes before the final idea?",
+          "options": [
+            "In that case",
+            "For example",
+            "By the way",
+            "Maybe"
+          ],
+          "answer": "In that case",
+          "explanation": "In that case introduces a conclusion.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fill-details",
+      "type": "fill",
+      "skill_tag": "listening: key details",
+      "variants": [
+        {
+          "stem": "Listen. How many questions will the survey have at most? (A NUMBER)",
+          "answer": "10",
+          "accepted": [
+            "ten"
+          ],
+          "explanation": "Ten questions at most.",
+          "audio_script": "Maya: I think we should survey students about their study habits. Tom: I am not sure. Surveys take ages to organise. Why not interview three teachers instead? Maya: That is a fair point, but teachers are very busy this month. Let us do the survey, but keep it short. Tom: All right, ten questions at most.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. They will print one page as a ____ (ONE WORD)",
+          "answer": "handout",
+          "explanation": "A handout.",
+          "audio_script": "Tutor: So, have you decided how to present your project? Anna: I would prefer a poster, because it is easy to prepare. Ravi: Honestly, I am not convinced. A poster does not let us explain the results. A slide presentation would be better. Anna: Hmm. You may be right, since we have a lot of graphs. Ravi: Exactly. We can print one page as a handout. Tutor: That sounds like a good plan.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Time of the meeting on Friday: ____ (a time)",
+          "answer": "2",
+          "accepted": [
+            "2.00",
+            "2 pm",
+            "two",
+            "two o'clock",
+            "14.00"
+          ],
+          "explanation": "Two o'clock.",
+          "audio_script": "Sara: Shall we meet on Thursday to write the report? Ken: I have a seminar until five on Thursday. Friday morning is better for me. Sara: Friday morning is no good for me; I have a lab. What about Friday afternoon? Ken: Yes, that works. Let us say two o'clock in the library. Sara: Perfect. I will book a room.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-36-42",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 36: a signpost that shows a new point is:",
+          "options": [
+            "turning now to",
+            "to sum up",
+            "for instance",
+            "in conclusion"
+          ],
+          "answer": "turning now to",
+          "explanation": "Turning now to = new point.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 29: in MCQ the answer is usually:",
+          "options": [
+            "the final decision",
+            "the first mention",
+            "all of them",
+            "none of them"
+          ],
+          "answer": "the final decision",
+          "explanation": "Final choice.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 15: after a correction, the answer is:",
+          "options": [
+            "the last version",
+            "the first",
+            "both",
+            "neither"
+          ],
+          "answer": "the last version",
+          "explanation": "The correction replaces the first.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

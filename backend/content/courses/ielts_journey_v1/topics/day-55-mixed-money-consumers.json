@@ -1,0 +1,421 @@
+{
+  "id": "day-55-mixed-money-consumers",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch08-building-an-argument",
+  "order": 6,
+  "day": 55,
+  "kind": "mixed",
+  "skill": "vocabulary",
+  "title": "Mixed day: Money, shopping and consumer society",
+  "title_bn": "মিক্সড ডে: টাকা, কেনাকাটা ও ভোক্তা সমাজ",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "why-this-topic-matters",
+      "kind": "rule",
+      "title": "Why this topic matters",
+      "body_md": "**Money, shopping and advertising** appear in Task 2 (*Does advertising make people buy things they do not need? Should the rich pay more tax?*), Task 1 (spending charts, as in Day 31), Speaking Part 1 (*Do you like shopping?*) and Part 3 (*Why do people spend more than they earn?*), and in Listening bank and shop calls. You handle money every day; today you learn the English.",
+      "body_bn": "টাকা ও কেনাকাটা সম্পর্কিত বিষয়।"
+    },
+    {
+      "id": "core-vocabulary-in-chunks",
+      "kind": "rule",
+      "title": "Core vocabulary in chunks",
+      "body_md": "- **income, savings, debt, a budget, the cost of living, disposable income**\n- **to afford, to be on a tight budget, to splash out, to save up for, to make ends meet, to run out of money**\n- **consumerism, materialistic, impulse buying, brand loyalty, a bargain, a luxury item, a necessity**\n- **advertising, to be influenced by, a marketing campaign, to target young people, peer pressure**\n- **interest rate, a late fee, to pay in instalments, a credit card, to open an account**",
+      "body_bn": "টাকা ও কেনাকাটার শব্দগুচ্ছ।"
+    },
+    {
+      "id": "using-the-topic-in-each-skill",
+      "kind": "rule",
+      "title": "Using the topic in each skill",
+      "body_md": "- **Listening**: documents, amounts, percentages, interest rates (practise numbers from Day 9).\n- **Reading**: warnings and claims; *consumer groups warn, retailers report*: separate **whose view** it is (Day 44).\n- **Writing**: cause and effect: *Advertising encourages impulse buying, which can lead to debt.*\n- **Speaking**: Part 1 habits (*I tend to buy online because...*), Part 3 society (*People nowadays are more materialistic than in the past.*).",
+      "body_bn": "প্রতিটি দক্ষতায় একই শব্দ কাজে লাগান।"
+    },
+    {
+      "id": "balanced-and-cautious-claims",
+      "kind": "rule",
+      "title": "Balanced and cautious claims",
+      "body_md": "Money topics often include **strong opinions**. Use **hedging** and **concession** to sound academic:\n\n- *Advertising **may** encourage people to spend more than they can afford.*\n- ***While** credit cards offer convenience, they can lead to debt.*\n- ***It could be argued that** consumerism harms the environment.*\n- ***Admittedly**, luxury goods give pleasure, **but** they are not necessities.*",
+      "body_bn": "সতর্ক ভাষা: may, could be argued।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- *I have to buy many things for my needs.* → *I have to buy many things I need.*\n- *The money is the root of problems.* → *Money is...* (Day 26)\n- *Prices have increased since last year* is correct; *Prices increased since last year* ✗.\n- *I am afraid to spend.* → *I am careful with money.*\n- *They are rich peoples.* → *They are rich people.*\n- *a luxury / luxuries*: *luxury goods*, not *luxury goodses*.",
+      "body_bn": "prices have increased since...; money-তে the নয়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi opens a savings account",
+      "blocks": [
+        {
+          "id": "listening",
+          "kind": "example",
+          "title": "Listening",
+          "body_md": "The bank officer says *two documents, five thousand taka minimum, four per cent interest.* Rafi writes **5,000** and **4** and checks the unit: *per cent* is already printed."
+        },
+        {
+          "id": "reading",
+          "kind": "example",
+          "title": "Reading",
+          "body_md": "Rafi reads about *Buy Now, Pay Later*. *Consumer groups warn...* is their view, not the writer's. A statement *Almost a third of users missed a payment* matches **TRUE**."
+        },
+        {
+          "id": "speaking",
+          "kind": "example",
+          "title": "Speaking",
+          "body_md": "In Part 3: *Some people tend to spend more than they earn, mainly because advertising makes them feel they need more. If people planned a budget, they would waste less.* A conditional and a modal in one answer.",
+          "body_bn": "মডাল ও কন্ডিশনাল একসাথে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Careless vs careful claims",
+      "blocks": [
+        {
+          "id": "careless",
+          "kind": "mistake",
+          "title": "Careless",
+          "body_md": "*Advertising always forces people to buy things. Everyone is addicted to shopping. Credit cards are evil.*"
+        },
+        {
+          "id": "careful",
+          "kind": "rule",
+          "title": "Careful",
+          "body_md": "*Advertising can encourage people to buy things they do not need, particularly when it targets young people. While credit cards offer convenience, they may lead to debt if used carelessly.*",
+          "body_bn": "সতর্ক ভাষা বেশি বিশ্বাসযোগ্য।"
+        },
+        {
+          "id": "target",
+          "kind": "rule",
+          "title": "Target",
+          "body_md": "Remove one absolute word (*always, everyone, never*) from your last essay and replace it with *often, many, rarely*."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use ten money and consumer chunks accurately",
+      "Catch numbers and conditions in a bank call, and handle a reading text with several voices",
+      "Use hedging and concession in Writing and Speaking"
+    ],
+    "warmup": {
+      "prompt": "Say a true sentence about your spending using \"tend to\" and \"afford\". For example: \"I tend to ... because I cannot afford ...\".",
+      "options": [],
+      "reveal": "For example: \"I tend to buy second-hand books because I cannot afford new ones.\" These are natural, high-frequency chunks."
+    },
+    "worked_example": {
+      "title": "A cautious claim",
+      "task": "Make this claim cautious and balanced: \"Advertising makes people buy useless things.\"",
+      "model": "Advertising may encourage some people to buy things they do not need, although many consumers are aware of this and make careful choices.",
+      "notes": [
+        "*may* and *some* soften the claim.",
+        "*although* adds the other side.",
+        "The sentence is still clear and gives a view."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Complete: \"He is on a tight ____ and cannot splash out.\"",
+        "hint": "A plan for spending.",
+        "answer": "budget"
+      },
+      {
+        "prompt": "Choose: \"Prices (have increased / increased) since last year.\"",
+        "hint": "Since + present perfect.",
+        "answer": "have increased"
+      },
+      {
+        "prompt": "Fix: \"They are rich peoples.\"",
+        "hint": "People is already plural.",
+        "answer": "They are rich people."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "disposable income",
+        "back": "Money left after taxes and basic costs.",
+        "bn": "ব্যয়যোগ্য আয়"
+      },
+      {
+        "front": "impulse buying",
+        "back": "Buying something suddenly without planning.",
+        "bn": "হঠাৎ করে কেনা"
+      },
+      {
+        "front": "to make ends meet",
+        "back": "To have just enough money for basic needs.",
+        "bn": "অনেক কষ্টে সংসার চালানো"
+      },
+      {
+        "front": "consumerism",
+        "back": "The idea that buying things is very important.",
+        "bn": "ভোগবাদ"
+      },
+      {
+        "front": "interest rate",
+        "back": "The percentage charged or paid on money.",
+        "bn": "সুদের হার"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Talk for about one minute: \"Do you think people today spend too much money on things they do not need? Why or why not?\" Use hedging (may, tend to), one conditional and at least two money chunks.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You used hedging language",
+        "You used a conditional",
+        "You used two money chunks",
+        "You gave a reason and an example"
+      ],
+      "model_answer": "I think many people tend to spend more than they need to, mainly because advertising makes everything look attractive. For example, my cousin bought a new phone just because his friends had one. If people planned a budget, they would waste less money. Admittedly, some things bring joy, but I think we should be careful about impulse buying.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Money theme: chunks (budget, savings, debt, disposable income, impulse buying, consumerism); cautious claims (may, tend to, while); prices have increased since...; money is uncountable.",
+      "rule_bn": "টাকা: chunk; সতর্ক দাবি; has increased since; money অগণনীয়।"
+    },
+    "hook": "Tomorrow is Checkpoint 8, the end of Part 4 (Ideas and argument): a bigger review of Days 43 to 55."
+  },
+  "question_groups": [
+    {
+      "id": "money-vocabulary",
+      "type": "mcq",
+      "skill_tag": "topic vocabulary",
+      "variants": [
+        {
+          "stem": "\"Disposable income\" is:",
+          "options": [
+            "money left after essential costs",
+            "a type of bank",
+            "a tax",
+            "a debt"
+          ],
+          "answer": "money left after essential costs",
+          "explanation": "What you can freely spend.",
+          "id": "a"
+        },
+        {
+          "stem": "\"To make ends meet\" means:",
+          "options": [
+            "to have just enough money for basic needs",
+            "to meet friends",
+            "to finish a task",
+            "to buy luxuries"
+          ],
+          "answer": "to have just enough money for basic needs",
+          "explanation": "Barely enough.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Impulse buying\" is:",
+          "options": [
+            "buying suddenly without planning",
+            "saving money",
+            "paying a loan",
+            "selling a house"
+          ],
+          "answer": "buying suddenly without planning",
+          "explanation": "Unplanned purchase.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "listen-bank",
+      "type": "fill",
+      "skill_tag": "listening: bank enquiry",
+      "variants": [
+        {
+          "stem": "Listen. Minimum opening deposit: ____ taka",
+          "answer": "5,000",
+          "accepted": [
+            "5000",
+            "five thousand"
+          ],
+          "explanation": "Five thousand taka.",
+          "passage": "Savings account enquiry",
+          "audio_script": "Thank you for calling the bank. To open a savings account you will need two documents: your national identity card and a recent utility bill. The minimum opening deposit is five thousand taka, and the account pays interest of four per cent a year. If you would like to apply online, the form takes about ten minutes.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Interest: ____ per cent a year",
+          "answer": "4",
+          "accepted": [
+            "four"
+          ],
+          "explanation": "Four per cent.",
+          "passage": "Savings account enquiry",
+          "audio_script": "Thank you for calling the bank. To open a savings account you will need two documents: your national identity card and a recent utility bill. The minimum opening deposit is five thousand taka, and the account pays interest of four per cent a year. If you would like to apply online, the form takes about ten minutes.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. The online form takes about ____ minutes",
+          "answer": "10",
+          "accepted": [
+            "ten"
+          ],
+          "explanation": "About ten minutes.",
+          "passage": "Savings account enquiry",
+          "audio_script": "Thank you for calling the bank. To open a savings account you will need two documents: your national identity card and a recent utility bill. The minimum opening deposit is five thousand taka, and the account pays interest of four per cent a year. If you would like to apply online, the form takes about ten minutes.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "read-buy-now-pay-later",
+      "type": "tfng",
+      "skill_tag": "reading: true / false / not given",
+      "variants": [
+        {
+          "stem": "Almost a third of the users surveyed had missed a payment.",
+          "answer": "TRUE",
+          "explanation": "\"almost a third said they had missed at least one payment\".",
+          "passage": "Buy Now, Pay Later\n\nA growing number of online shops now let customers split a purchase into several smaller payments, with no interest if each payment is made on time. The schemes are especially popular with people under thirty, who say that they make expensive items such as laptops easier to afford. Consumer groups, however, warn that the schemes make it too easy to spend money one does not have. In a survey of 1,500 users, almost a third said they had missed at least one payment, and many of them had been charged a late fee. Retailers, for their part, report that customers using the schemes spend about a quarter more on each order.",
+          "id": "a"
+        },
+        {
+          "stem": "The schemes are most popular with people over fifty.",
+          "answer": "FALSE",
+          "explanation": "They are especially popular with people under thirty.",
+          "passage": "Buy Now, Pay Later\n\nA growing number of online shops now let customers split a purchase into several smaller payments, with no interest if each payment is made on time. The schemes are especially popular with people under thirty, who say that they make expensive items such as laptops easier to afford. Consumer groups, however, warn that the schemes make it too easy to spend money one does not have. In a survey of 1,500 users, almost a third said they had missed at least one payment, and many of them had been charged a late fee. Retailers, for their part, report that customers using the schemes spend about a quarter more on each order.",
+          "id": "b"
+        },
+        {
+          "stem": "Consumer groups want the schemes to be banned.",
+          "answer": "NOT GIVEN",
+          "explanation": "They warn about the risks but do not ask for a ban.",
+          "passage": "Buy Now, Pay Later\n\nA growing number of online shops now let customers split a purchase into several smaller payments, with no interest if each payment is made on time. The schemes are especially popular with people under thirty, who say that they make expensive items such as laptops easier to afford. Consumer groups, however, warn that the schemes make it too easy to spend money one does not have. In a survey of 1,500 users, almost a third said they had missed at least one payment, and many of them had been charged a late fee. Retailers, for their part, report that customers using the schemes spend about a quarter more on each order.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "write-money-sentences",
+      "type": "fill",
+      "skill_tag": "writing: cautious and cause-effect",
+      "variants": [
+        {
+          "stem": "Advertising ____ encourage people to spend more than they can afford. (ONE WORD: possibility)",
+          "answer": "may",
+          "accepted": [
+            "can",
+            "might"
+          ],
+          "explanation": "may = hedging.",
+          "id": "a"
+        },
+        {
+          "stem": "Many young people are on a tight ____. (ONE WORD)",
+          "answer": "budget",
+          "explanation": "on a tight budget.",
+          "id": "b"
+        },
+        {
+          "stem": "Impulse buying can lead ____ debt. (ONE WORD)",
+          "answer": "to",
+          "explanation": "lead to.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "speak-money-answers",
+      "type": "mcq",
+      "skill_tag": "speaking: stronger money answers",
+      "variants": [
+        {
+          "stem": "Which Part 3 answer is strongest? \"Why do people get into debt?\"",
+          "options": [
+            "Mainly because advertising encourages impulse buying and credit makes it easy; if people planned a budget, they would borrow less.",
+            "Money.",
+            "Debt is bad.",
+            "People do not have."
+          ],
+          "answer": "Mainly because advertising encourages impulse buying and credit makes it easy; if people planned a budget, they would borrow less.",
+          "explanation": "Cause, conditional and modal.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is a good Part 1 answer? \"Do you like shopping?\"",
+          "options": [
+            "Not really, I tend to buy only what I need, though I enjoy browsing bookshops.",
+            "Shop.",
+            "Yes no.",
+            "I like."
+          ],
+          "answer": "Not really, I tend to buy only what I need, though I enjoy browsing bookshops.",
+          "explanation": "Answer, detail and contrast.",
+          "id": "b"
+        },
+        {
+          "stem": "Which phrase makes a claim cautious?",
+          "options": [
+            "tend to",
+            "always",
+            "everyone",
+            "never"
+          ],
+          "answer": "tend to",
+          "explanation": "Tend to is cautious.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-48-54",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 54: a natural way to link ideas is:",
+          "options": [
+            "inside sentences with although and which",
+            "starting every sentence with Moreover",
+            "no linking at all",
+            "only at the end"
+          ],
+          "answer": "inside sentences with although and which",
+          "explanation": "Natural cohesion.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 53: \"has changed\" is a:",
+          "options": [
+            "present perfect",
+            "past simple",
+            "future",
+            "conditional"
+          ],
+          "answer": "present perfect",
+          "explanation": "Present perfect.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 44: \"consumer groups warn\" shows:",
+          "options": [
+            "someone else's view",
+            "the writer's view",
+            "a fact",
+            "the conclusion"
+          ],
+          "answer": "someone else's view",
+          "explanation": "Reported view.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}
