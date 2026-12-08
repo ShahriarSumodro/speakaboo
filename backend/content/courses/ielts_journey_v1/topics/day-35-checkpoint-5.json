@@ -1,0 +1,610 @@
+{
+  "id": "day-35-checkpoint-5",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch05-saying-more",
+  "order": 7,
+  "day": 35,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 5: Chapter 5 review",
+  "title_bn": "চেকপয়েন্ট ৫: অধ্যায় ৫ রিভিউ",
+  "estimated_minutes": 35,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-a-mini-mock-for-days-29-to-34",
+      "kind": "rule",
+      "title": "Today: a mini mock for Days 29 to 34",
+      "body_md": "This checkpoint has **10 question groups** from Chapter 5: multiple-choice Listening and Reading, pie charts and tables, Part 2 stories, collocations, travel vocabulary, and test skills. **No new teaching.** Remember the rule: *a wrong answer tells you which day to open.*\n\nTarget **70% or more** on the first try.",
+      "body_bn": "নতুন কিছু শেখানো নেই। কী মনে আছে তা পরীক্ষা করুন।"
+    },
+    {
+      "id": "chapter-5-in-ten-lines",
+      "kind": "rule",
+      "title": "Chapter 5 in ten lines",
+      "body_md": "1. **Listening MCQ**: all options are mentioned; wait for the final decision; signal words: but, in the end, the main thing.\n2. **Reading MCQ**: question first; test each option; traps = opposite, not mentioned, extreme, partly right, true but off-topic.\n3. **Pies**: account for / make up; a share can rise even if the amount does not.\n4. **Tables**: select, group and calculate; do not copy every number.\n5. **Overview**: main features, no numbers.\n6. **Part 2 people and places**: keyword notes, one specific story, feelings, rounding off.\n7. **Collocations**: make a decision, do research, take part in, heavy traffic, a wide range of.\n8. **Prepositions** are collocations: depend on, responsible for, an increase in.\n9. **Travel vocabulary**: overtourism, itinerary, off the beaten track.\n10. **Caution words** in Reading: may, might, suggest.",
+      "body_bn": "অধ্যায় ৫-এর দশটি মূল সূত্র।"
+    },
+    {
+      "id": "what-comes-next",
+      "kind": "tip",
+      "title": "What comes next",
+      "body_md": "Chapter 6, **Structure and flow**, starts tomorrow: lectures in Listening, matching information in Reading, processes and maps in Task 1, what to do when you are stuck in Speaking, and complex sentences.",
+      "body_bn": "আগামীকাল থেকে অধ্যায় ৬।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's checkpoint routine",
+      "blocks": [
+        {
+          "id": "spaced-review",
+          "kind": "example",
+          "title": "Spaced review",
+          "body_md": "Rafi does the checkpoint in the morning and the wrong answers again in the evening, and again two days later. By the third time he recalls them without looking."
+        },
+        {
+          "id": "why-this-works",
+          "kind": "tip",
+          "title": "Why this works",
+          "body_md": "Spacing your practice over days is far more powerful than one long session.",
+          "body_bn": "ব্যবধান দিয়ে অনুশীলন ভালো কাজ করে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Cramming vs spacing",
+      "blocks": [
+        {
+          "id": "cramming",
+          "kind": "mistake",
+          "title": "Cramming",
+          "body_md": "Studying everything for four hours the night before: the memory fades within days."
+        },
+        {
+          "id": "spacing",
+          "kind": "rule",
+          "title": "Spacing",
+          "body_md": "A short review every few days keeps the memory strong, so the knowledge is still there on exam day.",
+          "body_bn": "একটু একটু করে বারবার।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Recall the main skills of Chapter 5",
+      "Decide which two days to revisit",
+      "Tell a short past story for Part 2"
+    ],
+    "warmup": {
+      "prompt": "From memory, list the three reasons a wrong reading option is wrong. How many can you name?",
+      "options": [],
+      "reveal": "Opposite, not mentioned, extreme words (always, never, all). Also partly right and true-but-off-topic."
+    },
+    "worked_example": {
+      "title": "How to review a wrong answer",
+      "task": "You chose a wrong option in a Listening MCQ. What is the best review?",
+      "model": "Replay the audio, find where each option was mentioned, write why the wrong option was a distractor, and add a notebook rule.",
+      "notes": [
+        "Finding the mention shows what you missed.",
+        "Naming the distractor type helps you avoid it.",
+        "The notebook keeps the rule for revision."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "The speaker says \"but in the end I chose the second.\" What is the answer?",
+        "hint": "What does \"in the end\" signal?",
+        "answer": "The second."
+      },
+      {
+        "prompt": "\"Spring visitors rose from 40 to 52 thousand.\" Rewrite using \"by\".",
+        "hint": "How much did it rise?",
+        "answer": "Spring visitors rose by 12 thousand."
+      },
+      {
+        "prompt": "Collocation: \"make / do research\".",
+        "hint": "Which verb?",
+        "answer": "do research"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "spaced review",
+        "back": "Reviewing the same material again after a gap.",
+        "bn": "ব্যবধান দিয়ে পুনরালোচনা"
+      },
+      {
+        "front": "cramming",
+        "back": "Studying a lot in a short time before a test.",
+        "bn": "শেষ মুহূর্তে মুখস্থ"
+      },
+      {
+        "front": "milestone",
+        "back": "An important point in a journey.",
+        "bn": "মাইলফলক"
+      },
+      {
+        "front": "revise",
+        "back": "To study again.",
+        "bn": "পুনরায় পড়া"
+      },
+      {
+        "front": "consistent",
+        "back": "Doing something regularly in the same way.",
+        "bn": "ধারাবাহিক"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part2",
+      "prompt": "Part 2 with one minute to prepare. Describe a place you visited that you liked. Say where it is, what it looks like, what you did there, and why you liked it. Speak for up to two minutes.",
+      "prep_seconds": 60,
+      "target_seconds": 110,
+      "checklist": [
+        "You made keyword notes first",
+        "You told one specific story",
+        "You used at least two travel or place phrases",
+        "You said why you liked it"
+      ],
+      "model_answer": "I would like to talk about Sylhet, in the north-east of Bangladesh. It is famous for its tea gardens, which are bright green and very peaceful. I remember once, when we were walking through the hills, it started to rain, so we sheltered in a small tea shop and talked for an hour. It was unforgettable, because it was my first trip with my whole family.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Chapter 5 summary: wait for the final choice in Listening MCQ; test every option in Reading MCQ; account for/make up in pies; select, group and calculate in tables; tell a specific story in Part 2; use collocations.",
+      "rule_bn": "অধ্যায় ৫: চূড়ান্ত সিদ্ধান্ত, প্রতিটি অপশন যাচাই, গ্রুপ ও যোগফল, নির্দিষ্ট গল্প, কলোকেশন।"
+    },
+    "hook": "Chapter 6, Structure and flow, begins on Day 36 with lectures and signposts in Listening Section 4."
+  },
+  "question_groups": [
+    {
+      "id": "mock-listen-mcq-a",
+      "type": "mcq",
+      "skill_tag": "listening: the real reason",
+      "variants": [
+        {
+          "stem": "Why did Nadia choose the smaller flat?",
+          "options": [
+            "It was closer to her work",
+            "It was cheaper",
+            "It had a balcony",
+            "It was newer"
+          ],
+          "answer": "It was closer to her work",
+          "explanation": "Cost was mentioned as a bonus; the key reason was the distance.",
+          "audio_script": "The bigger flat had a balcony and was newer, and the small one was slightly cheaper. But honestly, what decided it for me was that I can walk to my office in ten minutes from the small one.",
+          "id": "a"
+        },
+        {
+          "stem": "What is the speaker's main complaint about the course?",
+          "options": [
+            "The classes are too early",
+            "The teacher is boring",
+            "It is too expensive",
+            "The books are old"
+          ],
+          "answer": "The classes are too early",
+          "explanation": "The teacher, price and books are fine; the classes start at six.",
+          "audio_script": "The teacher is lively, the price is reasonable, and the books are quite new. My only real complaint is that the classes start at six in the morning, which is very hard for me.",
+          "id": "b"
+        },
+        {
+          "stem": "What will the speaker do on Friday?",
+          "options": [
+            "Visit her grandmother",
+            "Go to the cinema",
+            "Study at the library",
+            "Play football"
+          ],
+          "answer": "Visit her grandmother",
+          "explanation": "The cinema plan is cancelled; she will visit her grandmother.",
+          "audio_script": "I planned to go to the cinema on Friday, and I might study at the library in the afternoon, but my mother asked me to visit my grandmother, so that is what I will do.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-listen-mcq-b",
+      "type": "mcq",
+      "skill_tag": "listening: changed mind",
+      "variants": [
+        {
+          "stem": "Which day will the trip be?",
+          "options": [
+            "Saturday",
+            "Thursday",
+            "Friday",
+            "Sunday"
+          ],
+          "answer": "Saturday",
+          "explanation": "Thursday and Friday were rejected; Saturday was agreed.",
+          "audio_script": "We thought about Thursday, but the museum is closed. Friday is a holiday, so it will be too crowded. Let us go on Saturday.",
+          "id": "a"
+        },
+        {
+          "stem": "How will they travel?",
+          "options": [
+            "By train",
+            "By bus",
+            "By car",
+            "By boat"
+          ],
+          "answer": "By train",
+          "explanation": "The bus is slow and the car is expensive, so they take the train.",
+          "audio_script": "The bus takes too long, and hiring a car is too expensive, so we will take the train.",
+          "id": "b"
+        },
+        {
+          "stem": "What will they eat?",
+          "options": [
+            "Sandwiches",
+            "Pizza",
+            "Rice",
+            "Salad"
+          ],
+          "answer": "Sandwiches",
+          "explanation": "After discussion they choose sandwiches.",
+          "audio_script": "We could buy pizza, or cook rice, or bring salad, but sandwiches are easiest, so let us make sandwiches.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-read-mcq",
+      "type": "mcq",
+      "skill_tag": "reading: multiple choice",
+      "variants": [
+        {
+          "stem": "What do surveys suggest about e-books and paper books?",
+          "options": [
+            "Readers use them for different purposes",
+            "Everyone prefers e-books",
+            "Paper books have disappeared",
+            "E-books are cheaper"
+          ],
+          "answer": "Readers use them for different purposes",
+          "explanation": "Paragraph 1: readers use the two formats for different purposes.",
+          "passage": "Reading in the Digital Age\n\nWhen e-books became popular, many predicted that printed books would disappear. Instead, sales of paper books have stayed fairly steady in most countries, and some independent bookshops have even reopened. Surveys suggest that readers use the two formats for different purposes. People often choose e-books for travel, because a whole library fits in a bag, and for novels they read late at night. Paper is preferred for study, since readers say they remember pages better and can flip back to earlier chapters more easily.\n\nResearchers are cautious about these claims, however. One experiment found that students understood a text equally well on screen and on paper, but that those reading on screens tended to read faster and check their understanding less often.",
+          "id": "a"
+        },
+        {
+          "stem": "Why do people say they prefer paper for study?",
+          "options": [
+            "They remember pages better and can flip back easily",
+            "It is cheaper",
+            "It is lighter",
+            "It is newer"
+          ],
+          "answer": "They remember pages better and can flip back easily",
+          "explanation": "Paragraph 1.",
+          "passage": "Reading in the Digital Age\n\nWhen e-books became popular, many predicted that printed books would disappear. Instead, sales of paper books have stayed fairly steady in most countries, and some independent bookshops have even reopened. Surveys suggest that readers use the two formats for different purposes. People often choose e-books for travel, because a whole library fits in a bag, and for novels they read late at night. Paper is preferred for study, since readers say they remember pages better and can flip back to earlier chapters more easily.\n\nResearchers are cautious about these claims, however. One experiment found that students understood a text equally well on screen and on paper, but that those reading on screens tended to read faster and check their understanding less often.",
+          "id": "b"
+        },
+        {
+          "stem": "What did the experiment find?",
+          "options": [
+            "Understanding was equal, but screen readers checked less",
+            "Screens were always better",
+            "Paper readers were faster",
+            "Nobody understood the text"
+          ],
+          "answer": "Understanding was equal, but screen readers checked less",
+          "explanation": "Paragraph 2.",
+          "passage": "Reading in the Digital Age\n\nWhen e-books became popular, many predicted that printed books would disappear. Instead, sales of paper books have stayed fairly steady in most countries, and some independent bookshops have even reopened. Surveys suggest that readers use the two formats for different purposes. People often choose e-books for travel, because a whole library fits in a bag, and for novels they read late at night. Paper is preferred for study, since readers say they remember pages better and can flip back to earlier chapters more easily.\n\nResearchers are cautious about these claims, however. One experiment found that students understood a text equally well on screen and on paper, but that those reading on screens tended to read faster and check their understanding less often.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-read-traps",
+      "type": "mcq",
+      "skill_tag": "reading: naming the trap",
+      "variants": [
+        {
+          "stem": "Text: \"sales have stayed fairly steady.\" Option: \"Sales of paper books have fallen sharply.\" This is:",
+          "options": [
+            "opposite",
+            "correct",
+            "not mentioned",
+            "partly right"
+          ],
+          "answer": "opposite",
+          "explanation": "Steady is not falling sharply.",
+          "id": "a"
+        },
+        {
+          "stem": "Option: \"All readers prefer paper for study.\" This contains:",
+          "options": [
+            "an extreme word",
+            "a paraphrase",
+            "a number",
+            "a date"
+          ],
+          "answer": "an extreme word",
+          "explanation": "\"All\" is extreme.",
+          "id": "b"
+        },
+        {
+          "stem": "Option: \"E-books are heavier than paper books.\" The text does not say this. It is:",
+          "options": [
+            "not mentioned",
+            "opposite",
+            "correct",
+            "extreme"
+          ],
+          "answer": "not mentioned",
+          "explanation": "Weight is not discussed in that way.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-write-table",
+      "type": "mcq",
+      "skill_tag": "writing: describing a table",
+      "variants": [
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Winter visitors doubled between 2010 and 2020.",
+            "Autumn visitors rose.",
+            "Summer was the quietest season.",
+            "Spring visitors fell."
+          ],
+          "answer": "Winter visitors doubled between 2010 and 2020.",
+          "explanation": "15 to 30 is double.",
+          "passage": "Visitors to a national park (thousands)\nSpring: 2010 = 40 | 2020 = 52\nSummer: 2010 = 90 | 2020 = 95\nAutumn: 2010 = 55 | 2020 = 50\nWinter: 2010 = 15 | 2020 = 30",
+          "id": "a"
+        },
+        {
+          "stem": "Best overview?",
+          "options": [
+            "Overall, summer was the busiest season in both years, and winter saw the biggest proportional rise.",
+            "Summer was 90 thousand.",
+            "Parks are nice.",
+            "The table shows seasons."
+          ],
+          "answer": "Overall, summer was the busiest season in both years, and winter saw the biggest proportional rise.",
+          "explanation": "Main feature without numbers.",
+          "passage": "Visitors to a national park (thousands)\nSpring: 2010 = 40 | 2020 = 52\nSummer: 2010 = 90 | 2020 = 95\nAutumn: 2010 = 55 | 2020 = 50\nWinter: 2010 = 15 | 2020 = 30",
+          "id": "b"
+        },
+        {
+          "stem": "Calculation: visitors in 2020 (all seasons) = ____ thousand.",
+          "options": [
+            "227",
+            "200",
+            "190",
+            "250"
+          ],
+          "answer": "227",
+          "explanation": "52 + 95 + 50 + 30 = 227.",
+          "passage": "Visitors to a national park (thousands)\nSpring: 2010 = 40 | 2020 = 52\nSummer: 2010 = 90 | 2020 = 95\nAutumn: 2010 = 55 | 2020 = 50\nWinter: 2010 = 15 | 2020 = 30",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-write-pie",
+      "type": "mcq",
+      "skill_tag": "writing: proportions",
+      "variants": [
+        {
+          "stem": "\"Housing ____ 35% of spending.\"",
+          "options": [
+            "accounted for",
+            "rose",
+            "fell",
+            "peaked"
+          ],
+          "answer": "accounted for",
+          "explanation": "Accounted for = made up.",
+          "id": "a"
+        },
+        {
+          "stem": "A \"minority\" is:",
+          "options": [
+            "less than half",
+            "more than half",
+            "a quarter exactly",
+            "everything"
+          ],
+          "answer": "less than half",
+          "explanation": "Under 50%.",
+          "id": "b"
+        },
+        {
+          "stem": "The share of food fell from 30% to 20%. This is a fall of:",
+          "options": [
+            "10 percentage points",
+            "20 percentage points",
+            "30 percent of 20",
+            "50 points"
+          ],
+          "answer": "10 percentage points",
+          "explanation": "30 - 20 = 10.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-speak-part2",
+      "type": "mcq",
+      "skill_tag": "speaking: Part 2",
+      "variants": [
+        {
+          "stem": "How many minutes of speaking in Part 2?",
+          "options": [
+            "1 to 2",
+            "5",
+            "10",
+            "under 10 seconds"
+          ],
+          "answer": "1 to 2",
+          "explanation": "One to two minutes.",
+          "id": "a"
+        },
+        {
+          "stem": "Best notes in the one minute are:",
+          "options": [
+            "keywords in order",
+            "whole sentences",
+            "nothing",
+            "the cue card again"
+          ],
+          "answer": "keywords in order",
+          "explanation": "Keywords are quick.",
+          "id": "b"
+        },
+        {
+          "stem": "Which closes an answer naturally?",
+          "options": [
+            "So that is why it is special to me.",
+            "End.",
+            "That is the answer.",
+            "Finish now."
+          ],
+          "answer": "So that is why it is special to me.",
+          "explanation": "A rounding-off sentence.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-collocations",
+      "type": "mcq",
+      "skill_tag": "language: collocations",
+      "variants": [
+        {
+          "stem": "Which is natural?",
+          "options": [
+            "make a decision",
+            "do a decision",
+            "take a mistake",
+            "have a progress"
+          ],
+          "answer": "make a decision",
+          "explanation": "make a decision.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is natural?",
+          "options": [
+            "heavy traffic",
+            "strong traffic",
+            "big traffic",
+            "tall traffic"
+          ],
+          "answer": "heavy traffic",
+          "explanation": "Heavy traffic.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is natural?",
+          "options": [
+            "depend on",
+            "depend of",
+            "depend in",
+            "depend at"
+          ],
+          "answer": "depend on",
+          "explanation": "depend on.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-travel-vocab",
+      "type": "mcq",
+      "skill_tag": "vocabulary: travel",
+      "variants": [
+        {
+          "stem": "\"Cultural heritage\" means:",
+          "options": [
+            "traditions and buildings from the past",
+            "a type of holiday",
+            "a ticket",
+            "a language exam"
+          ],
+          "answer": "traditions and buildings from the past",
+          "explanation": "Heritage = inherited culture.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Overtourism\" is:",
+          "options": [
+            "too many tourists causing problems",
+            "cheap travel",
+            "a new hotel",
+            "a good season"
+          ],
+          "answer": "too many tourists causing problems",
+          "explanation": "Over- = too much.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Breathtaking\" describes:",
+          "options": [
+            "a very beautiful sight",
+            "a boring trip",
+            "a long delay",
+            "a high price"
+          ],
+          "answer": "a very beautiful sight",
+          "explanation": "Very impressive.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-test-skills",
+      "type": "mcq",
+      "skill_tag": "test skills",
+      "variants": [
+        {
+          "stem": "In Listening MCQ, the answer is usually the:",
+          "options": [
+            "final decision",
+            "first option mentioned",
+            "longest option",
+            "last letter"
+          ],
+          "answer": "final decision",
+          "explanation": "Wait for the final choice.",
+          "id": "a"
+        },
+        {
+          "stem": "A reading option with \"never\" is usually:",
+          "options": [
+            "wrong (extreme)",
+            "correct",
+            "a date",
+            "a heading"
+          ],
+          "answer": "wrong (extreme)",
+          "explanation": "Extreme words are often wrong.",
+          "id": "b"
+        },
+        {
+          "stem": "\"May\" in a passage means:",
+          "options": [
+            "possible, not certain",
+            "certain",
+            "impossible",
+            "a month"
+          ],
+          "answer": "possible, not certain",
+          "explanation": "May = possibility.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "id": "day-15-listening-form-table-completion",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch03-details-that-score",
+  "order": 1,
+  "day": 15,
+  "kind": "lesson",
+  "skill": "listening",
+  "title": "Listening: form and table completion (Section 1)",
+  "title_bn": "লিসেনিং: ফর্ম ও টেবিল পূরণ (সেকশন ১)",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "what-section-1-tests",
+      "kind": "rule",
+      "title": "What Section 1 tests",
+      "body_md": "Section 1 is a **conversation between two people** about an everyday need: booking a room, joining a gym, asking about a course. You answer **10 questions**, usually by completing a **form, notes or a table**.\n\nIt is the easiest section, so it is where you protect marks. Aim for **9 or 10 out of 10** here. The recording is played **once only**, so your work starts *before* the audio.",
+      "body_bn": "সেকশন ১ সবচেয়ে সহজ। এখানে ৯-১০ নম্বর তোলাই লক্ষ্য। অডিও একবারই বাজে।"
+    },
+    {
+      "id": "before-the-audio-predict-the-gap",
+      "kind": "rule",
+      "title": "Before the audio: predict the gap",
+      "body_md": "You get about 30 seconds to read the questions. Use them:\n\n1. Read the **instruction**: *NO MORE THAN TWO WORDS AND/OR A NUMBER* tells you the maximum.\n2. For each gap, decide the **type** of answer: a name, a number, a date, a price, a noun, a place.\n3. Read the words **before and after** the gap. *Membership fee: £ ____ per month* needs a number. *Preferred ____ class* needs a type of class.\n4. Underline the **key word** you will listen for (*fee*, *start date*, *address*).",
+      "body_bn": "শুনতে শুরু করার আগে প্রতিটি ফাঁকা জায়গার ধরন অনুমান করুন: নাম, সংখ্যা, তারিখ নাকি বস্তু।"
+    },
+    {
+      "id": "while-listening-follow-the-form-in-order",
+      "kind": "rule",
+      "title": "While listening: follow the form in order",
+      "body_md": "The answers come **in the same order** as the questions. If you hear the answer to question 5, stop looking at question 3.\n\n- Write what you hear **immediately**, even if rough; fix the spelling after.\n- Listen for the **signal words** that match your key word: *fee* → *it costs*, *it's*; *address* → *where do you live?*\n- Never leave a gap blank. A guess costs nothing.",
+      "body_bn": "উত্তর প্রশ্নের ক্রমেই আসে। হারিয়ে গেলে পরের প্রশ্নে চলে যান।"
+    },
+    {
+      "id": "the-correction-trap",
+      "kind": "mistake",
+      "title": "The correction trap",
+      "body_md": "Speakers often **change their mind**: *Thursday... no, sorry, I meant Friday.* The **first** thing you hear is usually the trap and the **last** is the answer.\n\nOnly write the answer after you are sure the speaker has finished the idea. Wait for the correction signals: *actually*, *sorry*, *I mean*, *no, wait*, *rather*, *let me check*.",
+      "body_bn": "প্রথম শোনা উত্তরটি প্রায়ই ফাঁদ। 'sorry, I mean...' এর পরেরটিই আসল উত্তর।"
+    },
+    {
+      "id": "after-the-audio-check-three-things",
+      "kind": "tip",
+      "title": "After the audio: check three things",
+      "body_md": "1. **Word limit.** *Two words and a number* means *swimming pool* is fine, but *the swimming pool area* is not.\n2. **Spelling and plurals.** One wrong letter is a wrong answer.\n3. **Copy exactly.** A number written as *1,500* must not become *150*. Check the unit (£, %, minutes) is already printed; do not write it twice.",
+      "body_bn": "শব্দসীমা, বানান ও বহুবচন, আর সংখ্যা ঠিকমতো লেখা হয়েছে কিনা মিলিয়ে নিন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania joins a gym by phone",
+      "blocks": [
+        {
+          "id": "the-questions-first",
+          "kind": "example",
+          "title": "The questions first",
+          "body_md": "Tania is helping her cousin join Blue Fit Gym. Before the call she looks at the form: *Name: ____, Type of membership: ____, Monthly fee: £ ____, Start date: ____.* She already knows she needs a name, a membership word, a number and a date. When the receptionist speaks, her ears are ready for exactly those four things."
+        },
+        {
+          "id": "the-change-of-mind",
+          "kind": "example",
+          "title": "The change of mind",
+          "body_md": "The receptionist says: *Our standard membership is thirty pounds... oh, sorry, that is the old price. It is now thirty-five.* Tania had written 30. She hears *sorry* and *now*, crosses it out and writes **35**. The old price was the trap."
+        },
+        {
+          "id": "the-check-at-the-end",
+          "kind": "tip",
+          "title": "The check at the end",
+          "body_md": "The form says *ONE WORD ONLY* for membership type. Tania wrote *student membership*. She crosses out *membership* because it is printed on the form already. Her answer is **student**. Two seconds of checking saved the mark.",
+          "body_bn": "ফর্মে ছাপা শব্দ আবার লিখবেন না।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Rushing vs preparing",
+      "blocks": [
+        {
+          "id": "rushing",
+          "kind": "mistake",
+          "title": "Rushing",
+          "body_md": "The audio starts and the learner has not read the questions. They hear a phone number but do not know it is needed, so the answer is gone. They write the first number they hear, *30*, and miss the correction to *35*. They write *the student membership*, which breaks the word limit."
+        },
+        {
+          "id": "preparing",
+          "kind": "rule",
+          "title": "Preparing",
+          "body_md": "The learner uses the 30 seconds, predicts four answer types, and underlines *fee* and *start*. They hear *thirty... sorry, thirty-five*, write **35**, write **student**, and check the limit. Same recording, three more marks.",
+          "body_bn": "প্রস্তুতি = বেশি নম্বর।"
+        },
+        {
+          "id": "the-habit-to-build",
+          "kind": "rule",
+          "title": "The habit to build",
+          "body_md": "Always do the same four steps: **read, predict, listen in order, check**. A routine means you do not have to think about the method during the test, so all your attention can go to the audio."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Predict the type of answer before the audio plays",
+      "Spot corrections and write the final answer",
+      "Keep to the word limit and spell answers correctly"
+    ],
+    "warmup": {
+      "prompt": "A form says \"Monthly fee: £ ____\". Before you hear anything, what kind of answer do you expect?",
+      "options": [
+        "A name",
+        "A number",
+        "A place"
+      ],
+      "reveal": "A number. The £ sign and the word *fee* tell you. Prediction is the habit that makes Section 1 easy."
+    },
+    "worked_example": {
+      "title": "One form, four gaps",
+      "task": "Form: Name ____ | Membership ____ (ONE WORD) | Fee £ ____ | Starts ____. Recording: \"I'd like to join. It's Sabrina Haque. Is it the student plan? Yes, student. That's thirty pounds? Sorry, no: twenty-five a month for students. And I can start on the first of March.\"",
+      "model": "Name: Sabrina Haque. Membership: student. Fee: £25. Starts: 1 March.",
+      "notes": [
+        "The name is given in full: copy it exactly.",
+        "*Student* is one word and fits the limit.",
+        "*Thirty... sorry, twenty-five* is a correction, so the answer is 25.",
+        "*The first of March* is written 1 March."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Gap: \"Phone: ____\". You hear: \"My number is oh seven, double three, four, eight.\" What do you write?",
+        "hint": "Oh = 0 and double three = 33.",
+        "answer": "07 33 48 (written as you hear: 073348)"
+      },
+      {
+        "prompt": "You hear: \"The class is on Tuesday... actually no, Wednesday at six.\" Which day do you write?",
+        "hint": "Which word signals the change?",
+        "answer": "Wednesday. \"Actually no\" cancels Tuesday."
+      },
+      {
+        "prompt": "Gap limit: ONE WORD. You wrote \"the library\". What should you change?",
+        "hint": "Count the words and cut what is not needed.",
+        "answer": "\"library\": the article \"the\" breaks the limit."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "predict",
+        "back": "Decide what kind of answer fits the gap before you listen.",
+        "bn": "আগে থেকে অনুমান"
+      },
+      {
+        "front": "word limit",
+        "back": "The maximum number of words (and numbers) allowed in an answer.",
+        "bn": "শব্দসীমা"
+      },
+      {
+        "front": "correction",
+        "back": "When a speaker changes the information. The new version is the answer.",
+        "bn": "সংশোধন"
+      },
+      {
+        "front": "membership",
+        "back": "Being a member of a club or gym. Spelling: m-e-m-b-e-r-s-h-i-p.",
+        "bn": "সদস্যপদ"
+      },
+      {
+        "front": "enquiry",
+        "back": "A question asking for information. Also spelled \"inquiry\".",
+        "bn": "অনুসন্ধান"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Role-play a phone call. You are joining a sports club. Say your name and spell your surname, say which sport you want, give a start day, and correct yourself once: say one day, then change it (\"Monday... sorry, I mean Tuesday\").",
+      "prep_seconds": 0,
+      "target_seconds": 40,
+      "checklist": [
+        "You spelled your surname letter by letter",
+        "You said the sport and a start day",
+        "You corrected yourself clearly with \"sorry, I mean\""
+      ],
+      "model_answer": "Hello, I would like to join the club. My name is Imran Chowdhury, that is C, H, O, W, D, H, U, R, Y. I want to play badminton. Can I start on Monday... sorry, I mean Tuesday? Thank you.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Section 1: read and predict each gap, answers come in order, the last version after a correction is the answer, then check word limit, spelling and plurals.",
+      "rule_bn": "সেকশন ১: ফাঁকা জায়গা অনুমান করুন; সংশোধনের পরেরটিই উত্তর; শেষে শব্দসীমা ও বানান মিলিয়ে নিন।"
+    },
+    "hook": "Tomorrow in Reading: sentence completion, where one wrong word costs the mark."
+  },
+  "question_groups": [
+    {
+      "id": "predict-the-answer",
+      "type": "mcq",
+      "skill_tag": "predicting the gap",
+      "variants": [
+        {
+          "stem": "Form line: \"Date of birth: ____\". What do you listen for?",
+          "options": [
+            "A date",
+            "A place name",
+            "A price",
+            "An adjective"
+          ],
+          "answer": "A date",
+          "explanation": "Date of birth is a date, so listen for day, month and year.",
+          "id": "a"
+        },
+        {
+          "stem": "Form line: \"Address: 14 ____ Road\". What kind of word is missing?",
+          "options": [
+            "A street name",
+            "A number",
+            "A verb",
+            "A date"
+          ],
+          "answer": "A street name",
+          "explanation": "The number is already given; the gap is the name of the road.",
+          "id": "b"
+        },
+        {
+          "stem": "Form line: \"Fee: £ ____ per month\". What is the best prediction?",
+          "options": [
+            "A number",
+            "A name",
+            "A day",
+            "A colour"
+          ],
+          "answer": "A number",
+          "explanation": "The £ sign and fee show that a number is missing.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "catch-the-number",
+      "type": "fill",
+      "skill_tag": "numbers and prices",
+      "variants": [
+        {
+          "stem": "Listen. Monthly fee: £ ____",
+          "answer": "35",
+          "accepted": [
+            "£35",
+            "35 pounds",
+            "thirty-five",
+            "thirty five"
+          ],
+          "explanation": "The old price was thirty; the new price after the correction is thirty-five.",
+          "audio_script": "So the standard membership is thirty pounds a month. Oh, sorry, that was last year. From January it is thirty-five.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Room number: ____",
+          "answer": "412",
+          "accepted": [
+            "four one two",
+            "four twelve"
+          ],
+          "explanation": "The speaker says four one two.",
+          "audio_script": "You are in room four one two on the fourth floor. Breakfast is served from seven o'clock.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Phone number: 0171 ____",
+          "answer": "553 884",
+          "accepted": [
+            "553884",
+            "0171 553 884"
+          ],
+          "explanation": "Double five = 55, so 553, then eight eight four.",
+          "audio_script": "My mobile is oh one seven one, double five three, eight eight four.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "spell-the-name",
+      "type": "fill",
+      "skill_tag": "spelling names",
+      "variants": [
+        {
+          "stem": "Listen. Family name: ____",
+          "answer": "Rahman",
+          "accepted": [
+            "rahman"
+          ],
+          "explanation": "Spelled R, A, H, M, A, N.",
+          "audio_script": "It's Anika Rahman. That's R, A, H, M, A, N.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Street: ____ Road",
+          "answer": "Sunnyside",
+          "accepted": [
+            "sunny side"
+          ],
+          "explanation": "S, U, double N, Y, S, I, D, E.",
+          "audio_script": "I live on Sunnyside Road. S, U, double N, Y, S, I, D, E.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Surname: ____",
+          "answer": "Hossain",
+          "accepted": [
+            "hosain"
+          ],
+          "explanation": "H, O, double S, A, I, N.",
+          "audio_script": "The surname is Hossain: H, O, double S, A, I, N.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "the-correction-trap",
+      "type": "fill",
+      "skill_tag": "self-correction",
+      "variants": [
+        {
+          "stem": "Listen. The class day is ____ (ONE WORD)",
+          "answer": "Friday",
+          "accepted": [
+            "friday"
+          ],
+          "explanation": "Thursday is corrected to Friday.",
+          "audio_script": "I booked you in for Thursday. No wait, the teacher is off on Thursday, so it's Friday at ten.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. The course lasts ____ weeks (A NUMBER)",
+          "answer": "8",
+          "accepted": [
+            "eight"
+          ],
+          "explanation": "Six weeks was the old plan; it is now eight.",
+          "audio_script": "The course was going to last six weeks, but we have extended it. It will now run for eight weeks.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Meeting point: the ____ (ONE WORD)",
+          "answer": "library",
+          "accepted": [
+            "Library"
+          ],
+          "explanation": "The cafe is closed, so the meeting point is the library.",
+          "audio_script": "Let's meet at the cafe. Oh, it's closed on Sundays. We will meet at the library instead.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "word-limit-check",
+      "type": "mcq",
+      "skill_tag": "obeying the word limit",
+      "variants": [
+        {
+          "stem": "Instruction: ONE WORD ONLY. The speaker says \"I prefer the evening classes.\" Best answer:",
+          "options": [
+            "evening",
+            "the evening classes",
+            "evening classes",
+            "I prefer evening"
+          ],
+          "answer": "evening",
+          "explanation": "Only one word is allowed: evening.",
+          "id": "a"
+        },
+        {
+          "stem": "Instruction: NO MORE THAN TWO WORDS. Which answer is correct?",
+          "options": [
+            "swimming pool",
+            "the swimming pool",
+            "a large swimming pool",
+            "indoor swimming pool"
+          ],
+          "answer": "swimming pool",
+          "explanation": "\"swimming pool\" is two words. The others are three or four.",
+          "id": "b"
+        },
+        {
+          "stem": "Instruction: ONE WORD AND/OR A NUMBER. Which answer is NOT allowed?",
+          "options": [
+            "room 12",
+            "12",
+            "twelve rooms",
+            "Room"
+          ],
+          "answer": "twelve rooms",
+          "explanation": "\"twelve rooms\" is two words with no number; it breaks the limit.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "table-completion",
+      "type": "fill",
+      "skill_tag": "table completion",
+      "variants": [
+        {
+          "stem": "Table: Class | Day | Time\nYoga | ____ | 6 pm\nListen and write the missing DAY (ONE WORD).",
+          "answer": "Wednesday",
+          "accepted": [
+            "wednesday"
+          ],
+          "explanation": "Yoga is on Wednesday; Monday is for swimming.",
+          "audio_script": "Swimming is on Monday evenings, and yoga is on Wednesday at six. Dance is on Friday.",
+          "id": "a"
+        },
+        {
+          "stem": "Table: Class | Day | Time\nDance | Friday | ____\nListen and write the missing TIME.",
+          "answer": "7.30",
+          "accepted": [
+            "7:30",
+            "730",
+            "half past seven",
+            "7.30 pm",
+            "19.30"
+          ],
+          "explanation": "Dance starts at half past seven.",
+          "audio_script": "Swimming is at six, yoga at six as well, but dance is a bit later, at half past seven on Friday.",
+          "id": "b"
+        },
+        {
+          "stem": "Table: Class | Teacher | Room\nBoxing | Mr Das | ____\nListen and write the ROOM NUMBER.",
+          "answer": "9",
+          "accepted": [
+            "nine",
+            "room 9",
+            "room nine"
+          ],
+          "explanation": "Boxing is in room nine.",
+          "audio_script": "Boxing is taught by Mr Das in room nine. Judo is next door in room ten.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-3-9",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 9: you hear \"thirTEEN\". Which number is it?",
+          "options": [
+            "13",
+            "30",
+            "3",
+            "31"
+          ],
+          "answer": "13",
+          "explanation": "-teen numbers are stressed at the end: thirTEEN = 13.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 3: which is the best paraphrase of \"a large number of students\"?",
+          "options": [
+            "many students",
+            "one student",
+            "no students",
+            "students large"
+          ],
+          "answer": "many students",
+          "explanation": "A paraphrase keeps the meaning with different words.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 9: the gap says \"two ____\" and you hear \"tickets\". Write:",
+          "options": [
+            "tickets",
+            "ticket",
+            "a ticket",
+            "ticketing"
+          ],
+          "answer": "tickets",
+          "explanation": "After two, the noun is plural.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

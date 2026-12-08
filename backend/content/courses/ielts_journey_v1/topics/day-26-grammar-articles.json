@@ -1,0 +1,455 @@
+{
+  "id": "day-26-grammar-articles",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch04-seeing-the-shape",
+  "order": 5,
+  "day": 26,
+  "kind": "lesson",
+  "skill": "grammar",
+  "title": "Grammar: articles (a, an, the, and no article)",
+  "title_bn": "ব্যাকরণ: আর্টিকেল (a, an, the ও কোনো আর্টিকেল নয়)",
+  "estimated_minutes": 35,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "why-articles-are-hard-for-bangla-speakers",
+      "kind": "rule",
+      "title": "Why articles are hard for Bangla speakers",
+      "body_md": "Bangla has no *a / an / the* in the same way, so it is easy to forget them or to add them where they are not needed. Articles are **very frequent**: a Task 2 essay contains 40 or more. Wrong or missing articles appear in almost every Band 6 script.\n\nThere are **three choices** for a noun: **a/an**, **the**, or **no article** (called the zero article).",
+      "body_bn": "বাংলায় a/an/the নেই, তাই ভুল হয়।"
+    },
+    {
+      "id": "a-an-one-not-known-yet",
+      "kind": "rule",
+      "title": "a / an: one, not known yet",
+      "body_md": "Use **a** or **an** with a **singular countable noun** that is **new or not specific**:\n\n- *She is **a** teacher.* (a job)\n- *I bought **a** laptop.* (first mention)\n- *There is **a** problem.*\n\n**a** before a **consonant sound**: *a book, a university* (it starts with /j/), *a European city*. **an** before a **vowel sound**: *an apple, an hour* (the h is silent), *an MBA*. The **sound** matters, not the spelling.",
+      "body_bn": "a/an নির্ভর করে শব্দের প্রথম ধ্বনির ওপর: an hour, a university।"
+    },
+    {
+      "id": "the-both-of-us-know-which-one",
+      "kind": "rule",
+      "title": "the: both of us know which one",
+      "body_md": "Use **the** when the listener knows **exactly which** thing:\n\n- **Second mention:** *I bought a laptop. **The** laptop is very fast.*\n- **Only one exists:** *the sun, the government, the internet, the environment*.\n- **Made specific:** *the book on the table, the university I study at*.\n- **Superlatives and ordinals:** *the best, the first, the largest city*.\n- **Some names:** *the Padma, the Himalayas, the United Kingdom, the USA*.",
+      "body_bn": "দ্বিতীয়বার উল্লেখ, অদ্বিতীয় বস্তু, সর্বোচ্চ রূপ ও নির্দিষ্ট করা: the।"
+    },
+    {
+      "id": "no-article-general-ideas-plural-and-uncountable",
+      "kind": "rule",
+      "title": "No article: general ideas, plural and uncountable",
+      "body_md": "For **general** statements about plural or uncountable nouns, use **no article**:\n\n- *Teachers need support.* (all teachers) not *The teachers need support.*\n- *Education is important.* not *The education is important.*\n- *People like music.*\n\nAlso no article in set phrases: **go to school / hospital / bed / work**, **at home**, **by bus**, **in prison**, and for **most countries, cities and languages**: *Bangladesh, Dhaka, English*.",
+      "body_bn": "সাধারণ কথায় বহুবচন ও অগণনীয় বিশেষ্যে কোনো আর্টিকেল নয়।"
+    },
+    {
+      "id": "the-five-commonest-errors",
+      "kind": "mistake",
+      "title": "The five commonest errors",
+      "body_md": "1. Missing **a** with a job: *She is teacher.* → *a teacher*.\n2. **the** with a general idea: *The life is hard.* → *Life is hard.*\n3. Missing **the** with a known thing: *I read book. Book was long.* → *a book. The book...*\n4. **a** with uncountables: *an advice, a news.* → *a piece of advice, some news*.\n5. **a / an** confusion: *a hour* → *an hour*.",
+      "body_bn": "পেশার আগে a; সাধারণ ধারণায় the নয়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania edits her cousin's message",
+      "blocks": [
+        {
+          "id": "the-first-draft",
+          "kind": "example",
+          "title": "The first draft",
+          "body_md": "Her cousin writes: *I have interview tomorrow. Interview is for job in bank. Bank is in Gulshan.* Tania reads it aloud and hears three gaps."
+        },
+        {
+          "id": "the-edit",
+          "kind": "example",
+          "title": "The edit",
+          "body_md": "*I have **an** interview tomorrow. **The** interview is for **a** job in **a** bank. **The** bank is in Gulshan.* First mention uses *a/an*, second mention uses *the*, and *an* is used because *interview* starts with a vowel sound."
+        },
+        {
+          "id": "her-test",
+          "kind": "tip",
+          "title": "Her test",
+          "body_md": "For each noun she asks: *Is it one thing, new to the reader? → a/an. Does the reader know which one? → the. Is it a general plural or uncountable idea? → nothing.*",
+          "body_bn": "তিনটি প্রশ্ন: নতুন? পরিচিত? সাধারণ?"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Missing, extra or right",
+      "blocks": [
+        {
+          "id": "missing-and-extra",
+          "kind": "mistake",
+          "title": "Missing and extra",
+          "body_md": "*The money is important for happy life. People need good education and the health care.* Extra *the* before *money*; missing *a* in *happy life*; extra *the* before *health care*."
+        },
+        {
+          "id": "correct",
+          "kind": "rule",
+          "title": "Correct",
+          "body_md": "*Money is important for **a** happy life. People need a good education and health care.* A general idea needs no article; *a happy life* is one countable idea; *a good education* uses *a* because it is described.",
+          "body_bn": "সাধারণ ধারণা = কোনো আর্টিকেল নয়।"
+        },
+        {
+          "id": "priority",
+          "kind": "rule",
+          "title": "Priority",
+          "body_md": "You will not make every article perfect at once. First fix: **jobs**, **second mention**, **general plurals**. These three cover most errors."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Choose a, an, the or no article using three questions",
+      "Say a/an correctly by sound",
+      "Avoid the commonest article errors in Writing and Speaking"
+    ],
+    "warmup": {
+      "prompt": "Say \"a hour\" and \"an hour\" aloud. Which one sounds right? What does this tell you about when we use \"an\"?",
+      "options": [
+        "a hour",
+        "an hour"
+      ],
+      "reveal": "\"an hour\". The h is silent, so the word begins with a vowel sound. The sound decides, not the spelling."
+    },
+    "worked_example": {
+      "title": "Fixing a paragraph",
+      "task": "Correct: \"She is engineer. She works in factory near city centre. Factory makes cars. She loves her job because the work is interesting.\"",
+      "model": "She is an engineer. She works in a factory near the city centre. The factory makes cars. She loves her job because the work is interesting.",
+      "notes": [
+        "*an engineer*: a job, vowel sound.",
+        "*a factory*: first mention.",
+        "*the city centre*: a known, specific place.",
+        "*The factory*: second mention.",
+        "*the work* is specific here, as it means her work."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Fill: \"I saw ____ accident yesterday. ____ accident was serious.\"",
+        "hint": "First mention, then second mention.",
+        "answer": "an ... The"
+      },
+      {
+        "prompt": "Fill: \"____ education is important.\" (a general idea)",
+        "hint": "General and uncountable.",
+        "answer": "No article. \"Education is important.\""
+      },
+      {
+        "prompt": "Choose: \"He goes to ____ school every day.\" (as a student)",
+        "hint": "Set phrase.",
+        "answer": "no article: go to school"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "article",
+        "back": "The words a, an and the.",
+        "bn": "আর্টিকেল"
+      },
+      {
+        "front": "first mention",
+        "back": "The first time you say something: use a/an.",
+        "bn": "প্রথম উল্লেখ"
+      },
+      {
+        "front": "second mention",
+        "back": "The next time: use the.",
+        "bn": "দ্বিতীয় উল্লেখ"
+      },
+      {
+        "front": "zero article",
+        "back": "No article before general plural or uncountable nouns.",
+        "bn": "কোনো আর্টিকেল নয়"
+      },
+      {
+        "front": "countable / uncountable",
+        "back": "Things you can count (book) vs not (information).",
+        "bn": "গণনীয়/অগণনীয়"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write five connected sentences about a place in your city (a park, a shop or a school). Mention it first, then refer to it again. Use \"a\", \"an\", \"the\" and at least one noun without an article.",
+      "min_words": 40,
+      "checklist": [
+        "First mention uses a or an",
+        "Second mention uses the",
+        "You included a general idea with no article",
+        "You checked a/an by sound"
+      ],
+      "model_answer": "There is a small park near my house. The park has an old fountain and many trees. Children play there in the evening, and people enjoy fresh air. The fountain is my favourite place.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Articles: a/an = one new thing (check the sound); the = known or unique; no article = general plurals and uncountables, and set phrases like go to school. Fix jobs, second mentions and general ideas first.",
+      "rule_bn": "আর্টিকেল: নতুন = a/an; পরিচিত = the; সাধারণ বহুবচন/অগণনীয় = কিছু নয়।"
+    },
+    "hook": "Tomorrow is a Mixed day on Cities and housing, using everything from the week."
+  },
+  "question_groups": [
+    {
+      "id": "a-or-an",
+      "type": "mcq",
+      "skill_tag": "a vs an",
+      "variants": [
+        {
+          "stem": "She waited for ____ hour.",
+          "options": [
+            "an",
+            "a",
+            "the",
+            "no article"
+          ],
+          "answer": "an",
+          "explanation": "hour starts with a vowel sound.",
+          "id": "a"
+        },
+        {
+          "stem": "He studies at ____ university.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "a",
+          "explanation": "university starts with /j/, a consonant sound.",
+          "id": "b"
+        },
+        {
+          "stem": "It was ____ honest mistake.",
+          "options": [
+            "an",
+            "a",
+            "the",
+            "no article"
+          ],
+          "answer": "an",
+          "explanation": "honest has a silent h.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "first-and-second-mention",
+      "type": "mcq",
+      "skill_tag": "a/an then the",
+      "variants": [
+        {
+          "stem": "I bought ____ phone. ____ phone was very expensive.",
+          "options": [
+            "a / The",
+            "the / A",
+            "a / A",
+            "the / The"
+          ],
+          "answer": "a / The",
+          "explanation": "First mention a, second mention the.",
+          "id": "a"
+        },
+        {
+          "stem": "There is ____ bank near my house. ____ bank opens at nine.",
+          "options": [
+            "a / The",
+            "the / The",
+            "a / A",
+            "no article / The"
+          ],
+          "answer": "a / The",
+          "explanation": "First mention a; second the.",
+          "id": "b"
+        },
+        {
+          "stem": "She wrote ____ essay. ____ essay was about pollution.",
+          "options": [
+            "an / The",
+            "a / The",
+            "the / The",
+            "an / An"
+          ],
+          "answer": "an / The",
+          "explanation": "essay starts with a vowel sound: an; then the.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "general-or-specific",
+      "type": "mcq",
+      "skill_tag": "the vs no article",
+      "variants": [
+        {
+          "stem": "____ children need love.",
+          "options": [
+            "no article",
+            "The",
+            "A",
+            "An"
+          ],
+          "answer": "no article",
+          "explanation": "General plural: no article.",
+          "id": "a"
+        },
+        {
+          "stem": "____ internet has changed education.",
+          "options": [
+            "The",
+            "no article",
+            "A",
+            "An"
+          ],
+          "answer": "The",
+          "explanation": "Only one internet: the.",
+          "id": "b"
+        },
+        {
+          "stem": "I love ____ music of the 1980s.",
+          "options": [
+            "the",
+            "a",
+            "an",
+            "no article"
+          ],
+          "answer": "the",
+          "explanation": "Specific music, \"of the 1980s\": the.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "set-phrases",
+      "type": "mcq",
+      "skill_tag": "phrases with no article",
+      "variants": [
+        {
+          "stem": "She goes to ____ school by bus.",
+          "options": [
+            "no article",
+            "the",
+            "a",
+            "an"
+          ],
+          "answer": "no article",
+          "explanation": "go to school as a student: no article.",
+          "id": "a"
+        },
+        {
+          "stem": "He is in ____ hospital after an accident.",
+          "options": [
+            "no article",
+            "the",
+            "a",
+            "an"
+          ],
+          "answer": "no article",
+          "explanation": "in hospital as a patient: no article.",
+          "id": "b"
+        },
+        {
+          "stem": "I usually travel to ____ work by train.",
+          "options": [
+            "no article",
+            "the",
+            "a",
+            "an"
+          ],
+          "answer": "no article",
+          "explanation": "go to work: no article.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "error-correction",
+      "type": "mcq",
+      "skill_tag": "choose the correct sentence",
+      "variants": [
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "She is a doctor and works in a hospital.",
+            "She is doctor and works in hospital.",
+            "She is the doctor and works in the hospital.",
+            "She is a doctor and works in hospital the."
+          ],
+          "answer": "She is a doctor and works in a hospital.",
+          "explanation": "Job: a doctor; a hospital for first mention.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "The government should invest in education.",
+            "Government should invest in the education.",
+            "A government should invest in an education.",
+            "The government should invest in the education."
+          ],
+          "answer": "The government should invest in education.",
+          "explanation": "the government (specific one); education is general.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "I need some advice about a job.",
+            "I need an advice about a job.",
+            "I need advices about a job.",
+            "I need a advice about the job."
+          ],
+          "answer": "I need some advice about a job.",
+          "explanation": "advice is uncountable: some advice.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-19-25",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 25: which words are stressed in a sentence?",
+          "options": [
+            "content words",
+            "every word equally",
+            "only the first word",
+            "articles"
+          ],
+          "answer": "content words",
+          "explanation": "Content words are stressed.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 24: \"as ... as\" is used to show:",
+          "options": [
+            "equality",
+            "contrast",
+            "time",
+            "result"
+          ],
+          "answer": "equality",
+          "explanation": "as high as = equal.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 19: \"Information ____ useful.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have been"
+          ],
+          "answer": "is",
+          "explanation": "Information is uncountable.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

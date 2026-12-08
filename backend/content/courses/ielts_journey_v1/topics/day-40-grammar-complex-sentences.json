@@ -1,0 +1,438 @@
+{
+  "id": "day-40-grammar-complex-sentences",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch06-structure-and-flow",
+  "order": 5,
+  "day": 40,
+  "kind": "lesson",
+  "skill": "grammar",
+  "title": "Grammar: complex sentences",
+  "title_bn": "ব্যাকরণ: জটিল বাক্য",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "why-complex-sentences-decide-your-grammar-band",
+      "kind": "rule",
+      "title": "Why complex sentences decide your Grammar band",
+      "body_md": "The **Grammatical Range and Accuracy** criterion asks for a **mix of simple and complex structures**, and at **Band 7** a **variety** of complex structures used with **good control**. Using only short simple sentences keeps you at Band 5 or 6, however accurate you are.\n\nThree kinds of sentences:\n\n- **Simple**: one clause. *Traffic is heavy.*\n- **Compound**: two clauses joined by **and, but, so, or**. *Traffic is heavy, so many people use the metro.*\n- **Complex**: a main clause plus a **dependent clause**. *Although traffic is heavy, many people still drive.*",
+      "body_bn": "সরল, যৌগিক ও জটিল বাক্য মিশিয়ে লিখলে Grammar স্কোর বাড়ে।"
+    },
+    {
+      "id": "dependent-clauses-with-conjunctions",
+      "kind": "rule",
+      "title": "Dependent clauses with conjunctions",
+      "body_md": "| Meaning | Conjunctions |\n|---|---|\n| contrast | although, even though, while, whereas |\n| reason | because, since, as |\n| time | when, while, before, after, until, once |\n| condition | if, unless, as long as |\n| purpose | so that, in order to |\n\n*Although the city is crowded, it offers many jobs.* / *The city offers many jobs although it is crowded.*\n\n**Never** use two conjunctions together: *Although it is expensive, but many people buy it.* ✗ → *Although it is expensive, many people buy it.* ✓",
+      "body_bn": "although এবং but একসাথে নয়।"
+    },
+    {
+      "id": "relative-clauses",
+      "kind": "rule",
+      "title": "Relative clauses",
+      "body_md": "A relative clause adds information about a noun:\n\n- **who** (people): *Students **who** study regularly pass.*\n- **which / that** (things): *The report **which** was published last year...*\n- **whose** (possession): *A country **whose** economy is growing...*\n- **where** (places): *The city **where** I live...*\n\n**Non-defining** clauses add extra information and take **commas** (with **which**, not **that**): *Dhaka, **which** is the capital, is crowded.*\n\nYou can shorten many relative clauses with a **participle**: *Students **studying** abroad...*",
+      "body_bn": "who (মানুষ), which/that (বস্তু), whose, where।"
+    },
+    {
+      "id": "other-band-7-structures",
+      "kind": "rule",
+      "title": "Other Band 7 structures",
+      "body_md": "- **Participle clauses**: *Having finished the exam, she felt relieved.* / *Built in 1950, the bridge is old.*\n- **Noun clauses**: *It is clear **that** pollution is a problem.* / *What worries me is the cost.*\n- **Passive**: *Many jobs have been created.*\n- **Conditional**: *If governments invested more, traffic would fall.*\n\nUse them **where they fit**, not to show off. A natural complex sentence is better than a forced one.",
+      "body_bn": "প্রয়োজন অনুযায়ী ব্যবহার করুন।"
+    },
+    {
+      "id": "errors-with-complex-sentences",
+      "kind": "mistake",
+      "title": "Errors with complex sentences",
+      "body_md": "- **Fragment**: *Although the city is crowded.* (no main clause) → add one.\n- **Comma splice**: *Traffic is heavy, many people use the metro.* → *Traffic is heavy, so...* or a full stop or *and*.\n- **Run-on sentence** with no punctuation.\n- **Wrong relative pronoun**: *the man which...* → *who*.\n- **Subject missing** in the second clause: *Because is expensive,...*",
+      "body_bn": "অসম্পূর্ণ বাক্য ও কমা-স্প্লাইস এড়ান।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania upgrades a paragraph",
+      "blocks": [
+        {
+          "id": "before",
+          "kind": "example",
+          "title": "Before",
+          "body_md": "Tania writes: *Dhaka is crowded. It has many jobs. People move there. Rents are high. Many people live in small flats.* Five short sentences, all correct but flat."
+        },
+        {
+          "id": "after",
+          "kind": "example",
+          "title": "After",
+          "body_md": "*Although Dhaka is crowded, it offers many jobs, which is why people move there, even though rents are high and many live in small flats.* One complex sentence uses contrast (*although*), a relative clause (*which*) and another contrast (*even though*)."
+        },
+        {
+          "id": "her-rule",
+          "kind": "tip",
+          "title": "Her rule",
+          "body_md": "Combine only ideas that belong together, and check that the sentence still has **one main clause** and is easy to read aloud.",
+          "body_bn": "সম্পর্কিত ভাবই জোড়া দিন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Simple chain vs variety",
+      "blocks": [
+        {
+          "id": "chain",
+          "kind": "mistake",
+          "title": "Chain",
+          "body_md": "*The town is small. It has a market. The market is famous. Tourists visit it.* Four short sentences, similar in length and shape."
+        },
+        {
+          "id": "variety",
+          "kind": "rule",
+          "title": "Variety",
+          "body_md": "*The town, which is small, has a famous market that attracts many tourists.* One sentence uses a non-defining and a defining relative clause.",
+          "body_bn": "দুটি ধরনের relative clause ব্যবহার করুন।"
+        },
+        {
+          "id": "balance",
+          "kind": "rule",
+          "title": "Balance",
+          "body_md": "Do not write only long sentences. A short simple sentence after a long one adds emphasis: *Traffic is the main problem.*"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Join ideas with because, although, while, if and which",
+      "Use who, which, whose and where correctly",
+      "Avoid fragments, comma splices and double conjunctions"
+    ],
+    "warmup": {
+      "prompt": "Join with \"although\": \"The exam was difficult. I passed.\" Say the new sentence aloud.",
+      "options": [],
+      "reveal": "\"Although the exam was difficult, I passed.\" or \"I passed although the exam was difficult.\" Never add *but*."
+    },
+    "worked_example": {
+      "title": "Combining four ideas",
+      "task": "Combine: \"Dhaka is crowded. Dhaka offers many jobs. People move to Dhaka. Rents are high.\" into two sentences.",
+      "model": "Although Dhaka is crowded, it offers many jobs, which is why people move there. Rents are high, however, so many families live in small flats.",
+      "notes": [
+        "*Although* gives contrast in the first clause.",
+        "*which is why* is a non-defining relative clause that links result.",
+        "*however* and *so* add a contrast and a result in the second sentence."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Choose: \"The woman (who / which) lives next door is a doctor.\"",
+        "hint": "People or things?",
+        "answer": "who"
+      },
+      {
+        "prompt": "Fix: \"Although it was raining, but we went out.\"",
+        "hint": "One conjunction is enough.",
+        "answer": "Although it was raining, we went out."
+      },
+      {
+        "prompt": "Fix the fragment: \"Because the exam was difficult.\"",
+        "hint": "Add a main clause.",
+        "answer": "Because the exam was difficult, many students failed."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "clause",
+        "back": "A group of words with a subject and a verb.",
+        "bn": "বাক্যাংশ (ক্লজ)"
+      },
+      {
+        "front": "dependent clause",
+        "back": "A clause that cannot stand alone.",
+        "bn": "নির্ভরশীল ক্লজ"
+      },
+      {
+        "front": "relative pronoun",
+        "back": "who, which, that, whose, where.",
+        "bn": "সম্বন্ধবাচক সর্বনাম"
+      },
+      {
+        "front": "comma splice",
+        "back": "Two full sentences wrongly joined with a comma.",
+        "bn": "কমা-ভুল সংযুক্তি"
+      },
+      {
+        "front": "fragment",
+        "back": "An incomplete sentence.",
+        "bn": "অসম্পূর্ণ বাক্য"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Combine these ideas into two good complex sentences. \"Many students live far from university. They travel for two hours. They are tired. They study less.\" Use at least one \"although/because\", one relative clause (who/which), and correct punctuation.",
+      "min_words": 30,
+      "checklist": [
+        "You wrote exactly two sentences",
+        "You used a conjunction like although or because",
+        "You used who or which",
+        "There are no fragments or comma splices"
+      ],
+      "model_answer": "Many students who live far from university travel for two hours, so they are tired. Because they are tired, they often study less, although many try hard.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Complex sentences: main clause plus dependent clause (although, because, while, if); relative clauses (who, which, whose, where); never although + but; avoid fragments and comma splices.",
+      "rule_bn": "জটিল বাক্য: although, because, who, which; although + but নয়; অসম্পূর্ণ বাক্য এড়ান।"
+    },
+    "hook": "Tomorrow is a Mixed day on Media and communication."
+  },
+  "question_groups": [
+    {
+      "id": "choose-conjunction",
+      "type": "mcq",
+      "skill_tag": "conjunctions",
+      "variants": [
+        {
+          "stem": "____ the city is crowded, it offers many jobs.",
+          "options": [
+            "Although",
+            "Because",
+            "So",
+            "Unless"
+          ],
+          "answer": "Although",
+          "explanation": "Contrast: although.",
+          "id": "a"
+        },
+        {
+          "stem": "People move to cities ____ they can find work.",
+          "options": [
+            "because",
+            "although",
+            "whereas",
+            "unless"
+          ],
+          "answer": "because",
+          "explanation": "Reason: because.",
+          "id": "b"
+        },
+        {
+          "stem": "You will pass ____ you study regularly.",
+          "options": [
+            "if",
+            "although",
+            "while",
+            "however"
+          ],
+          "answer": "if",
+          "explanation": "Condition: if.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "relative-pronouns",
+      "type": "fill",
+      "skill_tag": "who, which, whose, where",
+      "variants": [
+        {
+          "stem": "The teacher ____ taught me English was very patient. (ONE WORD)",
+          "answer": "who",
+          "accepted": [
+            "that"
+          ],
+          "explanation": "Person: who.",
+          "id": "a"
+        },
+        {
+          "stem": "The report, ____ was published last year, is very detailed. (ONE WORD)",
+          "answer": "which",
+          "explanation": "Non-defining clause for a thing: which.",
+          "id": "b"
+        },
+        {
+          "stem": "The city ____ I grew up is very crowded. (ONE WORD)",
+          "answer": "where",
+          "accepted": [
+            "in which"
+          ],
+          "explanation": "Place: where.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fix-the-error",
+      "type": "mcq",
+      "skill_tag": "fragments, splices, double conjunctions",
+      "variants": [
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "Although it was raining, we went out.",
+            "Although it was raining, but we went out.",
+            "Although it was raining. We went out.",
+            "Although it was raining we but went out."
+          ],
+          "answer": "Although it was raining, we went out.",
+          "explanation": "One conjunction; two clauses.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "Traffic is heavy, so many people use the metro.",
+            "Traffic is heavy, many people use the metro.",
+            "Traffic is heavy so, many people use the metro.",
+            "Traffic heavy so people metro."
+          ],
+          "answer": "Traffic is heavy, so many people use the metro.",
+          "explanation": "Comma plus so is correct; two sentences with only a comma is a comma splice.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is NOT a complete sentence?",
+          "options": [
+            "Because the exam was difficult.",
+            "The exam was difficult.",
+            "Many students failed.",
+            "Because it was difficult, many failed."
+          ],
+          "answer": "Because the exam was difficult.",
+          "explanation": "It is a dependent clause with no main clause.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "combine-sentences",
+      "type": "mcq",
+      "skill_tag": "choosing the best combination",
+      "variants": [
+        {
+          "stem": "Combine: \"The man is my uncle. He lives in London.\"",
+          "options": [
+            "The man who lives in London is my uncle.",
+            "The man which lives in London is my uncle.",
+            "The man lives, is my uncle in London.",
+            "The man whose lives in London is my uncle."
+          ],
+          "answer": "The man who lives in London is my uncle.",
+          "explanation": "who for people.",
+          "id": "a"
+        },
+        {
+          "stem": "Combine: \"It was cheap. We bought it.\"",
+          "options": [
+            "Because it was cheap, we bought it.",
+            "Because it was cheap, so we bought it.",
+            "Because it was cheap but we bought it.",
+            "It was cheap because so we bought it."
+          ],
+          "answer": "Because it was cheap, we bought it.",
+          "explanation": "Because without so.",
+          "id": "b"
+        },
+        {
+          "stem": "Combine: \"He studies hard. He wants to win a scholarship.\"",
+          "options": [
+            "He studies hard so that he can win a scholarship.",
+            "He studies hard so that to win a scholarship.",
+            "He studies hard although win a scholarship.",
+            "He studies hard while win a scholarship."
+          ],
+          "answer": "He studies hard so that he can win a scholarship.",
+          "explanation": "so that + clause for purpose.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "non-defining-commas",
+      "type": "mcq",
+      "skill_tag": "commas with which",
+      "variants": [
+        {
+          "stem": "Which punctuation is correct?",
+          "options": [
+            "Dhaka, which is the capital, is crowded.",
+            "Dhaka which is the capital is crowded.",
+            "Dhaka, that is the capital, is crowded.",
+            "Dhaka which, is the capital, is crowded."
+          ],
+          "answer": "Dhaka, which is the capital, is crowded.",
+          "explanation": "Non-defining clauses take commas and which.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "The book that I borrowed was long.",
+            "The book, that I borrowed, was long.",
+            "The book who I borrowed was long.",
+            "The book whose I borrowed was long."
+          ],
+          "answer": "The book that I borrowed was long.",
+          "explanation": "Defining: that/no commas.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct?",
+          "options": [
+            "My sister, who lives in Dubai, is a nurse.",
+            "My sister who, lives in Dubai is a nurse.",
+            "My sister, which lives in Dubai, is a nurse.",
+            "My sister lives, who in Dubai, is a nurse."
+          ],
+          "answer": "My sister, who lives in Dubai, is a nurse.",
+          "explanation": "who for a person, with commas.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-33-39",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 39: when stuck, you can:",
+          "options": [
+            "paraphrase the missing word",
+            "stay silent",
+            "stop speaking",
+            "end the test"
+          ],
+          "answer": "paraphrase the missing word",
+          "explanation": "Describe the word.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 38: \"The pulp is pressed\" is:",
+          "options": [
+            "present simple passive",
+            "past simple active",
+            "future",
+            "present perfect"
+          ],
+          "answer": "present simple passive",
+          "explanation": "is + past participle.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 26: \"I met ____ engineer.\"",
+          "options": [
+            "an",
+            "a",
+            "the",
+            "no article"
+          ],
+          "answer": "an",
+          "explanation": "engineer begins with a vowel sound.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

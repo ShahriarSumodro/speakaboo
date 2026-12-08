@@ -1,0 +1,600 @@
+{
+  "id": "day-28-checkpoint-4",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch04-seeing-the-shape",
+  "order": 7,
+  "day": 28,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 4: Part 2 (Accuracy) complete",
+  "title_bn": "চেকপয়েন্ট ৪: পার্ট ২ (নির্ভুলতা) সম্পন্ন",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-a-mini-mock-for-the-end-of-part-2",
+      "kind": "rule",
+      "title": "Today: a mini mock for the end of Part 2",
+      "body_md": "You have finished **Part 2: Accuracy** (Days 15 to 28). This checkpoint is a **mini mock** with **10 question groups** from Days 22 to 27, plus a short reminder of Chapter 3, and a **Part 2 speaking answer** at the end, marked against the real descriptors.\n\nTarget: **70% or more**. A wrong answer is a signal about which day to revisit, not a failure.",
+      "body_bn": "পার্ট ২ শেষ। এটি একটি ছোট মক।"
+    },
+    {
+      "id": "part-2-accuracy-in-twelve-lines",
+      "kind": "rule",
+      "title": "Part 2 (Accuracy) in twelve lines",
+      "body_md": "1. **Form and table completion**: predict, follow in order, correction trap, word limit.\n2. **Sentence completion**: word type, keywords, copy exactly.\n3. **Task 1 change**: rise/fall/fluctuate, from-to/by/at, overview without numbers.\n4. **Part 1**: answer, reason, example, extra.\n5. **Agreement**: real subject; the number of / a number of.\n6. **Maps**: orient first; opposite = across; left/right from the walker.\n7. **Matching headings**: main idea, not keyword; skim first and last sentences.\n8. **Comparisons**: than, as...as, whereas, fractions, grouping.\n9. **Pronunciation**: word stress, content words, chunks, intonation.\n10. **Articles**: a/an new, the known, none for general ideas.\n11. **Topic vocabulary**: health, cities and housing in chunks.\n12. **Reading caution**: may/might are not proof.",
+      "body_bn": "পার্ট ২-এর বারোটি মূল সূত্র।"
+    },
+    {
+      "id": "what-comes-next",
+      "kind": "tip",
+      "title": "What comes next",
+      "body_md": "Part 3, **Range**, begins on Day 29. Until now you learned to be accurate. Now you learn to say and write **more varied** things: multiple-choice traps, pie charts and tables, people and places in Part 2, collocations and complex sentences.",
+      "body_bn": "পার্ট ৩: Range, ২৯ নম্বর দিন থেকে।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania marks her own progress",
+      "blocks": [
+        {
+          "id": "the-scores",
+          "kind": "example",
+          "title": "The scores",
+          "body_md": "Tania keeps a table: Listening, Reading, Writing, Speaking, Language. After the mini mock she colours the strong areas green and the shaky ones orange. Maps and matching headings are orange, so she will revise those two days first."
+        },
+        {
+          "id": "why-track",
+          "kind": "tip",
+          "title": "Why track",
+          "body_md": "Writing down results turns a feeling (\"I am bad at Reading\") into a plan (\"I will redo Day 23\").",
+          "body_bn": "ফলাফল লিখলে পরিকল্পনা তৈরি হয়।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Guessing your level vs measuring it",
+      "blocks": [
+        {
+          "id": "guessing",
+          "kind": "mistake",
+          "title": "Guessing",
+          "body_md": "Saying \"I think I am fine\" without evidence. Many learners are surprised in the real exam."
+        },
+        {
+          "id": "measuring",
+          "kind": "rule",
+          "title": "Measuring",
+          "body_md": "Answer the same kinds of questions on different days and compare the results. Evidence shows you where to spend your time.",
+          "body_bn": "প্রমাণ দেখে সময় ভাগ করুন।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Show what you remember from Part 2",
+      "Choose which two days to revisit",
+      "Speak for a minute in Part 2 style about a place"
+    ],
+    "warmup": {
+      "prompt": "Without notes, list four things that every good Section 2 map answer needs. How many can you recall?",
+      "options": [],
+      "reveal": "Orient first (entrance and compass), follow the route in order, know the difference between opposite and next to, and use left/right from the walker."
+    },
+    "worked_example": {
+      "title": "Using a checkpoint wisely",
+      "task": "You got 6 of 10 groups right. What should you do next?",
+      "model": "Mark the four wrong groups, open the matching day for each, redo its guided steps, and write one notebook rule. Then retry the group on a different day.",
+      "notes": [
+        "A wrong group points to one day in the course.",
+        "Guided steps rebuild the skill with help.",
+        "A notebook rule helps memory.",
+        "Retrying later uses spaced repetition."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "You hear \"the second door on the left, opposite the gym\". Where is the room?",
+        "hint": "Left side, second; the gym is across.",
+        "answer": "On the left, the second door."
+      },
+      {
+        "prompt": "Choose: \"The number of students ____ rising.\"",
+        "hint": "Singular.",
+        "answer": "is"
+      },
+      {
+        "prompt": "Rewrite with an article: \"She is engineer in bank.\"",
+        "hint": "A job and a first-mention bank.",
+        "answer": "She is an engineer in a bank."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "mini mock",
+        "back": "A short practice test that copies the real exam.",
+        "bn": "ছোট মক টেস্ট"
+      },
+      {
+        "front": "revise",
+        "back": "To study again before a test.",
+        "bn": "পুনরালোচনা"
+      },
+      {
+        "front": "evidence",
+        "back": "Facts that show whether something is true.",
+        "bn": "প্রমাণ"
+      },
+      {
+        "front": "weakness",
+        "back": "A skill you need to improve.",
+        "bn": "দুর্বলতা"
+      },
+      {
+        "front": "milestone",
+        "back": "An important point in a journey, like the end of Part 2.",
+        "bn": "মাইলফলক"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part2",
+      "prompt": "Part 2 with one minute to prepare. Describe a place in your city that you like to visit. You should say: where it is, what it looks like, what you do there, and explain why you like going there. Speak for about two minutes.",
+      "prep_seconds": 60,
+      "target_seconds": 100,
+      "checklist": [
+        "You said where it is and what it looks like",
+        "You explained what you do there",
+        "You gave at least one clear reason",
+        "You spoke for close to two minutes"
+      ],
+      "model_answer": "I would like to talk about the riverside park near my house. It is in the north of the city, and it has a long path beside the water with tall trees on both sides. I go there almost every evening to walk and to relax after work. What I like most is that it is quiet and green, which is rare in Dhaka, so I feel calm there. For example, last month I sat there with my friends and we talked for two hours.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Part 2 (Accuracy) summary: be accurate before you are fancy. Predict gaps, copy answers exactly, report data clearly, agree subjects and verbs, use articles by three questions, and stress content words.",
+      "rule_bn": "পার্ট ২: আগে নির্ভুলতা, তারপর বৈচিত্র্য।"
+    },
+    "hook": "Part 3, Range, begins on Day 29: how to see through the traps in multiple-choice Listening."
+  },
+  "question_groups": [
+    {
+      "id": "mock-listen-map",
+      "type": "mcq",
+      "skill_tag": "listening: maps",
+      "variants": [
+        {
+          "stem": "Where is the computer room?",
+          "options": [
+            "3",
+            "1",
+            "5",
+            "6"
+          ],
+          "answer": "3",
+          "explanation": "At the far end of the hall on the north side.",
+          "passage": "Plan of the town library\nThe entrance is at the WEST end. A hall runs EAST.\nNORTH side, from the entrance: 1 Reception desk, 2 Reading room, 3 Computer room.\nSOUTH side, from the entrance: 4 Cloakroom, 5 Children's section, 6 Meeting room. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)",
+          "audio_script": "The computer room is at the far end of the hall, on the north side, after the reading room.",
+          "id": "a"
+        },
+        {
+          "stem": "Where is the children's section?",
+          "options": [
+            "5",
+            "2",
+            "4",
+            "6"
+          ],
+          "answer": "5",
+          "explanation": "Opposite the reading room (2): 5.",
+          "passage": "Plan of the town library\nThe entrance is at the WEST end. A hall runs EAST.\nNORTH side, from the entrance: 1 Reception desk, 2 Reading room, 3 Computer room.\nSOUTH side, from the entrance: 4 Cloakroom, 5 Children's section, 6 Meeting room. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)",
+          "audio_script": "The children's section is directly opposite the reading room, on the south side.",
+          "id": "b"
+        },
+        {
+          "stem": "Where is the cloakroom?",
+          "options": [
+            "4",
+            "1",
+            "3",
+            "6"
+          ],
+          "answer": "4",
+          "explanation": "Just inside the entrance, opposite reception: 4.",
+          "passage": "Plan of the town library\nThe entrance is at the WEST end. A hall runs EAST.\nNORTH side, from the entrance: 1 Reception desk, 2 Reading room, 3 Computer room.\nSOUTH side, from the entrance: 4 Cloakroom, 5 Children's section, 6 Meeting room. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)",
+          "audio_script": "When you come in, leave your bag in the cloakroom, which is on your left, just opposite reception.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-listen-form",
+      "type": "fill",
+      "skill_tag": "listening: form details",
+      "variants": [
+        {
+          "stem": "Listen. Member number: ____",
+          "answer": "A4721",
+          "accepted": [
+            "a4721"
+          ],
+          "explanation": "A, four, seven, two, one.",
+          "audio_script": "Your member number is A, four seven two one.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Opening time on Saturday: ____",
+          "answer": "9",
+          "accepted": [
+            "nine",
+            "9.00",
+            "9 am",
+            "9:00"
+          ],
+          "explanation": "Nine o'clock.",
+          "audio_script": "On Saturdays we open at nine in the morning, not eight as on weekdays.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Late fee per day: ____ taka",
+          "answer": "5",
+          "accepted": [
+            "five"
+          ],
+          "explanation": "Five taka per day.",
+          "audio_script": "There is a late fee of five taka for every day that a book is overdue.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-read-headings",
+      "type": "mcq",
+      "skill_tag": "reading: matching headings",
+      "variants": [
+        {
+          "stem": "Which heading fits Paragraph A?",
+          "options": [
+            "An unofficial market with its own customers",
+            "Rules and costs that vendors accept",
+            "Officials disagree about the future",
+            "The history of the railway station",
+            "Dangerous food at the market",
+            "How to start a small business"
+          ],
+          "answer": "An unofficial market with its own customers",
+          "explanation": "A market with no official name and its own regular customers.",
+          "passage": "The Night Bazaar\n\nParagraph A. Every evening after sunset, the streets around the old railway station fill with small stalls. Vendors sell fried snacks, second-hand books and cheap phone covers, and customers arrive straight from work. The market has no official name; locals simply call it 'the night bazaar'.\n\nParagraph B. The vendors pay no rent for their spots, but they must follow an unwritten rule: every stall must be packed away by midnight. Those who stay later are asked to leave by neighbours, who complain about noise and rubbish. A committee of vendors collects a small fee each week to hire cleaners.\n\nParagraph C. City officials have mixed feelings. Some argue that the bazaar provides jobs for hundreds of families and should be officially recognised. Others worry about safety and fire risks. Last year the council proposed moving the market to a nearby car park, but vendors refused because customers would not follow them.\n\nHeadings: i An unofficial market with its own customers; ii Rules and costs that vendors accept; iii Officials disagree about the future; iv The history of the railway station; v Dangerous food at the market; vi How to start a small business.",
+          "id": "a"
+        },
+        {
+          "stem": "Which heading fits Paragraph B?",
+          "options": [
+            "An unofficial market with its own customers",
+            "Rules and costs that vendors accept",
+            "Officials disagree about the future",
+            "The history of the railway station",
+            "Dangerous food at the market",
+            "How to start a small business"
+          ],
+          "answer": "Rules and costs that vendors accept",
+          "explanation": "Midnight rule and a weekly fee for cleaners.",
+          "passage": "The Night Bazaar\n\nParagraph A. Every evening after sunset, the streets around the old railway station fill with small stalls. Vendors sell fried snacks, second-hand books and cheap phone covers, and customers arrive straight from work. The market has no official name; locals simply call it 'the night bazaar'.\n\nParagraph B. The vendors pay no rent for their spots, but they must follow an unwritten rule: every stall must be packed away by midnight. Those who stay later are asked to leave by neighbours, who complain about noise and rubbish. A committee of vendors collects a small fee each week to hire cleaners.\n\nParagraph C. City officials have mixed feelings. Some argue that the bazaar provides jobs for hundreds of families and should be officially recognised. Others worry about safety and fire risks. Last year the council proposed moving the market to a nearby car park, but vendors refused because customers would not follow them.\n\nHeadings: i An unofficial market with its own customers; ii Rules and costs that vendors accept; iii Officials disagree about the future; iv The history of the railway station; v Dangerous food at the market; vi How to start a small business.",
+          "id": "b"
+        },
+        {
+          "stem": "Which heading fits Paragraph C?",
+          "options": [
+            "An unofficial market with its own customers",
+            "Rules and costs that vendors accept",
+            "Officials disagree about the future",
+            "The history of the railway station",
+            "Dangerous food at the market",
+            "How to start a small business"
+          ],
+          "answer": "Officials disagree about the future",
+          "explanation": "Officials disagree about whether to recognise or move the market.",
+          "passage": "The Night Bazaar\n\nParagraph A. Every evening after sunset, the streets around the old railway station fill with small stalls. Vendors sell fried snacks, second-hand books and cheap phone covers, and customers arrive straight from work. The market has no official name; locals simply call it 'the night bazaar'.\n\nParagraph B. The vendors pay no rent for their spots, but they must follow an unwritten rule: every stall must be packed away by midnight. Those who stay later are asked to leave by neighbours, who complain about noise and rubbish. A committee of vendors collects a small fee each week to hire cleaners.\n\nParagraph C. City officials have mixed feelings. Some argue that the bazaar provides jobs for hundreds of families and should be officially recognised. Others worry about safety and fire risks. Last year the council proposed moving the market to a nearby car park, but vendors refused because customers would not follow them.\n\nHeadings: i An unofficial market with its own customers; ii Rules and costs that vendors accept; iii Officials disagree about the future; iv The history of the railway station; v Dangerous food at the market; vi How to start a small business.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-read-completion",
+      "type": "fill",
+      "skill_tag": "reading: sentence completion",
+      "variants": [
+        {
+          "stem": "Vendors must pack away their stalls by ____. (ONE WORD)",
+          "answer": "midnight",
+          "explanation": "Paragraph B: \"packed away by midnight\".",
+          "passage": "The Night Bazaar\n\nParagraph A. Every evening after sunset, the streets around the old railway station fill with small stalls. Vendors sell fried snacks, second-hand books and cheap phone covers, and customers arrive straight from work. The market has no official name; locals simply call it 'the night bazaar'.\n\nParagraph B. The vendors pay no rent for their spots, but they must follow an unwritten rule: every stall must be packed away by midnight. Those who stay later are asked to leave by neighbours, who complain about noise and rubbish. A committee of vendors collects a small fee each week to hire cleaners.\n\nParagraph C. City officials have mixed feelings. Some argue that the bazaar provides jobs for hundreds of families and should be officially recognised. Others worry about safety and fire risks. Last year the council proposed moving the market to a nearby car park, but vendors refused because customers would not follow them.\n\nHeadings: i An unofficial market with its own customers; ii Rules and costs that vendors accept; iii Officials disagree about the future; iv The history of the railway station; v Dangerous food at the market; vi How to start a small business.",
+          "id": "a"
+        },
+        {
+          "stem": "A committee of vendors collects a weekly ____. (ONE WORD)",
+          "answer": "fee",
+          "explanation": "Paragraph B: \"collects a small fee each week\".",
+          "passage": "The Night Bazaar\n\nParagraph A. Every evening after sunset, the streets around the old railway station fill with small stalls. Vendors sell fried snacks, second-hand books and cheap phone covers, and customers arrive straight from work. The market has no official name; locals simply call it 'the night bazaar'.\n\nParagraph B. The vendors pay no rent for their spots, but they must follow an unwritten rule: every stall must be packed away by midnight. Those who stay later are asked to leave by neighbours, who complain about noise and rubbish. A committee of vendors collects a small fee each week to hire cleaners.\n\nParagraph C. City officials have mixed feelings. Some argue that the bazaar provides jobs for hundreds of families and should be officially recognised. Others worry about safety and fire risks. Last year the council proposed moving the market to a nearby car park, but vendors refused because customers would not follow them.\n\nHeadings: i An unofficial market with its own customers; ii Rules and costs that vendors accept; iii Officials disagree about the future; iv The history of the railway station; v Dangerous food at the market; vi How to start a small business.",
+          "id": "b"
+        },
+        {
+          "stem": "The council proposed moving the market to a nearby ____. (NO MORE THAN TWO WORDS)",
+          "answer": "car park",
+          "accepted": [
+            "car-park",
+            "carpark"
+          ],
+          "explanation": "Paragraph C: \"a nearby car park\".",
+          "passage": "The Night Bazaar\n\nParagraph A. Every evening after sunset, the streets around the old railway station fill with small stalls. Vendors sell fried snacks, second-hand books and cheap phone covers, and customers arrive straight from work. The market has no official name; locals simply call it 'the night bazaar'.\n\nParagraph B. The vendors pay no rent for their spots, but they must follow an unwritten rule: every stall must be packed away by midnight. Those who stay later are asked to leave by neighbours, who complain about noise and rubbish. A committee of vendors collects a small fee each week to hire cleaners.\n\nParagraph C. City officials have mixed feelings. Some argue that the bazaar provides jobs for hundreds of families and should be officially recognised. Others worry about safety and fire risks. Last year the council proposed moving the market to a nearby car park, but vendors refused because customers would not follow them.\n\nHeadings: i An unofficial market with its own customers; ii Rules and costs that vendors accept; iii Officials disagree about the future; iv The history of the railway station; v Dangerous food at the market; vi How to start a small business.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-write-comparison",
+      "type": "mcq",
+      "skill_tag": "writing: comparison language",
+      "variants": [
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "Rent in City A was twice as high as in City B.",
+            "Rent in City A was twice higher as City B.",
+            "Rent in City A was more twice high than City B.",
+            "Rent in City A was as twice high as City B."
+          ],
+          "answer": "Rent in City A was twice as high as in City B.",
+          "explanation": "twice as high as.",
+          "id": "a"
+        },
+        {
+          "stem": "Which word shows contrast?",
+          "options": [
+            "whereas",
+            "because",
+            "therefore",
+            "moreover"
+          ],
+          "answer": "whereas",
+          "explanation": "Whereas contrasts two facts.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Nearly a quarter\" means about:",
+          "options": [
+            "24%",
+            "50%",
+            "10%",
+            "75%"
+          ],
+          "answer": "24%",
+          "explanation": "A quarter is 25%.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-write-trend",
+      "type": "mcq",
+      "skill_tag": "writing: trends",
+      "variants": [
+        {
+          "stem": "\"Sales rose from 20 to 45\" and \"rose by 25\" both describe:",
+          "options": [
+            "the same change",
+            "different data",
+            "a fall",
+            "no change"
+          ],
+          "answer": "the same change",
+          "explanation": "from-to gives levels, by gives the difference.",
+          "id": "a"
+        },
+        {
+          "stem": "Best overview word to begin with:",
+          "options": [
+            "Overall,",
+            "Because",
+            "However,",
+            "In 2015,"
+          ],
+          "answer": "Overall,",
+          "explanation": "An overview starts with a summary phrase like Overall.",
+          "id": "b"
+        },
+        {
+          "stem": "\"fluctuated\" means:",
+          "options": [
+            "went up and down",
+            "rose steadily",
+            "fell sharply",
+            "stayed the same"
+          ],
+          "answer": "went up and down",
+          "explanation": "Fluctuate = change repeatedly.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-pronunciation",
+      "type": "mcq",
+      "skill_tag": "speaking: pronunciation",
+      "variants": [
+        {
+          "stem": "The stress in \"environment\" is:",
+          "options": [
+            "enVIronment",
+            "ENvironment",
+            "environMENT",
+            "envirONment"
+          ],
+          "answer": "enVIronment",
+          "explanation": "en-VI-ron-ment.",
+          "id": "a"
+        },
+        {
+          "stem": "Stressed words in \"I want to go to the library\" are:",
+          "options": [
+            "want, go, library",
+            "I, to, the",
+            "to, to, the",
+            "I, the, to"
+          ],
+          "answer": "want, go, library",
+          "explanation": "Content words.",
+          "id": "b"
+        },
+        {
+          "stem": "A natural chunk is:",
+          "options": [
+            "3 to 7 words",
+            "1 word",
+            "15 words",
+            "half a word"
+          ],
+          "answer": "3 to 7 words",
+          "explanation": "Short meaningful groups.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-articles",
+      "type": "mcq",
+      "skill_tag": "grammar: articles",
+      "variants": [
+        {
+          "stem": "I need ____ umbrella.",
+          "options": [
+            "an",
+            "a",
+            "the",
+            "no article"
+          ],
+          "answer": "an",
+          "explanation": "umbrella starts with a vowel sound.",
+          "id": "a"
+        },
+        {
+          "stem": "____ life is short.",
+          "options": [
+            "no article",
+            "The",
+            "A",
+            "An"
+          ],
+          "answer": "no article",
+          "explanation": "General idea: no article.",
+          "id": "b"
+        },
+        {
+          "stem": "She works as ____ nurse.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "a",
+          "explanation": "A job: a nurse.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-agreement",
+      "type": "mcq",
+      "skill_tag": "grammar: agreement",
+      "variants": [
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "Everyone has a chance.",
+            "Everyone have a chance.",
+            "Everyone are having a chance.",
+            "Everyone having a chance."
+          ],
+          "answer": "Everyone has a chance.",
+          "explanation": "Everyone is singular.",
+          "id": "a"
+        },
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "One of my friends lives abroad.",
+            "One of my friends live abroad.",
+            "One of my friend lives abroad.",
+            "One of my friends are living abroad."
+          ],
+          "answer": "One of my friends lives abroad.",
+          "explanation": "One of the + plural noun takes a singular verb.",
+          "id": "b"
+        },
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "The information is useful.",
+            "The information are useful.",
+            "The informations is useful.",
+            "The informations are useful."
+          ],
+          "answer": "The information is useful.",
+          "explanation": "Information is uncountable.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-vocabulary",
+      "type": "mcq",
+      "skill_tag": "vocabulary: health, cities",
+      "variants": [
+        {
+          "stem": "\"Overcrowding\" is:",
+          "options": [
+            "too many people in a small space",
+            "a type of food",
+            "a road",
+            "a hospital department"
+          ],
+          "answer": "too many people in a small space",
+          "explanation": "Overcrowding = too many in too little space.",
+          "id": "a"
+        },
+        {
+          "stem": "Which collocation is natural?",
+          "options": [
+            "heavy traffic",
+            "big traffic",
+            "tall traffic",
+            "strong traffic"
+          ],
+          "answer": "heavy traffic",
+          "explanation": "Heavy traffic.",
+          "id": "b"
+        },
+        {
+          "stem": "A \"balanced diet\" is one that:",
+          "options": [
+            "includes the right amount of different foods",
+            "has no sugar at all",
+            "is very expensive",
+            "is eaten once a day"
+          ],
+          "answer": "includes the right amount of different foods",
+          "explanation": "Balanced = right proportions.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

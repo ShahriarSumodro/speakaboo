@@ -1,0 +1,445 @@
+{
+  "id": "day-24-writing-task1-comparisons",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch04-seeing-the-shape",
+  "order": 3,
+  "day": 24,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Writing Task 1: comparing data (bar charts)",
+  "title_bn": "রাইটিং টাস্ক ১: তথ্যের তুলনা (বার চার্ট)",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task",
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "compare-do-not-list",
+      "kind": "rule",
+      "title": "Compare, do not list",
+      "body_md": "A bar chart (or a table for one year) has **no time trend**, so your job is to **compare categories**: which is highest, which is lowest, which are similar, and by how much.\n\nStructure: **introduction** (paraphrase the title), **overview** (the biggest and smallest, plus any clear pattern), **two detail paragraphs** (group similar bars together, for example the top two and then the rest).",
+      "body_bn": "বার চার্টে সময় নেই, তাই তুলনা করুন: কোনটি সবচেয়ে বেশি, কোনটি কম, কোনগুলো প্রায় সমান।"
+    },
+    {
+      "id": "comparison-language",
+      "kind": "rule",
+      "title": "Comparison language",
+      "body_md": "**Comparatives:** *higher than, lower than, more popular than, less common than*\n**Superlatives:** *the highest, the lowest, the most popular, the least common*\n**Equal:** *as high as, similar to, the same as, roughly equal to*\n**Multiples:** *twice as high as, three times more, double, half as many as*\n**Contrast:** *whereas, while, by contrast, in contrast, on the other hand*\n\n*Online videos (60%) were far more popular than private tutors (10%), which were six times less common.*",
+      "body_bn": "higher than, the highest, as ... as, whereas — এগুলো তুলনার মূল শব্দ।"
+    },
+    {
+      "id": "approximating-numbers",
+      "kind": "rule",
+      "title": "Approximating numbers",
+      "body_md": "You can describe numbers without copying them exactly:\n\n- **about / roughly / approximately** 60%\n- **just over / slightly more than** 45% (e.g. 46%)\n- **just under / nearly / almost** 45% (e.g. 44%)\n- **a quarter, a third, a half, two-thirds, three-quarters**\n- **around one in four**\n\nA fraction can make the sentence more natural: *Around a quarter of students used study groups (25%).*",
+      "body_bn": "প্রায়: about, roughly; সামান্য বেশি: just over; সামান্য কম: just under।"
+    },
+    {
+      "id": "grouping-gives-you-a-band-7-paragraph",
+      "kind": "rule",
+      "title": "Grouping gives you a Band 7 paragraph",
+      "body_md": "Do not describe the bars in the order of the chart. **Group** them by meaning:\n\n- *Paragraph 1:* the two most popular methods (online videos and the library).\n- *Paragraph 2:* the two least popular (study groups and private tutors).\n\nGrouping shows **organisation** (Coherence) and lets you compare in the same sentence.",
+      "body_bn": "সাজিয়ে লিখলে Coherence স্কোর বাড়ে।"
+    },
+    {
+      "id": "mistakes-to-avoid",
+      "kind": "mistake",
+      "title": "Mistakes to avoid",
+      "body_md": "- *Online videos are 60%.* A list with no comparison.\n- *Online videos are more higher than the library.* Never *more* with *-er*.\n- *The library is the most highest.* Never *most* with *-est*.\n- Comparing different things: *Rent in City A is higher than City B.* → *than **in** City B* or *than **that in** City B*.\n- Giving reasons that are not in the chart.",
+      "body_bn": "more higher / most highest ভুল।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania and the study methods chart",
+      "blocks": [
+        {
+          "id": "the-first-look",
+          "kind": "example",
+          "title": "The first look",
+          "body_md": "Tania sees four bars: online videos 60, library 45, study groups 25, private tutors 10. Instead of saying them in order, she asks the two questions of every comparison: *which is biggest? which is smallest?* Videos are the biggest, tutors the smallest."
+        },
+        {
+          "id": "her-sentences",
+          "kind": "example",
+          "title": "Her sentences",
+          "body_md": "*Overall, online videos were by far the most popular method, whereas private tutors were the least common.* Then: *Around 60% of students watched online videos, compared with 45% who used the library.*"
+        },
+        {
+          "id": "the-finishing-touch",
+          "kind": "tip",
+          "title": "The finishing touch",
+          "body_md": "She adds one multiple: *Online videos were six times more popular than private tutors.* One sentence, two data points, one comparison.",
+          "body_bn": "এক বাক্যে দুটি তথ্য ও একটি তুলনা।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "List vs comparison",
+      "blocks": [
+        {
+          "id": "list",
+          "kind": "mistake",
+          "title": "List",
+          "body_md": "*Online videos is 60%. Library is 45%. Study groups is 25%. Private tutors is 10%.* It repeats the chart, with no comparison and no grammar variety."
+        },
+        {
+          "id": "comparison",
+          "kind": "rule",
+          "title": "Comparison",
+          "body_md": "*Online videos (60%) and the library (45%) were the most widely used methods, while only a quarter of students joined study groups and just one in ten had a private tutor.*",
+          "body_bn": "দুটি জনপ্রিয় বনাম দুটি কম জনপ্রিয়।"
+        },
+        {
+          "id": "self-test",
+          "kind": "rule",
+          "title": "Self-test",
+          "body_md": "Count the **comparison words** in your paragraph (*than, as, whereas, while, the most*). Aim for at least four in your two detail paragraphs."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Write comparatives and superlatives accurately for data",
+      "Use approximate numbers and fractions",
+      "Group bars into two logical detail paragraphs"
+    ],
+    "warmup": {
+      "prompt": "Look at your family. Say one true comparison with \"than\" and one with \"as ... as\", for example about age or height.",
+      "options": [],
+      "reveal": "Example: \"My brother is taller than me.\" \"My sister is as old as my cousin.\" These are exactly the structures you use in Task 1."
+    },
+    "worked_example": {
+      "title": "From a bar chart to two sentences",
+      "task": "Data: Percentage of students using each study method (2023) Online videos = 60 | Library = 45 | Study groups = 25 | Private tutors = 10. Write an overview and one detail sentence with a fraction.",
+      "model": "Overview: Overall, online videos were by far the most popular study method, while private tutors were the least common. Detail: Around a quarter of students (25%) studied in groups, compared with just one in ten (10%) who used a private tutor.",
+      "notes": [
+        "The overview uses *the most popular* and *the least common*.",
+        "*Around a quarter* approximates 25%.",
+        "*compared with* connects two data points.",
+        "*one in ten* is a natural way of saying 10%."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Complete: \"Online videos were ____ popular ____ study groups.\" (a comparison)",
+        "hint": "more ... than",
+        "answer": "more popular than"
+      },
+      {
+        "prompt": "Rewrite with a fraction: \"25% of students joined study groups.\"",
+        "hint": "A quarter = 25%.",
+        "answer": "A quarter of students joined study groups."
+      },
+      {
+        "prompt": "Correct: \"The library was the most highest option.\"",
+        "hint": "Never most + -est.",
+        "answer": "The library was the second highest option. (or: the highest...)"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "whereas",
+        "back": "A word showing contrast between two facts.",
+        "bn": "অথচ/পক্ষান্তরে"
+      },
+      {
+        "front": "approximately",
+        "back": "Almost exactly; about.",
+        "bn": "প্রায়"
+      },
+      {
+        "front": "twice as high as",
+        "back": "Two times as big as another number.",
+        "bn": "দ্বিগুণ"
+      },
+      {
+        "front": "the least common",
+        "back": "The smallest in frequency.",
+        "bn": "সবচেয়ে কম প্রচলিত"
+      },
+      {
+        "front": "in contrast",
+        "back": "A linking phrase that shows a clear difference.",
+        "bn": "এর বিপরীতে"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write 50 to 70 words describing this bar chart: Average daily screen time (hours) Age 10-14 = 3.5 | Age 15-19 = 5.0 | Age 20-29 = 6.5 | Age 30-49 = 5.5. Include one overview sentence and at least two comparison words.",
+      "min_words": 50,
+      "checklist": [
+        "Your overview names the highest and the lowest",
+        "You used at least two comparison words (than, as...as, whereas)",
+        "You approximated or used a fraction once"
+      ],
+      "model_answer": "Overall, screen time was highest among adults aged 20 to 29 and lowest among the youngest group. People aged 20 to 29 spent 6.5 hours a day on screens, which was nearly twice as long as 10 to 14 year olds (3.5 hours), whereas the 15 to 19 and 30 to 49 groups had similar totals of 5.0 and 5.5 hours.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Bar chart: compare, do not list. Overview = highest and lowest. Group bars into two detail paragraphs. Use than, as...as, whereas, fractions and about/just over/just under.",
+      "rule_bn": "বার চার্ট: তুলনা করুন; সর্বোচ্চ ও সর্বনিম্ন ওভারভিউতে; দুই অনুচ্ছেদে ভাগ করুন।"
+    },
+    "hook": "Tomorrow in Speaking: word stress and chunking, the secret of speech that sounds natural."
+  },
+  "question_groups": [
+    {
+      "id": "comparative-forms",
+      "type": "mcq",
+      "skill_tag": "comparatives and superlatives",
+      "variants": [
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "Online videos were more popular than the library.",
+            "Online videos were more popularer than the library.",
+            "Online videos were popularer than the library.",
+            "Online videos were most popular than the library."
+          ],
+          "answer": "Online videos were more popular than the library.",
+          "explanation": "popular has more than two syllables: more popular than.",
+          "id": "a"
+        },
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "Rent in City A was the highest.",
+            "Rent in City A was the most highest.",
+            "Rent in City A was highest than the others.",
+            "Rent in City A was more highest."
+          ],
+          "answer": "Rent in City A was the highest.",
+          "explanation": "the highest: no \"most\" with -est.",
+          "id": "b"
+        },
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "Rent in City A was twice as high as in City B.",
+            "Rent in City A was twice higher than City B.",
+            "Rent in City A was two as high as City B.",
+            "Rent in City A was as twice high as City B."
+          ],
+          "answer": "Rent in City A was twice as high as in City B.",
+          "explanation": "twice as high as = two times.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "accurate-comparison",
+      "type": "mcq",
+      "skill_tag": "checking sentences against data",
+      "variants": [
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Online videos were used by six times as many students as private tutors.",
+            "The library was more popular than online videos.",
+            "Study groups were the most popular method.",
+            "Private tutors were used by a quarter of students."
+          ],
+          "answer": "Online videos were used by six times as many students as private tutors.",
+          "explanation": "60 is six times 10.",
+          "passage": "Percentage of students using each study method (2023)\nOnline videos = 60 | Library = 45 | Study groups = 25 | Private tutors = 10",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "People aged 20-29 spent almost twice as long on screens as 10-14 year olds.",
+            "The 30-49 group had the highest screen time.",
+            "Screen time fell as age increased.",
+            "The 15-19 group spent more than the 20-29 group."
+          ],
+          "answer": "People aged 20-29 spent almost twice as long on screens as 10-14 year olds.",
+          "explanation": "6.5 vs 3.5 is nearly double.",
+          "passage": "Average daily screen time (hours)\nAge 10-14 = 3.5 | Age 15-19 = 5.0 | Age 20-29 = 6.5 | Age 30-49 = 5.5",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Rent in City A was double that of City B.",
+            "City B was the most expensive.",
+            "City C and City D had the same rent.",
+            "City A was cheaper than City C."
+          ],
+          "answer": "Rent in City A was double that of City B.",
+          "explanation": "900 is double 450.",
+          "passage": "Average monthly rent (£)\nCity A = 900 | City B = 450 | City C = 600 | City D = 450",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "approximation",
+      "type": "mcq",
+      "skill_tag": "approximating numbers",
+      "variants": [
+        {
+          "stem": "The chart shows 46%. Which is best?",
+          "options": [
+            "just over 45%",
+            "just under 45%",
+            "exactly 40%",
+            "about a tenth"
+          ],
+          "answer": "just over 45%",
+          "explanation": "46% is slightly more than 45%.",
+          "id": "a"
+        },
+        {
+          "stem": "The chart shows 24.5%. Which is best?",
+          "options": [
+            "nearly a quarter",
+            "exactly a third",
+            "just over half",
+            "one in ten"
+          ],
+          "answer": "nearly a quarter",
+          "explanation": "24.5% is close to 25%, a quarter.",
+          "id": "b"
+        },
+        {
+          "stem": "The chart shows 33%. Which is best?",
+          "options": [
+            "about a third",
+            "a quarter",
+            "a half",
+            "two-thirds"
+          ],
+          "answer": "about a third",
+          "explanation": "33% is roughly one third.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "joining-with-contrast",
+      "type": "fill",
+      "skill_tag": "linking comparisons",
+      "variants": [
+        {
+          "stem": "Videos were popular (60%), ____ private tutors were rare (10%). (ONE WORD)",
+          "answer": "whereas",
+          "accepted": [
+            "while"
+          ],
+          "explanation": "whereas links a contrast in one sentence.",
+          "id": "a"
+        },
+        {
+          "stem": "Rent in City A was 900; ____ contrast, City B cost only 450. (ONE WORD)",
+          "answer": "by",
+          "accepted": [
+            "In"
+          ],
+          "explanation": "\"by contrast\" starts a new sentence.",
+          "id": "b"
+        },
+        {
+          "stem": "The library (45%) was ____ popular than online videos (60%). (ONE WORD)",
+          "answer": "less",
+          "explanation": "less popular than means not as popular as.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "best-overview-bar",
+      "type": "mcq",
+      "skill_tag": "overview for comparisons",
+      "variants": [
+        {
+          "stem": "Best overview for the study methods chart?",
+          "options": [
+            "Overall, online videos were the most popular method, while private tutors were the least used.",
+            "Sixty percent used videos and ten percent used tutors.",
+            "Students should use videos.",
+            "The chart shows study methods."
+          ],
+          "answer": "Overall, online videos were the most popular method, while private tutors were the least used.",
+          "explanation": "Highest and lowest, no numbers.",
+          "passage": "Percentage of students using each study method (2023)\nOnline videos = 60 | Library = 45 | Study groups = 25 | Private tutors = 10",
+          "id": "a"
+        },
+        {
+          "stem": "Best overview for the screen time chart?",
+          "options": [
+            "Overall, screen time rose with age until the twenties and then fell slightly.",
+            "Young people spend too much time online.",
+            "Ages are shown on the chart.",
+            "People aged 20-29 spend 6.5 hours."
+          ],
+          "answer": "Overall, screen time rose with age until the twenties and then fell slightly.",
+          "explanation": "States the pattern and the peak group.",
+          "passage": "Average daily screen time (hours)\nAge 10-14 = 3.5 | Age 15-19 = 5.0 | Age 20-29 = 6.5 | Age 30-49 = 5.5",
+          "id": "b"
+        },
+        {
+          "stem": "Best overview for the rent chart?",
+          "options": [
+            "Overall, City A was by far the most expensive, whereas Cities B and D were the cheapest.",
+            "City A costs £900 and City B costs £450.",
+            "Renting is expensive.",
+            "The table is about rent."
+          ],
+          "answer": "Overall, City A was by far the most expensive, whereas Cities B and D were the cheapest.",
+          "explanation": "Highest and lowest groups.",
+          "passage": "Average monthly rent (£)\nCity A = 900 | City B = 450 | City C = 600 | City D = 450",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-17-23",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 17: \"rose to 45\" shows:",
+          "options": [
+            "the new level",
+            "the amount of change",
+            "the cause",
+            "the time"
+          ],
+          "answer": "the new level",
+          "explanation": "to = new level.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 23: in matching headings, a heading with one word from the paragraph but a different idea is:",
+          "options": [
+            "a keyword trap",
+            "always correct",
+            "the example",
+            "a main idea"
+          ],
+          "answer": "a keyword trap",
+          "explanation": "Matching words is not matching meaning.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 22: \"next to\" and \"opposite\" are:",
+          "options": [
+            "different places",
+            "the same",
+            "both mean behind",
+            "both mean inside"
+          ],
+          "answer": "different places",
+          "explanation": "Next to = beside; opposite = across.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

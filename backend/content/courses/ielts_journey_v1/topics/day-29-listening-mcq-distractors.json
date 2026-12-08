@@ -1,0 +1,465 @@
+{
+  "id": "day-29-listening-mcq-distractors",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch05-saying-more",
+  "order": 1,
+  "day": 29,
+  "kind": "lesson",
+  "skill": "listening",
+  "title": "Listening: multiple-choice questions and distractors",
+  "title_bn": "লিসেনিং: মাল্টিপল চয়েস ও বিভ্রান্তিকর অপশন",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "why-multiple-choice-is-hard",
+      "kind": "rule",
+      "title": "Why multiple choice is hard",
+      "body_md": "In multiple-choice Listening questions **all three options are usually mentioned** in the recording. The speaker talks about every option, but only **one** matches the question. The others are **distractors**: things that are said, but are not the answer to *this* question.\n\nSo the skill is not hearing a word. It is **understanding what the speaker really decides, says or means**.",
+      "body_bn": "তিনটি অপশনই অডিওতে শোনা যায়। সঠিকটি বুঝতে হয় প্রশ্ন অনুযায়ী।"
+    },
+    {
+      "id": "before-the-audio-read-the-stem-and-the-options",
+      "kind": "rule",
+      "title": "Before the audio: read the stem and the options",
+      "body_md": "1. Read the **stem** (the question) and underline what it asks: *why, what, when, what is the main problem, what will she do first.*\n2. Read **each option** and **paraphrase** it in your head: *it was cheaper* = *cost less*.\n3. Predict the **topic** of the answer, but do not decide: the audio will change it.\n4. Use the **30 seconds** to read the next question too.",
+      "body_bn": "প্রশ্ন (stem) ও প্রতিটি অপশন আগে পড়ে নিজের ভাষায় ভেবে রাখুন।"
+    },
+    {
+      "id": "three-kinds-of-distractor",
+      "kind": "rule",
+      "title": "Three kinds of distractor",
+      "body_md": "1. **Mentioned but rejected**: *the course is cheaper, **but** that was not the reason.*\n2. **Changed mind**: *We booked Room 4... **but** the projector is broken, **so** let's use the library.* The last choice wins.\n3. **True but not the answer**: the speaker says something true about an option that does not answer the stem. *The buses are frequent* is true but the question asks for the **main problem**.\n\nSignal words: **but, however, actually, in fact, although, in the end, the main thing was, what really matters**.",
+      "body_bn": "but, however, in the end — এগুলোর পরেই প্রায়ই আসল উত্তর।"
+    },
+    {
+      "id": "listen-for-the-meaning-not-the-word",
+      "kind": "rule",
+      "title": "Listen for the meaning, not the word",
+      "body_md": "The options **paraphrase** the recording. *It fitted his work hours* in the option matches *it was the only one I could attend after work* in the audio. If you wait to hear the **exact words** of the option, you will miss the answer or fall for a distractor that uses the same words.\n\nIf you hear the **same word** as the option, be careful: that option is often a distractor.",
+      "body_bn": "অপশনের ঠিক একই শব্দ শুনলে সতর্ক হোন; ওটাই ফাঁদ হতে পারে।"
+    },
+    {
+      "id": "while-listening-eliminate",
+      "kind": "tip",
+      "title": "While listening: eliminate",
+      "body_md": "- Put a tick or a cross by each option as you hear it dealt with.\n- Do not choose until the speaker has **finished** the idea.\n- If you miss a question, **leave it and move on**. The next one is already starting.\n- At the end, choose the **best remaining** option rather than leaving it blank.",
+      "body_bn": "অপশন বাদ দিতে দিতে এগোন; একটি প্রশ্ন হারালে পরেরটিতে যান।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi and the three courses",
+      "blocks": [
+        {
+          "id": "everything-is-mentioned",
+          "kind": "example",
+          "title": "Everything is mentioned",
+          "body_md": "Rafi hears Karim talk about the morning course, the evening course, the cost and the teacher. All four ideas appear in 20 seconds. He nearly marks *cheaper* when he hears *a little cheaper*."
+        },
+        {
+          "id": "the-signal",
+          "kind": "example",
+          "title": "The signal",
+          "body_md": "Then he hears *though that was not the main thing* and *basically, it was the only one I could attend after work*. *Not the main thing* cancels the cost. *Basically* introduces the real reason."
+        },
+        {
+          "id": "his-new-rule",
+          "kind": "tip",
+          "title": "His new rule",
+          "body_md": "Rafi now listens for the **reason words** (*the main thing, basically, in the end*) rather than the first option he recognises.",
+          "body_bn": "মূল কারণ বোঝানো শব্দ খুঁজুন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Hearing a word vs understanding the choice",
+      "blocks": [
+        {
+          "id": "hearing-a-word",
+          "kind": "mistake",
+          "title": "Hearing a word",
+          "body_md": "The speaker says *Room 4* first, so the learner writes Room 4. Later the speaker says the projector is broken, but the answer is already marked. It is wrong."
+        },
+        {
+          "id": "understanding-the-choice",
+          "kind": "rule",
+          "title": "Understanding the choice",
+          "body_md": "The learner waits. *Room 4... projector broken... Room 7 is tiny... let's use the library.* The decision comes last: **the library**.",
+          "body_bn": "সিদ্ধান্ত সবশেষে আসে।"
+        },
+        {
+          "id": "practice-habit",
+          "kind": "rule",
+          "title": "Practice habit",
+          "body_md": "When you practise, replay the recording and write down **every option the speaker mentions** and why it was accepted or rejected. You will see the same patterns again and again."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Recognise the three kinds of distractor",
+      "Use signal words to find the final choice",
+      "Match an option to the recording through paraphrase"
+    ],
+    "warmup": {
+      "prompt": "Which will the speaker choose? \"I thought about the bus, then the train, but in the end I decided to cycle.\" Say your answer before you read on.",
+      "options": [
+        "bus",
+        "train",
+        "cycle"
+      ],
+      "reveal": "Cycle. The words *in the end I decided* mark the final choice. *Bus* and *train* are distractors."
+    },
+    "worked_example": {
+      "title": "Following one decision",
+      "task": "Audio: \"I wanted the blue jacket, but it was too expensive. The green one was cheaper, though not as nice. In the end I bought the grey one because it was on sale.\" Which did the speaker buy?",
+      "model": "The grey one.",
+      "notes": [
+        "*Blue* is wanted but too expensive: rejected.",
+        "*Green* is cheaper but not as nice: rejected.",
+        "*In the end I bought* is the decision signal.",
+        "All three colours were mentioned, which is typical of distractors."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "\"The first plan was better, but costly. The second is cheaper and safe, so we will go with it.\" Which plan is chosen?",
+        "hint": "Which phrase signals the choice?",
+        "answer": "The second: \"so we will go with it\"."
+      },
+      {
+        "prompt": "The option says \"It was too noisy\". The speaker says \"The room was lively and full of music\". Do they match?",
+        "hint": "Is \"lively\" a paraphrase of \"too noisy\"?",
+        "answer": "No. \"Lively\" is positive; \"too noisy\" is negative. Be careful with paraphrases."
+      },
+      {
+        "prompt": "You miss one answer. What do you do?",
+        "hint": "Think about the next question.",
+        "answer": "Make a guess, move on at once, and listen for the next question."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "distractor",
+        "back": "A wrong option mentioned in the recording to confuse you.",
+        "bn": "বিভ্রান্তিকর অপশন"
+      },
+      {
+        "front": "stem",
+        "back": "The question part of a multiple-choice item.",
+        "bn": "প্রশ্ন অংশ"
+      },
+      {
+        "front": "in the end",
+        "back": "A signal that the final decision follows.",
+        "bn": "শেষ পর্যন্ত"
+      },
+      {
+        "front": "eliminate",
+        "back": "To remove options you know are wrong.",
+        "bn": "বাদ দেওয়া"
+      },
+      {
+        "front": "the main thing",
+        "back": "The most important point.",
+        "bn": "মূল বিষয়"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Tell a short story about a time you changed your mind. First say what you planned, then what changed, then what you did in the end. Use \"but\", \"so\" and \"in the end\".",
+      "prep_seconds": 0,
+      "target_seconds": 45,
+      "checklist": [
+        "You described the first plan",
+        "You explained why it changed",
+        "You used \"but\", \"so\" and \"in the end\""
+      ],
+      "model_answer": "I planned to go to Cox's Bazar by bus, but the tickets were sold out, so I looked at the train. The train was too slow, and in the end I decided to fly because it was only a little more expensive.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "MCQ listening: read the stem and paraphrase the options; all options may be mentioned; the answer follows signals like \"but\", \"in the end\", \"the main thing\"; the last decision wins.",
+      "rule_bn": "MCQ: প্রশ্ন ও অপশন আগে বুঝুন; সবকটি অপশন শোনা যায়; চূড়ান্ত সিদ্ধান্তই উত্তর।"
+    },
+    "hook": "Tomorrow in Reading: multiple-choice traps, where the wrong options are almost right."
+  },
+  "question_groups": [
+    {
+      "id": "final-choice",
+      "type": "mcq",
+      "skill_tag": "the real reason",
+      "variants": [
+        {
+          "stem": "Why did Karim choose the evening course?",
+          "options": [
+            "It fitted his work hours",
+            "It was cheaper",
+            "The teacher was better",
+            "It was shorter"
+          ],
+          "answer": "It fitted his work hours",
+          "explanation": "\"The only one I could attend after work.\" Cost was \"not the main thing\".",
+          "audio_script": "I considered the morning course first, and the teacher there is famous, but I work until five. The evening course is also a little cheaper, though that was not the main thing. Basically, it was the only one I could attend after work.",
+          "id": "a"
+        },
+        {
+          "stem": "What is the main problem with the new bus route?",
+          "options": [
+            "No stop near the hospital",
+            "It is too slow",
+            "It is too expensive",
+            "The buses run too rarely"
+          ],
+          "answer": "No stop near the hospital",
+          "explanation": "The \"real complaint\" is the lack of a stop near the hospital.",
+          "audio_script": "The new route is faster than the old one, and the fare is the same. The buses come every ten minutes, which is fine. The real complaint is that none of the stops is anywhere near the hospital, so patients have to walk for fifteen minutes.",
+          "id": "b"
+        },
+        {
+          "stem": "What will the speaker do first on Saturday?",
+          "options": [
+            "Meet a friend",
+            "Go shopping",
+            "Visit the museum",
+            "Clean the house"
+          ],
+          "answer": "Meet a friend",
+          "explanation": "Shopping is cancelled; she will meet Nadia for breakfast first.",
+          "audio_script": "I was going to go shopping first thing on Saturday, but the shops do not open until ten. So I will meet Nadia for breakfast instead, and then we will go to the museum together. I will do the cleaning on Sunday.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "changed-mind",
+      "type": "mcq",
+      "skill_tag": "the last decision",
+      "variants": [
+        {
+          "stem": "Where will the meeting be held?",
+          "options": [
+            "The library",
+            "Room 4",
+            "Room 7",
+            "The cafe"
+          ],
+          "answer": "The library",
+          "explanation": "Room 4 has a broken projector, Room 7 is tiny, so they choose the library.",
+          "audio_script": "We booked Room 4, but there is a problem with the projector. Room 7 is free, but it is tiny. So let us use the library; the librarian has agreed to give us the quiet area.",
+          "id": "a"
+        },
+        {
+          "stem": "What time does the film start?",
+          "options": [
+            "7.00",
+            "6.00",
+            "6.30",
+            "7.30"
+          ],
+          "answer": "7.00",
+          "explanation": "The time changed from six, to six thirty, and finally to seven.",
+          "audio_script": "It was advertised for six, then they said six thirty because of a technical problem, and finally the cinema decided on seven.",
+          "id": "b"
+        },
+        {
+          "stem": "Which subject has the student decided to study?",
+          "options": [
+            "Business",
+            "Medicine",
+            "Law",
+            "Engineering"
+          ],
+          "answer": "Business",
+          "explanation": "After considering others, \"Business was the one that excited me, so that is my choice\".",
+          "audio_script": "I always thought I would do Medicine, my parents wanted Law, and my cousin says Engineering is the future. But when I looked at the courses, Business was the one that excited me, so that is my choice.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "negatives-and-limits",
+      "type": "mcq",
+      "skill_tag": "what is not allowed or needed",
+      "variants": [
+        {
+          "stem": "What is NOT allowed in the library?",
+          "options": [
+            "Food and drink",
+            "Laptops",
+            "Bags",
+            "Phones on silent"
+          ],
+          "answer": "Food and drink",
+          "explanation": "Laptops, bags and silent phones are fine; food and drink are not permitted.",
+          "audio_script": "You may use laptops and bring your bags in. Phones are fine on silent. But food and drink are not permitted anywhere in the building.",
+          "id": "a"
+        },
+        {
+          "stem": "What must visitors do when they arrive?",
+          "options": [
+            "Sign the visitors' book",
+            "Show a ticket",
+            "Pay a deposit",
+            "Leave their coat"
+          ],
+          "answer": "Sign the visitors' book",
+          "explanation": "No ticket and no deposit are needed; they just sign the book.",
+          "audio_script": "There is no need for a ticket, and there is no deposit. Just sign the visitors' book at the desk, and you can keep your coat with you.",
+          "id": "b"
+        },
+        {
+          "stem": "What does the speaker say about parking?",
+          "options": [
+            "There is a two-hour limit",
+            "It is always free",
+            "It is for staff only",
+            "It costs more after six"
+          ],
+          "answer": "There is a two-hour limit",
+          "explanation": "Free on weekdays, paid at weekends, with a two-hour limit all week.",
+          "audio_script": "Parking is free on weekdays but at weekends you pay. There is a two-hour limit all week, so move your car if you are staying longer.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "signal-words",
+      "type": "mcq",
+      "skill_tag": "words that mark the answer",
+      "variants": [
+        {
+          "stem": "Which phrase usually introduces the real reason?",
+          "options": [
+            "The main thing was...",
+            "First of all...",
+            "By the way...",
+            "Let me see..."
+          ],
+          "answer": "The main thing was...",
+          "explanation": "The main thing signals what really matters.",
+          "id": "a"
+        },
+        {
+          "stem": "\"We booked Room 4, but...\" What does \"but\" tell you?",
+          "options": [
+            "The first idea may change",
+            "The first idea is final",
+            "The speaker is confused",
+            "The recording is finished"
+          ],
+          "answer": "The first idea may change",
+          "explanation": "\"But\" often introduces a correction or a problem.",
+          "id": "b"
+        },
+        {
+          "stem": "\"In the end I decided to cycle.\" The answer is:",
+          "options": [
+            "cycle",
+            "bus",
+            "train",
+            "walk"
+          ],
+          "answer": "cycle",
+          "explanation": "\"In the end I decided\" marks the final choice.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-the-option",
+      "type": "mcq",
+      "skill_tag": "matching meaning",
+      "variants": [
+        {
+          "stem": "Audio: \"It was the only one I could attend after work.\" Which option matches?",
+          "options": [
+            "It fitted his working hours",
+            "It was cheaper",
+            "It was shorter",
+            "It had a better teacher"
+          ],
+          "answer": "It fitted his working hours",
+          "explanation": "\"After work\" = working hours.",
+          "id": "a"
+        },
+        {
+          "stem": "Audio: \"Nobody could find the entrance.\" Which option matches?",
+          "options": [
+            "The entrance was hard to find",
+            "The entrance was closed",
+            "The entrance was crowded",
+            "The entrance was new"
+          ],
+          "answer": "The entrance was hard to find",
+          "explanation": "Could not find = hard to find.",
+          "id": "b"
+        },
+        {
+          "stem": "Audio: \"The fare is the same as before.\" Which option matches?",
+          "options": [
+            "The price has not changed",
+            "The price has increased",
+            "The price is free",
+            "The price is lower"
+          ],
+          "answer": "The price has not changed",
+          "explanation": "The same as before = has not changed.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-22-28",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 22: \"opposite the gym\" means:",
+          "options": [
+            "across from the gym",
+            "next to the gym",
+            "inside the gym",
+            "behind the gym"
+          ],
+          "answer": "across from the gym",
+          "explanation": "Opposite = across from.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 23: a heading with one matching word but a different idea is a:",
+          "options": [
+            "keyword trap",
+            "main idea",
+            "correct answer",
+            "example"
+          ],
+          "answer": "keyword trap",
+          "explanation": "Words are not enough; ideas must match.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 15: after a correction, the answer is:",
+          "options": [
+            "the last version",
+            "the first version",
+            "both",
+            "neither"
+          ],
+          "answer": "the last version",
+          "explanation": "The correction replaces the first version.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

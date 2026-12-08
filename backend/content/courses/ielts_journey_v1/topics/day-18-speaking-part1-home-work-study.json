@@ -1,0 +1,444 @@
+{
+  "id": "day-18-speaking-part1-home-work-study",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch03-details-that-score",
+  "order": 4,
+  "day": 18,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "Speaking Part 1: home, work and study",
+  "title_bn": "স্পিকিং পার্ট ১: বাসা, কাজ ও পড়াশোনা",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar",
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "what-part-1-is-and-what-it-rewards",
+      "kind": "rule",
+      "title": "What Part 1 is, and what it rewards",
+      "body_md": "Part 1 lasts **4 to 5 minutes**. The examiner asks about familiar topics: **home, work or study**, hobbies, food, travel. Each topic has about four questions.\n\nThe examiner scores you from your **first answer**: **Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, Pronunciation**. There is no \"right\" answer. Length matters: aim for **2 to 4 sentences (15 to 30 words)**, about 15 to 25 seconds.",
+      "body_bn": "পার্ট ১-এ কোনো সঠিক উত্তর নেই। প্রতি প্রশ্নে ২-৪টি বাক্য বলুন।"
+    },
+    {
+      "id": "the-answer-pattern-answer-reason-example-extra",
+      "kind": "rule",
+      "title": "The answer pattern: Answer, Reason, Example, Extra",
+      "body_md": "1. **Answer** the question directly.\n2. Give a **reason** (*because*, *since*, *as*).\n3. Add a short **example** or detail (*for example*, *like when*).\n4. If you have time, add **extra**: a feeling, a contrast or a plan.\n\n*Do you live in a house or a flat?* → **A:** I live in a flat. **R:** It is close to my university, so I do not waste time travelling. **E:** For example, I can walk to class in ten minutes. **X:** Though it is quite noisy at night.",
+      "body_bn": "উত্তর → কারণ → উদাহরণ → বাড়তি তথ্য।"
+    },
+    {
+      "id": "talking-about-home",
+      "kind": "rule",
+      "title": "Talking about home",
+      "body_md": "Useful frames: *I live in...* / *I share a room with...* / *It is on the third floor of...* / *What I like most about my home is...* / *If I could change one thing, it would be...*.\n\nTense: **present simple** for facts and routines (*I live*, *we have*), **past simple** for finished events (*we moved here in 2019*), **present continuous** for temporary situations (*I am staying with my uncle at the moment*)."
+    },
+    {
+      "id": "talking-about-work-and-study",
+      "kind": "rule",
+      "title": "Talking about work and study",
+      "body_md": "Say **what** you do and **where**: *I am a first-year student of Computer Science at BUET* / *I work as an accountant for a small firm.* Then add one detail: *What I enjoy most is...* / *The hardest part is...* / *I am planning to...*.\n\n**Not working or studying?** Say what you did and what you plan: *I recently finished my degree, and I am preparing for IELTS so that I can apply for a master's abroad.*"
+    },
+    {
+      "id": "what-lowers-the-score",
+      "kind": "mistake",
+      "title": "What lowers the score",
+      "body_md": "- **One-word answers**: *Yes.* / *Flat.* They show nothing about your language.\n- **Memorised speeches** that do not answer the question. Examiners notice and may stop you.\n- **Grammar slips in the basics**: *I am live in Dhaka* (should be *I live*). *She work* (should be *she works*).\n- **Long pauses and sounds like *err* ... *err* ... **. Use a phrase instead: *Well, let me think...*.",
+      "body_bn": "এক শব্দের উত্তর দেবেন না; মুখস্থ বক্তৃতাও নয়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's first mock interview",
+      "blocks": [
+        {
+          "id": "the-short-answer",
+          "kind": "example",
+          "title": "The short answer",
+          "body_md": "The examiner asks: *Do you work or are you a student?* Rafi says: *Student.* Silence. The examiner waits. Rafi realises he has said one word and that is no evidence of his English."
+        },
+        {
+          "id": "the-second-try",
+          "kind": "example",
+          "title": "The second try",
+          "body_md": "Rafi tries again: *I'm a student. I'm in my third year of Business Studies at Dhaka University. What I like most is the group projects, because we learn from each other.* Three sentences, 13 seconds, and the examiner has heard present simple, a time phrase and a reason."
+        },
+        {
+          "id": "the-real-secret",
+          "kind": "tip",
+          "title": "The real secret",
+          "body_md": "Rafi's coach says: *do not recite, just answer like you are talking to a new friend.* The examiner is a person, and friendly, natural answers score best.",
+          "body_bn": "বন্ধুর সাথে কথা বলার মতো স্বাভাবিকভাবে বলুন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Flat answer vs full answer",
+      "blocks": [
+        {
+          "id": "flat",
+          "kind": "mistake",
+          "title": "Flat",
+          "body_md": "Q: *Do you like your job?* A: *Yes, it is good.* Only five words, one adjective (*good*), and no reason. The examiner has nothing to mark for range."
+        },
+        {
+          "id": "full",
+          "kind": "rule",
+          "title": "Full",
+          "body_md": "Q: *Do you like your job?* A: *Yes, mostly. I like it because I meet different people every day, though it can get stressful during busy months.* Here is a reason, a contrast (*though*), and varied vocabulary (*stressful*, *busy months*).",
+          "body_bn": "কারণ ও বৈপরীত্য যোগ করলে উত্তর সম্পূর্ণ হয়।"
+        },
+        {
+          "id": "how-to-practise",
+          "kind": "rule",
+          "title": "How to practise",
+          "body_md": "Take any short answer you give and ask yourself **Why?** and **Can I give an example?** Say it again with the two extra sentences."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Answer Part 1 questions about home, work and study in two to four sentences",
+      "Add a reason and an example with because, for example and though",
+      "Use present, past and continuous tenses naturally in basic answers"
+    ],
+    "warmup": {
+      "prompt": "Say out loud, in one breath: \"Do you live in a house or a flat?\" Answer with a reason. How long was your answer?",
+      "options": [],
+      "reveal": "If you said only \"A flat\" you stopped too early. Aim for a reason and a small detail: \"I live in a flat, because it is near my work, so I can walk there.\""
+    },
+    "worked_example": {
+      "title": "From one word to a full answer",
+      "task": "Question: \"What do you do in your free time?\" Start with the weak answer \"Read.\" and build it up with the A-R-E-X pattern.",
+      "model": "I mostly read, especially novels in English. I find it relaxing after a long day, and it helps my vocabulary too. For example, last month I finished a detective story, which I enjoyed more than I expected.",
+      "notes": [
+        "Answer: *I mostly read, especially novels in English.*",
+        "Reason: *relaxing... and helps my vocabulary.*",
+        "Example: *last month I finished a detective story* (past simple).",
+        "Extra: *more than I expected* adds a comparison and a feeling."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Add a reason: \"I live with my parents.\" Finish with \"because...\".",
+        "hint": "Think of one real reason: money, family, closeness.",
+        "answer": "For example: \"...because it is cheaper and I like their company.\""
+      },
+      {
+        "prompt": "Fix the grammar: \"I am live in Mirpur and my brother study at BUET.\"",
+        "hint": "Check each verb.",
+        "answer": "\"I live in Mirpur and my brother studies at BUET.\""
+      },
+      {
+        "prompt": "Add an example to: \"I like my university.\"",
+        "hint": "Use \"for example\" or \"like when\".",
+        "answer": "\"...For example, the library is open until midnight, which is great during exams.\""
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "commute",
+        "back": "To travel regularly between home and work or study.",
+        "bn": "যাতায়াত করা"
+      },
+      {
+        "front": "share a room",
+        "back": "To live in the same bedroom as another person.",
+        "bn": "রুম শেয়ার করা"
+      },
+      {
+        "front": "first-year student",
+        "back": "A student in the first year of a degree.",
+        "bn": "প্রথম বর্ষের ছাত্র"
+      },
+      {
+        "front": "what I like most is...",
+        "back": "A useful frame for giving an opinion with detail.",
+        "bn": "আমার সবচেয়ে ভালো লাগে..."
+      },
+      {
+        "front": "though",
+        "back": "A word that shows contrast at the end of a sentence: \"It is noisy, though.\"",
+        "bn": "তবে/যদিও"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part1",
+      "prompt": "Answer aloud as if the examiner asked you: (1) Do you live in a house or a flat? (2) Do you work or are you a student? (3) What do you like most about your work or studies? Give 2 to 4 sentences for each.",
+      "prep_seconds": 0,
+      "target_seconds": 75,
+      "checklist": [
+        "You answered each question directly",
+        "You gave a reason or an example each time",
+        "You used because, for example or though",
+        "You did not stop after one sentence"
+      ],
+      "model_answer": "I live in a flat with my family, because my parents work in the city. For example, my father can reach his office in fifteen minutes. I am a second-year student of Economics. What I like most is the discussions in class, because everyone has a different opinion, though the exams can be stressful.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Part 1: answer directly, give a reason and an example, add one extra detail. Two to four sentences, natural not memorised, with correct basic tenses.",
+      "rule_bn": "পার্ট ১: সরাসরি উত্তর, কারণ ও উদাহরণ, সঙ্গে একটু বাড়তি তথ্য। মুখস্থ নয়, স্বাভাবিকভাবে বলুন।"
+    },
+    "hook": "Tomorrow in Language: subject-verb agreement, the small error that lowers many Band 6 scores."
+  },
+  "question_groups": [
+    {
+      "id": "best-answer",
+      "type": "mcq",
+      "skill_tag": "choosing a full answer",
+      "variants": [
+        {
+          "stem": "Q: \"Do you like your hometown?\" Which answer is best?",
+          "options": [
+            "Yes, I do. It is quiet and green, so it is perfect for relaxing, though there are fewer jobs than in Dhaka.",
+            "Yes.",
+            "Hometown is good.",
+            "I like it very much. I like it very much because I like it."
+          ],
+          "answer": "Yes, I do. It is quiet and green, so it is perfect for relaxing, though there are fewer jobs than in Dhaka.",
+          "explanation": "It answers, gives a reason and a contrast with varied language.",
+          "id": "a"
+        },
+        {
+          "stem": "Q: \"What do you study?\" Which answer is best?",
+          "options": [
+            "I am studying Civil Engineering at KUET. I chose it because I love building things, and the practical labs are my favourite part.",
+            "Engineering.",
+            "I am student of engineering I like.",
+            "I study. It is hard. Hard."
+          ],
+          "answer": "I am studying Civil Engineering at KUET. I chose it because I love building things, and the practical labs are my favourite part.",
+          "explanation": "It gives subject, place, reason and a detail.",
+          "id": "b"
+        },
+        {
+          "stem": "Q: \"Do you live in a house or a flat?\" Which answer is best?",
+          "options": [
+            "I live in a flat on the fourth floor. It is a bit small, but it has a lovely view of the river.",
+            "Flat.",
+            "I live. Flat.",
+            "My flat is. Yes my flat."
+          ],
+          "answer": "I live in a flat on the fourth floor. It is a bit small, but it has a lovely view of the river.",
+          "explanation": "Direct answer plus detail and contrast.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "link-the-reason",
+      "type": "fill",
+      "skill_tag": "giving reasons",
+      "variants": [
+        {
+          "stem": "I live in a flat, ____ it is close to my university. (ONE WORD)",
+          "answer": "because",
+          "accepted": [
+            "since",
+            "as"
+          ],
+          "explanation": "because introduces the reason.",
+          "id": "a"
+        },
+        {
+          "stem": "I like my job; ____, it can be stressful. (ONE WORD)",
+          "answer": "however",
+          "accepted": [
+            "though"
+          ],
+          "explanation": "however introduces a contrast. *though* at the end also works.",
+          "id": "b"
+        },
+        {
+          "stem": "I enjoy cooking. ____ example, last Friday I made biryani for my friends. (ONE WORD)",
+          "answer": "For",
+          "accepted": [
+            "for"
+          ],
+          "explanation": "The phrase is \"For example\".",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fix-the-grammar",
+      "type": "mcq",
+      "skill_tag": "basic accuracy",
+      "variants": [
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "I live in Mirpur and my brother studies at BUET.",
+            "I am live in Mirpur and my brother study at BUET.",
+            "I lives in Mirpur and my brother studies at BUET.",
+            "I living in Mirpur and my brother studying at BUET."
+          ],
+          "answer": "I live in Mirpur and my brother studies at BUET.",
+          "explanation": "*live* with I; *studies* with he/she/my brother.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "I work as a teacher in a primary school.",
+            "I work like a teacher in a primary school.",
+            "I am work as a teacher in a primary school.",
+            "I working as teacher in primary school."
+          ],
+          "answer": "I work as a teacher in a primary school.",
+          "explanation": "*work as* shows a job.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is correct for a temporary situation?",
+          "options": [
+            "I am staying with my uncle at the moment.",
+            "I stay with my uncle at the moment.",
+            "I stayed with my uncle at the moment.",
+            "I have stay with my uncle at the moment."
+          ],
+          "answer": "I am staying with my uncle at the moment.",
+          "explanation": "Present continuous for a temporary situation.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "home-work-vocabulary",
+      "type": "mcq",
+      "skill_tag": "natural collocations",
+      "variants": [
+        {
+          "stem": "\"I am in my second ____ at university.\"",
+          "options": [
+            "year",
+            "age",
+            "time",
+            "grade"
+          ],
+          "answer": "year",
+          "explanation": "*in my second year* is the natural phrase.",
+          "id": "a"
+        },
+        {
+          "stem": "\"I ____ a room with my younger brother.\"",
+          "options": [
+            "share",
+            "divide",
+            "split",
+            "join"
+          ],
+          "answer": "share",
+          "explanation": "*share a room* is the natural collocation.",
+          "id": "b"
+        },
+        {
+          "stem": "\"It takes me about forty minutes to ____ to work.\"",
+          "options": [
+            "commute",
+            "arrive",
+            "pass",
+            "visit"
+          ],
+          "answer": "commute",
+          "explanation": "*commute* means to travel regularly to work or study.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "answer-length",
+      "type": "mcq",
+      "skill_tag": "how long should I speak?",
+      "variants": [
+        {
+          "stem": "How long should a typical Part 1 answer be?",
+          "options": [
+            "15-25 seconds (2 to 4 sentences)",
+            "1 word",
+            "2 minutes",
+            "As long as possible"
+          ],
+          "answer": "15-25 seconds (2 to 4 sentences)",
+          "explanation": "Long enough to show range, short enough for the next question.",
+          "id": "a"
+        },
+        {
+          "stem": "The examiner asks about your work. You are unemployed. What is best?",
+          "options": [
+            "Explain what you did before or what you plan next",
+            "Say \"I have no job\" and stop",
+            "Say you do not understand",
+            "Change the subject"
+          ],
+          "answer": "Explain what you did before or what you plan next",
+          "explanation": "Stay on topic and still give language to mark.",
+          "id": "b"
+        },
+        {
+          "stem": "You forget a word. What is best?",
+          "options": [
+            "Say it another way: \"the thing you use to...\" and continue",
+            "Stay silent",
+            "Say \"I cannot\"",
+            "Switch to Bangla"
+          ],
+          "answer": "Say it another way: \"the thing you use to...\" and continue",
+          "explanation": "Paraphrasing keeps the flow and shows range.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-6-17",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 6: the Part 1 pattern is:",
+          "options": [
+            "Answer, reason, example",
+            "Yes, no, maybe",
+            "Name, age, city",
+            "Question, repeat, stop"
+          ],
+          "answer": "Answer, reason, example",
+          "explanation": "Answer, reason, example is the base pattern; today we added an extra detail.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 17: the overview of a line graph contains:",
+          "options": [
+            "the main trend, no numbers",
+            "all numbers",
+            "your opinion",
+            "reasons"
+          ],
+          "answer": "the main trend, no numbers",
+          "explanation": "The overview is the big picture without detail.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 12: in Part 2 you speak for about:",
+          "options": [
+            "2 minutes",
+            "20 seconds",
+            "5 minutes",
+            "30 seconds"
+          ],
+          "answer": "2 minutes",
+          "explanation": "Part 2 is a long turn of 1 to 2 minutes.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

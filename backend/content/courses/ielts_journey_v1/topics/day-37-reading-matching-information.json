@@ -1,0 +1,461 @@
+{
+  "id": "day-37-reading-matching-information",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch06-structure-and-flow",
+  "order": 2,
+  "day": 37,
+  "kind": "lesson",
+  "skill": "reading",
+  "title": "Reading: matching information to paragraphs",
+  "title_bn": "রিডিং: তথ্যকে অনুচ্ছেদের সাথে মেলানো",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "what-the-task-is",
+      "kind": "rule",
+      "title": "What the task is",
+      "body_md": "You receive a list of **statements** (for example *an example of a social benefit*) and must write the **letter of the paragraph** (A, B, C...) that contains that information.\n\nThree rules make it different from matching headings:\n\n1. The statements are **not in the order of the passage**.\n2. A paragraph **may be used more than once**, or **not at all**.\n3. You look for **specific information**, not the main idea.",
+      "body_bn": "বিবৃতির ক্রম অনুচ্ছেদের ক্রমে নয়; একটি অনুচ্ছেদ একাধিকবার আসতে পারে।"
+    },
+    {
+      "id": "the-method",
+      "kind": "rule",
+      "title": "The method",
+      "body_md": "1. Read the **statement** and decide **what type of information** it asks for: an example, a reason, a number, a comparison, a definition, a warning.\n2. Underline **keywords** and think of **synonyms**.\n3. **Scan** the passage for those words, and **read the whole paragraph**, not one sentence.\n4. Check the **meaning**: does the paragraph really contain *this* information?\n5. Write the letter. If you cannot find it, **move on** and come back.\n\nTip: **start with the passage first**: note in the margin what each paragraph contains in 3 to 4 words (A: the idea began; B: how it works; C: benefits; D: failure; E: growth). Then matching is quick.",
+      "body_bn": "প্রতিটি অনুচ্ছেদের পাশে ৩-৪ শব্দের সারাংশ লিখে রাখুন।"
+    },
+    {
+      "id": "types-of-information-to-expect",
+      "kind": "rule",
+      "title": "Types of information to expect",
+      "body_md": "- **Reason / cause**: *because, since, as a result*\n- **Example**: *for instance, such as, one town...*\n- **Comparison / contrast**: *whereas, unlike, in contrast*\n- **Definition**: *is called, means, refers to*\n- **A person or group**: names, *a group of neighbours*, *experts*\n- **Warning or problem**: *however, unfortunately, not every...*\n\nKnowing the type tells you what **signal words** to scan for.",
+      "body_bn": "তথ্যের ধরন জানলে কোন শব্দ খুঁজবেন তা সহজ হয়।"
+    },
+    {
+      "id": "traps",
+      "kind": "mistake",
+      "title": "Traps",
+      "body_md": "- **Keyword in two paragraphs**: *volunteers* appears in B and D. Only one contains the **reason for failure**.\n- **Matching the topic, not the detail**: C mentions *tent* (like B) but C is about **savings and social benefit**.\n- **Choosing the first match** and not checking the rest of the paragraph.\n- **Spending too long**: this task is time-consuming. Aim for about 8 minutes for 5 or 6 statements.",
+      "body_bn": "একই শব্দ দুটি অনুচ্ছেদে থাকতে পারে; ধরন মিলিয়ে নির্বাচন করুন।"
+    },
+    {
+      "id": "order-of-attack",
+      "kind": "tip",
+      "title": "Order of attack",
+      "body_md": "Do the **easiest statements first** (names, numbers, rare words). They give you paragraph letters quickly and **narrow down** the others. Statements about **abstract ideas** (a reason, a comparison) are harder: leave them for later.",
+      "body_bn": "সহজ বিবৃতি আগে।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania uses margin notes",
+      "blocks": [
+        {
+          "id": "the-map",
+          "kind": "example",
+          "title": "The map",
+          "body_md": "Before reading the statements, Tania skims the passage and writes in the margin: *A: first idea; B: how it works; C: savings and social; D: failure; E: growth and councils.* It takes one minute."
+        },
+        {
+          "id": "the-statement",
+          "kind": "example",
+          "title": "The statement",
+          "body_md": "*a reason why one project closed.* Tania looks at her notes: reason + failure = **D**. She reads D to confirm: *too few volunteers to repair the equipment*. Correct."
+        },
+        {
+          "id": "the-speed",
+          "kind": "tip",
+          "title": "The speed",
+          "body_md": "The remaining statements take under a minute each, because she already knows where to look.",
+          "body_bn": "আগে মানচিত্র, পরে উত্তর।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Hunting vs mapping",
+      "blocks": [
+        {
+          "id": "hunting",
+          "kind": "mistake",
+          "title": "Hunting",
+          "body_md": "The learner reads the statement and searches the whole passage from the start for each one. Five statements mean five passes through the passage."
+        },
+        {
+          "id": "mapping",
+          "kind": "rule",
+          "title": "Mapping",
+          "body_md": "The learner makes one quick map of the paragraphs, then goes straight to the right place for every statement.",
+          "body_bn": "একবার মানচিত্র তৈরি করলে বারবার খুঁজতে হয় না।"
+        },
+        {
+          "id": "the-idea-behind-it",
+          "kind": "rule",
+          "title": "The idea behind it",
+          "body_md": "In IELTS Reading, **organising the passage in your head** is as important as understanding the words."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Make a quick paragraph map",
+      "Identify the type of information a statement asks for",
+      "Match statements to paragraphs, including when a paragraph is used twice"
+    ],
+    "warmup": {
+      "prompt": "A statement says \"an example of a social benefit\". Which words would you scan for: \"benefit\", \"friends\", \"strangers\", \"group\", \"formed\"?",
+      "options": [],
+      "reveal": "Words about people meeting or forming groups: *strangers, group, formed*. The statement does not use the exact words, so you look for the idea."
+    },
+    "worked_example": {
+      "title": "Matching with a map",
+      "task": "Use the Library of Things passage. Which paragraph contains: \"a description of what happens to damaged items\"?",
+      "model": "The answer is B.",
+      "notes": [
+        "Map: B explains how the library works.",
+        "B says: \"a repair workshop at the back fixes anything that is damaged.\"",
+        "*damaged items* = *anything that is damaged*: a paraphrase."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Which paragraph mentions government support?",
+        "hint": "Think \"councils\".",
+        "answer": "E"
+      },
+      {
+        "prompt": "Which paragraph gives a figure for money saved?",
+        "hint": "Scan for a number and pounds.",
+        "answer": "C"
+      },
+      {
+        "prompt": "\"Volunteers\" appears in B and D. The statement asks for \"a reason a project closed\". Which paragraph?",
+        "hint": "Which has the reason?",
+        "answer": "D"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "statement",
+        "back": "A sentence you check against the passage.",
+        "bn": "বিবৃতি"
+      },
+      {
+        "front": "paragraph",
+        "back": "A section of text beginning on a new line.",
+        "bn": "অনুচ্ছেদ"
+      },
+      {
+        "front": "scan",
+        "back": "To look quickly for a specific word or number.",
+        "bn": "নির্দিষ্ট শব্দ খোঁজা"
+      },
+      {
+        "front": "thrive",
+        "back": "To grow and be successful.",
+        "bn": "সফলভাবে বেড়ে ওঠা"
+      },
+      {
+        "front": "setback",
+        "back": "A problem that delays progress.",
+        "bn": "প্রতিবন্ধকতা"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write a margin note (3 to 5 words) for each paragraph: (1) \"Many shops in town have closed because people prefer online shopping.\" (2) \"However, some small shops survive by offering personal service.\" (3) \"The council plans to help them with lower rents.\"",
+      "min_words": 12,
+      "checklist": [
+        "Each note says what the paragraph contains",
+        "The notes are short (3 to 5 words)",
+        "The three notes are clearly different"
+      ],
+      "model_answer": "(1) Shops closing: online shopping. (2) Small shops survive: service. (3) Council help: lower rents.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Matching information: map each paragraph in 3 to 5 words; identify the type of information; scan for keywords and synonyms; check the whole paragraph; letters can be repeated and statements are not in order.",
+      "rule_bn": "তথ্য মেলানো: অনুচ্ছেদের সারাংশ নোট করুন; তথ্যের ধরন বুঝুন; অনুচ্ছেদ পুরো পড়ে যাচাই করুন।"
+    },
+    "hook": "Tomorrow in Writing: processes and maps, where you describe how something is made or how a place changes."
+  },
+  "question_groups": [
+    {
+      "id": "match-paragraph-1",
+      "type": "mcq",
+      "skill_tag": "matching information (set 1)",
+      "variants": [
+        {
+          "stem": "Which paragraph mentions the people who first had the idea?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "A",
+          "explanation": "A: \"a group of neighbours realised...\".",
+          "passage": "The Library of Things\n\nParagraph A. In several cities, a new kind of library lets residents borrow not books but tools, kitchen equipment and sports gear. The idea began in Toronto in 2010, when a group of neighbours realised that most households own a drill that is used for less than thirty minutes in its entire life.\n\nParagraph B. A typical 'library of things' charges a small yearly fee. Members can then borrow, for example, a ladder, a sewing machine or a camping tent for a week. Volunteers check each item when it is returned, and a repair workshop at the back fixes anything that is damaged.\n\nParagraph C. Supporters point to savings for families. A survey found that members saved an average of eighty pounds a year, since they no longer bought equipment they used rarely. Others value the social side: in one town, strangers who met while borrowing a tent have formed a weekend walking group.\n\nParagraph D. Not every library has thrived. One project in a large city closed after eighteen months because there were too few volunteers to repair the equipment, and many items were returned broken. The organisers say they underestimated the time that maintenance requires.\n\nParagraph E. Despite these setbacks, interest is growing. More than three hundred libraries of things now operate worldwide, and several city councils have offered them free premises, hoping that sharing will reduce waste.",
+          "id": "a"
+        },
+        {
+          "stem": "Which paragraph explains how damaged items are repaired?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "B",
+          "explanation": "B: \"a repair workshop at the back fixes anything that is damaged\".",
+          "passage": "The Library of Things\n\nParagraph A. In several cities, a new kind of library lets residents borrow not books but tools, kitchen equipment and sports gear. The idea began in Toronto in 2010, when a group of neighbours realised that most households own a drill that is used for less than thirty minutes in its entire life.\n\nParagraph B. A typical 'library of things' charges a small yearly fee. Members can then borrow, for example, a ladder, a sewing machine or a camping tent for a week. Volunteers check each item when it is returned, and a repair workshop at the back fixes anything that is damaged.\n\nParagraph C. Supporters point to savings for families. A survey found that members saved an average of eighty pounds a year, since they no longer bought equipment they used rarely. Others value the social side: in one town, strangers who met while borrowing a tent have formed a weekend walking group.\n\nParagraph D. Not every library has thrived. One project in a large city closed after eighteen months because there were too few volunteers to repair the equipment, and many items were returned broken. The organisers say they underestimated the time that maintenance requires.\n\nParagraph E. Despite these setbacks, interest is growing. More than three hundred libraries of things now operate worldwide, and several city councils have offered them free premises, hoping that sharing will reduce waste.",
+          "id": "b"
+        },
+        {
+          "stem": "Which paragraph gives an example of a social benefit?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "C",
+          "explanation": "C: strangers formed a weekend walking group.",
+          "passage": "The Library of Things\n\nParagraph A. In several cities, a new kind of library lets residents borrow not books but tools, kitchen equipment and sports gear. The idea began in Toronto in 2010, when a group of neighbours realised that most households own a drill that is used for less than thirty minutes in its entire life.\n\nParagraph B. A typical 'library of things' charges a small yearly fee. Members can then borrow, for example, a ladder, a sewing machine or a camping tent for a week. Volunteers check each item when it is returned, and a repair workshop at the back fixes anything that is damaged.\n\nParagraph C. Supporters point to savings for families. A survey found that members saved an average of eighty pounds a year, since they no longer bought equipment they used rarely. Others value the social side: in one town, strangers who met while borrowing a tent have formed a weekend walking group.\n\nParagraph D. Not every library has thrived. One project in a large city closed after eighteen months because there were too few volunteers to repair the equipment, and many items were returned broken. The organisers say they underestimated the time that maintenance requires.\n\nParagraph E. Despite these setbacks, interest is growing. More than three hundred libraries of things now operate worldwide, and several city councils have offered them free premises, hoping that sharing will reduce waste.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "match-paragraph-2",
+      "type": "mcq",
+      "skill_tag": "matching information (set 2)",
+      "variants": [
+        {
+          "stem": "Which paragraph gives a reason why one project closed?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "D",
+          "explanation": "D: too few volunteers to repair the equipment.",
+          "passage": "The Library of Things\n\nParagraph A. In several cities, a new kind of library lets residents borrow not books but tools, kitchen equipment and sports gear. The idea began in Toronto in 2010, when a group of neighbours realised that most households own a drill that is used for less than thirty minutes in its entire life.\n\nParagraph B. A typical 'library of things' charges a small yearly fee. Members can then borrow, for example, a ladder, a sewing machine or a camping tent for a week. Volunteers check each item when it is returned, and a repair workshop at the back fixes anything that is damaged.\n\nParagraph C. Supporters point to savings for families. A survey found that members saved an average of eighty pounds a year, since they no longer bought equipment they used rarely. Others value the social side: in one town, strangers who met while borrowing a tent have formed a weekend walking group.\n\nParagraph D. Not every library has thrived. One project in a large city closed after eighteen months because there were too few volunteers to repair the equipment, and many items were returned broken. The organisers say they underestimated the time that maintenance requires.\n\nParagraph E. Despite these setbacks, interest is growing. More than three hundred libraries of things now operate worldwide, and several city councils have offered them free premises, hoping that sharing will reduce waste.",
+          "id": "a"
+        },
+        {
+          "stem": "Which paragraph mentions help from city governments?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "E",
+          "explanation": "E: city councils have offered free premises.",
+          "passage": "The Library of Things\n\nParagraph A. In several cities, a new kind of library lets residents borrow not books but tools, kitchen equipment and sports gear. The idea began in Toronto in 2010, when a group of neighbours realised that most households own a drill that is used for less than thirty minutes in its entire life.\n\nParagraph B. A typical 'library of things' charges a small yearly fee. Members can then borrow, for example, a ladder, a sewing machine or a camping tent for a week. Volunteers check each item when it is returned, and a repair workshop at the back fixes anything that is damaged.\n\nParagraph C. Supporters point to savings for families. A survey found that members saved an average of eighty pounds a year, since they no longer bought equipment they used rarely. Others value the social side: in one town, strangers who met while borrowing a tent have formed a weekend walking group.\n\nParagraph D. Not every library has thrived. One project in a large city closed after eighteen months because there were too few volunteers to repair the equipment, and many items were returned broken. The organisers say they underestimated the time that maintenance requires.\n\nParagraph E. Despite these setbacks, interest is growing. More than three hundred libraries of things now operate worldwide, and several city councils have offered them free premises, hoping that sharing will reduce waste.",
+          "id": "b"
+        },
+        {
+          "stem": "Which paragraph states how much money members saved?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": "C",
+          "explanation": "C: an average of eighty pounds a year.",
+          "passage": "The Library of Things\n\nParagraph A. In several cities, a new kind of library lets residents borrow not books but tools, kitchen equipment and sports gear. The idea began in Toronto in 2010, when a group of neighbours realised that most households own a drill that is used for less than thirty minutes in its entire life.\n\nParagraph B. A typical 'library of things' charges a small yearly fee. Members can then borrow, for example, a ladder, a sewing machine or a camping tent for a week. Volunteers check each item when it is returned, and a repair workshop at the back fixes anything that is damaged.\n\nParagraph C. Supporters point to savings for families. A survey found that members saved an average of eighty pounds a year, since they no longer bought equipment they used rarely. Others value the social side: in one town, strangers who met while borrowing a tent have formed a weekend walking group.\n\nParagraph D. Not every library has thrived. One project in a large city closed after eighteen months because there were too few volunteers to repair the equipment, and many items were returned broken. The organisers say they underestimated the time that maintenance requires.\n\nParagraph E. Despite these setbacks, interest is growing. More than three hundred libraries of things now operate worldwide, and several city councils have offered them free premises, hoping that sharing will reduce waste.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "type-of-information",
+      "type": "mcq",
+      "skill_tag": "what type of information?",
+      "variants": [
+        {
+          "stem": "\"a reason for a failure\" is asking for:",
+          "options": [
+            "a cause",
+            "a number",
+            "a definition",
+            "a name"
+          ],
+          "answer": "a cause",
+          "explanation": "A reason = cause.",
+          "id": "a"
+        },
+        {
+          "stem": "\"a comparison between two countries\" is looking for words like:",
+          "options": [
+            "whereas, unlike, in contrast",
+            "because, since",
+            "for example",
+            "first, second"
+          ],
+          "answer": "whereas, unlike, in contrast",
+          "explanation": "These words compare.",
+          "id": "b"
+        },
+        {
+          "stem": "\"an example of a benefit\" is looking for words like:",
+          "options": [
+            "for instance, such as, one town",
+            "however, but",
+            "therefore",
+            "although"
+          ],
+          "answer": "for instance, such as, one town",
+          "explanation": "These words introduce examples.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "same-paragraph-twice",
+      "type": "mcq",
+      "skill_tag": "rules of the task",
+      "variants": [
+        {
+          "stem": "In matching information, can a paragraph be the answer to two statements?",
+          "options": [
+            "Yes",
+            "No",
+            "Only the last one",
+            "Only the first one"
+          ],
+          "answer": "Yes",
+          "explanation": "Paragraphs may be used more than once.",
+          "id": "a"
+        },
+        {
+          "stem": "Are the statements in the same order as the passage?",
+          "options": [
+            "No, not necessarily",
+            "Always",
+            "Reverse order",
+            "Alphabetical"
+          ],
+          "answer": "No, not necessarily",
+          "explanation": "They are not in order.",
+          "id": "b"
+        },
+        {
+          "stem": "Should you read only one sentence of the paragraph?",
+          "options": [
+            "No, check the whole paragraph",
+            "Yes, always",
+            "Only the last line",
+            "Only the title"
+          ],
+          "answer": "No, check the whole paragraph",
+          "explanation": "The same keyword can be in several paragraphs.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "best-keywords",
+      "type": "mcq",
+      "skill_tag": "choosing keywords to scan",
+      "variants": [
+        {
+          "stem": "Statement: \"the cost of joining\". Best words to scan for?",
+          "options": [
+            "fee, pounds, price, charge",
+            "member, library",
+            "volunteer, tent",
+            "Toronto"
+          ],
+          "answer": "fee, pounds, price, charge",
+          "explanation": "Synonyms of cost.",
+          "id": "a"
+        },
+        {
+          "stem": "Statement: \"a failure of one project\". Best words to scan for?",
+          "options": [
+            "closed, failed, not thrived",
+            "idea, began",
+            "savings",
+            "growing"
+          ],
+          "answer": "closed, failed, not thrived",
+          "explanation": "Synonyms of failure.",
+          "id": "b"
+        },
+        {
+          "stem": "Statement: \"the number of libraries worldwide\". Best words to scan for?",
+          "options": [
+            "more than three hundred, worldwide",
+            "ladder, tent",
+            "neighbours",
+            "drill"
+          ],
+          "answer": "more than three hundred, worldwide",
+          "explanation": "A number and a place.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-30-36",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 36: \"turning now to\" is a:",
+          "options": [
+            "signpost for a new point",
+            "conclusion",
+            "example",
+            "contrast"
+          ],
+          "answer": "signpost for a new point",
+          "explanation": "It signals a new topic.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 30: in MCQ, a distractor that says the opposite is called:",
+          "options": [
+            "an opposite trap",
+            "a correct answer",
+            "a heading",
+            "a gap"
+          ],
+          "answer": "an opposite trap",
+          "explanation": "Opposite meaning.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 23: a heading matches the:",
+          "options": [
+            "main idea",
+            "first word",
+            "last word",
+            "longest sentence"
+          ],
+          "answer": "main idea",
+          "explanation": "Main idea.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

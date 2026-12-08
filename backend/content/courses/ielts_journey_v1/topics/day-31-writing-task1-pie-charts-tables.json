@@ -1,0 +1,457 @@
+{
+  "id": "day-31-writing-task1-pie-charts-tables",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch05-saying-more",
+  "order": 3,
+  "day": 31,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Writing Task 1: pie charts and tables",
+  "title_bn": "রাইটিং টাস্ক ১: পাই চার্ট ও টেবিল",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task",
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "what-a-pie-chart-shows",
+      "kind": "rule",
+      "title": "What a pie chart shows",
+      "body_md": "A pie chart shows **parts of a whole**: all the slices add up to **100%**. The main language is **proportion**, not trend.\n\n- *Housing **accounted for** 40% of spending.*\n- *Food **made up** the second largest share (20%).*\n- *Leisure **represented** only a small proportion.*\n\nIf there are **two pies** (two years), you must also report **change**: *the share of housing rose from 35% to 40%.*",
+      "body_bn": "পাই চার্টে অংশ ও সমগ্র: মোট ১০০%।"
+    },
+    {
+      "id": "proportion-vocabulary",
+      "kind": "rule",
+      "title": "Proportion vocabulary",
+      "body_md": "- **Verbs:** *account for, make up, represent, constitute, comprise*\n- **Nouns:** *a share, a proportion, a percentage, a segment, the remainder*\n- **Size:** *the largest / the smallest share, a majority (over 50%), a minority (under 50%), a significant proportion, a tiny fraction, just over a third*\n- **Fractions:** *a quarter, a fifth, one in ten, three-quarters, just under half*\n\n*Together, housing and food made up well over half of all spending.*",
+      "body_bn": "account for = অংশ দখল করা; make up = গঠন করা।"
+    },
+    {
+      "id": "tables-select-and-group",
+      "kind": "rule",
+      "title": "Tables: select and group",
+      "body_md": "A table can hold 20 or more numbers. **You cannot report them all.** Do this:\n\n1. Find the **extremes**: the highest and lowest values.\n2. Find the **big changes** and the **no changes**.\n3. **Group** rows that behave alike (the two that grew; the two that fell).\n4. Add **simple calculations**: *combined*, *double*, *half as much*, *the difference was...*\n\nExample: *Business grew from 40 thousand to 55 thousand, while Arts rose by 15 thousand.*",
+      "body_bn": "সব সংখ্যা নয়; সর্বোচ্চ, সর্বনিম্ন ও বড় পরিবর্তন বেছে নিন।"
+    },
+    {
+      "id": "overview-and-structure",
+      "kind": "rule",
+      "title": "Overview and structure",
+      "body_md": "**Overview** (no numbers): *Overall, housing was the largest item of spending in both years, and the share spent on food fell while leisure rose.*\n\n**Detail 1:** the biggest slices or rows.\n**Detail 2:** the rest, and the changes.\n\nKeep the same tense logic as before: **past simple** for past years. For a single table with no date, use **present simple**.",
+      "body_bn": "ওভারভিউতে সংখ্যা নয়; দুটি বিস্তারিত অনুচ্ছেদে বড় ও ছোট অংশ।"
+    },
+    {
+      "id": "mistakes-in-pies-and-tables",
+      "kind": "mistake",
+      "title": "Mistakes in pies and tables",
+      "body_md": "- Writing *Housing was 40%* ten times in a row.\n- Saying *Food rose* when a pie only shows a **share**: the **share** rose, not necessarily the amount.\n- Not noticing that **percentages must total 100**.\n- Copying the whole table. Selection is a skill the examiner marks.\n- Adding reasons: *because people like leisure*.",
+      "body_bn": "শেয়ার বাড়া ≠ পরিমাণ বাড়া।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi and the household budget",
+      "blocks": [
+        {
+          "id": "two-pies",
+          "kind": "example",
+          "title": "Two pies",
+          "body_md": "Rafi sees two pies: 2000 and 2020. He asks three questions: *what is biggest? what changed? what stayed the same?* Housing is the biggest in both; food fell from 30% to 20%; transport stayed at 15%."
+        },
+        {
+          "id": "his-paragraph",
+          "kind": "example",
+          "title": "His paragraph",
+          "body_md": "*Housing accounted for the largest share of household spending in both years, rising from 35% to 40%. By contrast, the proportion spent on food fell sharply from 30% to 20%, while transport remained unchanged at 15%.*"
+        },
+        {
+          "id": "the-calculation",
+          "kind": "tip",
+          "title": "The calculation",
+          "body_md": "He adds: *In 2020, housing and food together made up 60% of spending.* One addition shows the examiner a higher level of analysis.",
+          "body_bn": "একটি যোগফল বিশ্লেষণ দেখায়।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Listing vs analysing",
+      "blocks": [
+        {
+          "id": "listing",
+          "kind": "mistake",
+          "title": "Listing",
+          "body_md": "*In 2000 housing was 35%. Food was 30%. Transport was 15%. Leisure was 10%. Other was 10%. In 2020 housing was 40%...* Ten sentences repeat the chart."
+        },
+        {
+          "id": "analysing",
+          "kind": "rule",
+          "title": "Analysing",
+          "body_md": "*Housing and food together made up 65% of spending in 2000, but this fell to 60% in 2020 as leisure grew.* One sentence uses a total, a contrast and a cause in the data.",
+          "body_bn": "যোগফল ও তুলনা দিয়ে বিশ্লেষণ করুন।"
+        },
+        {
+          "id": "the-rule-of-thumb",
+          "kind": "rule",
+          "title": "The rule of thumb",
+          "body_md": "Every sentence should either **compare**, **group**, **calculate** or **show a change**. A sentence that only repeats a number adds little."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Describe proportions using account for, make up and fractions",
+      "Select and group data from a table",
+      "Write an overview for pie charts and tables"
+    ],
+    "warmup": {
+      "prompt": "A pie chart shows 51% in one slice. Is it \"a minority\" or \"a majority\"? What about 49%?",
+      "options": [
+        "majority",
+        "minority"
+      ],
+      "reveal": "51% is a majority (over half). 49% is a minority (under half), even though it is nearly half."
+    },
+    "worked_example": {
+      "title": "Pie to paragraph",
+      "task": "Data: Household spending (% of total budget) 2000: Housing 35 | Food 30 | Transport 15 | Leisure 10 | Other 10 2020: Housing 40 | Food 20 | Transport 15 | Leisure 15 | Other 10. Write one overview sentence and one detail sentence including a total.",
+      "model": "Overview: Overall, housing and food were the biggest items of spending in both years, although the share of food fell while leisure rose. Detail: In 2020, housing accounted for 40% of spending, and together with food it made up 60%.",
+      "notes": [
+        "The overview names the biggest items and the changes, with no numbers.",
+        "*accounted for* reports a proportion.",
+        "*together with food it made up 60%* is a calculation (40 + 20).",
+        "Both sentences are in the past simple."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Rewrite: \"Food was 20% in 2020.\" using \"make up\".",
+        "hint": "Subject = food.",
+        "answer": "Food made up 20% of spending in 2020."
+      },
+      {
+        "prompt": "Which is a majority: 48%, 51% or 33%?",
+        "hint": "More than half.",
+        "answer": "51%"
+      },
+      {
+        "prompt": "Use the table: describe Engineering and Science together.",
+        "hint": "Look at the change from 2010 to 2020.",
+        "answer": "Engineering fell slightly from 30 to 28 thousand, whereas Science remained stable at 25 thousand."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "account for",
+        "back": "To make up a part of a total.",
+        "bn": "অংশ হওয়া"
+      },
+      {
+        "front": "proportion",
+        "back": "A part of a whole, often a percentage.",
+        "bn": "অনুপাত"
+      },
+      {
+        "front": "majority / minority",
+        "back": "More than half / less than half.",
+        "bn": "সংখ্যাগরিষ্ঠ / সংখ্যালঘু"
+      },
+      {
+        "front": "the remainder",
+        "back": "The part that is left.",
+        "bn": "অবশিষ্ট অংশ"
+      },
+      {
+        "front": "combined",
+        "back": "Added together.",
+        "bn": "একত্রে"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write 50 to 70 words about this table, with one overview sentence and one calculation: Students enrolled by subject (thousands) Business: 2010 = 40 | 2020 = 55 Engineering: 2010 = 30 | 2020 = 28 Arts: 2010 = 20 | 2020 = 35 Science: 2010 = 25 | 2020 = 25.",
+      "min_words": 50,
+      "checklist": [
+        "Your overview names the biggest and the changes, without numbers",
+        "You included one calculation (total, difference or double)",
+        "You grouped the subjects instead of listing them all"
+      ],
+      "model_answer": "Overall, Business was the most popular subject in both years, and Arts grew fastest. Business rose from 40 to 55 thousand students, while Arts increased by 15 thousand to reach 35 thousand. In contrast, Engineering fell slightly to 28 thousand and Science stayed at 25 thousand.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Pies and tables: use account for/make up/share; do not copy every number; group, compare and calculate; a share can rise even if the amount does not; the overview has no numbers.",
+      "rule_bn": "পাই ও টেবিল: শেয়ার ও অনুপাত; সব সংখ্যা নয়; গ্রুপ, তুলনা ও যোগফল।"
+    },
+    "hook": "Tomorrow in Speaking: Part 2 about people and places, where details make your two minutes fly."
+  },
+  "question_groups": [
+    {
+      "id": "proportion-language",
+      "type": "mcq",
+      "skill_tag": "proportion words",
+      "variants": [
+        {
+          "stem": "\"Housing ____ 40% of spending.\" Which verb is best?",
+          "options": [
+            "accounted for",
+            "rose to",
+            "fluctuated",
+            "plunged"
+          ],
+          "answer": "accounted for",
+          "explanation": "*accounted for* reports a proportion.",
+          "id": "a"
+        },
+        {
+          "stem": "A \"minority\" means:",
+          "options": [
+            "less than half",
+            "more than half",
+            "exactly half",
+            "all of it"
+          ],
+          "answer": "less than half",
+          "explanation": "Minority is under 50%.",
+          "id": "b"
+        },
+        {
+          "stem": "Which means \"the part that is left\"?",
+          "options": [
+            "the remainder",
+            "the peak",
+            "the trend",
+            "the overview"
+          ],
+          "answer": "the remainder",
+          "explanation": "The remainder = what is left.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "accurate-pie",
+      "type": "mcq",
+      "skill_tag": "checking sentences against the pies",
+      "variants": [
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Housing accounted for the largest share in both years.",
+            "Food accounted for the largest share in 2020.",
+            "Transport doubled between 2000 and 2020.",
+            "Leisure fell between 2000 and 2020."
+          ],
+          "answer": "Housing accounted for the largest share in both years.",
+          "explanation": "Housing was 35% and 40%, the largest each time.",
+          "passage": "Household spending (% of total budget)\n2000: Housing 35 | Food 30 | Transport 15 | Leisure 10 | Other 10\n2020: Housing 40 | Food 20 | Transport 15 | Leisure 15 | Other 10",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "The share spent on food fell by ten percentage points.",
+            "Food rose from 20% to 30%.",
+            "Other spending doubled.",
+            "Housing fell in 2020."
+          ],
+          "answer": "The share spent on food fell by ten percentage points.",
+          "explanation": "30% to 20% is a fall of 10 points.",
+          "passage": "Household spending (% of total budget)\n2000: Housing 35 | Food 30 | Transport 15 | Leisure 10 | Other 10\n2020: Housing 40 | Food 20 | Transport 15 | Leisure 15 | Other 10",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Housing and food together made up 60% of spending in 2020.",
+            "Housing and food together made up 75% of spending in 2020.",
+            "Housing and leisure together made up 40% in 2020.",
+            "Food and transport made up 50% in 2000."
+          ],
+          "answer": "Housing and food together made up 60% of spending in 2020.",
+          "explanation": "40 + 20 = 60.",
+          "passage": "Household spending (% of total budget)\n2000: Housing 35 | Food 30 | Transport 15 | Leisure 10 | Other 10\n2020: Housing 40 | Food 20 | Transport 15 | Leisure 15 | Other 10",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "accurate-table",
+      "type": "mcq",
+      "skill_tag": "checking sentences against the table",
+      "variants": [
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Arts grew by 15 thousand students.",
+            "Engineering grew fastest.",
+            "Science rose to 30 thousand.",
+            "Business fell slightly."
+          ],
+          "answer": "Arts grew by 15 thousand students.",
+          "explanation": "20 to 35 is +15.",
+          "passage": "Students enrolled by subject (thousands)\nBusiness: 2010 = 40 | 2020 = 55\nEngineering: 2010 = 30 | 2020 = 28\nArts: 2010 = 20 | 2020 = 35\nScience: 2010 = 25 | 2020 = 25",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Science remained stable at 25 thousand.",
+            "Science doubled.",
+            "Science fell to 20 thousand.",
+            "Science rose to 30 thousand."
+          ],
+          "answer": "Science remained stable at 25 thousand.",
+          "explanation": "25 in both years.",
+          "passage": "Students enrolled by subject (thousands)\nBusiness: 2010 = 40 | 2020 = 55\nEngineering: 2010 = 30 | 2020 = 28\nArts: 2010 = 20 | 2020 = 35\nScience: 2010 = 25 | 2020 = 25",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Business was the most popular subject in both years.",
+            "Arts was the most popular in 2010.",
+            "Engineering was the largest in 2020.",
+            "Science was the largest in 2010."
+          ],
+          "answer": "Business was the most popular subject in both years.",
+          "explanation": "Business had 40 and 55 thousand.",
+          "passage": "Students enrolled by subject (thousands)\nBusiness: 2010 = 40 | 2020 = 55\nEngineering: 2010 = 30 | 2020 = 28\nArts: 2010 = 20 | 2020 = 35\nScience: 2010 = 25 | 2020 = 25",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "calculate",
+      "type": "fill",
+      "skill_tag": "simple calculations",
+      "variants": [
+        {
+          "stem": "In 2020, housing (40%) and food (20%) together made up ____ %. (A NUMBER)",
+          "answer": "60",
+          "accepted": [
+            "60%",
+            "sixty"
+          ],
+          "explanation": "40 + 20 = 60.",
+          "passage": "Household spending (% of total budget)\n2000: Housing 35 | Food 30 | Transport 15 | Leisure 10 | Other 10\n2020: Housing 40 | Food 20 | Transport 15 | Leisure 15 | Other 10",
+          "id": "a"
+        },
+        {
+          "stem": "Business students rose from 40 to 55 thousand: an increase of ____ thousand. (A NUMBER)",
+          "answer": "15",
+          "accepted": [
+            "fifteen"
+          ],
+          "explanation": "55 - 40 = 15.",
+          "passage": "Students enrolled by subject (thousands)\nBusiness: 2010 = 40 | 2020 = 55\nEngineering: 2010 = 30 | 2020 = 28\nArts: 2010 = 20 | 2020 = 35\nScience: 2010 = 25 | 2020 = 25",
+          "id": "b"
+        },
+        {
+          "stem": "Total students in 2020 (all four subjects): ____ thousand. (A NUMBER)",
+          "answer": "143",
+          "accepted": [
+            "143 thousand"
+          ],
+          "explanation": "55 + 28 + 35 + 25 = 143.",
+          "passage": "Students enrolled by subject (thousands)\nBusiness: 2010 = 40 | 2020 = 55\nEngineering: 2010 = 30 | 2020 = 28\nArts: 2010 = 20 | 2020 = 35\nScience: 2010 = 25 | 2020 = 25",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "overview-choice",
+      "type": "mcq",
+      "skill_tag": "overview for pies and tables",
+      "variants": [
+        {
+          "stem": "Best overview for the household budget?",
+          "options": [
+            "Overall, housing was the largest item in both years, while the share of food fell and leisure rose.",
+            "Housing was 35% and then 40%.",
+            "People spend a lot on housing.",
+            "The pie charts show spending."
+          ],
+          "answer": "Overall, housing was the largest item in both years, while the share of food fell and leisure rose.",
+          "explanation": "Main features, no numbers, no opinion.",
+          "passage": "Household spending (% of total budget)\n2000: Housing 35 | Food 30 | Transport 15 | Leisure 10 | Other 10\n2020: Housing 40 | Food 20 | Transport 15 | Leisure 15 | Other 10",
+          "id": "a"
+        },
+        {
+          "stem": "Best overview for the student table?",
+          "options": [
+            "Overall, Business and Arts grew while Engineering and Science stayed roughly stable.",
+            "Business had 40 thousand in 2010.",
+            "Students like Business.",
+            "The table shows subjects."
+          ],
+          "answer": "Overall, Business and Arts grew while Engineering and Science stayed roughly stable.",
+          "explanation": "The groups and their trends.",
+          "passage": "Students enrolled by subject (thousands)\nBusiness: 2010 = 40 | 2020 = 55\nEngineering: 2010 = 30 | 2020 = 28\nArts: 2010 = 20 | 2020 = 35\nScience: 2010 = 25 | 2020 = 25",
+          "id": "b"
+        },
+        {
+          "stem": "A pie chart overview should NOT include:",
+          "options": [
+            "detailed numbers",
+            "the biggest slice",
+            "the main change",
+            "the smallest slice"
+          ],
+          "answer": "detailed numbers",
+          "explanation": "Keep numbers for the details.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-24-30",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 24: \"twice as high as\" means:",
+          "options": [
+            "two times the amount",
+            "half the amount",
+            "the same amount",
+            "a small rise"
+          ],
+          "answer": "two times the amount",
+          "explanation": "Twice = 2 times.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 30: a reading option with \"always\" is often:",
+          "options": [
+            "wrong (extreme)",
+            "always right",
+            "a main idea",
+            "a number"
+          ],
+          "answer": "wrong (extreme)",
+          "explanation": "Extreme words are risky.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 26: \"the sun\" needs:",
+          "options": [
+            "the",
+            "a",
+            "an",
+            "no article"
+          ],
+          "answer": "the",
+          "explanation": "There is only one sun.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

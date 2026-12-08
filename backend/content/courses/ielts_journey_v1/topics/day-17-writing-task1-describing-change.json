@@ -1,0 +1,481 @@
+{
+  "id": "day-17-writing-task1-describing-change",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch03-details-that-score",
+  "order": 3,
+  "day": 17,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Writing Task 1: describing change over time",
+  "title_bn": "রাইটিং টাস্ক ১: সময়ের সাথে পরিবর্তন বর্ণনা",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task",
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "the-job-report-do-not-explain",
+      "kind": "rule",
+      "title": "The job: report, do not explain",
+      "body_md": "In Academic Task 1 you **report what the data shows**. You do not give reasons, opinions or predictions the data does not support.\n\nFor a line graph or a table over time, your answer has four parts:\n\n1. **Introduction**: paraphrase the title in one sentence.\n2. **Overview**: the main trends in two sentences, with **no numbers**.\n3. **Detail paragraph 1** and **Detail paragraph 2**: the key figures, grouped sensibly.\n\nWrite **at least 150 words** in about 20 minutes.",
+      "body_bn": "টাস্ক ১-এ কারণ বা মতামত লিখবেন না। শুধু তথ্য যা দেখাচ্ছে তা লিখুন।"
+    },
+    {
+      "id": "trend-vocabulary-you-must-own",
+      "kind": "rule",
+      "title": "Trend vocabulary you must own",
+      "body_md": "| Direction | Verbs | Nouns |\n|---|---|---|\n| up | rise, increase, grow, climb, go up | a rise, an increase, growth |\n| down | fall, decrease, decline, drop, go down | a fall, a decrease, a decline, a drop |\n| no change | remain stable, stay steady, level off | a plateau |\n| up and down | fluctuate | a fluctuation |\n| top / bottom | reach a peak, hit a low | a peak, a low |\n\n**Size and speed:** *sharply, dramatically* (big and fast), *steadily, gradually* (slow and regular), *slightly, marginally* (small).",
+      "body_bn": "উঠা: rise, grow; নামা: fall, drop; স্থির: remain stable; ওঠানামা: fluctuate।"
+    },
+    {
+      "id": "three-sentence-patterns",
+      "kind": "rule",
+      "title": "Three sentence patterns",
+      "body_md": "1. **Verb + adverb:** *Sales rose sharply from 20 to 45 thousand.*\n2. **There was + noun:** *There was a sharp rise in sales, from 20 to 45 thousand.*\n3. **Subject = the number:** *The number of visits peaked at 150 million in 2005.*\n\n**Prepositions:** *from* ... *to* (start and end), *by* (the amount of change), *at* (a level or a peak), *in* (the year), *between ... and ...* (a period)."
+    },
+    {
+      "id": "tenses",
+      "kind": "rule",
+      "title": "Tenses",
+      "body_md": "Use the **past simple** when the dates are in the past (*rose, fell, reached*). Use **future forms** only when the chart shows a forecast (*is expected to rise*). Do not use the **present perfect** with a finished year: *sales have risen in 2019* is wrong.",
+      "body_bn": "অতীতের তারিখ থাকলে past simple ব্যবহার করুন।"
+    },
+    {
+      "id": "mistakes-that-cost-marks",
+      "kind": "mistake",
+      "title": "Mistakes that cost marks",
+      "body_md": "- Explaining *why* (*because people prefer bikes now*): the data does not say.\n- Copying every number. Select the **key** features.\n- Mixing up *by* and *to*: *rose by 25* (the difference) vs *rose to 45* (the new level).\n- No overview. Without one you can score no higher than Band 5 for Task Achievement.",
+      "body_bn": "ওভারভিউ না থাকলে ব্যান্ড ৫-এর ওপরে ওঠা কঠিন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Professor Anika's whiteboard",
+      "blocks": [
+        {
+          "id": "a-line-on-the-board",
+          "kind": "example",
+          "title": "A line on the board",
+          "body_md": "Professor Anika draws a line that climbs from 20 to 90 and then dips to 85. She asks: *how would you describe that to someone who cannot see it?* A learner says: *it went up, then down a bit.* Professor Anika smiles. *Good. Now use IELTS words.*"
+        },
+        {
+          "id": "the-ielts-version",
+          "kind": "example",
+          "title": "The IELTS version",
+          "body_md": "*Sales of electric bikes rose steadily from 20 thousand in 2015 to a peak of 90 thousand in 2019, before falling slightly to 85 thousand in 2021.* One sentence: direction (rose), speed (steadily), numbers (from... to), peak, then change (falling slightly)."
+        },
+        {
+          "id": "the-overview",
+          "kind": "tip",
+          "title": "The overview",
+          "body_md": "*Overall, sales grew strongly over the period, although they dipped at the end.* No numbers. A reader who reads only this sentence still understands the picture.",
+          "body_bn": "ওভারভিউ-এ সংখ্যা নয়, শুধু বড় ছবি।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Weak vs strong description",
+      "blocks": [
+        {
+          "id": "weak",
+          "kind": "mistake",
+          "title": "Weak",
+          "body_md": "*In 2015 sales were 20. In 2017 sales were 45. In 2019 sales were 90. In 2021 sales were 85.* Every number is copied, every sentence is the same, and there is no trend language and no overview. This is a list, not a description."
+        },
+        {
+          "id": "strong",
+          "kind": "rule",
+          "title": "Strong",
+          "body_md": "*Sales roughly doubled between 2017 and 2019, reaching a peak of 90 thousand, and then fell marginally to 85 thousand by 2021.* One sentence groups two data points, shows the trend, picks the peak and uses precise vocabulary.",
+          "body_bn": "বিন্দু আলাদা আলাদা না লিখে প্রবণতা ও শীর্ষবিন্দু লিখুন।"
+        },
+        {
+          "id": "the-test",
+          "kind": "rule",
+          "title": "The test",
+          "body_md": "Read your paragraph and ask: *could someone draw the graph from my words?* If yes, you are close to Band 7."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use rise, fall, fluctuate and remain stable with the right adverbs",
+      "Use from, to, by and at correctly with numbers",
+      "Write a one-sentence overview with no numbers"
+    ],
+    "warmup": {
+      "prompt": "Sales went from 20 to 45 thousand. Which sentence is correct: \"Sales rose BY 45\" or \"Sales rose TO 45\"?",
+      "options": [
+        "rose by 45",
+        "rose to 45"
+      ],
+      "reveal": "\"rose to 45\" is correct: to gives the new level. \"by\" gives the size of the change, so \"rose by 25\" is also correct."
+    },
+    "worked_example": {
+      "title": "From data to a paragraph",
+      "task": "Data: Sales of electric bikes (thousands) 2015 = 20 | 2017 = 45 | 2019 = 90 | 2021 = 85. Write one sentence of detail and one overview sentence.",
+      "model": "Detail: Sales of electric bikes more than quadrupled from 20 thousand in 2015 to a peak of 90 thousand in 2019, before slipping to 85 thousand in 2021. Overview: Overall, sales rose strongly over the period, with a small fall at the end.",
+      "notes": [
+        "The first sentence uses from...to and names the peak.",
+        "*more than quadrupled* shows maths: 20 to 90 is 4.5 times.",
+        "*before slipping* links the two stages.",
+        "The overview has no numbers and says the direction and the exception."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Complete: \"The unemployment rate fell ____ 9% in 2010 ____ 5% in 2016.\"",
+        "hint": "Think of start and end levels.",
+        "answer": "from ... to: \"fell from 9% in 2010 to 5% in 2016\"."
+      },
+      {
+        "prompt": "Choose the better verb: Cinema visits \"fluctuated / rose\" between 2000 and 2015 (120, 150, 110, 140).",
+        "hint": "Does the line only go up?",
+        "answer": "fluctuated: it goes up and down."
+      },
+      {
+        "prompt": "Rewrite with a noun: \"Sales rose sharply.\" → \"There was a ____ in sales.\"",
+        "hint": "Change the adverb to an adjective and the verb to a noun.",
+        "answer": "\"There was a sharp rise in sales.\""
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "fluctuate",
+        "back": "To go up and down again and again.",
+        "bn": "ওঠানামা করা"
+      },
+      {
+        "front": "peak",
+        "back": "The highest point. \"Sales peaked at 90 thousand.\"",
+        "bn": "সর্বোচ্চ বিন্দু"
+      },
+      {
+        "front": "plateau / level off",
+        "back": "To stop changing and stay at the same level.",
+        "bn": "স্থির থাকা"
+      },
+      {
+        "front": "sharply",
+        "back": "Very quickly and by a large amount.",
+        "bn": "দ্রুত ও অনেকটা"
+      },
+      {
+        "front": "overall",
+        "back": "The word that starts your overview: \"Overall, sales rose.\"",
+        "bn": "মোটের ওপর"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Describe this data in 40 to 60 words, with one overview sentence: Unemployment rate (%) 2010 = 9 | 2013 = 7 | 2016 = 5 | 2019 = 5.",
+      "min_words": 40,
+      "checklist": [
+        "Your overview has no numbers",
+        "You used from...to or by correctly",
+        "You used past tense verbs",
+        "You used at least two different trend words"
+      ],
+      "model_answer": "Overall, unemployment fell over the period before levelling off. It dropped steadily from 9% in 2010 to 7% in 2013 and then declined further to 5% in 2016. The rate stayed at 5% in 2019.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Task 1 change: introduce, give an overview with no numbers, then group the key figures. Use rise/fall/fluctuate with from-to (levels) and by (amount), in the past tense.",
+      "rule_bn": "টাস্ক ১: ভূমিকা, সংখ্যাহীন ওভারভিউ, তারপর মূল সংখ্যা। from-to স্তর, by পরিমাণ।"
+    },
+    "hook": "Tomorrow in Speaking: Part 1 about home, work and study, and how to say more than one sentence."
+  },
+  "question_groups": [
+    {
+      "id": "trend-vocabulary",
+      "type": "mcq",
+      "skill_tag": "trend words",
+      "variants": [
+        {
+          "stem": "Which phrase describes a big, fast rise?",
+          "options": [
+            "rose sharply",
+            "rose slightly",
+            "remained stable",
+            "fell gradually"
+          ],
+          "answer": "rose sharply",
+          "explanation": "*Sharply* means fast and large.",
+          "id": "a"
+        },
+        {
+          "stem": "Which verb means \"to go up and down again and again\"?",
+          "options": [
+            "fluctuate",
+            "plummet",
+            "soar",
+            "stabilise"
+          ],
+          "answer": "fluctuate",
+          "explanation": "To fluctuate is to change repeatedly.",
+          "id": "b"
+        },
+        {
+          "stem": "Which phrase means \"stayed at the same level\"?",
+          "options": [
+            "remained stable",
+            "plunged",
+            "surged",
+            "doubled"
+          ],
+          "answer": "remained stable",
+          "explanation": "*Remained stable* means no change.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "prepositions",
+      "type": "fill",
+      "skill_tag": "from, to, by, at",
+      "variants": [
+        {
+          "stem": "Sales rose ____ 20 thousand in 2015 to 45 thousand in 2017. (ONE WORD)",
+          "answer": "from",
+          "explanation": "*from* shows the starting level.",
+          "id": "a"
+        },
+        {
+          "stem": "Sales increased ____ 25 thousand between 2015 and 2017. (ONE WORD)",
+          "answer": "by",
+          "explanation": "*by* shows the amount of change (45 - 20 = 25).",
+          "id": "b"
+        },
+        {
+          "stem": "Sales peaked ____ 90 thousand in 2019. (ONE WORD)",
+          "answer": "at",
+          "explanation": "*at* shows a level or a peak.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "accurate-description",
+      "type": "mcq",
+      "skill_tag": "checking sentences against data",
+      "variants": [
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Sales roughly doubled between 2017 and 2019.",
+            "Sales fell between 2015 and 2019.",
+            "Sales stayed the same from 2015 to 2021.",
+            "Sales tripled between 2017 and 2019."
+          ],
+          "answer": "Sales roughly doubled between 2017 and 2019.",
+          "explanation": "45 to 90 is exactly double.",
+          "passage": "Sales of electric bikes (thousands)\n2015 = 20 | 2017 = 45 | 2019 = 90 | 2021 = 85",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Unemployment fell steadily until 2016 and then levelled off.",
+            "Unemployment rose after 2013.",
+            "Unemployment fluctuated throughout.",
+            "Unemployment halved between 2016 and 2019."
+          ],
+          "answer": "Unemployment fell steadily until 2016 and then levelled off.",
+          "explanation": "9, 7, 5, then 5: a fall, then no change.",
+          "passage": "Unemployment rate (%)\n2010 = 9 | 2013 = 7 | 2016 = 5 | 2019 = 5",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Cinema visits fluctuated over the period.",
+            "Cinema visits rose every five years.",
+            "Cinema visits fell every five years.",
+            "Cinema visits stayed stable at 120 million."
+          ],
+          "answer": "Cinema visits fluctuated over the period.",
+          "explanation": "120, 150, 110, 140: up, down, up.",
+          "passage": "Cinema visits (millions)\n2000 = 120 | 2005 = 150 | 2010 = 110 | 2015 = 140",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "best-overview",
+      "type": "mcq",
+      "skill_tag": "writing the overview",
+      "variants": [
+        {
+          "stem": "Which is the best overview for the electric bike data?",
+          "options": [
+            "Overall, sales rose strongly over the period, with a small fall at the end.",
+            "In 2015, 20 thousand bikes were sold and in 2019 90 thousand.",
+            "Electric bikes are better for the environment.",
+            "The graph shows the sales of electric bikes."
+          ],
+          "answer": "Overall, sales rose strongly over the period, with a small fall at the end.",
+          "explanation": "It gives the main trend and the exception, with no numbers and no opinion.",
+          "passage": "Sales of electric bikes (thousands)\n2015 = 20 | 2017 = 45 | 2019 = 90 | 2021 = 85",
+          "id": "a"
+        },
+        {
+          "stem": "Which is the best overview for the unemployment data?",
+          "options": [
+            "Overall, unemployment fell and then stayed at the same level.",
+            "Unemployment was 9% in 2010.",
+            "The government reduced unemployment.",
+            "This table is about unemployment."
+          ],
+          "answer": "Overall, unemployment fell and then stayed at the same level.",
+          "explanation": "Trend only, no numbers, no explanation.",
+          "passage": "Unemployment rate (%)\n2010 = 9 | 2013 = 7 | 2016 = 5 | 2019 = 5",
+          "id": "b"
+        },
+        {
+          "stem": "Which is the best overview for the cinema data?",
+          "options": [
+            "Overall, cinema visits went up and down but ended higher than they began.",
+            "People love the cinema.",
+            "In 2005 visits were 150 million.",
+            "The table shows cinema visits."
+          ],
+          "answer": "Overall, cinema visits went up and down but ended higher than they began.",
+          "explanation": "It states the pattern and the net change.",
+          "passage": "Cinema visits (millions)\n2000 = 120 | 2005 = 150 | 2010 = 110 | 2015 = 140",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "right-tense",
+      "type": "mcq",
+      "skill_tag": "tense choice",
+      "variants": [
+        {
+          "stem": "Data covers 2005 to 2015. Choose the correct sentence.",
+          "options": [
+            "Sales rose from 2005 to 2015.",
+            "Sales have risen in 2015.",
+            "Sales will rise from 2005 to 2015.",
+            "Sales are rising from 2005."
+          ],
+          "answer": "Sales rose from 2005 to 2015.",
+          "explanation": "Completed past period: past simple.",
+          "id": "a"
+        },
+        {
+          "stem": "The chart shows a forecast to 2030. Choose the best verb phrase.",
+          "options": [
+            "is expected to rise",
+            "rose",
+            "has been rising",
+            "had risen"
+          ],
+          "answer": "is expected to rise",
+          "explanation": "A forecast uses a future form.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is correct for a past year?",
+          "options": [
+            "Sales peaked in 2019.",
+            "Sales have peaked in 2019.",
+            "Sales are peaking in 2019.",
+            "Sales peak in 2019."
+          ],
+          "answer": "Sales peaked in 2019.",
+          "explanation": "Finished year, so past simple.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "noun-forms",
+      "type": "fill",
+      "skill_tag": "changing verb to noun",
+      "variants": [
+        {
+          "stem": "Sales rose sharply. = There was a sharp ____ in sales. (ONE WORD)",
+          "answer": "rise",
+          "accepted": [
+            "increase",
+            "growth",
+            "jump"
+          ],
+          "explanation": "*rise* is the noun form of rose.",
+          "id": "a"
+        },
+        {
+          "stem": "Prices fell slightly. = There was a slight ____ in prices. (ONE WORD)",
+          "answer": "fall",
+          "accepted": [
+            "decrease",
+            "drop",
+            "decline",
+            "dip"
+          ],
+          "explanation": "*fall* is the noun form; *decrease*, *drop* and *decline* also work.",
+          "id": "b"
+        },
+        {
+          "stem": "Visits fluctuated. = There was a ____ in visits. (ONE WORD)",
+          "answer": "fluctuation",
+          "accepted": [
+            "fluctuations"
+          ],
+          "explanation": "The noun of fluctuate is fluctuation.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-8-16",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 11: the overview of a chart should contain:",
+          "options": [
+            "the main trend, no numbers",
+            "every number",
+            "your opinion",
+            "the reasons"
+          ],
+          "answer": "the main trend, no numbers",
+          "explanation": "An overview is the big picture without detailed numbers.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 16: in a sentence-completion gap after \"to\", which kind of word is needed?",
+          "options": [
+            "a verb",
+            "a number",
+            "a noun phrase",
+            "a date"
+          ],
+          "answer": "a verb",
+          "explanation": "After \"to\" an infinitive verb follows.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 8: how many words must Task 1 contain at least?",
+          "options": [
+            "150",
+            "250",
+            "100",
+            "300"
+          ],
+          "answer": "150",
+          "explanation": "Task 1 needs at least 150 words; Task 2 needs 250.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

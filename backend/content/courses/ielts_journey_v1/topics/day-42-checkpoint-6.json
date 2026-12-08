@@ -1,0 +1,577 @@
+{
+  "id": "day-42-checkpoint-6",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch06-structure-and-flow",
+  "order": 7,
+  "day": 42,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 6: Part 3 (Range) complete",
+  "title_bn": "চেকপয়েন্ট ৬: পার্ট ৩ (পরিসর) সম্পন্ন",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-a-mini-mock-for-the-end-of-part-3",
+      "kind": "rule",
+      "title": "Today: a mini mock for the end of Part 3",
+      "body_md": "You have finished **Part 3: Range** (Days 29 to 42). This checkpoint has **10 question groups** from Days 36 to 41 with some earlier skills mixed in, and a **Part 3 speaking answer** marked against the descriptors.\n\nAim for **70% or more**. If one group goes badly, redo the guided steps of its day and retry the group in two days.",
+      "body_bn": "পার্ট ৩ শেষ। এটি একটি ছোট মক।"
+    },
+    {
+      "id": "part-3-range-in-twelve-lines",
+      "kind": "rule",
+      "title": "Part 3 (Range) in twelve lines",
+      "body_md": "1. **MCQ Listening**: all options are mentioned; the final decision is the answer.\n2. **MCQ Reading**: test each option; opposite, not mentioned, extreme, partly right.\n3. **Pies and tables**: account for, make up, select, group, calculate.\n4. **Part 2 people and places**: keyword notes, one specific story, feelings.\n5. **Collocations**: make a decision, do research, heavy traffic, depend on.\n6. **Lectures (Section 4)**: notes are a map; signposts show where you are.\n7. **Matching information**: map each paragraph; types of information; paragraphs can repeat.\n8. **Processes and maps**: passive, sequencing words, change verbs, overview first.\n9. **When you are stuck**: buy time, paraphrase, self-correct, find ideas.\n10. **Complex sentences**: although, because, who, which; no fragments or comma splices.\n11. **Topic vocabulary**: health, cities, travel, media.\n12. **Balanced writing**: although, while, on the one hand.",
+      "body_bn": "পার্ট ৩-এর বারোটি মূল সূত্র।"
+    },
+    {
+      "id": "what-comes-next",
+      "kind": "tip",
+      "title": "What comes next",
+      "body_md": "Part 4, **Ideas and argument**, begins on Day 43. You now have accuracy (Part 2) and range (Part 3). Next you learn to **argue**: discussions in Listening, Yes/No/Not Given in Reading, Task 2 essay types, and Part 3 answers that develop an opinion.",
+      "body_bn": "পার্ট ৪: যুক্তি ও মতামত।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania reviews Part 3",
+      "blocks": [
+        {
+          "id": "her-chart",
+          "kind": "example",
+          "title": "Her chart",
+          "body_md": "Tania adds Part 3 results to her progress table. Lecture notes are green; matching information is orange. She will redo Day 37 with a new passage in two days."
+        },
+        {
+          "id": "why-it-works",
+          "kind": "tip",
+          "title": "Why it works",
+          "body_md": "A small plan beats a vague worry. She knows exactly what to practise.",
+          "body_bn": "নির্দিষ্ট পরিকল্পনা দুশ্চিন্তা কমায়।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Vague worry vs clear plan",
+      "blocks": [
+        {
+          "id": "vague-worry",
+          "kind": "mistake",
+          "title": "Vague worry",
+          "body_md": "\"My Reading is weak.\" No action follows, because it is unclear what to do."
+        },
+        {
+          "id": "clear-plan",
+          "kind": "rule",
+          "title": "Clear plan",
+          "body_md": "\"I lose marks in matching information. I will map paragraphs first and practise two passages this week.\" One step is enough.",
+          "body_bn": "নির্দিষ্ট দুর্বলতা, নির্দিষ্ট কাজ।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Show what you remember from Part 3",
+      "Pick one weak skill and make a plan",
+      "Answer a Part 3 question with ideas, reasons and recovery phrases"
+    ],
+    "warmup": {
+      "prompt": "Name three signposts a lecturer uses and what each tells you. How many can you recall without notes?",
+      "options": [],
+      "reveal": "Example: *firstly* (order), *however* (contrast), *to sum up* (conclusion), *for instance* (example), *turning to* (new point)."
+    },
+    "worked_example": {
+      "title": "Turning a weakness into a plan",
+      "task": "You lost two marks in matching information. Write one specific plan.",
+      "model": "I will make a three-word note for each paragraph first, then match the statements, and practise one new passage every two days for a week.",
+      "notes": [
+        "The plan names the skill.",
+        "It has a method (the paragraph map).",
+        "It has a schedule (every two days for a week)."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Passive: \"People boil the chips.\"",
+        "hint": "be + V3.",
+        "answer": "The chips are boiled."
+      },
+      {
+        "prompt": "Join: \"The city is crowded. It offers jobs.\" with although.",
+        "hint": "Contrast.",
+        "answer": "Although the city is crowded, it offers many jobs."
+      },
+      {
+        "prompt": "You forget the word \"carpool\". What do you say?",
+        "hint": "Describe it.",
+        "answer": "When several people share one car for the journey."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "plan",
+        "back": "A set of actions to reach a goal.",
+        "bn": "পরিকল্পনা"
+      },
+      {
+        "front": "range",
+        "back": "The variety of words and structures you can use.",
+        "bn": "পরিসর"
+      },
+      {
+        "front": "argue",
+        "back": "To give reasons for or against something.",
+        "bn": "যুক্তি দেওয়া"
+      },
+      {
+        "front": "concession",
+        "back": "Admitting a point before giving your view: \"Although...\"",
+        "bn": "স্বীকারোক্তি"
+      },
+      {
+        "front": "recover",
+        "back": "To continue well after a mistake or pause.",
+        "bn": "সামলে নেওয়া"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Part 3. Answer aloud for about one minute: \"Do you think technology has made people's lives easier? Why, or why not?\" Give two reasons, one example, and use at least one recovery phrase.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You gave two reasons",
+        "You gave an example",
+        "You used a buying-time or contrast phrase",
+        "You used a complex sentence"
+      ],
+      "model_answer": "That is an interesting question. I would say it has made life easier in many ways, for example, people who live far from their families can now stay in touch by video call. On the other hand, technology has also made some people feel more stressed, because they feel they must always be available. So, overall, it depends on how we use it.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Part 3 (Range) summary: after accuracy comes variety. Use complex sentences, precise collocations, signposts, balanced language and recovery phrases, and plan your revision from evidence.",
+      "rule_bn": "পার্ট ৩: নির্ভুলতার পর বৈচিত্র্য; জটিল বাক্য, কলোকেশন, সাইনপোস্ট ও সংযোজক।"
+    },
+    "hook": "Part 4, Ideas and argument, begins on Day 43 with discussions in Listening Section 3."
+  },
+  "question_groups": [
+    {
+      "id": "mock-lecture-notes",
+      "type": "fill",
+      "skill_tag": "listening: Section 4 notes",
+      "variants": [
+        {
+          "stem": "Listen. Reefs cover less than ____ per cent of the ocean floor (A NUMBER)",
+          "answer": "1",
+          "accepted": [
+            "one"
+          ],
+          "explanation": "One per cent.",
+          "passage": "Lecture notes: Coral reefs\n- Reefs cover less than ____ per cent of the ocean floor\n- They support about a ____ of marine species\n- Main threat: rising sea ____",
+          "audio_script": "Today I will talk about coral reefs. They cover less than one per cent of the ocean floor, yet they support about a quarter of all marine species. The main threat is rising sea temperature, which causes coral bleaching. Secondly, pollution from farms damages the water. Finally, I will mention one hopeful development: scientists are growing heat-resistant coral in laboratories.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. They support about a ____ of marine species (ONE WORD)",
+          "answer": "quarter",
+          "explanation": "About a quarter.",
+          "passage": "Lecture notes: Coral reefs\n- Reefs cover less than ____ per cent of the ocean floor\n- They support about a ____ of marine species\n- Main threat: rising sea ____",
+          "audio_script": "Today I will talk about coral reefs. They cover less than one per cent of the ocean floor, yet they support about a quarter of all marine species. The main threat is rising sea temperature, which causes coral bleaching. Secondly, pollution from farms damages the water. Finally, I will mention one hopeful development: scientists are growing heat-resistant coral in laboratories.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Main threat: rising sea ____ (ONE WORD)",
+          "answer": "temperature",
+          "explanation": "Rising sea temperature.",
+          "passage": "Lecture notes: Coral reefs\n- Reefs cover less than ____ per cent of the ocean floor\n- They support about a ____ of marine species\n- Main threat: rising sea ____",
+          "audio_script": "Today I will talk about coral reefs. They cover less than one per cent of the ocean floor, yet they support about a quarter of all marine species. The main threat is rising sea temperature, which causes coral bleaching. Secondly, pollution from farms damages the water. Finally, I will mention one hopeful development: scientists are growing heat-resistant coral in laboratories.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-listen-signposts",
+      "type": "mcq",
+      "skill_tag": "listening: signposts",
+      "variants": [
+        {
+          "stem": "\"Secondly, pollution from farms damages the water.\" The speaker is:",
+          "options": [
+            "adding a second point",
+            "concluding",
+            "giving an example",
+            "contradicting"
+          ],
+          "answer": "adding a second point",
+          "explanation": "Secondly numbers the points.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Finally, I will mention one hopeful development.\" The speaker is:",
+          "options": [
+            "starting the last point",
+            "starting the lecture",
+            "giving a number",
+            "repeating"
+          ],
+          "answer": "starting the last point",
+          "explanation": "Finally = last point.",
+          "id": "b"
+        },
+        {
+          "stem": "\"However, ...\" usually signals:",
+          "options": [
+            "contrast",
+            "example",
+            "addition",
+            "time"
+          ],
+          "answer": "contrast",
+          "explanation": "However contrasts.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-matching-information",
+      "type": "mcq",
+      "skill_tag": "reading: matching information",
+      "variants": [
+        {
+          "stem": "Which paragraph mentions a criticism of online courses?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "None"
+          ],
+          "answer": "C",
+          "explanation": "C: critics point out that most users stop within a month.",
+          "passage": "Learning Languages Online\n\nParagraph A. Online language courses have grown rapidly since 2015. The largest platform now has more than 300 million users, and many are adults who study during their lunch break.\n\nParagraph B. Supporters say that apps make learning convenient and cheap. A typical course costs a fraction of a private tutor, and lessons are short, so learners can fit them around work.\n\nParagraph C. Critics, however, point out that most users stop within a month. Without a teacher, many learners lack the motivation to continue, and few get the chance to speak with real people.",
+          "id": "a"
+        },
+        {
+          "stem": "Which paragraph gives information about cost?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "None"
+          ],
+          "answer": "B",
+          "explanation": "B: costs a fraction of a private tutor.",
+          "passage": "Learning Languages Online\n\nParagraph A. Online language courses have grown rapidly since 2015. The largest platform now has more than 300 million users, and many are adults who study during their lunch break.\n\nParagraph B. Supporters say that apps make learning convenient and cheap. A typical course costs a fraction of a private tutor, and lessons are short, so learners can fit them around work.\n\nParagraph C. Critics, however, point out that most users stop within a month. Without a teacher, many learners lack the motivation to continue, and few get the chance to speak with real people.",
+          "id": "b"
+        },
+        {
+          "stem": "Which paragraph gives a figure for the number of users?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "None"
+          ],
+          "answer": "A",
+          "explanation": "A: more than 300 million users.",
+          "passage": "Learning Languages Online\n\nParagraph A. Online language courses have grown rapidly since 2015. The largest platform now has more than 300 million users, and many are adults who study during their lunch break.\n\nParagraph B. Supporters say that apps make learning convenient and cheap. A typical course costs a fraction of a private tutor, and lessons are short, so learners can fit them around work.\n\nParagraph C. Critics, however, point out that most users stop within a month. Without a teacher, many learners lack the motivation to continue, and few get the chance to speak with real people.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-sentence-completion",
+      "type": "fill",
+      "skill_tag": "reading: sentence completion",
+      "variants": [
+        {
+          "stem": "A typical course costs a fraction of a private ____. (ONE WORD)",
+          "answer": "tutor",
+          "explanation": "Paragraph B.",
+          "passage": "Learning Languages Online\n\nParagraph A. Online language courses have grown rapidly since 2015. The largest platform now has more than 300 million users, and many are adults who study during their lunch break.\n\nParagraph B. Supporters say that apps make learning convenient and cheap. A typical course costs a fraction of a private tutor, and lessons are short, so learners can fit them around work.\n\nParagraph C. Critics, however, point out that most users stop within a month. Without a teacher, many learners lack the motivation to continue, and few get the chance to speak with real people.",
+          "id": "a"
+        },
+        {
+          "stem": "Most users stop within a ____. (ONE WORD)",
+          "answer": "month",
+          "explanation": "Paragraph C.",
+          "passage": "Learning Languages Online\n\nParagraph A. Online language courses have grown rapidly since 2015. The largest platform now has more than 300 million users, and many are adults who study during their lunch break.\n\nParagraph B. Supporters say that apps make learning convenient and cheap. A typical course costs a fraction of a private tutor, and lessons are short, so learners can fit them around work.\n\nParagraph C. Critics, however, point out that most users stop within a month. Without a teacher, many learners lack the motivation to continue, and few get the chance to speak with real people.",
+          "id": "b"
+        },
+        {
+          "stem": "Many of the users are ____ who study during their lunch break. (ONE WORD)",
+          "answer": "adults",
+          "explanation": "Paragraph A.",
+          "passage": "Learning Languages Online\n\nParagraph A. Online language courses have grown rapidly since 2015. The largest platform now has more than 300 million users, and many are adults who study during their lunch break.\n\nParagraph B. Supporters say that apps make learning convenient and cheap. A typical course costs a fraction of a private tutor, and lessons are short, so learners can fit them around work.\n\nParagraph C. Critics, however, point out that most users stop within a month. Without a teacher, many learners lack the motivation to continue, and few get the chance to speak with real people.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-process",
+      "type": "mcq",
+      "skill_tag": "writing: process language",
+      "variants": [
+        {
+          "stem": "Choose the correct passive.",
+          "options": [
+            "The sheets are rolled and packed.",
+            "The sheets roll and pack.",
+            "The sheets are rolling and packing.",
+            "The sheets rolled and packed."
+          ],
+          "answer": "The sheets are rolled and packed.",
+          "explanation": "Present simple passive.",
+          "id": "a"
+        },
+        {
+          "stem": "Which word shows the last stage?",
+          "options": [
+            "Finally",
+            "First",
+            "Meanwhile",
+            "Although"
+          ],
+          "answer": "Finally",
+          "explanation": "Finally = last.",
+          "id": "b"
+        },
+        {
+          "stem": "The farmland was replaced by houses. This is:",
+          "options": [
+            "a map change sentence in the past passive",
+            "a process sentence in the present",
+            "a future plan",
+            "a comparison"
+          ],
+          "answer": "a map change sentence in the past passive",
+          "explanation": "Past passive for map changes.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-complex",
+      "type": "mcq",
+      "skill_tag": "grammar: complex sentences",
+      "variants": [
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "Although it was raining, we went out.",
+            "Although it was raining, but we went out.",
+            "Although it was raining. We went out.",
+            "Although raining but out."
+          ],
+          "answer": "Although it was raining, we went out.",
+          "explanation": "No but after although.",
+          "id": "a"
+        },
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "The woman who lives next door is a doctor.",
+            "The woman which lives next door is a doctor.",
+            "The woman whose lives next door is a doctor.",
+            "The woman where lives next door is a doctor."
+          ],
+          "answer": "The woman who lives next door is a doctor.",
+          "explanation": "who for people.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is a fragment?",
+          "options": [
+            "Because the exam was difficult.",
+            "Many students failed.",
+            "The exam was difficult.",
+            "Students studied hard."
+          ],
+          "answer": "Because the exam was difficult.",
+          "explanation": "No main clause.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-stuck",
+      "type": "mcq",
+      "skill_tag": "speaking: recovery",
+      "variants": [
+        {
+          "stem": "You forget a word. Best action?",
+          "options": [
+            "Describe it and keep going",
+            "Stop speaking",
+            "Say \"I do not know\" and stay silent",
+            "Change the topic"
+          ],
+          "answer": "Describe it and keep going",
+          "explanation": "Paraphrase.",
+          "id": "a"
+        },
+        {
+          "stem": "Which phrase buys time naturally?",
+          "options": [
+            "Let me think...",
+            "No idea.",
+            "Um... um...",
+            "Next."
+          ],
+          "answer": "Let me think...",
+          "explanation": "A natural phrase.",
+          "id": "b"
+        },
+        {
+          "stem": "Self-correction is:",
+          "options": [
+            "a positive sign",
+            "always an error",
+            "forbidden",
+            "a pause"
+          ],
+          "answer": "a positive sign",
+          "explanation": "It shows awareness.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-collocations",
+      "type": "mcq",
+      "skill_tag": "language: collocations",
+      "variants": [
+        {
+          "stem": "Which is natural?",
+          "options": [
+            "heavy traffic",
+            "strong traffic",
+            "big traffic",
+            "tall traffic"
+          ],
+          "answer": "heavy traffic",
+          "explanation": "Heavy traffic.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is natural?",
+          "options": [
+            "go viral",
+            "run viral",
+            "walk viral",
+            "jump viral"
+          ],
+          "answer": "go viral",
+          "explanation": "Go viral.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is natural?",
+          "options": [
+            "addicted to",
+            "addicted of",
+            "addicted at",
+            "addicted by"
+          ],
+          "answer": "addicted to",
+          "explanation": "Addicted to.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-vocabulary",
+      "type": "mcq",
+      "skill_tag": "vocabulary: four topics",
+      "variants": [
+        {
+          "stem": "\"Preventive measures\" are:",
+          "options": [
+            "actions to stop illness before it starts",
+            "treatments after illness",
+            "hospital bills",
+            "exam rules"
+          ],
+          "answer": "actions to stop illness before it starts",
+          "explanation": "Prevent = stop.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Off the beaten track\" means:",
+          "options": [
+            "away from usual routes",
+            "on a main road",
+            "very busy",
+            "expensive"
+          ],
+          "answer": "away from usual routes",
+          "explanation": "Less visited.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Misinformation\" is:",
+          "options": [
+            "wrong information",
+            "a news site",
+            "a password",
+            "a type of ad"
+          ],
+          "answer": "wrong information",
+          "explanation": "Wrong information.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-test-skills",
+      "type": "mcq",
+      "skill_tag": "test skills",
+      "variants": [
+        {
+          "stem": "In Section 4 the notes are:",
+          "options": [
+            "a map of the lecture",
+            "unrelated to the lecture",
+            "the transcript",
+            "a summary of Section 3"
+          ],
+          "answer": "a map of the lecture",
+          "explanation": "The notes follow the lecture.",
+          "id": "a"
+        },
+        {
+          "stem": "In matching information, a paragraph can be used:",
+          "options": [
+            "more than once",
+            "only once",
+            "never",
+            "twice at most"
+          ],
+          "answer": "more than once",
+          "explanation": "Repeats allowed.",
+          "id": "b"
+        },
+        {
+          "stem": "Extreme words like \"never\" in options are:",
+          "options": [
+            "often wrong",
+            "always right",
+            "a heading",
+            "a number"
+          ],
+          "answer": "often wrong",
+          "explanation": "Be careful with extremes.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

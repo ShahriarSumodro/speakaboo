@@ -1,0 +1,436 @@
+{
+  "id": "day-16-reading-sentence-completion",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch03-details-that-score",
+  "order": 2,
+  "day": 16,
+  "kind": "lesson",
+  "skill": "reading",
+  "title": "Reading: sentence completion",
+  "title_bn": "রিডিং: বাক্য সম্পূর্ণ করা",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "what-the-task-asks",
+      "kind": "rule",
+      "title": "What the task asks",
+      "body_md": "You get sentences with a **gap**, and you complete each one with words **taken from the passage**. The instruction sets a limit, for example **NO MORE THAN TWO WORDS**.\n\nThe sentences **paraphrase** the passage: the wording is different, the meaning is the same. The questions follow the **order of the passage**, so the answer to question 2 comes after the answer to question 1.",
+      "body_bn": "প্রশ্নের বাক্য আর অনুচ্ছেদের বাক্য একই অর্থ, কিন্তু শব্দ আলাদা। উত্তর অনুচ্ছেদ থেকেই নিতে হবে।"
+    },
+    {
+      "id": "the-five-step-method",
+      "kind": "rule",
+      "title": "The five-step method",
+      "body_md": "1. **Read the sentence** and decide what kind of word is missing (noun, verb, number, adjective).\n2. **Choose keywords** around the gap, especially names, numbers and rare words. Ignore very common words.\n3. **Scan** the passage for those keywords **or their synonyms**.\n4. **Read the whole sentence** around the match and copy the missing word **exactly**.\n5. **Check**: does it fit the grammar, and is it within the word limit?",
+      "body_bn": "পাঁচ ধাপ: ধরন বুঝুন → কিওয়ার্ড বাছুন → স্ক্যান করুন → চারপাশ পড়ুন → বানান ও শব্দসীমা মিলিয়ে নিন।"
+    },
+    {
+      "id": "does-it-fit-the-grammar",
+      "kind": "rule",
+      "title": "Does it fit the grammar?",
+      "body_md": "The sentence with your answer must be **grammatically correct**.\n\n- *a wider variety of ____* needs a **plural noun**: *flowers*.\n- *wild bees may have to ____ for food* needs a **verb** after *to*: *compete*, not *competition*.\n- *a short ____* needs a **singular noun**: *course*.\n\nUse the grammar as a clue and as a final check."
+    },
+    {
+      "id": "common-traps",
+      "kind": "mistake",
+      "title": "Common traps",
+      "body_md": "- **Wrong word form.** The passage says *compete*; writing *competition* does not fit the gap.\n- **Too many words.** *a short course* breaks a two-word limit if *a* and *short* are already printed.\n- **Changing the word.** Always copy from the passage, not from your own vocabulary.\n- **A similar but wrong sentence.** Two sentences can mention the same topic. Only one has the missing idea.",
+      "body_bn": "শব্দের রূপ বদলাবেন না; অনুচ্ছেদে যেমন আছে তেমনই লিখুন।"
+    },
+    {
+      "id": "time",
+      "kind": "tip",
+      "title": "Time",
+      "body_md": "Give each question **about a minute and a half**. If you cannot find an answer after two minutes, guess and move on: the next answers are further down the passage, and you can come back at the end.",
+      "body_bn": "এক প্রশ্নে দেড় মিনিটের বেশি নয়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi and the rooftop beehive",
+      "blocks": [
+        {
+          "id": "the-sentence",
+          "kind": "example",
+          "title": "The sentence",
+          "body_md": "Rafi is practising and meets: *Wild bees may have to ____ for food.* He thinks: after *to* I need a **verb**. About food... competing, fighting, searching?"
+        },
+        {
+          "id": "the-scan",
+          "kind": "example",
+          "title": "The scan",
+          "body_md": "He scans for *wild bees* and finds it in paragraph 2: *wild bees may have to compete for food*. The sentence is almost the same as the question. He copies **compete**."
+        },
+        {
+          "id": "the-check",
+          "kind": "tip",
+          "title": "The check",
+          "body_md": "He reads his sentence aloud: *Wild bees may have to compete for food.* It sounds right and it is one word. If he had written *competition*, it would sound wrong, and that sound is his alarm.",
+          "body_bn": "বাক্যটি জোরে পড়ুন; ভুল শোনালে উত্তর ভুল।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Guessing vs locating",
+      "blocks": [
+        {
+          "id": "guessing-from-the-question",
+          "kind": "mistake",
+          "title": "Guessing from the question",
+          "body_md": "Gap: *Cities often have a wider variety of ____ than farmland.* A learner writes *buildings* because cities have buildings. It sounds sensible, but the passage never says it. Marks are for **what the text says**, not what is likely."
+        },
+        {
+          "id": "locating-in-the-passage",
+          "kind": "rule",
+          "title": "Locating in the passage",
+          "body_md": "Scan for *variety* and *farmland*. The text says *a wider variety of flowers than farmland*. The answer is **flowers**: right word, right form, copied exactly.",
+          "body_bn": "সঠিক উত্তর অনুচ্ছেদে আছে, নিজের অনুমানে নয়।"
+        },
+        {
+          "id": "the-rule-behind-it",
+          "kind": "rule",
+          "title": "The rule behind it",
+          "body_md": "Every answer must be **in the passage**. If you are writing a word you cannot point to, you are guessing. Stop, and scan again."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Locate the answer to a sentence completion by scanning for keywords and synonyms",
+      "Copy the answer exactly and obey the word limit",
+      "Check that the completed sentence is grammatically correct"
+    ],
+    "warmup": {
+      "prompt": "The sentence says: \"Wild bees may have to ____ for food.\" What kind of word is missing?",
+      "options": [
+        "A noun",
+        "A verb",
+        "A number"
+      ],
+      "reveal": "A verb, because it follows *to*. Thinking about the word type before you scan saves a lot of time."
+    },
+    "worked_example": {
+      "title": "Two completions",
+      "task": "Use the Rooftop Bees passage (below the questions). Complete: (1) New beekeepers must register their hives and take a short ____. (2) Cities often have a wider variety of ____ than farmland. (NO MORE THAN ONE WORD)",
+      "model": "(1) course  (2) flowers",
+      "notes": [
+        "(1) Keywords: register, hives, short. The last paragraph says \"take a short course and to register their hives\".",
+        "*a short ____* needs a singular noun, and *course* is a single word copied exactly.",
+        "(2) Keywords: wider variety, farmland. Paragraph 1 says \"a wider variety of flowers than farmland\".",
+        "Plural *flowers* fits *variety of* and is copied exactly."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Sentence: \"Most councils require new beekeepers to ____ their hives.\" Which kind of word fits, and what is the keyword?",
+        "hint": "After \"to\" a verb is needed. Look for \"councils\".",
+        "answer": "A verb. Keyword: councils. The passage says \"to register their hives\", so the answer is register."
+      },
+      {
+        "prompt": "Sentence: \"Wild bees may have to compete for ____.\" Paraphrase test: which part of the passage says this?",
+        "hint": "Find \"wild bees\".",
+        "answer": "Paragraph 2: \"wild bees may have to compete for food\". The answer is food."
+      },
+      {
+        "prompt": "You found \"competition\" in the passage but the gap needs a verb after \"to\". What do you do?",
+        "hint": "Look for the verb form in the same sentence.",
+        "answer": "Check the sentence again: the passage uses \"compete\", which fits the gap. Copy exactly what fits."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "keyword",
+        "back": "An important word in the question that you scan for in the passage.",
+        "bn": "মূল শব্দ"
+      },
+      {
+        "front": "synonym",
+        "back": "A word with nearly the same meaning. The passage often uses a synonym of the question.",
+        "bn": "সমার্থক শব্দ"
+      },
+      {
+        "front": "compete",
+        "back": "To try to win or get something that others also want.",
+        "bn": "প্রতিযোগিতা করা"
+      },
+      {
+        "front": "exactly",
+        "back": "In exactly the same form. Copy answers exactly from the passage.",
+        "bn": "হুবহু"
+      },
+      {
+        "front": "word limit",
+        "back": "The maximum number of words you may write. Over the limit = wrong.",
+        "bn": "শব্দসীমা"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write two sentences about a place you know. Then rewrite each one with different words but the same meaning (a paraphrase). Example: \"The city is crowded.\" → \"Many people live in the city.\"",
+      "min_words": 30,
+      "checklist": [
+        "You wrote two original sentences",
+        "Each rewrite keeps the same meaning",
+        "You changed several words, not just one"
+      ],
+      "model_answer": "The market is very busy in the evening. → A lot of people shop at the market after work. The river is dirty. → The water in the river is polluted.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Sentence completion: predict the word type, scan for keywords or synonyms, copy the answer exactly from the passage, then check grammar and the word limit.",
+      "rule_bn": "বাক্য পূরণ: শব্দের ধরন অনুমান করুন, কিওয়ার্ড স্ক্যান করুন, অনুচ্ছেদ থেকে হুবহু লিখুন, ব্যাকরণ ও শব্দসীমা দেখুন।"
+    },
+    "hook": "Tomorrow in Writing: describing change, the trend words that turn a line graph into a Band 7 paragraph."
+  },
+  "question_groups": [
+    {
+      "id": "word-type",
+      "type": "mcq",
+      "skill_tag": "predicting the missing word",
+      "variants": [
+        {
+          "stem": "Sentence: \"The farmers were worried about the ____ of the crop.\" Which kind of word is needed?",
+          "options": [
+            "a noun",
+            "a verb",
+            "an adverb",
+            "a conjunction"
+          ],
+          "answer": "a noun",
+          "explanation": "After \"the\" and before \"of\" a noun is needed.",
+          "id": "a"
+        },
+        {
+          "stem": "Sentence: \"Experts warn that planting is not ____.\" Which kind of word is needed?",
+          "options": [
+            "an adjective",
+            "a noun",
+            "a preposition",
+            "a verb ending in -ing"
+          ],
+          "answer": "an adjective",
+          "explanation": "\"is not\" is followed by an adjective such as \"enough\".",
+          "id": "b"
+        },
+        {
+          "stem": "Sentence: \"Young fish need to ____ among the roots.\" Which kind of word is needed?",
+          "options": [
+            "a verb",
+            "a noun",
+            "an adjective",
+            "a number"
+          ],
+          "answer": "a verb",
+          "explanation": "After \"need to\" a base verb is needed.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "rooftop-bees",
+      "type": "fill",
+      "skill_tag": "sentence completion (passage A)",
+      "variants": [
+        {
+          "stem": "Cities often have a wider variety of ____ than farmland. (ONE WORD)",
+          "answer": "flowers",
+          "accepted": [
+            "flower"
+          ],
+          "explanation": "Paragraph 1: \"a wider variety of flowers than farmland\".",
+          "passage": "Rooftop Bees\n\nIn recent years, beekeeping has moved from the countryside to city rooftops. In London, Paris and Tokyo, thousands of hives now sit above offices and apartment blocks. The reason is partly practical. Cities often have a wider variety of flowers than farmland, because parks and gardens bloom at different times of the year, while a field of wheat offers nothing to bees. As a result, urban bees can make more honey than their rural cousins.\n\nSome experts, however, are worried. When too many hives are placed in one area, wild bees may have to compete for food, and some species could decline. They suggest that cities should plant more flowers before allowing new hives. Beekeepers also need training: a hive that is badly managed can spread disease. Most councils now require new beekeepers to take a short course and to register their hives, which allows officials to track any outbreaks quickly.",
+          "id": "a"
+        },
+        {
+          "stem": "When too many hives are placed in one area, wild bees may have to ____ for food. (ONE WORD)",
+          "answer": "compete",
+          "explanation": "Paragraph 2: \"wild bees may have to compete for food\".",
+          "passage": "Rooftop Bees\n\nIn recent years, beekeeping has moved from the countryside to city rooftops. In London, Paris and Tokyo, thousands of hives now sit above offices and apartment blocks. The reason is partly practical. Cities often have a wider variety of flowers than farmland, because parks and gardens bloom at different times of the year, while a field of wheat offers nothing to bees. As a result, urban bees can make more honey than their rural cousins.\n\nSome experts, however, are worried. When too many hives are placed in one area, wild bees may have to compete for food, and some species could decline. They suggest that cities should plant more flowers before allowing new hives. Beekeepers also need training: a hive that is badly managed can spread disease. Most councils now require new beekeepers to take a short course and to register their hives, which allows officials to track any outbreaks quickly.",
+          "id": "b"
+        },
+        {
+          "stem": "New beekeepers must register their hives and take a short ____. (ONE WORD)",
+          "answer": "course",
+          "explanation": "Last sentence: \"take a short course and to register their hives\".",
+          "passage": "Rooftop Bees\n\nIn recent years, beekeeping has moved from the countryside to city rooftops. In London, Paris and Tokyo, thousands of hives now sit above offices and apartment blocks. The reason is partly practical. Cities often have a wider variety of flowers than farmland, because parks and gardens bloom at different times of the year, while a field of wheat offers nothing to bees. As a result, urban bees can make more honey than their rural cousins.\n\nSome experts, however, are worried. When too many hives are placed in one area, wild bees may have to compete for food, and some species could decline. They suggest that cities should plant more flowers before allowing new hives. Beekeepers also need training: a hive that is badly managed can spread disease. Most councils now require new beekeepers to take a short course and to register their hives, which allows officials to track any outbreaks quickly.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mangroves",
+      "type": "fill",
+      "skill_tag": "sentence completion (passage B)",
+      "variants": [
+        {
+          "stem": "Mangrove roots trap ____, which stops the shoreline from washing away. (ONE WORD)",
+          "answer": "soil",
+          "explanation": "Paragraph 1: \"they trap soil, which stops the shoreline from washing away\".",
+          "passage": "Mangroves\n\nMangrove forests grow along tropical coastlines, where their roots stand in salty water. These roots do more than hold the trees upright. They slow the waves, which protects villages from storms, and they trap soil, which stops the shoreline from washing away. In Bangladesh, the Sundarbans, often described as the largest mangrove forest in the world, has long acted as a natural barrier against cyclones. Mangroves are also nurseries for fish: young fish shelter among the roots until they are big enough to swim into open water.\n\nDespite their value, nearly a third of the world's mangroves have disappeared since 1980, mainly because the land was cleared for shrimp farms. Several countries have now started replanting projects, but experts warn that planting is not enough. Young trees survive only if they are planted in the right place, at the right height in the water, and many early projects failed because this was ignored.",
+          "id": "a"
+        },
+        {
+          "stem": "Young fish shelter among the roots until they can swim into ____. (NO MORE THAN TWO WORDS)",
+          "answer": "open water",
+          "accepted": [
+            "the open water"
+          ],
+          "explanation": "Paragraph 1: \"big enough to swim into open water\".",
+          "passage": "Mangroves\n\nMangrove forests grow along tropical coastlines, where their roots stand in salty water. These roots do more than hold the trees upright. They slow the waves, which protects villages from storms, and they trap soil, which stops the shoreline from washing away. In Bangladesh, the Sundarbans, often described as the largest mangrove forest in the world, has long acted as a natural barrier against cyclones. Mangroves are also nurseries for fish: young fish shelter among the roots until they are big enough to swim into open water.\n\nDespite their value, nearly a third of the world's mangroves have disappeared since 1980, mainly because the land was cleared for shrimp farms. Several countries have now started replanting projects, but experts warn that planting is not enough. Young trees survive only if they are planted in the right place, at the right height in the water, and many early projects failed because this was ignored.",
+          "id": "b"
+        },
+        {
+          "stem": "Since 1980, mangroves have mainly been cleared for ____. (NO MORE THAN TWO WORDS)",
+          "answer": "shrimp farms",
+          "accepted": [
+            "shrimp farming",
+            "shrimp farm"
+          ],
+          "explanation": "Paragraph 2: \"the land was cleared for shrimp farms\".",
+          "passage": "Mangroves\n\nMangrove forests grow along tropical coastlines, where their roots stand in salty water. These roots do more than hold the trees upright. They slow the waves, which protects villages from storms, and they trap soil, which stops the shoreline from washing away. In Bangladesh, the Sundarbans, often described as the largest mangrove forest in the world, has long acted as a natural barrier against cyclones. Mangroves are also nurseries for fish: young fish shelter among the roots until they are big enough to swim into open water.\n\nDespite their value, nearly a third of the world's mangroves have disappeared since 1980, mainly because the land was cleared for shrimp farms. Several countries have now started replanting projects, but experts warn that planting is not enough. Young trees survive only if they are planted in the right place, at the right height in the water, and many early projects failed because this was ignored.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "find-the-paraphrase",
+      "type": "mcq",
+      "skill_tag": "matching paraphrases",
+      "variants": [
+        {
+          "stem": "Which sentence in the Rooftop Bees passage means: \"People who start keeping bees are obliged to study first\"?",
+          "options": [
+            "Most councils now require new beekeepers to take a short course",
+            "Beekeeping has moved from the countryside to city rooftops",
+            "A field of wheat offers nothing to bees",
+            "Urban bees can make more honey than their rural cousins"
+          ],
+          "answer": "Most councils now require new beekeepers to take a short course",
+          "explanation": "\"require new beekeepers to take a short course\" = obliged to study first.",
+          "passage": "Rooftop Bees\n\nIn recent years, beekeeping has moved from the countryside to city rooftops. In London, Paris and Tokyo, thousands of hives now sit above offices and apartment blocks. The reason is partly practical. Cities often have a wider variety of flowers than farmland, because parks and gardens bloom at different times of the year, while a field of wheat offers nothing to bees. As a result, urban bees can make more honey than their rural cousins.\n\nSome experts, however, are worried. When too many hives are placed in one area, wild bees may have to compete for food, and some species could decline. They suggest that cities should plant more flowers before allowing new hives. Beekeepers also need training: a hive that is badly managed can spread disease. Most councils now require new beekeepers to take a short course and to register their hives, which allows officials to track any outbreaks quickly.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence in the Mangroves passage means: \"Plants and trees in the sea can guard villages from bad weather\"?",
+          "options": [
+            "They slow the waves, which protects villages from storms",
+            "Nearly a third of the world's mangroves have disappeared",
+            "Several countries have started replanting projects",
+            "Young fish shelter among the roots"
+          ],
+          "answer": "They slow the waves, which protects villages from storms",
+          "explanation": "\"slow the waves, which protects villages from storms\" = guard villages from bad weather.",
+          "passage": "Mangroves\n\nMangrove forests grow along tropical coastlines, where their roots stand in salty water. These roots do more than hold the trees upright. They slow the waves, which protects villages from storms, and they trap soil, which stops the shoreline from washing away. In Bangladesh, the Sundarbans, often described as the largest mangrove forest in the world, has long acted as a natural barrier against cyclones. Mangroves are also nurseries for fish: young fish shelter among the roots until they are big enough to swim into open water.\n\nDespite their value, nearly a third of the world's mangroves have disappeared since 1980, mainly because the land was cleared for shrimp farms. Several countries have now started replanting projects, but experts warn that planting is not enough. Young trees survive only if they are planted in the right place, at the right height in the water, and many early projects failed because this was ignored.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence in the Mangroves passage means: \"Many early planting schemes did not succeed\"?",
+          "options": [
+            "Many early projects failed because this was ignored",
+            "Planting is not enough",
+            "Young trees survive only if they are planted in the right place",
+            "The roots stand in salty water"
+          ],
+          "answer": "Many early projects failed because this was ignored",
+          "explanation": "\"early projects failed\" = did not succeed.",
+          "passage": "Mangroves\n\nMangrove forests grow along tropical coastlines, where their roots stand in salty water. These roots do more than hold the trees upright. They slow the waves, which protects villages from storms, and they trap soil, which stops the shoreline from washing away. In Bangladesh, the Sundarbans, often described as the largest mangrove forest in the world, has long acted as a natural barrier against cyclones. Mangroves are also nurseries for fish: young fish shelter among the roots until they are big enough to swim into open water.\n\nDespite their value, nearly a third of the world's mangroves have disappeared since 1980, mainly because the land was cleared for shrimp farms. Several countries have now started replanting projects, but experts warn that planting is not enough. Young trees survive only if they are planted in the right place, at the right height in the water, and many early projects failed because this was ignored.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "grammar-fit",
+      "type": "mcq",
+      "skill_tag": "checking the grammar of the answer",
+      "variants": [
+        {
+          "stem": "Which word completes: \"a wider variety of ____\" (the passage: flowers)?",
+          "options": [
+            "flowers",
+            "flower",
+            "flowering",
+            "flowered"
+          ],
+          "answer": "flowers",
+          "explanation": "\"variety of\" is followed by a plural noun.",
+          "id": "a"
+        },
+        {
+          "stem": "Which completes: \"wild bees may have to ____ for food\"?",
+          "options": [
+            "compete",
+            "competition",
+            "competitive",
+            "competing"
+          ],
+          "answer": "compete",
+          "explanation": "After \"have to\" use the base verb.",
+          "id": "b"
+        },
+        {
+          "stem": "Which completes: \"the ____ of the roots protects the shore\"?",
+          "options": [
+            "strength",
+            "strong",
+            "strongly",
+            "strengthen"
+          ],
+          "answer": "strength",
+          "explanation": "After \"the\" and before \"of\" a noun is needed.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-10-15",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 15: you hear \"Thursday... no, sorry, Friday\". The answer is:",
+          "options": [
+            "Friday",
+            "Thursday",
+            "Sunday",
+            "No answer"
+          ],
+          "answer": "Friday",
+          "explanation": "The correction replaces the first day.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 10: the text is silent about a statement. The answer is:",
+          "options": [
+            "NOT GIVEN",
+            "FALSE",
+            "TRUE",
+            "YES"
+          ],
+          "answer": "NOT GIVEN",
+          "explanation": "If the text does not say, the answer is NOT GIVEN.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 3: a paraphrase of \"children\" is:",
+          "options": [
+            "young people",
+            "old people",
+            "teachers",
+            "parents"
+          ],
+          "answer": "young people",
+          "explanation": "A paraphrase uses different words with the same meaning.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

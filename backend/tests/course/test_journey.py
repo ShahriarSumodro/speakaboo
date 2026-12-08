@@ -22,9 +22,10 @@ def _days():
 
 # ---- content -------------------------------------------------------------
 
-def test_part_one_is_fully_written_in_order():
+def test_days_are_written_in_order_with_no_gaps_and_part_one_is_complete():
     days = _days()
-    assert [d.day for d in days] == list(range(1, 15))
+    assert len(days) >= 14
+    assert [d.day for d in days] == list(range(1, len(days) + 1))
     assert all(d.class_plan is not None for d in days)
     course = get_course_store().get_course(JOURNEY)
     assert course.journey.total_days == 90 and course.journey.free_days == 14
@@ -43,13 +44,16 @@ def test_every_class_has_three_teaching_styles_and_marked_practice():
 def test_listening_questions_carry_a_script_not_a_visible_passage():
     listening = [v for d in _days() for g in d.question_groups for v in g.variants if v.audio_script]
     assert len(listening) >= 20
-    assert all(not v.passage for v in listening)
+    # A map or a page of notes may be shown with the audio, but the transcript itself must never be visible.
+    assert all(not v.passage or (v.passage.strip() not in v.audio_script and v.audio_script.strip() not in v.passage) for v in listening)
 
 
 def test_checkpoints_close_each_chapter():
     kinds = {d.day: d.kind for d in _days()}
     assert kinds[7] == "checkpoint" and kinds[14] == "checkpoint"
     assert kinds[13] == "mixed"
+    # Every seventh day up to Day 84 closes a chapter with a checkpoint (Exam Week is different).
+    assert all(kind == "checkpoint" for day, kind in kinds.items() if day % 7 == 0 and day <= 84)
 
 
 def test_only_full_speaking_answers_can_be_ai_marked():
@@ -100,8 +104,11 @@ def test_next_day_after_the_last_written_class_is_coming_soon():
     days = _days()
     answers = [{"topic_id": d.id, "group_id": g.id} for d in days for g in d.question_groups]
     done = build_journey_overview(course, days, answers, has_pass=False)
-    assert done["done_count"] == 14
-    assert done["next_day"] == 15 and done["next_topic_id"] is None
+    assert done["done_count"] == len(days)
+    if len(days) == 90:
+        assert done["next_day"] is None  # the book is complete
+    else:
+        assert done["next_day"] == len(days) + 1 and done["next_topic_id"] is None
 
 
 def test_class_plan_needs_a_notebook_card():
@@ -117,7 +124,7 @@ def test_journey_endpoint_for_a_guest(client: TestClient):
     assert res.status_code == 200, res.text
     body = res.json()
     assert body["total_days"] == 90 and body["free_days"] == 14
-    assert len(body["days"]) == 14 and body["next_day"] == 1
+    assert len(body["days"]) == len(_days()) and body["next_day"] == 1
     assert [p["number"] for p in body["parts"]] == [1, 2, 3, 4, 5, 6]
 
 

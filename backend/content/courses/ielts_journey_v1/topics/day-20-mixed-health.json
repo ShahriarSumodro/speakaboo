@@ -1,0 +1,414 @@
+{
+  "id": "day-20-mixed-health",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch03-details-that-score",
+  "order": 6,
+  "day": 20,
+  "kind": "mixed",
+  "skill": "vocabulary",
+  "title": "Mixed day: Health, across all four skills",
+  "title_bn": "মিক্সড ডে: স্বাস্থ্য, চার দক্ষতায়",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "one-topic-four-papers",
+      "kind": "rule",
+      "title": "One topic, four papers",
+      "body_md": "Health is one of the most common IELTS topics. It appears in **Listening** (a clinic booking, a talk on nutrition), **Reading** (a study about sleep or sitting), **Writing Task 2** (*Should governments tax unhealthy food?*) and **Speaking** (*Do you do any sport? Are people healthier today than in the past?*).\n\nToday we learn the same **topic vocabulary** and meet it in all four skills. Using one theme across skills makes words stick.",
+      "body_bn": "একই বিষয়ের শব্দ চার দক্ষতাতেই কাজে লাগে।"
+    },
+    {
+      "id": "core-health-vocabulary-in-word-partnerships",
+      "kind": "rule",
+      "title": "Core health vocabulary, in word partnerships",
+      "body_md": "- **a balanced diet**, **a sedentary lifestyle** (sitting a lot), **a healthy lifestyle**\n- **a chronic disease** (long-term), **a mild / serious illness**, **to suffer from stress**\n- **to take regular exercise**, **to maintain a healthy weight**, **to cut down on sugar**\n- **life expectancy** (how long people live on average), **preventive measures**, **public health**\n- **obesity** (a medical condition of being very overweight), **malnutrition** (not enough healthy food)\n\nLearn each as a **chunk**, not as a single word.",
+      "body_bn": "শব্দ একা নয়, জোড়ায় (chunk) শিখুন।"
+    },
+    {
+      "id": "how-the-topic-works-in-each-skill",
+      "kind": "rule",
+      "title": "How the topic works in each skill",
+      "body_md": "- **Listening**: dates, times and names in a booking; numbers in a health talk.\n- **Reading**: *True/False/Not Given* on a study: watch for words like *may, might, suggest*.\n- **Writing**: *cause → effect → solution* paragraphs: *A sedentary lifestyle increases the risk of heart disease.*\n- **Speaking**: Part 1 (your habits), Part 3 (society): *In my opinion, people are generally healthier today because...*"
+    },
+    {
+      "id": "common-health-topic-errors",
+      "kind": "mistake",
+      "title": "Common health-topic errors",
+      "body_md": "- *I am agree.* → *I agree.*\n- *The people is not healthy.* → *People are not healthy.*\n- *Doctors advice us.* → *Doctors advise us / give us advice.*\n- *He has a disease from stress.* → *He suffers from stress.*\n- Claiming something is proven when the text says *may* or *suggests*.",
+      "body_bn": "research may show ≠ research proves।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi's health week",
+      "blocks": [
+        {
+          "id": "listening",
+          "kind": "example",
+          "title": "Listening",
+          "body_md": "Rafi calls the clinic: *Dr. Hasan is free on Thursday at half past four.* He writes **Thursday, 4.30**. In the test the speaker might say *Wednesday... no, Thursday*, so he waits for the final version (Day 15)."
+        },
+        {
+          "id": "reading",
+          "kind": "example",
+          "title": "Reading",
+          "body_md": "He reads an article: *The walkers reported less back pain.* The statement *Walking cures back pain* is **FALSE or NOT GIVEN**, never TRUE, because the text only says *reported less* and the researchers are careful (Day 10)."
+        },
+        {
+          "id": "speaking-and-writing",
+          "kind": "example",
+          "title": "Speaking and writing",
+          "body_md": "Rafi's Part 3 answer: *People are healthier today because medical care is better, though a sedentary lifestyle is a growing problem.* In his essay he writes: *A sedentary lifestyle increases the risk of chronic disease.* The same words appear in both.",
+          "body_bn": "শব্দভান্ডার এক, ব্যবহারের জায়গা আলাদা।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Vague vs precise health language",
+      "blocks": [
+        {
+          "id": "vague",
+          "kind": "mistake",
+          "title": "Vague",
+          "body_md": "*People today do not do exercise and eat bad things, so they get sick a lot.* The ideas are fine but the language is general: *bad things, sick, a lot*."
+        },
+        {
+          "id": "precise",
+          "kind": "rule",
+          "title": "Precise",
+          "body_md": "*Many people today lead a sedentary lifestyle and eat too much processed food, so the risk of chronic diseases such as diabetes has increased.* Same idea; precise collocations raise the Lexical Resource score.",
+          "body_bn": "নির্দিষ্ট শব্দ = উচ্চ ব্যান্ড।"
+        },
+        {
+          "id": "your-target",
+          "kind": "rule",
+          "title": "Your target",
+          "body_md": "Replace one vague word in every answer with a **specific chunk** from today's list."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use ten core health collocations accurately",
+      "Handle a health text in Reading with the True/False/Not Given method",
+      "Use health vocabulary in a Writing sentence and a Speaking answer"
+    ],
+    "warmup": {
+      "prompt": "Without looking: say three things you do to stay healthy. Then say each one using a full phrase such as \"I try to ... / I make sure I ...\".",
+      "options": [],
+      "reveal": "Possible: \"I make sure I get eight hours of sleep\", \"I try to cut down on sugar\", \"I take regular exercise.\" These are chunks you can use in Part 1."
+    },
+    "worked_example": {
+      "title": "One topic, one sentence in two skills",
+      "task": "Write one Writing sentence and one Speaking sentence using \"sedentary lifestyle\" and \"chronic disease\".",
+      "model": "Writing: A sedentary lifestyle is a major risk factor for chronic diseases such as diabetes. Speaking: I think more people suffer from chronic diseases now, mainly because they sit for most of the day.",
+      "notes": [
+        "Writing is formal: *major risk factor*, *such as diabetes*.",
+        "Speaking is natural: *I think*, *mainly because*.",
+        "Both use the same collocations."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Complete: \"A balanced ____ includes fruit, vegetables and protein.\"",
+        "hint": "The noun after balanced.",
+        "answer": "diet"
+      },
+      {
+        "prompt": "Choose: \"People with a sedentary lifestyle (suffer / suffers) from back pain.\"",
+        "hint": "People is plural.",
+        "answer": "suffer"
+      },
+      {
+        "prompt": "The text says the breaks \"might\" explain the improvement. Can you answer TRUE to \"Breaks cause less pain\"?",
+        "hint": "Check the strong/weak words.",
+        "answer": "No. \"might\" is not proof, so TRUE is wrong (it is NOT GIVEN or FALSE depending on the text)."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "sedentary lifestyle",
+        "back": "A way of living with very little exercise.",
+        "bn": "বসে থাকা জীবনযাত্রা"
+      },
+      {
+        "front": "chronic disease",
+        "back": "An illness that lasts a long time, like diabetes.",
+        "bn": "দীর্ঘস্থায়ী রোগ"
+      },
+      {
+        "front": "life expectancy",
+        "back": "The average number of years a person lives.",
+        "bn": "গড় আয়ু"
+      },
+      {
+        "front": "balanced diet",
+        "back": "Eating the right amounts of different foods.",
+        "bn": "সুষম খাদ্য"
+      },
+      {
+        "front": "preventive measures",
+        "back": "Actions taken to stop illness before it starts.",
+        "bn": "প্রতিরোধমূলক ব্যবস্থা"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Talk for about 45 seconds: \"How do you stay healthy, and do you think people today are healthier than in the past?\" Use at least three phrases from today's vocabulary.",
+      "prep_seconds": 0,
+      "target_seconds": 45,
+      "checklist": [
+        "You used three health collocations",
+        "You gave a reason and an example",
+        "You answered both parts of the question"
+      ],
+      "model_answer": "I try to take regular exercise, usually a walk after dinner, and I try to cut down on sugar. I think people today are healthier in some ways because medical care is better and life expectancy has risen, though many people have a sedentary lifestyle, so chronic diseases are becoming more common.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Health theme: learn chunks (a balanced diet, a sedentary lifestyle, chronic disease, life expectancy). Use them in all four skills, and in Reading remember that \"may/might/suggest\" is not proof.",
+      "rule_bn": "স্বাস্থ্যের শব্দ chunk আকারে শিখুন এবং চার দক্ষতাতেই ব্যবহার করুন।"
+    },
+    "hook": "Tomorrow is Checkpoint 3: a mixed review of Days 15 to 20, and the end of Chapter 3."
+  },
+  "question_groups": [
+    {
+      "id": "health-vocabulary",
+      "type": "mcq",
+      "skill_tag": "topic vocabulary",
+      "variants": [
+        {
+          "stem": "A \"chronic disease\" is one that:",
+          "options": [
+            "lasts a long time",
+            "ends quickly",
+            "is not serious",
+            "only affects children"
+          ],
+          "answer": "lasts a long time",
+          "explanation": "Chronic means long-lasting.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Life expectancy\" means:",
+          "options": [
+            "the average number of years people live",
+            "how old a person is today",
+            "how much people exercise",
+            "how many doctors a country has"
+          ],
+          "answer": "the average number of years people live",
+          "explanation": "It is an average figure for a population.",
+          "id": "b"
+        },
+        {
+          "stem": "A \"sedentary lifestyle\" involves:",
+          "options": [
+            "sitting most of the day",
+            "running every day",
+            "eating only vegetables",
+            "working at night"
+          ],
+          "answer": "sitting most of the day",
+          "explanation": "Sedentary = doing little physical activity.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "listen-clinic",
+      "type": "fill",
+      "skill_tag": "listening: clinic booking",
+      "variants": [
+        {
+          "stem": "Listen. Appointment day: ____ (ONE WORD)",
+          "answer": "Thursday",
+          "accepted": [
+            "thursday"
+          ],
+          "explanation": "Doctor Hasan is free on Thursday; Wednesday is full.",
+          "audio_script": "Dr. Hasan is fully booked on Wednesday, I am afraid, but he is free on Thursday at half past four.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Appointment time: ____ (Write a time)",
+          "answer": "4.30",
+          "accepted": [
+            "4:30",
+            "430",
+            "half past four",
+            "4.30 pm",
+            "16.30"
+          ],
+          "explanation": "Half past four = 4.30.",
+          "audio_script": "Dr. Hasan is fully booked on Wednesday, I am afraid, but he is free on Thursday at half past four.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Patient's surname: ____",
+          "answer": "Karim",
+          "accepted": [
+            "karim"
+          ],
+          "explanation": "Spelled K, A, R, I, M.",
+          "audio_script": "And the surname, please? It is Karim: K, A, R, I, M. Thank you, Mr Karim.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "read-sitting-down",
+      "type": "tfng",
+      "skill_tag": "reading: true / false / not given",
+      "variants": [
+        {
+          "stem": "The study included 3,000 employees.",
+          "answer": "TRUE",
+          "explanation": "Paragraph 1: \"A study of 3,000 employees\".",
+          "passage": "Sitting Down\n\nMany office workers now spend nine or ten hours a day sitting, at their desks, in cars and on sofas. A study of 3,000 employees at a large insurance company tested a simple remedy. One group took a five-minute walking break every hour; the other group worked as usual. After three months, the walkers reported less back pain than the other group.\n\nThe researchers were careful, however. They did not measure weight loss, and they pointed out that the walkers may simply have been more health-conscious to begin with, so the breaks might not be the only explanation for the improvement. They recommend larger studies before companies change their working hours.",
+          "id": "a"
+        },
+        {
+          "stem": "The walkers lost more weight than the other group.",
+          "answer": "NOT GIVEN",
+          "explanation": "The researchers did not measure weight loss.",
+          "passage": "Sitting Down\n\nMany office workers now spend nine or ten hours a day sitting, at their desks, in cars and on sofas. A study of 3,000 employees at a large insurance company tested a simple remedy. One group took a five-minute walking break every hour; the other group worked as usual. After three months, the walkers reported less back pain than the other group.\n\nThe researchers were careful, however. They did not measure weight loss, and they pointed out that the walkers may simply have been more health-conscious to begin with, so the breaks might not be the only explanation for the improvement. They recommend larger studies before companies change their working hours.",
+          "id": "b"
+        },
+        {
+          "stem": "The researchers were certain that the breaks caused the improvement.",
+          "answer": "FALSE",
+          "explanation": "They were careful and said the breaks \"might not be the only explanation\".",
+          "passage": "Sitting Down\n\nMany office workers now spend nine or ten hours a day sitting, at their desks, in cars and on sofas. A study of 3,000 employees at a large insurance company tested a simple remedy. One group took a five-minute walking break every hour; the other group worked as usual. After three months, the walkers reported less back pain than the other group.\n\nThe researchers were careful, however. They did not measure weight loss, and they pointed out that the walkers may simply have been more health-conscious to begin with, so the breaks might not be the only explanation for the improvement. They recommend larger studies before companies change their working hours.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "write-health-sentence",
+      "type": "fill",
+      "skill_tag": "writing: health collocations",
+      "variants": [
+        {
+          "stem": "A sedentary lifestyle ____ the risk of heart disease. (ONE WORD: a verb meaning makes bigger)",
+          "answer": "increases",
+          "accepted": [
+            "raises"
+          ],
+          "explanation": "increases the risk is the natural collocation.",
+          "id": "a"
+        },
+        {
+          "stem": "People should try to maintain a healthy ____ (ONE WORD: how heavy you are)",
+          "answer": "weight",
+          "explanation": "maintain a healthy weight.",
+          "id": "b"
+        },
+        {
+          "stem": "Governments should invest in ____ measures to stop disease. (ONE WORD)",
+          "answer": "preventive",
+          "accepted": [
+            "preventative"
+          ],
+          "explanation": "preventive measures.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "speak-part3-answers",
+      "type": "mcq",
+      "skill_tag": "speaking: stronger answers",
+      "variants": [
+        {
+          "stem": "Q: \"Are people healthier today than in the past?\" Which answer is strongest?",
+          "options": [
+            "In some ways, yes, because medical care is better, though a sedentary lifestyle is a growing problem.",
+            "Yes.",
+            "I think healthy.",
+            "People are not healthy because no."
+          ],
+          "answer": "In some ways, yes, because medical care is better, though a sedentary lifestyle is a growing problem.",
+          "explanation": "It answers, gives a reason and a contrast with topic vocabulary.",
+          "id": "a"
+        },
+        {
+          "stem": "Q: \"Why do some people not exercise?\" Which answer is strongest?",
+          "options": [
+            "Mainly because they are busy, and a lot of jobs involve sitting, so it takes effort to be active.",
+            "Because.",
+            "They do not like.",
+            "Exercise is good."
+          ],
+          "answer": "Mainly because they are busy, and a lot of jobs involve sitting, so it takes effort to be active.",
+          "explanation": "It answers, explains and uses natural linking.",
+          "id": "b"
+        },
+        {
+          "stem": "Q: \"How could governments improve public health?\" Which answer is strongest?",
+          "options": [
+            "They could invest in preventive measures, such as free check-ups and campaigns about diet.",
+            "Government is government.",
+            "Health is important for health.",
+            "More hospitals more hospital."
+          ],
+          "answer": "They could invest in preventive measures, such as free check-ups and campaigns about diet.",
+          "explanation": "Uses topic vocabulary and examples.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-15-19",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 19: \"The number of patients ____ rising.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have"
+          ],
+          "answer": "is",
+          "explanation": "The number = singular.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 16: a sentence completion answer must be:",
+          "options": [
+            "copied exactly from the passage",
+            "a word you think of",
+            "two sentences",
+            "a number only"
+          ],
+          "answer": "copied exactly from the passage",
+          "explanation": "Copy exactly and obey the word limit.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 15: when a speaker corrects themselves, the answer is:",
+          "options": [
+            "the last version",
+            "the first version",
+            "neither",
+            "both"
+          ],
+          "answer": "the last version",
+          "explanation": "The correction replaces the first version.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

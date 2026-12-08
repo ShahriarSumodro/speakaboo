@@ -1,0 +1,421 @@
+{
+  "id": "day-27-mixed-cities-housing",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch04-seeing-the-shape",
+  "order": 6,
+  "day": 27,
+  "kind": "mixed",
+  "skill": "vocabulary",
+  "title": "Mixed day: Cities and housing, across all four skills",
+  "title_bn": "মিক্সড ডে: শহর ও আবাসন, চার দক্ষতায়",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "why-this-topic-matters",
+      "kind": "rule",
+      "title": "Why this topic matters",
+      "body_md": "**Cities, housing and transport** appear in Writing Task 2 (*Should governments build more public transport?*), Speaking Part 1 (*Tell me about the area where you live*), Part 2 (*Describe a place in your city*), and in Listening and Reading (accommodation enquiries, planning texts, commuting studies). For a learner in Dhaka you have a big advantage: you live the topic every day. Today you learn the **language** to talk about it.",
+      "body_bn": "আপনি ঢাকায় থাকেন, তাই বিষয়টি আপনার জানা; আজ শুধু ইংরেজি শব্দ শিখবেন।"
+    },
+    {
+      "id": "core-vocabulary-in-chunks",
+      "kind": "rule",
+      "title": "Core vocabulary in chunks",
+      "body_md": "- **urbanisation** (growth of cities), **rural-urban migration**, **overcrowding**, **traffic congestion**\n- **public transport**, **commuters**, **a metro line**, **rush hour**, **infrastructure** (roads, bridges, power)\n- **affordable housing** (low-cost), **a high-rise building**, **a residential area**, **the suburbs**, **amenities** (shops, parks, clinics)\n- **to commute to work**, **to be stuck in traffic**, **to relocate**, **to pay a deposit**, **to rent / to let**\n- **noise and air pollution**, **a sense of community**, **the cost of living**",
+      "body_bn": "শহর, আবাসন ও যানজট সম্পর্কিত শব্দগুচ্ছ।"
+    },
+    {
+      "id": "using-it-in-each-skill",
+      "kind": "rule",
+      "title": "Using it in each skill",
+      "body_md": "- **Listening**: accommodation calls: rent, floor, deposit, address (numbers and spelling from Days 9 and 15).\n- **Reading**: commuting or planning passages: use True/False/Not Given carefully.\n- **Writing**: *Rapid urbanisation has led to severe traffic congestion.* and Task 1 data about population or transport.\n- **Speaking**: *I live in a residential area with good amenities, though traffic is heavy at rush hour.*"
+    },
+    {
+      "id": "collocations-that-raise-your-band",
+      "kind": "tip",
+      "title": "Collocations that raise your band",
+      "body_md": "*severe traffic congestion*, *heavy traffic*, *a heavily populated area*, *a lack of affordable housing*, *the cost of living is rising*, *improve public transport*, *invest in infrastructure*, *an urban sprawl*.\n\nUse the whole chunk. *Many traffic* and *big pollution* are wrong; *heavy traffic* and *severe pollution* are right.",
+      "body_bn": "heavy traffic ঠিক, big traffic ভুল।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- *The traffic are terrible.* → *Traffic is terrible.* (uncountable)\n- *Dhaka is a over-populated city.* → *an overpopulated city* (an before a vowel sound; Day 26)\n- *There is many people.* → *There are many people.*\n- *I live in Mirpur since 2015.* → *I have lived in Mirpur since 2015.*",
+      "body_bn": "traffic অগণনীয়; তাই traffic is..."
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi looks for a flat",
+      "blocks": [
+        {
+          "id": "listening",
+          "kind": "example",
+          "title": "Listening",
+          "body_md": "Rafi calls about a flat: *Twenty-two thousand taka a month, a two-month deposit, sixth floor with a lift.* He writes **22,000**, **two months** and **6th floor**, and checks *thirty* or *thirteen*-type traps from Day 9."
+        },
+        {
+          "id": "reading",
+          "kind": "example",
+          "title": "Reading",
+          "body_md": "He reads a commuting study and meets *may push the poorest families further from the centre*. Because of *may*, the statement *The poor have already moved out* cannot be TRUE (Day 20)."
+        },
+        {
+          "id": "speaking-and-writing",
+          "kind": "example",
+          "title": "Speaking and writing",
+          "body_md": "In Part 1 he says: *I live in a residential area with good amenities.* In his essay: *Rapid urbanisation has led to severe traffic congestion, so governments should invest in public transport.* The same vocabulary appears in both.",
+          "body_bn": "বলা ও লেখায় একই শব্দ কাজে লাগে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Plain vs precise",
+      "blocks": [
+        {
+          "id": "plain",
+          "kind": "mistake",
+          "title": "Plain",
+          "body_md": "*Dhaka has too many people and too many cars, so it is very bad to live there.* The idea is right, but *too many people*, *very bad* and *live there* are too general."
+        },
+        {
+          "id": "precise",
+          "kind": "rule",
+          "title": "Precise",
+          "body_md": "*Dhaka suffers from overcrowding and severe traffic congestion, which makes daily life stressful for commuters.* The same message with the right chunks and a clear cause and effect.",
+          "body_bn": "নির্দিষ্ট শব্দ = উচ্চ Lexical Resource।"
+        },
+        {
+          "id": "today-s-target",
+          "kind": "rule",
+          "title": "Today's target",
+          "body_md": "Use **three** chunks from the list in your answers: one in Speaking, one in Writing, one in your own notes."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use ten city and housing collocations accurately",
+      "Follow an accommodation call and answer a True/False/Not Given task on commuting",
+      "Give a Part 1 and a Writing sentence with topic vocabulary"
+    ],
+    "warmup": {
+      "prompt": "Describe the traffic near your home in one sentence. Which word do you use for the problem: \"traffic\", \"road\", or \"congestion\"?",
+      "options": [],
+      "reveal": "Use \"traffic congestion\" or \"heavy traffic\". Both are natural. \"The road is full of cars\" is simpler and less precise."
+    },
+    "worked_example": {
+      "title": "One topic, two registers",
+      "task": "Say one sentence about your city for Speaking and one for Writing, using \"affordable housing\".",
+      "model": "Speaking: It is really hard to find affordable housing in Dhaka, so a lot of people live far from their jobs. Writing: A lack of affordable housing forces many low-income families to live in overcrowded conditions.",
+      "notes": [
+        "Speaking is natural: *really hard*, *a lot of people*.",
+        "Writing is formal: *a lack of*, *forces*, *low-income families*.",
+        "Both use the same chunk."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Fix: \"The traffic are terrible in Dhaka.\"",
+        "hint": "Is traffic countable?",
+        "answer": "The traffic is terrible in Dhaka. (or: Traffic is terrible.)"
+      },
+      {
+        "prompt": "Complete: \"A lack of ____ housing forces families to live far from work.\"",
+        "hint": "Low-cost.",
+        "answer": "affordable"
+      },
+      {
+        "prompt": "Choose: \"Rapid urbanisation (has led / have led) to congestion.\"",
+        "hint": "Singular subject.",
+        "answer": "has led"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "traffic congestion",
+        "back": "Too many vehicles on the road, so traffic moves slowly.",
+        "bn": "যানজট"
+      },
+      {
+        "front": "affordable housing",
+        "back": "Homes that people with lower incomes can pay for.",
+        "bn": "সাশ্রয়ী আবাসন"
+      },
+      {
+        "front": "commuter",
+        "back": "A person who travels regularly to work or study.",
+        "bn": "নিয়মিত যাত্রী"
+      },
+      {
+        "front": "infrastructure",
+        "back": "Basic systems such as roads, bridges and power.",
+        "bn": "অবকাঠামো"
+      },
+      {
+        "front": "amenities",
+        "back": "Useful facilities such as shops, parks and clinics.",
+        "bn": "সুযোগ-সুবিধা"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part1",
+      "prompt": "Talk for about one minute: \"Describe the area where you live. What do you like and dislike about it?\" Use at least three city or housing phrases from today.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You used three topic phrases",
+        "You gave a reason for what you like or dislike",
+        "You used a/an/the sensibly"
+      ],
+      "model_answer": "I live in a residential area in Mirpur. What I like most is that it has good amenities: there is a market, a clinic and a park nearby. The main problem is traffic congestion, especially at rush hour, so it can take a long time to commute to work.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Cities and housing: use chunks (traffic congestion, affordable housing, rapid urbanisation, public transport). Traffic is uncountable. In Reading, \"may\" is not proof.",
+      "rule_bn": "শহর ও আবাসন: chunk ব্যবহার করুন; traffic অগণনীয়।"
+    },
+    "hook": "Tomorrow is Checkpoint 4, the end of Part 2 (Accuracy): a bigger review of Days 15 to 27."
+  },
+  "question_groups": [
+    {
+      "id": "city-vocabulary",
+      "type": "mcq",
+      "skill_tag": "topic vocabulary",
+      "variants": [
+        {
+          "stem": "\"Infrastructure\" means:",
+          "options": [
+            "basic systems like roads and power",
+            "a type of building material",
+            "a city government",
+            "an old district"
+          ],
+          "answer": "basic systems like roads and power",
+          "explanation": "Roads, bridges and power are infrastructure.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Affordable housing\" is housing that:",
+          "options": [
+            "people on lower incomes can pay for",
+            "is very big",
+            "is in the centre",
+            "has a garden"
+          ],
+          "answer": "people on lower incomes can pay for",
+          "explanation": "Affordable = not too expensive.",
+          "id": "b"
+        },
+        {
+          "stem": "A \"commuter\" is someone who:",
+          "options": [
+            "travels regularly to work or study",
+            "lives in the countryside",
+            "owns a car",
+            "sells houses"
+          ],
+          "answer": "travels regularly to work or study",
+          "explanation": "A commuter makes a regular journey.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "listen-accommodation",
+      "type": "fill",
+      "skill_tag": "listening: flat enquiry",
+      "variants": [
+        {
+          "stem": "Listen. Monthly rent: ____ taka",
+          "answer": "22,000",
+          "accepted": [
+            "22000",
+            "twenty-two thousand",
+            "twenty two thousand"
+          ],
+          "explanation": "Twenty-two thousand.",
+          "audio_script": "The flat is in Dhanmondi. The rent is twenty-two thousand taka a month, and we ask for a deposit of two months' rent.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Deposit: ____ months' rent (A NUMBER)",
+          "answer": "2",
+          "accepted": [
+            "two"
+          ],
+          "explanation": "A deposit of two months' rent.",
+          "audio_script": "The flat is in Dhanmondi. The rent is twenty-two thousand taka a month, and we ask for a deposit of two months' rent.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. The flat is on floor number ____",
+          "answer": "6",
+          "accepted": [
+            "six",
+            "sixth",
+            "6th"
+          ],
+          "explanation": "Sixth floor with a lift.",
+          "audio_script": "It is a two-bedroom flat on the sixth floor, and there is a lift in the building.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "read-the-long-way",
+      "type": "tfng",
+      "skill_tag": "reading: true / false / not given",
+      "variants": [
+        {
+          "stem": "Some workers in Dhaka spend more than two hours a day travelling to work and back.",
+          "answer": "TRUE",
+          "explanation": "Paragraph 1: \"more than two hours a day travelling to and from their jobs\".",
+          "passage": "The Long Way to Work\n\nIn Dhaka, workers in some districts spend more than two hours a day travelling to and from their jobs. Researchers who interviewed 800 commuters found that those with the longest journeys reported the lowest satisfaction with their lives, even when their salaries were higher than average. Many said they had little time left for family or rest. The city has begun building new metro lines in an attempt to reduce travel times, but residents say that rents near the stations are already rising, which may push the poorest families further from the centre.",
+          "id": "a"
+        },
+        {
+          "stem": "The new metro lines have already been completed.",
+          "answer": "FALSE",
+          "explanation": "The city \"has begun building\" them, so they are not completed.",
+          "passage": "The Long Way to Work\n\nIn Dhaka, workers in some districts spend more than two hours a day travelling to and from their jobs. Researchers who interviewed 800 commuters found that those with the longest journeys reported the lowest satisfaction with their lives, even when their salaries were higher than average. Many said they had little time left for family or rest. The city has begun building new metro lines in an attempt to reduce travel times, but residents say that rents near the stations are already rising, which may push the poorest families further from the centre.",
+          "id": "b"
+        },
+        {
+          "stem": "Most commuters in Dhaka travel by bus.",
+          "answer": "NOT GIVEN",
+          "explanation": "The text does not mention how people travel.",
+          "passage": "The Long Way to Work\n\nIn Dhaka, workers in some districts spend more than two hours a day travelling to and from their jobs. Researchers who interviewed 800 commuters found that those with the longest journeys reported the lowest satisfaction with their lives, even when their salaries were higher than average. Many said they had little time left for family or rest. The city has begun building new metro lines in an attempt to reduce travel times, but residents say that rents near the stations are already rising, which may push the poorest families further from the centre.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "write-city-sentences",
+      "type": "fill",
+      "skill_tag": "writing: collocations",
+      "variants": [
+        {
+          "stem": "Rapid urbanisation has led to severe traffic ____. (ONE WORD)",
+          "answer": "congestion",
+          "explanation": "traffic congestion.",
+          "id": "a"
+        },
+        {
+          "stem": "Governments should invest in public ____ to reduce car use. (ONE WORD)",
+          "answer": "transport",
+          "accepted": [
+            "transportation"
+          ],
+          "explanation": "public transport.",
+          "id": "b"
+        },
+        {
+          "stem": "A ____ of affordable housing forces families to live far from work. (ONE WORD)",
+          "answer": "lack",
+          "accepted": [
+            "shortage"
+          ],
+          "explanation": "a lack of.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "speaking-part1-strong",
+      "type": "mcq",
+      "skill_tag": "speaking: stronger answers",
+      "variants": [
+        {
+          "stem": "Q: \"Is your neighbourhood a good place to live?\" Which is strongest?",
+          "options": [
+            "Mostly, yes. It has good amenities, such as a market and a clinic, though traffic is heavy at rush hour.",
+            "Yes.",
+            "Neighbourhood good.",
+            "I am live there."
+          ],
+          "answer": "Mostly, yes. It has good amenities, such as a market and a clinic, though traffic is heavy at rush hour.",
+          "explanation": "Answers, adds detail and contrast, uses topic vocabulary.",
+          "id": "a"
+        },
+        {
+          "stem": "Q: \"How do you usually travel to work or study?\" Which is strongest?",
+          "options": [
+            "I usually commute by bus, which takes about an hour, so I use the time to review vocabulary.",
+            "By bus.",
+            "Bus is.",
+            "Travel."
+          ],
+          "answer": "I usually commute by bus, which takes about an hour, so I use the time to review vocabulary.",
+          "explanation": "Full answer with detail and a reason.",
+          "id": "b"
+        },
+        {
+          "stem": "Q: \"Would you like to live in another city?\" Which is strongest?",
+          "options": [
+            "I would, perhaps, because a smaller city has less traffic and a lower cost of living, though I would miss my family.",
+            "No.",
+            "City is good.",
+            "I want live."
+          ],
+          "answer": "I would, perhaps, because a smaller city has less traffic and a lower cost of living, though I would miss my family.",
+          "explanation": "Opinion, reasons, and a contrast.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-20-26",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 26: \"She is ____ engineer.\"",
+          "options": [
+            "an",
+            "a",
+            "the",
+            "no article"
+          ],
+          "answer": "an",
+          "explanation": "A job uses a/an; engineer starts with a vowel sound.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 20: \"may\" in a passage signals:",
+          "options": [
+            "possibility, not proof",
+            "certainty",
+            "a number",
+            "a date"
+          ],
+          "answer": "possibility, not proof",
+          "explanation": "May is not certain.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 19: \"Traffic ____ heavy today.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have been"
+          ],
+          "answer": "is",
+          "explanation": "Traffic is uncountable.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

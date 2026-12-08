@@ -1,0 +1,442 @@
+{
+  "id": "day-19-grammar-subject-verb-agreement",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch03-details-that-score",
+  "order": 5,
+  "day": 19,
+  "kind": "lesson",
+  "skill": "grammar",
+  "title": "Grammar: subject-verb agreement",
+  "title_bn": "ব্যাকরণ: কর্তা ও ক্রিয়ার মিল",
+  "estimated_minutes": 35,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "the-basic-rule-and-why-band-6-learners-still-mis",
+      "kind": "rule",
+      "title": "The basic rule, and why Band 6 learners still miss it",
+      "body_md": "In the present simple, a **singular subject** takes a verb with **-s** and a **plural subject** takes the base verb.\n\n- *My brother **studies** medicine.* / *My brothers **study** medicine.*\n- *The graph **shows**...* / *The graphs **show**...*\n- *She **has**...* / *They **have**...*\n- *It **is** ...* / *They **are** ...*\n\nIn writing you have time to check. In speaking you must do it automatically, so we practise the patterns that cause most errors.",
+      "body_bn": "একবচন কর্তার সাথে -s/-es, বহুবচনের সাথে base verb।"
+    },
+    {
+      "id": "find-the-real-subject",
+      "kind": "rule",
+      "title": "Find the real subject",
+      "body_md": "Phrases between the subject and the verb do **not** change the verb. Ignore them and find the head noun.\n\n- *The **list** of items **is** long.* (not *are*)\n- *The **number** of students in the classes **has** increased.*\n- *The **quality** of the roads **needs** improving.*\n- *Ali, along with his friends, **is** coming.* (*along with* does not make it plural)\n\nTip: cross out the phrase beginning with *of, in, with, along with, as well as* and test the sentence.",
+      "body_bn": "মাঝের শব্দগুচ্ছ বাদ দিয়ে আসল কর্তা খুঁজুন।"
+    },
+    {
+      "id": "words-that-look-plural-but-are-singular-and-the-",
+      "kind": "rule",
+      "title": "Words that look plural but are singular, and the reverse",
+      "body_md": "**Singular** (use *is / has / -s*): *everyone, everybody, each, every, someone, anyone, nobody, news, information, advice, equipment, furniture, research, homework, money*.\n- *Every student **has** a card.* / *The news **is** good.* / *Information **is** power.*\n\n**Plural** (use *are / have*): *people, police, children, men, women*.\n- *The police **are** investigating.* / *People **want** better roads.*\n\n**Team words** (*government, team, family, committee*) usually take a **singular** verb in formal writing: *The government **has** decided*."
+    },
+    {
+      "id": "special-structures",
+      "kind": "rule",
+      "title": "Special structures",
+      "body_md": "- **A number of + plural noun → plural verb:** *A number of students **are** absent.*  **The number of + noun → singular verb:** *The number of students **is** growing.*\n- **One of the + plural noun → singular verb:** *One of my friends **lives** abroad.*\n- **There is / There are** agrees with what follows: *There **is** a problem.* / *There **are** several problems.*\n- **Either/neither** usually take a singular verb: *Neither answer **is** correct.*\n- Two subjects joined by **and → plural:** *Reading and writing **are** both important.*",
+      "body_bn": "a number of = বহুবচন ক্রিয়া; the number of = একবচন ক্রিয়া।"
+    },
+    {
+      "id": "the-four-errors-that-appear-most-in-ielts-essays",
+      "kind": "mistake",
+      "title": "The four errors that appear most in IELTS essays",
+      "body_md": "1. *The number of cars **are** increasing.* → **is**\n2. *Everyone **have** a chance.* → **has**\n3. *Information **are** easy to find online.* → **is**\n4. *One of the problems **are** pollution.* → **is**\n\nProofread for these four in the last two minutes of every Writing task.",
+      "body_bn": "শেষ দুই মিনিটে এই চারটি ভুল খুঁজুন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania proofreads her cousin's essay",
+      "blocks": [
+        {
+          "id": "the-red-pen",
+          "kind": "example",
+          "title": "The red pen",
+          "body_md": "Tania reads: *The number of people who use mobile banking are rising. Everyone have a phone.* She underlines *number* and *Everyone*. The first subject is *the number*, not *people*. The second is *everyone*, which is singular."
+        },
+        {
+          "id": "the-corrected-version",
+          "kind": "example",
+          "title": "The corrected version",
+          "body_md": "*The number of people who use mobile banking is rising. Everyone has a phone.* Two small letters changed, and both sentences are now accurate."
+        },
+        {
+          "id": "her-trick",
+          "kind": "tip",
+          "title": "Her trick",
+          "body_md": "Tania mentally deletes everything between the subject and verb: *The number ... is rising.* She reads it aloud: it sounds right. If it sounds wrong, she checks the subject again.",
+          "body_bn": "মাঝের অংশ বাদ দিয়ে পড়ুন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "The distance trap",
+      "blocks": [
+        {
+          "id": "fooled-by-the-noun-next-to-the-verb",
+          "kind": "mistake",
+          "title": "Fooled by the noun next to the verb",
+          "body_md": "*The cost of university fees **are** rising.* The learner sees *fees* next to the verb and makes it plural. But the subject is *cost*."
+        },
+        {
+          "id": "the-real-subject",
+          "kind": "rule",
+          "title": "The real subject",
+          "body_md": "*The **cost** of university fees **is** rising.* Remove *of university fees* and say: *The cost is rising.*",
+          "body_bn": "আসল কর্তা: cost।"
+        },
+        {
+          "id": "why-it-matters",
+          "kind": "rule",
+          "title": "Why it matters",
+          "body_md": "In the Grammar criterion, **error-free sentences** are what raise your band. At Band 7 most sentences should be accurate. Agreement slips are easy to remove once you know the patterns."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Find the real subject and choose is/are, has/have, -s correctly",
+      "Treat everyone, information, news, police and people correctly",
+      "Distinguish the number of and a number of"
+    ],
+    "warmup": {
+      "prompt": "Which is correct? \"The number of students ... increasing.\" Say it aloud with is, then with are.",
+      "options": [
+        "is",
+        "are"
+      ],
+      "reveal": "*is*: the subject is *the number* (singular). *A number of students are...* is the one that takes *are*."
+    },
+    "worked_example": {
+      "title": "Proofread a paragraph",
+      "task": "Correct the agreement errors: \"Information about jobs are easy to find. The number of applicants have grown, and everyone want a good salary.\"",
+      "model": "Information about jobs is easy to find. The number of applicants has grown, and everyone wants a good salary.",
+      "notes": [
+        "*Information* is uncountable and singular: *is*.",
+        "*The number* is singular: *has grown*.",
+        "*Everyone* is singular: *wants*."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Choose: \"A number of problems (is / are) still unsolved.\"",
+        "hint": "\"A number of\" means \"several\".",
+        "answer": "are: a number of + plural noun takes a plural verb."
+      },
+      {
+        "prompt": "Correct: \"One of my cousins live in London.\"",
+        "hint": "Which noun is the real subject?",
+        "answer": "\"One of my cousins lives in London.\""
+      },
+      {
+        "prompt": "Choose: \"The police (is / are) looking for the thief.\"",
+        "hint": "Police is plural in English.",
+        "answer": "are"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "agreement",
+        "back": "When the verb matches its subject in number (singular/plural).",
+        "bn": "কর্তা-ক্রিয়ার মিল"
+      },
+      {
+        "front": "uncountable noun",
+        "back": "A noun with no plural form: information, advice, news.",
+        "bn": "অগণনীয় বিশেষ্য"
+      },
+      {
+        "front": "the number of",
+        "back": "Singular: \"The number of cars is rising.\"",
+        "bn": "সংখ্যা (একবচন)"
+      },
+      {
+        "front": "a number of",
+        "back": "Plural: \"A number of cars are...\" = several.",
+        "bn": "কয়েকটি (বহুবচন)"
+      },
+      {
+        "front": "proofread",
+        "back": "To check your writing for mistakes.",
+        "bn": "প্রুফ দেখা"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write four sentences about your city or home town. Use: \"everyone\", \"the number of\", \"one of the\", and \"information\" or \"news\". Check each verb.",
+      "min_words": 40,
+      "checklist": [
+        "You used every one of the four target phrases",
+        "Each verb agrees with its real subject",
+        "You wrote complete sentences, not notes"
+      ],
+      "model_answer": "Everyone in my town knows the main market. The number of shops has increased in the last five years. One of the biggest problems is traffic. Information about bus times is not easy to find.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Agreement: find the real subject (ignore of-phrases). Everyone, each, information, news = singular; people, police = plural. The number of = singular; a number of = plural; one of the + plural noun = singular verb.",
+      "rule_bn": "কর্তা-ক্রিয়ার মিল: আসল কর্তা খুঁজুন। the number of = একবচন; a number of = বহুবচন।"
+    },
+    "hook": "Tomorrow is a Mixed day on Health: all four skills around one theme."
+  },
+  "question_groups": [
+    {
+      "id": "basic-agreement",
+      "type": "mcq",
+      "skill_tag": "singular and plural verbs",
+      "variants": [
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "My brother studies medicine.",
+            "My brother study medicine.",
+            "My brothers studies medicine.",
+            "My brother studying medicine."
+          ],
+          "answer": "My brother studies medicine.",
+          "explanation": "Singular subject (brother): studies.",
+          "id": "a"
+        },
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "The graphs show a clear trend.",
+            "The graphs shows a clear trend.",
+            "The graph show a clear trend.",
+            "The graphs is showing a clear trend."
+          ],
+          "answer": "The graphs show a clear trend.",
+          "explanation": "Plural subject: show.",
+          "id": "b"
+        },
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "She has two sisters.",
+            "She have two sisters.",
+            "She haves two sisters.",
+            "She are having two sisters."
+          ],
+          "answer": "She has two sisters.",
+          "explanation": "Singular subject: has.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "distance-trap",
+      "type": "mcq",
+      "skill_tag": "finding the real subject",
+      "variants": [
+        {
+          "stem": "The cost of university fees ____ rising.",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have been"
+          ],
+          "answer": "is",
+          "explanation": "The subject is cost (singular).",
+          "id": "a"
+        },
+        {
+          "stem": "The quality of the roads in rural areas ____ improving.",
+          "options": [
+            "needs",
+            "need",
+            "have",
+            "are"
+          ],
+          "answer": "needs",
+          "explanation": "The subject is quality (singular).",
+          "id": "b"
+        },
+        {
+          "stem": "Ali, along with his friends, ____ coming tonight.",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have been"
+          ],
+          "answer": "is",
+          "explanation": "*along with* does not make the subject plural.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "singular-or-plural-words",
+      "type": "fill",
+      "skill_tag": "tricky nouns",
+      "variants": [
+        {
+          "stem": "Everyone ____ (have) a chance to speak. (Write the correct form)",
+          "answer": "has",
+          "accepted": [
+            "has"
+          ],
+          "explanation": "Everyone is singular.",
+          "id": "a"
+        },
+        {
+          "stem": "The news ____ (be) good today. (Write the correct form)",
+          "answer": "is",
+          "accepted": [
+            "is"
+          ],
+          "explanation": "News is uncountable and singular.",
+          "id": "b"
+        },
+        {
+          "stem": "The police ____ (be) investigating the case. (Write the correct form)",
+          "answer": "are",
+          "accepted": [
+            "are"
+          ],
+          "explanation": "Police is a plural noun.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "number-and-one-of",
+      "type": "mcq",
+      "skill_tag": "the number of, a number of, one of",
+      "variants": [
+        {
+          "stem": "The number of tourists ____ growing every year.",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have"
+          ],
+          "answer": "is",
+          "explanation": "The number = singular.",
+          "id": "a"
+        },
+        {
+          "stem": "A number of problems ____ still unsolved.",
+          "options": [
+            "are",
+            "is",
+            "was",
+            "has"
+          ],
+          "answer": "are",
+          "explanation": "A number of + plural noun = plural verb.",
+          "id": "b"
+        },
+        {
+          "stem": "One of the main reasons ____ cost.",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have been"
+          ],
+          "answer": "is",
+          "explanation": "One of the + plural noun = singular verb.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "proofread-the-error",
+      "type": "mcq",
+      "skill_tag": "finding mistakes",
+      "variants": [
+        {
+          "stem": "Which sentence has NO agreement error?",
+          "options": [
+            "Information about jobs is easy to find.",
+            "Information about jobs are easy to find.",
+            "Informations about jobs is easy to find.",
+            "Informations about jobs are easy to find."
+          ],
+          "answer": "Information about jobs is easy to find.",
+          "explanation": "Information is uncountable: no -s, singular verb.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence has NO agreement error?",
+          "options": [
+            "There are several reasons for this.",
+            "There is several reasons for this.",
+            "There be several reasons for this.",
+            "There has several reasons for this."
+          ],
+          "answer": "There are several reasons for this.",
+          "explanation": "*There are* + plural noun.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence has NO agreement error?",
+          "options": [
+            "Reading and writing are both important.",
+            "Reading and writing is both important.",
+            "Reading and writing be both important.",
+            "Reading and writing am both important."
+          ],
+          "answer": "Reading and writing are both important.",
+          "explanation": "Two subjects joined by *and* = plural.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-8-18",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 17: \"by\" in \"rose by 25\" shows:",
+          "options": [
+            "the amount of change",
+            "the start year",
+            "the final level",
+            "the cause"
+          ],
+          "answer": "the amount of change",
+          "explanation": "*by* = amount of change; *to* = new level.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 11: which tense is used for data from 2005 to 2015?",
+          "options": [
+            "past simple",
+            "future simple",
+            "present perfect only",
+            "past perfect only"
+          ],
+          "answer": "past simple",
+          "explanation": "Past period: past simple.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 13: \"I have lived here since 2019\" uses the:",
+          "options": [
+            "present perfect",
+            "past simple",
+            "future simple",
+            "past continuous"
+          ],
+          "answer": "present perfect",
+          "explanation": "have + past participle = present perfect.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

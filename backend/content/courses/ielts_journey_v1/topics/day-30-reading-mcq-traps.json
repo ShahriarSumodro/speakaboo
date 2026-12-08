@@ -1,0 +1,460 @@
+{
+  "id": "day-30-reading-mcq-traps",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch05-saying-more",
+  "order": 2,
+  "day": 30,
+  "kind": "lesson",
+  "skill": "reading",
+  "title": "Reading: multiple-choice questions and their traps",
+  "title_bn": "রিডিং: মাল্টিপল চয়েস ও ফাঁদ",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "the-task",
+      "kind": "rule",
+      "title": "The task",
+      "body_md": "You read a **question or the start of a sentence** and choose the best answer from **A to D** (sometimes you choose two or three from a longer list). The questions follow the **order of the passage**, and the options are **paraphrases** of the text.\n\nWrong options are written to look attractive. They use **words from the passage** in the **wrong meaning**.",
+      "body_bn": "ভুল অপশনেও অনুচ্ছেদের শব্দ থাকে, কিন্তু অর্থ ভুল।"
+    },
+    {
+      "id": "the-method",
+      "kind": "rule",
+      "title": "The method",
+      "body_md": "1. Read the **question first** and underline the key words.\n2. **Do not** try to answer from memory; the options are traps.\n3. **Locate** the part of the passage (use the order and the key words).\n4. **Read around it** carefully: the sentence before and after often changes the meaning.\n5. **Test every option** against the text: *is it supported, contradicted or not mentioned?*\n6. Choose the one **fully supported**. If two seem right, find the **small difference**.",
+      "body_bn": "প্রশ্ন আগে; তারপর অনুচ্ছেদে খুঁজুন; প্রতিটি অপশন পরীক্ষা করুন।"
+    },
+    {
+      "id": "the-five-kinds-of-wrong-option",
+      "kind": "rule",
+      "title": "The five kinds of wrong option",
+      "body_md": "1. **True but not what was asked**: correct information, answering a different question.\n2. **Opposite**: the text says the reverse (*tickets are cheaper* when the text says *cost more*).\n3. **Not mentioned**: sounds sensible, but the text never says it.\n4. **Extreme words**: *always, never, only, all, none, completely* are rarely right.\n5. **Partly right**: the first half matches, the second half is wrong.",
+      "body_bn": "পাঁচ ধরনের ভুল অপশন।"
+    },
+    {
+      "id": "the-word-matching-habit",
+      "kind": "mistake",
+      "title": "The word-matching habit",
+      "body_md": "A learner sees *lost money* in the text and chooses the option with *lost money*, even though the question asks *why passengers prefer trains*. The wording matches, but the **question** is different.\n\nAlways check: **does this option answer the question I was asked?**",
+      "body_bn": "শব্দ মিললেই উত্তর মিলে যায় না; প্রশ্নের সাথে মিলছে কিনা দেখুন।"
+    },
+    {
+      "id": "timing",
+      "kind": "tip",
+      "title": "Timing",
+      "body_md": "About **1.5 minutes per question**. For a \"which statement is true\" question, check each option in turn and **cross out** the false ones; the last one standing is likely right. If you cannot decide, **guess** and move on.",
+      "body_bn": "প্রতি প্রশ্নে দেড় মিনিট।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania and the night train quiz",
+      "blocks": [
+        {
+          "id": "the-tempting-option",
+          "kind": "example",
+          "title": "The tempting option",
+          "body_md": "Tania reads: *Why did many railway companies stop their sleeper services?* One option says *Passengers disliked them*. It sounds possible. She returns to the text: *closed their sleeper services, which lost money every year*. Nothing about dislike."
+        },
+        {
+          "id": "the-right-option",
+          "kind": "example",
+          "title": "The right option",
+          "body_md": "The correct option is *They lost money*, which is the text in different words. She ticks it and also notes that the other options are *not mentioned*."
+        },
+        {
+          "id": "her-habit",
+          "kind": "tip",
+          "title": "Her habit",
+          "body_md": "She writes N, O, E next to each rejected option: **N**ot mentioned, **O**pposite, **E**xtreme. Naming the trap makes her faster next time.",
+          "body_bn": "বাদ দেওয়া অপশনের পাশে ধরন লিখুন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Matching words vs matching meaning",
+      "blocks": [
+        {
+          "id": "matching-words",
+          "kind": "mistake",
+          "title": "Matching words",
+          "body_md": "Question: *What has made travellers choose trains again?* Option C: *lower ticket prices.* The text mentions *tickets*, so the learner chooses it. But the text says tickets **can cost more** than flights: the option is the **opposite**."
+        },
+        {
+          "id": "matching-meaning",
+          "kind": "rule",
+          "title": "Matching meaning",
+          "body_md": "The text says *worries about the effect of flying on the climate*. The matching option is *concern about the climate*: different words, same meaning.",
+          "body_bn": "অর্থ মেলান, শব্দ নয়।"
+        },
+        {
+          "id": "practice",
+          "kind": "rule",
+          "title": "Practice",
+          "body_md": "After you choose, write the **line number** that proves the answer. If you cannot point to a line, you are guessing."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Identify the five kinds of wrong option",
+      "Test each option against the passage",
+      "Choose answers that are supported, not just similar in words"
+    ],
+    "warmup": {
+      "prompt": "The text says: \"Prices rose slightly.\" Which option is risky: \"Prices rose\", \"Prices rose dramatically\", \"Prices increased a little\"?",
+      "options": [
+        "Prices rose",
+        "Prices rose dramatically",
+        "Prices increased a little"
+      ],
+      "reveal": "\"Prices rose dramatically\" is risky: *dramatically* is stronger than *slightly*. The other two are supported."
+    },
+    "worked_example": {
+      "title": "Testing four options",
+      "task": "Use the Night Train passage. Question: What do analysts expect? A: demand will fall. B: demand will keep growing. C: the network will grow quickly. D: tickets will always be cheaper than flights.",
+      "model": "B: demand will keep growing.",
+      "notes": [
+        "A is the opposite: demand is expected to keep growing.",
+        "B matches *expect demand to keep growing*.",
+        "C is partly right: demand grows but the network \"will remain small\".",
+        "D has an extreme word, *always*, and is not mentioned."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Option: \"All governments support night trains.\" Text: \"several governments have begun to support.\" What is wrong?",
+        "hint": "Compare all and several.",
+        "answer": "Extreme word: *all* is stronger than *several*."
+      },
+      {
+        "prompt": "Option: \"Passengers praise arriving at the airport.\" Text: \"arriving in the city centre rather than at a distant airport.\"",
+        "hint": "What did they praise?",
+        "answer": "Opposite: they praise arriving in the centre, not at the airport."
+      },
+      {
+        "prompt": "Option: \"Night trains are quieter than planes.\" Text: nothing about noise.",
+        "hint": "Search for noise.",
+        "answer": "Not mentioned. Do not use your own knowledge."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "distractor",
+        "back": "A wrong option that looks right.",
+        "bn": "বিভ্রান্তিকর অপশন"
+      },
+      {
+        "front": "extreme word",
+        "back": "A strong word like always, never or only.",
+        "bn": "চরম শব্দ"
+      },
+      {
+        "front": "supported",
+        "back": "The text says it clearly.",
+        "bn": "পাঠ্য দ্বারা সমর্থিত"
+      },
+      {
+        "front": "contradict",
+        "back": "To say the opposite of something.",
+        "bn": "বিরোধিতা করা"
+      },
+      {
+        "front": "equivalent",
+        "back": "Having the same value or meaning.",
+        "bn": "সমতুল্য"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write four multiple-choice options (A to D) for the question \"Why do some people prefer trains to planes?\" Make one correct and three wrong: one opposite, one not mentioned, and one with an extreme word. Label each wrong option.",
+      "min_words": 30,
+      "checklist": [
+        "Your correct option is clear",
+        "You wrote one opposite, one not mentioned and one extreme option",
+        "You labelled them"
+      ],
+      "model_answer": "A (correct): They are worried about the climate. B (opposite): Trains are always faster than planes. C (not mentioned): Train stations have better food. D (extreme): Planes are never comfortable.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Reading MCQ: read the question first, locate the text, test every option (true but off-topic, opposite, not mentioned, extreme, partly right). Choose the option fully supported by the text.",
+      "rule_bn": "MCQ: প্রশ্ন আগে; প্রতিটি অপশন পাঠ্যের সাথে মিলিয়ে দেখুন।"
+    },
+    "hook": "Tomorrow in Writing: pie charts and tables, where percentages and proportions need exact language."
+  },
+  "question_groups": [
+    {
+      "id": "find-the-detail",
+      "type": "mcq",
+      "skill_tag": "detail questions",
+      "variants": [
+        {
+          "stem": "Why did many railway companies stop their sleeper services?",
+          "options": [
+            "They lost money every year",
+            "Passengers disliked them",
+            "The tracks were unsafe",
+            "Governments banned them"
+          ],
+          "answer": "They lost money every year",
+          "explanation": "Paragraph 1: sleeper services \"lost money every year\".",
+          "passage": "The Return of the Night Train\n\nFor two decades, European travellers had little reason to choose a night train. Low-cost airlines offered cheaper and faster journeys, and many railway companies closed their sleeper services, which lost money every year. Recently, however, the picture has changed. Worries about the effect of flying on the climate have persuaded some travellers to look for alternatives, and several governments have begun to support sleeper trains with public money.\n\nPassengers' experiences are mixed. Those who have tried the new services praise the comfort of lying flat and of arriving in the city centre rather than at a distant airport. Yet journeys are often delayed, and tickets can cost more than the equivalent flight, especially when booked late. Industry analysts expect demand to keep growing, but they warn that the network will remain small unless more modern carriages are built, and these take years to produce.",
+          "id": "a"
+        },
+        {
+          "stem": "What has made some travellers choose trains again?",
+          "options": [
+            "Concern about flying and the climate",
+            "Lower ticket prices",
+            "Faster journeys",
+            "New airports"
+          ],
+          "answer": "Concern about flying and the climate",
+          "explanation": "Paragraph 1: \"worries about the effect of flying on the climate\".",
+          "passage": "The Return of the Night Train\n\nFor two decades, European travellers had little reason to choose a night train. Low-cost airlines offered cheaper and faster journeys, and many railway companies closed their sleeper services, which lost money every year. Recently, however, the picture has changed. Worries about the effect of flying on the climate have persuaded some travellers to look for alternatives, and several governments have begun to support sleeper trains with public money.\n\nPassengers' experiences are mixed. Those who have tried the new services praise the comfort of lying flat and of arriving in the city centre rather than at a distant airport. Yet journeys are often delayed, and tickets can cost more than the equivalent flight, especially when booked late. Industry analysts expect demand to keep growing, but they warn that the network will remain small unless more modern carriages are built, and these take years to produce.",
+          "id": "b"
+        },
+        {
+          "stem": "What do analysts say may limit the growth of the network?",
+          "options": [
+            "Too few modern carriages",
+            "A lack of passengers",
+            "High fuel prices",
+            "Competition from buses"
+          ],
+          "answer": "Too few modern carriages",
+          "explanation": "Paragraph 2: the network will remain small unless more modern carriages are built.",
+          "passage": "The Return of the Night Train\n\nFor two decades, European travellers had little reason to choose a night train. Low-cost airlines offered cheaper and faster journeys, and many railway companies closed their sleeper services, which lost money every year. Recently, however, the picture has changed. Worries about the effect of flying on the climate have persuaded some travellers to look for alternatives, and several governments have begun to support sleeper trains with public money.\n\nPassengers' experiences are mixed. Those who have tried the new services praise the comfort of lying flat and of arriving in the city centre rather than at a distant airport. Yet journeys are often delayed, and tickets can cost more than the equivalent flight, especially when booked late. Industry analysts expect demand to keep growing, but they warn that the network will remain small unless more modern carriages are built, and these take years to produce.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "which-is-true",
+      "type": "mcq",
+      "skill_tag": "testing every option",
+      "variants": [
+        {
+          "stem": "Which statement is TRUE according to the passage?",
+          "options": [
+            "Some governments help to pay for sleeper trains.",
+            "Night trains are always cheaper than flights.",
+            "Low-cost airlines have stopped flying to Europe.",
+            "Passengers dislike lying flat."
+          ],
+          "answer": "Some governments help to pay for sleeper trains.",
+          "explanation": "Paragraph 1: governments support sleeper trains with public money.",
+          "passage": "The Return of the Night Train\n\nFor two decades, European travellers had little reason to choose a night train. Low-cost airlines offered cheaper and faster journeys, and many railway companies closed their sleeper services, which lost money every year. Recently, however, the picture has changed. Worries about the effect of flying on the climate have persuaded some travellers to look for alternatives, and several governments have begun to support sleeper trains with public money.\n\nPassengers' experiences are mixed. Those who have tried the new services praise the comfort of lying flat and of arriving in the city centre rather than at a distant airport. Yet journeys are often delayed, and tickets can cost more than the equivalent flight, especially when booked late. Industry analysts expect demand to keep growing, but they warn that the network will remain small unless more modern carriages are built, and these take years to produce.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is a complaint made by passengers?",
+          "options": [
+            "Journeys are often late.",
+            "Seats are uncomfortable.",
+            "Stations are far from city centres.",
+            "Tickets cannot be booked online."
+          ],
+          "answer": "Journeys are often late.",
+          "explanation": "Paragraph 2: \"journeys are often delayed\".",
+          "passage": "The Return of the Night Train\n\nFor two decades, European travellers had little reason to choose a night train. Low-cost airlines offered cheaper and faster journeys, and many railway companies closed their sleeper services, which lost money every year. Recently, however, the picture has changed. Worries about the effect of flying on the climate have persuaded some travellers to look for alternatives, and several governments have begun to support sleeper trains with public money.\n\nPassengers' experiences are mixed. Those who have tried the new services praise the comfort of lying flat and of arriving in the city centre rather than at a distant airport. Yet journeys are often delayed, and tickets can cost more than the equivalent flight, especially when booked late. Industry analysts expect demand to keep growing, but they warn that the network will remain small unless more modern carriages are built, and these take years to produce.",
+          "id": "b"
+        },
+        {
+          "stem": "What is the writer's overall view of the future of night trains?",
+          "options": [
+            "Demand will grow, but slowly unless more carriages are built",
+            "They will replace flights",
+            "They will disappear again",
+            "They are already too popular"
+          ],
+          "answer": "Demand will grow, but slowly unless more carriages are built",
+          "explanation": "Analysts expect growth but warn the network will stay small.",
+          "passage": "The Return of the Night Train\n\nFor two decades, European travellers had little reason to choose a night train. Low-cost airlines offered cheaper and faster journeys, and many railway companies closed their sleeper services, which lost money every year. Recently, however, the picture has changed. Worries about the effect of flying on the climate have persuaded some travellers to look for alternatives, and several governments have begun to support sleeper trains with public money.\n\nPassengers' experiences are mixed. Those who have tried the new services praise the comfort of lying flat and of arriving in the city centre rather than at a distant airport. Yet journeys are often delayed, and tickets can cost more than the equivalent flight, especially when booked late. Industry analysts expect demand to keep growing, but they warn that the network will remain small unless more modern carriages are built, and these take years to produce.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "what-kind-of-trap",
+      "type": "mcq",
+      "skill_tag": "naming the trap",
+      "variants": [
+        {
+          "stem": "Text: \"tickets can cost more than flights.\" Option: \"Tickets are always cheaper than flights.\" This is:",
+          "options": [
+            "opposite, with an extreme word",
+            "correct",
+            "not mentioned",
+            "partly right"
+          ],
+          "answer": "opposite, with an extreme word",
+          "explanation": "Opposite meaning, and \"always\" is extreme.",
+          "id": "a"
+        },
+        {
+          "stem": "Text: \"journeys are often delayed.\" Option: \"Trains are noisy.\" This is:",
+          "options": [
+            "not mentioned",
+            "opposite",
+            "correct",
+            "extreme"
+          ],
+          "answer": "not mentioned",
+          "explanation": "Noise is never discussed.",
+          "id": "b"
+        },
+        {
+          "stem": "Text: \"several governments support sleeper trains.\" Option: \"Every government supports them.\" This is:",
+          "options": [
+            "extreme",
+            "correct",
+            "not mentioned",
+            "a paraphrase"
+          ],
+          "answer": "extreme",
+          "explanation": "\"Every\" is stronger than \"several\".",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "risky-words",
+      "type": "mcq",
+      "skill_tag": "extreme and hedged words",
+      "variants": [
+        {
+          "stem": "Which option word is most RISKY (often wrong)?",
+          "options": [
+            "always",
+            "often",
+            "some",
+            "may"
+          ],
+          "answer": "always",
+          "explanation": "Always is absolute.",
+          "id": "a"
+        },
+        {
+          "stem": "Which option word is usually SAFER?",
+          "options": [
+            "some",
+            "never",
+            "all",
+            "only"
+          ],
+          "answer": "some",
+          "explanation": "Some is moderate.",
+          "id": "b"
+        },
+        {
+          "stem": "The text says \"usually\". An option says \"always\". Is it a match?",
+          "options": [
+            "No, always is stronger",
+            "Yes, same meaning",
+            "Yes, always is weaker",
+            "Cannot tell"
+          ],
+          "answer": "No, always is stronger",
+          "explanation": "Usually and always are different strengths.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "method-order",
+      "type": "mcq",
+      "skill_tag": "what to do first",
+      "variants": [
+        {
+          "stem": "What should you do FIRST in a multiple-choice question?",
+          "options": [
+            "Read the question and underline key words",
+            "Read all options and choose one",
+            "Read the whole passage slowly",
+            "Guess"
+          ],
+          "answer": "Read the question and underline key words",
+          "explanation": "The question tells you where to look.",
+          "id": "a"
+        },
+        {
+          "stem": "After you find the right part of the passage, you should:",
+          "options": [
+            "read the sentence before and after, then test each option",
+            "choose the first option with the same words",
+            "stop reading",
+            "skip the question"
+          ],
+          "answer": "read the sentence before and after, then test each option",
+          "explanation": "Context can change the meaning.",
+          "id": "b"
+        },
+        {
+          "stem": "Two options seem right. You should:",
+          "options": [
+            "look for the small difference and check the text",
+            "choose A",
+            "choose the longest",
+            "leave it blank"
+          ],
+          "answer": "look for the small difference and check the text",
+          "explanation": "The difference decides.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-23-29",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 29: in Listening MCQ the options are usually:",
+          "options": [
+            "all mentioned, but only one is the answer",
+            "never mentioned",
+            "in the wrong order",
+            "all correct"
+          ],
+          "answer": "all mentioned, but only one is the answer",
+          "explanation": "Distractors are mentioned too.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 24: \"whereas\" is used to:",
+          "options": [
+            "contrast two facts",
+            "show time",
+            "show purpose",
+            "show addition"
+          ],
+          "answer": "contrast two facts",
+          "explanation": "Whereas = contrast.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 23: a heading must match the:",
+          "options": [
+            "main idea of the paragraph",
+            "first word",
+            "longest sentence",
+            "last word"
+          ],
+          "answer": "main idea of the paragraph",
+          "explanation": "Headings reflect the main idea.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

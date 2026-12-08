@@ -1,0 +1,491 @@
+{
+  "id": "day-22-listening-maps-plans",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch04-seeing-the-shape",
+  "order": 1,
+  "day": 22,
+  "kind": "lesson",
+  "skill": "listening",
+  "title": "Listening: maps and plans (Section 2)",
+  "title_bn": "লিসেনিং: মানচিত্র ও পরিকল্পনা (সেকশন ২)",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "what-the-task-is",
+      "kind": "rule",
+      "title": "What the task is",
+      "body_md": "In Section 2 a **single speaker** often describes a place: a museum, a sports centre, a town centre. You see a **map or plan** with labelled places (letters or numbers), and you match each question to a label. You must **follow the speaker's movement** through the map while the audio plays once.",
+      "body_bn": "একজন বক্তা কোনো জায়গার বর্ণনা দেন; আপনি মানচিত্রে তাঁর সাথে সাথে চলেন।"
+    },
+    {
+      "id": "step-1-orient-yourself-before-the-audio",
+      "kind": "rule",
+      "title": "Step 1: orient yourself before the audio",
+      "body_md": "You get about 30 seconds. Do this:\n\n1. Find the **entrance** or the **\"You are here\"** mark: that is where the speaker starts.\n2. Note the **compass**: which way is north, and which side is left or right as you walk in.\n3. Read the **labels** you must find, and look at the **order**: the speaker usually describes places in route order.\n4. Locate the **landmarks**: a river, a main road, a car park. They are often used as reference points.",
+      "body_bn": "আগে প্রবেশপথ ও দিক চিনে নিন।"
+    },
+    {
+      "id": "the-language-of-place",
+      "kind": "rule",
+      "title": "The language of place",
+      "body_md": "**Position:** *next to, beside, between X and Y, opposite, in front of, behind, at the end of, in the corner, on the corner of, across from*.\n**Direction:** *turn left/right, go straight on, go past, go along, go through, take the second turning, at the junction, at the roundabout*.\n**Compass:** *north of, in the north-east, to the west of*.\n**Order:** *the first / second / third door on the left, just before, just after*.\n\n**Opposite** means across from, on the other side. **Next to** means on the same side beside. They are different places!",
+      "body_bn": "opposite = উল্টো দিকে; next to = পাশে (একই দিকে)।"
+    },
+    {
+      "id": "step-2-move-with-the-speaker",
+      "kind": "rule",
+      "title": "Step 2: move with the speaker",
+      "body_md": "Keep your pen **on the map** and travel with the voice: entrance → corridor → first room → next. Write the **letter or number** as soon as you hear the place. If you lose the route, jump to the **next landmark** the speaker mentions and continue.",
+      "body_bn": "হারিয়ে গেলে পরের ল্যান্ডমার্ক ধরে এগোন।"
+    },
+    {
+      "id": "common-map-errors",
+      "kind": "mistake",
+      "title": "Common map errors",
+      "body_md": "- Mixing **left and right**: it is the left **as you walk in**, not the left of the page.\n- Treating **opposite** as **next to**.\n- Forgetting the **compass**: *north of the river* is above it only when north is at the top.\n- **Stopping at the first match**: the speaker may say *the library is next to the cafe... no, sorry, next to the gym*. Wait for the correction (Day 15).",
+      "body_bn": "বাঁ-ডান মানে আপনি যেদিকে হাঁটছেন সেদিক থেকে।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania visits a community centre",
+      "blocks": [
+        {
+          "id": "walking-in",
+          "kind": "example",
+          "title": "Walking in",
+          "body_md": "Tania stands at the main entrance of a centre she has never seen. The guide says: *Reception is the first room on your left. The library is the second.* Tania counts doors on her left as she imagines walking in: first, second. **2**."
+        },
+        {
+          "id": "opposite",
+          "kind": "example",
+          "title": "Opposite",
+          "body_md": "The guide adds: *The gym is opposite the library.* Tania crosses the corridor in her head and lands on the second door on the **right**. **5**. She does not choose the room beside the library, because *opposite* means across from."
+        },
+        {
+          "id": "the-finish",
+          "kind": "tip",
+          "title": "The finish",
+          "body_md": "The guide ends: *If you walk to the end of the corridor, you reach the garden.* Tania marks the door at the north end. All three answers come from one slow walk through the map.",
+          "body_bn": "একবার ধীরে হেঁটে তিনটি উত্তর।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Following vs guessing",
+      "blocks": [
+        {
+          "id": "guessing-from-the-page",
+          "kind": "mistake",
+          "title": "Guessing from the page",
+          "body_md": "A learner looks at the map and sees the gym is \"near the middle\". They write the first label they like. They did not use the route, and they got **opposite** wrong."
+        },
+        {
+          "id": "following-the-route",
+          "kind": "rule",
+          "title": "Following the route",
+          "body_md": "A learner who starts at the entrance, notes the compass and follows each phrase (*first on the left*, *opposite*, *end of the corridor*) gets every answer, because the audio tells them exactly where to go.",
+          "body_bn": "রুট অনুসরণ করুন, অনুমান নয়।"
+        },
+        {
+          "id": "training-idea",
+          "kind": "rule",
+          "title": "Training idea",
+          "body_md": "Practise at home: describe the way from your front door to your bedroom aloud using *go past, on your left, opposite, at the end*. Then you will hear the same words in the exam."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Orient yourself on a map before the audio starts",
+      "Use opposite, next to, between and directions correctly",
+      "Follow a speaker's route and match places to labels"
+    ],
+    "warmup": {
+      "prompt": "Look around your room. Say where your bed is, using \"opposite\", \"next to\" and \"between\". Then say where the door is.",
+      "options": [],
+      "reveal": "Describing a place aloud trains you to hear it. In the exam the speaker uses exactly these words."
+    },
+    "worked_example": {
+      "title": "Following one route",
+      "task": "Use the community centre map. The speaker says: \"When you come in, reception is the first room on your left. The cafe is directly opposite it. At the very end of the corridor you will find the garden door.\" Where are the cafe and the garden door?",
+      "model": "The cafe is 4. The garden door is 7.",
+      "notes": [
+        "Reception is the first room on the left: 1.",
+        "*Directly opposite* reception means across the corridor: the first room on the right: 4.",
+        "*the very end of the corridor* is the north end: 7."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "\"The bakery is between the bank and the post office.\" Which numbers on the street plan?",
+        "hint": "Between = in the middle.",
+        "answer": "Bakery 2 (bank 1 and post office 3)."
+      },
+      {
+        "prompt": "\"The library is opposite the bakery.\" Where is it?",
+        "hint": "Cross the road in your head.",
+        "answer": "Library 5, on the south side opposite 2."
+      },
+      {
+        "prompt": "You enter and hear \"the second door on your right\". Which room is it in the community centre map?",
+        "hint": "Count on the right side from the entrance.",
+        "answer": "The gym, 5."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "opposite",
+        "back": "On the other side, across from.",
+        "bn": "বিপরীত দিকে"
+      },
+      {
+        "front": "beside / next to",
+        "back": "Very close, on the same side.",
+        "bn": "পাশে"
+      },
+      {
+        "front": "junction",
+        "back": "A place where two roads meet.",
+        "bn": "মোড়"
+      },
+      {
+        "front": "roundabout",
+        "back": "A circular junction where traffic goes round.",
+        "bn": "গোলচত্বর"
+      },
+      {
+        "front": "landmark",
+        "back": "A well-known feature used to find your way.",
+        "bn": "নিদর্শন (ল্যান্ডমার্ক)"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Describe the way from your front door to a place you know well (a shop, a bus stop, a school). Use at least five phrases from today: go past, on your left, opposite, next to, at the end of.",
+      "prep_seconds": 0,
+      "target_seconds": 45,
+      "checklist": [
+        "You described the route in order",
+        "You used opposite and next to correctly",
+        "You used left and right from the walker's view"
+      ],
+      "model_answer": "When you leave my house, turn right and go along the road. You will go past a small shop on your left. The bus stop is at the end of the road, opposite the mosque, and next to the tea stall.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Maps: before the audio, find the entrance and the compass. Follow the speaker in order. Opposite = across; next to = beside on the same side. Left and right are from the walker's view.",
+      "rule_bn": "মানচিত্র: প্রবেশপথ ও দিক চিনুন; বক্তার পথ অনুসরণ করুন; opposite ও next to আলাদা।"
+    },
+    "hook": "Tomorrow in Reading: matching headings, where you learn to see the main idea of each paragraph."
+  },
+  "question_groups": [
+    {
+      "id": "place-prepositions",
+      "type": "fill",
+      "skill_tag": "language of place",
+      "variants": [
+        {
+          "stem": "The post office is ____ the bakery and the school. (ONE WORD)",
+          "answer": "between",
+          "explanation": "between X and Y = in the middle of two places.",
+          "id": "a"
+        },
+        {
+          "stem": "The library is ____ the cafe, across the road. (ONE WORD)",
+          "answer": "opposite",
+          "accepted": [
+            "across from"
+          ],
+          "explanation": "across the road = opposite.",
+          "id": "b"
+        },
+        {
+          "stem": "The garden is ____ the end of the corridor. (ONE WORD)",
+          "answer": "at",
+          "explanation": "at the end of.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "community-centre",
+      "type": "mcq",
+      "skill_tag": "following a route (map 1)",
+      "variants": [
+        {
+          "stem": "Which room is the library?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "2",
+          "explanation": "The library is the second room on the left.",
+          "passage": "Map of Greenfield Community Centre (described in words)\nYou come in by the main entrance at the SOUTH end. A corridor runs NORTH.\nLEFT side (west), from the entrance: 1 Reception, 2 Library, 3 Store room.\nRIGHT side (east), from the entrance: 4 Cafe, 5 Gym, 6 Toilets. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)\nAt the north end of the corridor: 7 Garden door.",
+          "audio_script": "When you come in through the main entrance, reception is the first room on your left. The library is next to reception: that is the second room on the left. Behind the library is the store room.",
+          "id": "a"
+        },
+        {
+          "stem": "Where is the gym?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "2"
+          ],
+          "answer": "5",
+          "explanation": "The gym is opposite the library (2), so it is 5.",
+          "passage": "Map of Greenfield Community Centre (described in words)\nYou come in by the main entrance at the SOUTH end. A corridor runs NORTH.\nLEFT side (west), from the entrance: 1 Reception, 2 Library, 3 Store room.\nRIGHT side (east), from the entrance: 4 Cafe, 5 Gym, 6 Toilets. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)\nAt the north end of the corridor: 7 Garden door.",
+          "audio_script": "The gym is directly opposite the library, on the right of the corridor. The cafe is the first room on the right, near the entrance.",
+          "id": "b"
+        },
+        {
+          "stem": "Where is the garden door?",
+          "options": [
+            "7",
+            "3",
+            "6",
+            "1"
+          ],
+          "answer": "7",
+          "explanation": "It is at the very end of the corridor, the north end.",
+          "passage": "Map of Greenfield Community Centre (described in words)\nYou come in by the main entrance at the SOUTH end. A corridor runs NORTH.\nLEFT side (west), from the entrance: 1 Reception, 2 Library, 3 Store room.\nRIGHT side (east), from the entrance: 4 Cafe, 5 Gym, 6 Toilets. (4 is opposite 1, 5 opposite 2, 6 opposite 3.)\nAt the north end of the corridor: 7 Garden door.",
+          "audio_script": "If you walk right to the end of the corridor, you will see a glass door that leads out to the garden.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "street-plan",
+      "type": "mcq",
+      "skill_tag": "following a route (map 2)",
+      "variants": [
+        {
+          "stem": "Where is the bakery?",
+          "options": [
+            "2",
+            "1",
+            "3",
+            "5"
+          ],
+          "answer": "2",
+          "explanation": "It is between the bank and the post office.",
+          "passage": "Street plan: Main Street runs WEST to EAST.\nNORTH side, from west to east: 1 Bank, 2 Bakery, 3 Post office.\nSOUTH side, from west to east: 4 Cafe, 5 Library, 6 School.\n(4 is opposite 1, 5 opposite 2, 6 opposite 3.) The bus station is at the east end of Main Street.",
+          "audio_script": "Main Street runs from west to east. On the north side, the bakery is between the bank and the post office.",
+          "id": "a"
+        },
+        {
+          "stem": "Where is the library?",
+          "options": [
+            "5",
+            "2",
+            "4",
+            "6"
+          ],
+          "answer": "5",
+          "explanation": "Opposite the bakery (2) on the south side is 5.",
+          "passage": "Street plan: Main Street runs WEST to EAST.\nNORTH side, from west to east: 1 Bank, 2 Bakery, 3 Post office.\nSOUTH side, from west to east: 4 Cafe, 5 Library, 6 School.\n(4 is opposite 1, 5 opposite 2, 6 opposite 3.) The bus station is at the east end of Main Street.",
+          "audio_script": "On the south side, the library is exactly opposite the bakery.",
+          "id": "b"
+        },
+        {
+          "stem": "Where is the school?",
+          "options": [
+            "6",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "6",
+          "explanation": "At the east end of the south side, opposite the post office.",
+          "passage": "Street plan: Main Street runs WEST to EAST.\nNORTH side, from west to east: 1 Bank, 2 Bakery, 3 Post office.\nSOUTH side, from west to east: 4 Cafe, 5 Library, 6 School.\n(4 is opposite 1, 5 opposite 2, 6 opposite 3.) The bus station is at the east end of Main Street.",
+          "audio_script": "The school is opposite the post office, at the eastern end of the south side, close to the bus station.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "compass-directions",
+      "type": "mcq",
+      "skill_tag": "north, south, east, west",
+      "variants": [
+        {
+          "stem": "The river is north of the station. On a normal map (north at the top), the river is:",
+          "options": [
+            "above the station",
+            "below the station",
+            "to the left of the station",
+            "to the right of the station"
+          ],
+          "answer": "above the station",
+          "explanation": "North is at the top.",
+          "id": "a"
+        },
+        {
+          "stem": "The museum is to the west of the park. It is on the:",
+          "options": [
+            "left of the park",
+            "right of the park",
+            "top of the park",
+            "bottom of the park"
+          ],
+          "answer": "left of the park",
+          "explanation": "West is on the left of a normal map.",
+          "id": "b"
+        },
+        {
+          "stem": "The market is in the south-east of the town. It is in the:",
+          "options": [
+            "bottom right",
+            "top left",
+            "top right",
+            "bottom left"
+          ],
+          "answer": "bottom right",
+          "explanation": "South = bottom, east = right.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "orient-first",
+      "type": "mcq",
+      "skill_tag": "method",
+      "variants": [
+        {
+          "stem": "What should you do first when you see a map in Section 2?",
+          "options": [
+            "Find the entrance and the compass",
+            "Read the answers aloud",
+            "Guess the labels",
+            "Ignore the map"
+          ],
+          "answer": "Find the entrance and the compass",
+          "explanation": "Orientation tells you where the speaker starts.",
+          "id": "a"
+        },
+        {
+          "stem": "The speaker says \"opposite the library\". You should look:",
+          "options": [
+            "across from the library",
+            "beside the library",
+            "behind the library",
+            "inside the library"
+          ],
+          "answer": "across from the library",
+          "explanation": "Opposite = across.",
+          "id": "b"
+        },
+        {
+          "stem": "You lose the speaker's place. What is best?",
+          "options": [
+            "Find the next landmark they mention and continue",
+            "Stop and wait for the end",
+            "Write random answers",
+            "Look at the next section"
+          ],
+          "answer": "Find the next landmark they mention and continue",
+          "explanation": "Re-join the route at the next landmark.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "left-right-trap",
+      "type": "mcq",
+      "skill_tag": "left and right",
+      "variants": [
+        {
+          "stem": "You enter by the south door and walk north. The first door \"on your right\" is on the:",
+          "options": [
+            "east side",
+            "west side",
+            "north side",
+            "south side"
+          ],
+          "answer": "east side",
+          "explanation": "Facing north, right is east.",
+          "id": "a"
+        },
+        {
+          "stem": "You walk north. \"The cafe is on your left.\" It is on the:",
+          "options": [
+            "west side",
+            "east side",
+            "north side",
+            "south side"
+          ],
+          "answer": "west side",
+          "explanation": "Facing north, left is west.",
+          "id": "b"
+        },
+        {
+          "stem": "Left and right on a map are described from:",
+          "options": [
+            "the walker's point of view",
+            "the page's left edge",
+            "the examiner's view",
+            "any side"
+          ],
+          "answer": "the walker's point of view",
+          "explanation": "The speaker moves through the place.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-15-21",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 15: when the speaker corrects the information, the answer is:",
+          "options": [
+            "the corrected version",
+            "the first version",
+            "both",
+            "neither"
+          ],
+          "answer": "the corrected version",
+          "explanation": "The last version is the answer.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 19: \"Everyone ____ a plan.\"",
+          "options": [
+            "has",
+            "have",
+            "are having",
+            "having"
+          ],
+          "answer": "has",
+          "explanation": "Everyone is singular.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 17: \"rose by 20\" tells you:",
+          "options": [
+            "the amount of change",
+            "the starting year",
+            "the final level",
+            "the reason"
+          ],
+          "answer": "the amount of change",
+          "explanation": "by = amount.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

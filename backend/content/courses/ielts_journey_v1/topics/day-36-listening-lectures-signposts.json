@@ -1,0 +1,435 @@
+{
+  "id": "day-36-listening-lectures-signposts",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch06-structure-and-flow",
+  "order": 1,
+  "day": 36,
+  "kind": "lesson",
+  "skill": "listening",
+  "title": "Listening: lectures and signposts (Section 4)",
+  "title_bn": "লিসেনিং: লেকচার ও সাইনপোস্ট (সেকশন ৪)",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "what-section-4-is",
+      "kind": "rule",
+      "title": "What Section 4 is",
+      "body_md": "Section 4 is a **monologue**: one person gives an **academic lecture**. There is **no break** and no second speaker to help you. You complete **notes, a summary or a flow-chart**, usually with **a word or number from the lecture**. It is the hardest section, so the **method** matters more than anything.",
+      "body_bn": "সেকশন ৪ সবচেয়ে কঠিন: একজন বক্তার একটানা লেকচার।"
+    },
+    {
+      "id": "use-the-notes-as-a-map",
+      "kind": "rule",
+      "title": "Use the notes as a map",
+      "body_md": "The notes in front of you follow the **structure of the lecture**. Before the audio:\n\n1. Read the **title** and **headings**: they tell you the topic and the stages.\n2. Predict the **word type** for each gap (a noun, a number, an adjective).\n3. Notice the **headings that repeat a pattern**: *causes, effects, solutions*.\n4. Look at the **words around the gap** for grammar clues.\n\nWhile listening you do not need to understand everything. You need to know **where you are in the notes**.",
+      "body_bn": "নোটের শিরোনাম পড়ে লেকচারের কাঠামো আন্দাজ করুন।"
+    },
+    {
+      "id": "signposts-tell-you-where-you-are",
+      "kind": "rule",
+      "title": "Signposts tell you where you are",
+      "body_md": "Lecturers use **signposts** (also called discourse markers) to organise ideas:\n\n- **Beginning / topic:** *Today I want to talk about..., I will focus on...*\n- **Order:** *first / firstly, secondly, next, then, finally, in the last part*\n- **New point:** *turning now to..., moving on to..., let us look at...*\n- **Addition:** *in addition, furthermore, another point is...*\n- **Contrast:** *however, on the other hand, although, in contrast*\n- **Example:** *for instance, a good example is...*\n- **Conclusion:** *to sum up, in conclusion, the key message is...*\n\nWhen you hear a signpost, **move your finger** to the next heading.",
+      "body_bn": "signpost শুনলেই পরের শিরোনামে যান।"
+    },
+    {
+      "id": "the-answer-is-a-word-the-lecturer-says",
+      "kind": "rule",
+      "title": "The answer is a word the lecturer says",
+      "body_md": "You write words **exactly as you hear them**, spelled correctly, within the word limit. Academic words appear again and again: *phenomenon, hypothesis, environment, species, generation, evidence, process, structure.* Learn to spell the 20 most common ones.\n\nTrap: the lecturer may **say a number and then a different one** (*about eighty... or rather eighty-five*). Wait for the final version, as in Day 15.",
+      "body_bn": "একাডেমিক শব্দের বানান মুখস্থ রাখুন।"
+    },
+    {
+      "id": "mistakes-in-section-4",
+      "kind": "mistake",
+      "title": "Mistakes in Section 4",
+      "body_md": "- Reading the **notes too late** and starting to listen blind.\n- Getting **stuck on one missed answer** while three more go by. Leave it and move on.\n- **Wrong spelling** of words you understood.\n- Writing **more than the word limit**.\n- Writing a **synonym** instead of the word spoken: the lecturer says *microplastics*, you write *small plastic*. The answer is **microplastics**.",
+      "body_bn": "একটি উত্তর হারালে আটকে থাকবেন না।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Professor Anika's lecture",
+      "blocks": [
+        {
+          "id": "the-notes",
+          "kind": "example",
+          "title": "The notes",
+          "body_md": "Professor Anika gives Rafi a page: *Sleep and memory: stages; where memory is stored; experiment; caffeine.* Before she begins, Rafi circles the gaps: a type of sleep, a number, a topic."
+        },
+        {
+          "id": "the-signposts",
+          "kind": "example",
+          "title": "The signposts",
+          "body_md": "She says *First...*, and Rafi listens for the stages. *Secondly, I will describe an experiment...*: he moves his pen to the experiment line and hears *thirty per cent*. *In the last part...we will turn to the effects of caffeine*: he writes **caffeine**."
+        },
+        {
+          "id": "what-he-learned",
+          "kind": "tip",
+          "title": "What he learned",
+          "body_md": "He did not understand every word of the science. He followed the **signposts**, and the notes told him where the answers were.",
+          "body_bn": "সব শব্দ না বুঝলেও সাইনপোস্ট ধরে এগোন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Listening to everything vs following the structure",
+      "blocks": [
+        {
+          "id": "listening-to-everything",
+          "kind": "mistake",
+          "title": "Listening to everything",
+          "body_md": "The learner tries to understand each word and falls behind when a long scientific term appears. Two answers are lost while thinking about the first."
+        },
+        {
+          "id": "following-the-structure",
+          "kind": "rule",
+          "title": "Following the structure",
+          "body_md": "The learner keeps a finger on the notes, hears *Secondly*, jumps to the next heading and catches the answer. A missed answer does not break the chain.",
+          "body_bn": "কাঠামো ধরে চললে একটি ভুল পুরো পথ নষ্ট করে না।"
+        },
+        {
+          "id": "training",
+          "kind": "rule",
+          "title": "Training",
+          "body_md": "Practise with short lectures (3 to 5 minutes): write the signposts only. If you can list them, you have the structure."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use the title and headings of the notes to follow a lecture",
+      "Recognise signposts for order, contrast and conclusion",
+      "Write the lecturer's exact word, spelled correctly"
+    ],
+    "warmup": {
+      "prompt": "You hear \"Turning now to the second cause\". What will the lecturer do next?",
+      "options": [
+        "Start a new point",
+        "Finish the lecture",
+        "Repeat the first point"
+      ],
+      "reveal": "Start a new point: *turning now to* is a signpost for a change of topic. Move to the next heading in your notes."
+    },
+    "worked_example": {
+      "title": "Following a short lecture",
+      "task": "Notes: Plastic in the ocean: about ____ per cent comes from land. Audio: \"Plastic enters the ocean mainly from land: about eighty per cent of it comes from rivers and coastal cities.\" What do you write?",
+      "model": "The answer is 80.",
+      "notes": [
+        "The heading says \"from land\", the audio says \"from land\".",
+        "The number is spoken as *eighty*, which is stressed at the start (Day 9), so 80, not 18.",
+        "The unit *per cent* is already in the notes, so you do not repeat it."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Which signpost shows an example: \"for instance\", \"however\", \"in conclusion\"?",
+        "hint": "Look for the example marker.",
+        "answer": "for instance"
+      },
+      {
+        "prompt": "The notes say: \"Most harmful: tiny fragments called ____\". Which word type is needed?",
+        "hint": "It is a name after \"called\".",
+        "answer": "A noun (a term): microplastics."
+      },
+      {
+        "prompt": "You miss gap 3. What do you do?",
+        "hint": "Think of gap 4.",
+        "answer": "Leave it, move on to gap 4 at once, and guess at the end."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "signpost",
+        "back": "A word or phrase that shows the structure of a talk.",
+        "bn": "কাঠামো-নির্দেশক শব্দ"
+      },
+      {
+        "front": "lecture",
+        "back": "A formal talk, often at university.",
+        "bn": "বক্তৃতা"
+      },
+      {
+        "front": "microplastics",
+        "back": "Very small pieces of plastic.",
+        "bn": "ক্ষুদ্র প্লাস্টিক কণা"
+      },
+      {
+        "front": "to sum up",
+        "back": "A phrase that begins a summary.",
+        "bn": "সংক্ষেপে বললে"
+      },
+      {
+        "front": "hypothesis",
+        "back": "An idea that a scientist tests. Spelling: h-y-p-o-t-h-e-s-i-s.",
+        "bn": "অনুমান/প্রাক্কল্প"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Give a 40-second mini-lecture on a topic you know well (for example, how to learn a language). Use at least four signposts: \"First..., Secondly..., For instance..., To sum up...\".",
+      "prep_seconds": 0,
+      "target_seconds": 40,
+      "checklist": [
+        "You used at least four signposts",
+        "Your ideas had a clear order",
+        "You finished with a short conclusion"
+      ],
+      "model_answer": "Today I want to talk about how to learn a language. First, you should listen to it every day. Secondly, you need to practise speaking, even if you make mistakes. For instance, I record myself for two minutes every evening. To sum up, regular practice is more important than long, rare lessons.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Section 4: read the title and headings, predict the word type, follow the signposts (first, secondly, turning to, however, to sum up), write the exact word spelled correctly, and never stop for a missed answer.",
+      "rule_bn": "সেকশন ৪: শিরোনাম পড়ুন, সাইনপোস্ট অনুসরণ করুন, সঠিক বানানে লিখুন, একটি হারালে এগিয়ে যান।"
+    },
+    "hook": "Tomorrow in Reading: matching information, where you find which paragraph contains a detail."
+  },
+  "question_groups": [
+    {
+      "id": "lecture-notes-sleep",
+      "type": "fill",
+      "skill_tag": "note completion (sleep)",
+      "variants": [
+        {
+          "stem": "Listen. Memory is stored mostly in the deepest stage: ____ sleep (ONE WORD)",
+          "answer": "slow-wave",
+          "accepted": [
+            "slow wave",
+            "slowwave"
+          ],
+          "explanation": "The deepest stage is called slow-wave sleep.",
+          "passage": "Lecture notes: Sleep and memory\n- Four stages of sleep\n- Memory is stored mostly in the deepest stage: ____ sleep\n- Experiment: students who slept 8 hours recalled ____ per cent more words\n- Last part of the lecture: the effects of ____",
+          "audio_script": "Today I want to talk about how sleep affects memory. First, let us look at the stages of sleep. There are four stages, and memory is mostly stored during the deepest stage, which scientists call slow-wave sleep. Secondly, I will describe an experiment in which students who slept for eight hours remembered thirty per cent more words than those who stayed awake. And in the last part of the lecture, we will turn to the effects of caffeine.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Students who slept 8 hours recalled ____ per cent more words (A NUMBER)",
+          "answer": "30",
+          "accepted": [
+            "thirty"
+          ],
+          "explanation": "Thirty per cent more words.",
+          "passage": "Lecture notes: Sleep and memory\n- Four stages of sleep\n- Memory is stored mostly in the deepest stage: ____ sleep\n- Experiment: students who slept 8 hours recalled ____ per cent more words\n- Last part of the lecture: the effects of ____",
+          "audio_script": "Today I want to talk about how sleep affects memory. First, let us look at the stages of sleep. There are four stages, and memory is mostly stored during the deepest stage, which scientists call slow-wave sleep. Secondly, I will describe an experiment in which students who slept for eight hours remembered thirty per cent more words than those who stayed awake. And in the last part of the lecture, we will turn to the effects of caffeine.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Last part of the lecture: the effects of ____ (ONE WORD)",
+          "answer": "caffeine",
+          "explanation": "In the last part we turn to the effects of caffeine.",
+          "passage": "Lecture notes: Sleep and memory\n- Four stages of sleep\n- Memory is stored mostly in the deepest stage: ____ sleep\n- Experiment: students who slept 8 hours recalled ____ per cent more words\n- Last part of the lecture: the effects of ____",
+          "audio_script": "Today I want to talk about how sleep affects memory. First, let us look at the stages of sleep. There are four stages, and memory is mostly stored during the deepest stage, which scientists call slow-wave sleep. Secondly, I will describe an experiment in which students who slept for eight hours remembered thirty per cent more words than those who stayed awake. And in the last part of the lecture, we will turn to the effects of caffeine.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "lecture-notes-plastic",
+      "type": "fill",
+      "skill_tag": "note completion (plastic)",
+      "variants": [
+        {
+          "stem": "Listen. About ____ per cent of ocean plastic comes from land (A NUMBER)",
+          "answer": "80",
+          "accepted": [
+            "eighty"
+          ],
+          "explanation": "Eighty per cent.",
+          "passage": "Lecture notes: Plastic in the ocean\n- About ____ per cent comes from land\n- Most harmful items: tiny fragments called ____\n- Solution: improve ____ in coastal cities",
+          "audio_script": "Plastic enters the ocean mainly from land: about eighty per cent of it comes from rivers and coastal cities. Although bottles are the most visible kind of rubbish, the most harmful items are tiny fragments, called microplastics, which are swallowed by fish. Scientists therefore recommend two actions. The first is to improve waste collection in coastal cities, and the second is to reduce single-use packaging.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. The most harmful items are tiny fragments called ____ (ONE WORD)",
+          "answer": "microplastics",
+          "accepted": [
+            "micro plastics"
+          ],
+          "explanation": "Tiny fragments called microplastics.",
+          "passage": "Lecture notes: Plastic in the ocean\n- About ____ per cent comes from land\n- Most harmful items: tiny fragments called ____\n- Solution: improve ____ in coastal cities",
+          "audio_script": "Plastic enters the ocean mainly from land: about eighty per cent of it comes from rivers and coastal cities. Although bottles are the most visible kind of rubbish, the most harmful items are tiny fragments, called microplastics, which are swallowed by fish. Scientists therefore recommend two actions. The first is to improve waste collection in coastal cities, and the second is to reduce single-use packaging.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Solution: improve ____ in coastal cities (TWO WORDS)",
+          "answer": "waste collection",
+          "accepted": [
+            "waste-collection"
+          ],
+          "explanation": "Improve waste collection in coastal cities.",
+          "passage": "Lecture notes: Plastic in the ocean\n- About ____ per cent comes from land\n- Most harmful items: tiny fragments called ____\n- Solution: improve ____ in coastal cities",
+          "audio_script": "Plastic enters the ocean mainly from land: about eighty per cent of it comes from rivers and coastal cities. Although bottles are the most visible kind of rubbish, the most harmful items are tiny fragments, called microplastics, which are swallowed by fish. Scientists therefore recommend two actions. The first is to improve waste collection in coastal cities, and the second is to reduce single-use packaging.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "signpost-meaning",
+      "type": "mcq",
+      "skill_tag": "what the signpost tells you",
+      "variants": [
+        {
+          "stem": "Which phrase usually introduces an example?",
+          "options": [
+            "for instance",
+            "however",
+            "in conclusion",
+            "firstly"
+          ],
+          "answer": "for instance",
+          "explanation": "For instance gives an example.",
+          "id": "a"
+        },
+        {
+          "stem": "Which phrase shows the lecturer is finishing?",
+          "options": [
+            "to sum up",
+            "turning now to",
+            "secondly",
+            "for example"
+          ],
+          "answer": "to sum up",
+          "explanation": "To sum up begins a summary.",
+          "id": "b"
+        },
+        {
+          "stem": "Which phrase shows contrast?",
+          "options": [
+            "on the other hand",
+            "furthermore",
+            "in addition",
+            "finally"
+          ],
+          "answer": "on the other hand",
+          "explanation": "On the other hand contrasts two ideas.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "spell-academic-words",
+      "type": "fill",
+      "skill_tag": "spelling",
+      "variants": [
+        {
+          "stem": "Listen. Write the key term: ____",
+          "answer": "phenomenon",
+          "accepted": [
+            "phenomena"
+          ],
+          "explanation": "P, H, E, N, O, M, E, N, O, N.",
+          "audio_script": "The key term today is phenomenon. That is P, H, E, N, O, M, E, N, O, N.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Write the word: ____",
+          "answer": "hypothesis",
+          "explanation": "H, Y, P, O, T, H, E, S, I, S.",
+          "audio_script": "Scientists begin with a hypothesis, spelled H, Y, P, O, T, H, E, S, I, S.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Write the word: ____",
+          "answer": "environment",
+          "explanation": "E, N, V, I, R, O, N, M, E, N, T.",
+          "audio_script": "The word is environment: E, N, V, I, R, O, N, M, E, N, T.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "predict-word-type",
+      "type": "mcq",
+      "skill_tag": "predicting gaps",
+      "variants": [
+        {
+          "stem": "Notes: \"About ____ per cent comes from land\". What is missing?",
+          "options": [
+            "a number",
+            "a verb",
+            "an adjective",
+            "a place"
+          ],
+          "answer": "a number",
+          "explanation": "Per cent follows a number.",
+          "id": "a"
+        },
+        {
+          "stem": "Notes: \"Most harmful: tiny fragments called ____\". What is missing?",
+          "options": [
+            "a noun (a name)",
+            "a number",
+            "a verb",
+            "a date"
+          ],
+          "answer": "a noun (a name)",
+          "explanation": "After \"called\" comes a name.",
+          "id": "b"
+        },
+        {
+          "stem": "Notes: \"Solution: improve ____ in cities\". What is missing?",
+          "options": [
+            "a noun phrase",
+            "a past verb",
+            "an adverb",
+            "a number only"
+          ],
+          "answer": "a noun phrase",
+          "explanation": "After \"improve\" comes an object.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-29-35",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 29: in MCQ listening the answer is usually the:",
+          "options": [
+            "final decision",
+            "first mention",
+            "longest option",
+            "all of them"
+          ],
+          "answer": "final decision",
+          "explanation": "Wait for the final decision.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 33: \"make a decision\" is an example of a:",
+          "options": [
+            "collocation",
+            "preposition",
+            "article",
+            "tense"
+          ],
+          "answer": "collocation",
+          "explanation": "Verb + noun collocation.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 15: \"Thursday... sorry, Friday.\" Write:",
+          "options": [
+            "Friday",
+            "Thursday",
+            "Both",
+            "Neither"
+          ],
+          "answer": "Friday",
+          "explanation": "The correction replaces the first.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

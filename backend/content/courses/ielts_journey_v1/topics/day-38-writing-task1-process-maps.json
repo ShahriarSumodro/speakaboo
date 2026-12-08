@@ -1,0 +1,434 @@
+{
+  "id": "day-38-writing-task1-process-maps",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch06-structure-and-flow",
+  "order": 3,
+  "day": 38,
+  "kind": "lesson",
+  "skill": "writing",
+  "title": "Writing Task 1: processes and maps",
+  "title_bn": "রাইটিং টাস্ক ১: প্রক্রিয়া ও মানচিত্র",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task",
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "two-task-types-with-no-numbers",
+      "kind": "rule",
+      "title": "Two task types with no numbers",
+      "body_md": "Some Task 1 questions have **no data**: a **process diagram** (how something is made or works) or **maps** (a place at two dates). They need the same four parts: **introduction, overview, two detail paragraphs**, but the language is different.\n\n- **Process:** describe the **stages in order** with **sequencing words** and the **passive voice**.\n- **Maps:** describe **changes** (what was built, removed, moved, extended) with **locations**.",
+      "body_bn": "ডেটা নেই, কিন্তু কাঠামো একই: ভূমিকা, ওভারভিউ, দুটি অনুচ্ছেদ।"
+    },
+    {
+      "id": "the-passive-voice-for-processes",
+      "kind": "rule",
+      "title": "The passive voice for processes",
+      "body_md": "We are interested in **what happens**, not who does it, so we use the **passive**: **be + past participle**.\n\n- *Trees **are cut** down.* (present simple passive: a general process)\n- *Logs **are cut** into chips.*\n- *The pulp **is pressed** and **dried**.*\n- *The sheets **are rolled** and **packed**.*\n\nUse the **active** when the agent matters or for natural machines: *a machine cuts the logs.*",
+      "body_bn": "ক্রিয়ার কাজ গুরুত্বপূর্ণ, কে করছে নয়: be + V3।"
+    },
+    {
+      "id": "sequencing-words",
+      "kind": "rule",
+      "title": "Sequencing words",
+      "body_md": "**Order:** *first, initially, to begin with* | *second, next, then, after that, subsequently* | *finally, in the last stage*\n**Time links:** *once the logs have been cut..., before..., while..., when..., after...*\n**Result:** *so that, which means that*\n\n*First, trees are cut down and taken to a mill. Next, the logs are cut into chips, which are then boiled to make a soft pulp.*\n\nVary your connectors: do not use *then* six times.",
+      "body_bn": "first, next, then, after that, finally — বৈচিত্র্য আনুন।"
+    },
+    {
+      "id": "maps-change-language",
+      "kind": "rule",
+      "title": "Maps: change language",
+      "body_md": "**Verbs:** *was replaced by, was converted into, was demolished, was built / constructed, was extended, was widened, remained unchanged, disappeared*\n**Location:** *in the north, to the east of the school, next to, opposite, between, in the centre, along the river*\n\n*The farmland in the north was replaced by houses, and shops were built next to the school.*\n\nUse **past simple passive** for both dates in the past; for a future plan use *will be built / is going to be built*.",
+      "body_bn": "was replaced by, was built next to — পরিবর্তনের ভাষা।"
+    },
+    {
+      "id": "common-mistakes",
+      "kind": "mistake",
+      "title": "Common mistakes",
+      "body_md": "- Writing **active nonsense**: *people cut trees, people take logs*... too many people.\n- Using **numbers** where none exist, or opinions: *the new houses are better*.\n- **No overview**: say how many stages / what the main change is.\n- **Listing every stage** as separate short sentences: *Then... Then... Then...* Combine stages with *which*, *and*, *before*.\n- Mixing past and present in maps.",
+      "body_bn": "অনেকগুলো \"Then\" একসাথে নয়।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi writes about paper",
+      "blocks": [
+        {
+          "id": "counting-stages",
+          "kind": "example",
+          "title": "Counting stages",
+          "body_md": "Rafi sees six stages. He writes the **overview** first: *Overall, the process consists of six stages, beginning with the cutting of trees and ending with the packing of paper for delivery.* A reader knows the shape at once."
+        },
+        {
+          "id": "the-details",
+          "kind": "example",
+          "title": "The details",
+          "body_md": "*First, trees are cut down and the logs are transported to a mill by truck. Next, they are cut into small chips, which are boiled with water to make a soft pulp. Finally, the pulp is pressed and dried into sheets, which are rolled and packed.*"
+        },
+        {
+          "id": "why-it-scores",
+          "kind": "tip",
+          "title": "Why it scores",
+          "body_md": "The passive is accurate, the connectors vary (*first, next, finally, which*), and stages are grouped so it is not a list of six short sentences.",
+          "body_bn": "ধাপ গুচ্ছ করে লিখলে স্কোর বাড়ে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Choppy vs flowing",
+      "blocks": [
+        {
+          "id": "choppy",
+          "kind": "mistake",
+          "title": "Choppy",
+          "body_md": "*People cut trees. Then people take logs. Then people make chips. Then people boil chips. Then people press pulp.* Active verbs, repeated *then*, and no overview."
+        },
+        {
+          "id": "flowing",
+          "kind": "rule",
+          "title": "Flowing",
+          "body_md": "*Trees are cut down and the logs are taken to a mill, where they are cut into chips. These are boiled to make a soft pulp, which is finally pressed and dried into sheets.*",
+          "body_bn": "প্রবাহ ও ভিন্ন সংযোজক ব্যবহার করুন।"
+        },
+        {
+          "id": "map-version",
+          "kind": "rule",
+          "title": "Map version",
+          "body_md": "*Choppy: They built shops. They built a bridge.* **Flowing:** *Several shops were built next to the school, and a new bridge was constructed over the river.*"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Form the present and past simple passive correctly",
+      "Use at least five different sequencing words",
+      "Describe changes on two maps with locations"
+    ],
+    "warmup": {
+      "prompt": "Turn into passive: \"People grow rice in the delta.\" Say it aloud: \"Rice ...\".",
+      "options": [
+        "Rice is grown in the delta",
+        "Rice grows by people"
+      ],
+      "reveal": "\"Rice is grown in the delta.\" Be + past participle. We do not need to say who."
+    },
+    "worked_example": {
+      "title": "A process and a map sentence",
+      "task": "Write one sentence about the paper process (stages 3 and 4) and one about the map (farmland, houses).",
+      "model": "Process: The logs are cut into small chips, which are then boiled with water to make a soft pulp. Map: The farmland in the north was replaced by houses.",
+      "notes": [
+        "*are cut* and *are boiled* are present simple passive.",
+        "*which are then boiled* joins two stages with a relative clause.",
+        "*was replaced by* is a map change verb in the past passive."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Passive: \"Workers pack the paper.\"",
+        "hint": "Object becomes subject; be + V3.",
+        "answer": "The paper is packed (by workers)."
+      },
+      {
+        "prompt": "Choose the connector: \"____ the chips are boiled, the pulp is pressed.\" (Before / After / Until)",
+        "hint": "Order of stages 4 and 5.",
+        "answer": "After"
+      },
+      {
+        "prompt": "Map: \"A school was in the centre in 2000. In 2020 it is bigger.\" Rewrite.",
+        "hint": "Use a change verb.",
+        "answer": "The school in the centre was extended."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "process",
+        "back": "A series of steps that lead to a result.",
+        "bn": "প্রক্রিয়া"
+      },
+      {
+        "front": "stage",
+        "back": "One step in a process.",
+        "bn": "ধাপ"
+      },
+      {
+        "front": "pulp",
+        "back": "A soft wet mass of wood fibre.",
+        "bn": "মণ্ড"
+      },
+      {
+        "front": "was replaced by",
+        "back": "Was taken away and something else was put there.",
+        "bn": "প্রতিস্থাপিত হয়েছিল"
+      },
+      {
+        "front": "extended",
+        "back": "Made bigger or longer.",
+        "bn": "সম্প্রসারিত"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write 60 to 80 words about the village maps: Maps of a village 2000: farmland in the north; a school in the centre; a river in the east; one road running north to south. 2020: farmland in the north replaced by houses; the school extended to the east; a new bridge over the river; shops built next to the school; the road widened. Include an overview and at least three change verbs in the passive.",
+      "min_words": 60,
+      "checklist": [
+        "Your overview names the main change",
+        "You used at least three passive change verbs",
+        "You used locations (in the north, next to, over the river)"
+      ],
+      "model_answer": "Overall, the village became more developed between 2000 and 2020. The farmland in the north was replaced by houses, and the school was extended to the east. In addition, a new bridge was built over the river, and shops were constructed next to the school, while the road was widened.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Processes and maps: overview first; passive for stages and changes; vary sequencing words; group stages with which/and; for maps use was replaced/built/extended plus locations; no numbers or opinions.",
+      "rule_bn": "প্রক্রিয়া ও মানচিত্র: প্রথমে ওভারভিউ; passive; ভিন্ন সংযোজক; অবস্থান।"
+    },
+    "hook": "Tomorrow in Speaking: what to do when you are stuck, the repair phrases every candidate needs."
+  },
+  "question_groups": [
+    {
+      "id": "make-the-passive",
+      "type": "fill",
+      "skill_tag": "passive voice",
+      "variants": [
+        {
+          "stem": "Logs ____ (cut) into small chips. (Write the correct form)",
+          "answer": "are cut",
+          "accepted": [
+            "are being cut"
+          ],
+          "explanation": "present simple passive: are cut.",
+          "id": "a"
+        },
+        {
+          "stem": "Pulp ____ (press) and dried into sheets. (Write the correct form)",
+          "answer": "is pressed",
+          "explanation": "is pressed.",
+          "id": "b"
+        },
+        {
+          "stem": "The farmland ____ (replace) by houses. (past passive)",
+          "answer": "was replaced",
+          "explanation": "was replaced.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "sequencing-words",
+      "type": "fill",
+      "skill_tag": "order of stages",
+      "variants": [
+        {
+          "stem": "____, trees are cut down. (first word of the process)",
+          "answer": "First",
+          "accepted": [
+            "Firstly",
+            "Initially",
+            "To begin with"
+          ],
+          "explanation": "First begins the process.",
+          "id": "a"
+        },
+        {
+          "stem": "Logs are cut into chips, ____ are boiled to make pulp. (ONE WORD)",
+          "answer": "which",
+          "explanation": "which refers to chips.",
+          "id": "b"
+        },
+        {
+          "stem": "____, the sheets are rolled and packed. (the last stage)",
+          "answer": "Finally",
+          "accepted": [
+            "Lastly"
+          ],
+          "explanation": "Finally marks the last stage.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "process-accuracy",
+      "type": "mcq",
+      "skill_tag": "checking sentences against the process",
+      "variants": [
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "Logs are taken to a mill by truck.",
+            "Logs are boiled at the forest.",
+            "Pulp is cut into chips.",
+            "Paper is made without water."
+          ],
+          "answer": "Logs are taken to a mill by truck.",
+          "explanation": "Stage 2.",
+          "passage": "Process: making paper (six stages)\n1 Trees are cut down. 2 Logs are taken to a mill by truck. 3 Logs are cut into small chips. 4 Chips are boiled with water to make a soft pulp. 5 Pulp is pressed and dried into flat sheets. 6 Sheets are rolled and packed for delivery.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "The chips are boiled with water to make pulp.",
+            "The pulp is boiled to make chips.",
+            "Chips are pressed and dried.",
+            "Trees are boiled first."
+          ],
+          "answer": "The chips are boiled with water to make pulp.",
+          "explanation": "Stage 4.",
+          "passage": "Process: making paper (six stages)\n1 Trees are cut down. 2 Logs are taken to a mill by truck. 3 Logs are cut into small chips. 4 Chips are boiled with water to make a soft pulp. 5 Pulp is pressed and dried into flat sheets. 6 Sheets are rolled and packed for delivery.",
+          "id": "b"
+        },
+        {
+          "stem": "Best overview for the process?",
+          "options": [
+            "Overall, the process has six stages, from cutting trees to packing the paper.",
+            "First trees are cut.",
+            "Paper is useful.",
+            "The diagram shows paper."
+          ],
+          "answer": "Overall, the process has six stages, from cutting trees to packing the paper.",
+          "explanation": "Number of stages plus start and end.",
+          "passage": "Process: making paper (six stages)\n1 Trees are cut down. 2 Logs are taken to a mill by truck. 3 Logs are cut into small chips. 4 Chips are boiled with water to make a soft pulp. 5 Pulp is pressed and dried into flat sheets. 6 Sheets are rolled and packed for delivery.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "map-changes",
+      "type": "mcq",
+      "skill_tag": "checking sentences against the maps",
+      "variants": [
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "The farmland in the north was replaced by houses.",
+            "The farmland in the north was extended.",
+            "The river was moved to the west.",
+            "The school was demolished."
+          ],
+          "answer": "The farmland in the north was replaced by houses.",
+          "explanation": "Houses replaced farmland.",
+          "passage": "Maps of a village\n2000: farmland in the north; a school in the centre; a river in the east; one road running north to south.\n2020: farmland in the north replaced by houses; the school extended to the east; a new bridge over the river; shops built next to the school; the road widened.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is accurate?",
+          "options": [
+            "A new bridge was built over the river.",
+            "The river disappeared.",
+            "The road was removed.",
+            "Shops were built in the north."
+          ],
+          "answer": "A new bridge was built over the river.",
+          "explanation": "A bridge over the river was added.",
+          "passage": "Maps of a village\n2000: farmland in the north; a school in the centre; a river in the east; one road running north to south.\n2020: farmland in the north replaced by houses; the school extended to the east; a new bridge over the river; shops built next to the school; the road widened.",
+          "id": "b"
+        },
+        {
+          "stem": "Best overview for the maps?",
+          "options": [
+            "Overall, the village became more developed, with new housing and shops.",
+            "There was a river in the east.",
+            "The village is nice.",
+            "The maps show a village."
+          ],
+          "answer": "Overall, the village became more developed, with new housing and shops.",
+          "explanation": "Main change, no opinion.",
+          "passage": "Maps of a village\n2000: farmland in the north; a school in the centre; a river in the east; one road running north to south.\n2020: farmland in the north replaced by houses; the school extended to the east; a new bridge over the river; shops built next to the school; the road widened.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "change-verbs",
+      "type": "mcq",
+      "skill_tag": "meaning of change verbs",
+      "variants": [
+        {
+          "stem": "\"The shop was demolished\" means:",
+          "options": [
+            "it was knocked down",
+            "it was built",
+            "it was painted",
+            "it was extended"
+          ],
+          "answer": "it was knocked down",
+          "explanation": "Demolish = destroy a building.",
+          "id": "a"
+        },
+        {
+          "stem": "\"The road remained unchanged\" means:",
+          "options": [
+            "it stayed the same",
+            "it was widened",
+            "it was removed",
+            "it was built"
+          ],
+          "answer": "it stayed the same",
+          "explanation": "Remained unchanged = no change.",
+          "id": "b"
+        },
+        {
+          "stem": "\"The park was converted into a car park\" means:",
+          "options": [
+            "it was changed into a car park",
+            "it was extended",
+            "it was demolished and left empty",
+            "it stayed the same"
+          ],
+          "answer": "it was changed into a car park",
+          "explanation": "Converted = changed into another use.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-31-37",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 31: \"account for\" is used to describe:",
+          "options": [
+            "proportions",
+            "trends over time",
+            "processes",
+            "maps"
+          ],
+          "answer": "proportions",
+          "explanation": "Proportion language.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 37: in matching information, a paragraph:",
+          "options": [
+            "can be used more than once",
+            "must be used once",
+            "is always A",
+            "is never used"
+          ],
+          "answer": "can be used more than once",
+          "explanation": "Letters may repeat.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 24: \"whereas\" shows:",
+          "options": [
+            "contrast",
+            "time",
+            "cause",
+            "example"
+          ],
+          "answer": "contrast",
+          "explanation": "Contrast.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

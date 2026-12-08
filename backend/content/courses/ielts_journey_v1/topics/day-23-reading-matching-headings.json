@@ -1,0 +1,465 @@
+{
+  "id": "day-23-reading-matching-headings",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch04-seeing-the-shape",
+  "order": 2,
+  "day": 23,
+  "kind": "lesson",
+  "skill": "reading",
+  "title": "Reading: matching headings",
+  "title_bn": "রিডিং: শিরোনাম মেলানো",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "what-the-task-is",
+      "kind": "rule",
+      "title": "What the task is",
+      "body_md": "You get a **list of headings** (written i, ii, iii...) and a passage with **lettered paragraphs** (A, B, C...). You match each paragraph to the heading that gives its **main idea**.\n\nThere are **more headings than paragraphs**, so some headings are traps. One example is usually done for you. This is a task about **meaning**, not about finding matching words.",
+      "body_bn": "শিরোনাম বেশি, অনুচ্ছেদ কম। প্রতিটি অনুচ্ছেদের মূল ভাব খুঁজুন।"
+    },
+    {
+      "id": "the-method-that-works",
+      "kind": "rule",
+      "title": "The method that works",
+      "body_md": "1. **Skim the headings** first and underline their key ideas. Do not try to memorise them.\n2. **Read each paragraph quickly**: the **first sentence** (topic sentence), then the **last sentence**, then skim the middle.\n3. Ask: **what is this paragraph mostly about?** Not *what does it mention*.\n4. **Choose the heading** that covers the **whole paragraph**.\n5. Cross out headings you use. Do the **easy paragraphs first**, which makes the hard ones easier.",
+      "body_bn": "প্রথম ও শেষ বাক্য পড়ুন; অনুচ্ছেদটি মূলত কী নিয়ে তা ভাবুন।"
+    },
+    {
+      "id": "main-idea-vs-detail",
+      "kind": "rule",
+      "title": "Main idea vs detail",
+      "body_md": "Every paragraph has **one main idea** and several **details** that support it. A heading must match the main idea.\n\n- *Detail*: *a single building can grow as much lettuce as several hectares of farmland*.\n- *Main idea*: *vertical farms solve the lack of land by growing upwards*.\n\nA good heading is **broad enough** to cover the paragraph and **specific enough** to be different from the others.",
+      "body_bn": "বিস্তারিত তথ্য নয়, মূল ভাবের সাথে শিরোনাম মেলান।"
+    },
+    {
+      "id": "the-traps",
+      "kind": "mistake",
+      "title": "The traps",
+      "body_md": "- **Keyword trap**: a heading uses a word from the paragraph, but the idea is different. *Tall buildings that cost too much to build* mentions buildings, but the paragraph never talks about building costs.\n- **Detail trap**: a heading matches only one sentence of the paragraph.\n- **Extra-idea trap**: a heading mentions something never discussed, like *investors*.\n- **Too general or too narrow**: it fits two paragraphs, or only half of one.",
+      "body_bn": "একই শব্দ থাকলেই শিরোনাম মিলে যায় না।"
+    },
+    {
+      "id": "speed",
+      "kind": "tip",
+      "title": "Speed",
+      "body_md": "Spend about **a minute per paragraph**. If two headings seem possible, ask: *which one covers more of the paragraph?* If you are stuck, move on: other matches may remove choices.",
+      "body_bn": "প্রতি অনুচ্ছেদে প্রায় এক মিনিট।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Professor Anika's one-sentence game",
+      "blocks": [
+        {
+          "id": "tell-me-in-one-sentence",
+          "kind": "example",
+          "title": "Tell me in one sentence",
+          "body_md": "Professor Anika gives Rafi a paragraph and says: *tell me in one sentence what it is about.* Rafi says: *It explains that plants grow without soil and that the water is reused.* *Good*, she says. *That is your heading: a soil-free system that saves water.*"
+        },
+        {
+          "id": "the-extra-heading",
+          "kind": "example",
+          "title": "The extra heading",
+          "body_md": "In the list there is also *Tall buildings that cost too much to build*. Rafi nearly picks it because the paragraph mentions a warehouse. Then he asks: *does the paragraph discuss cost of building?* No. He crosses it out."
+        },
+        {
+          "id": "the-habit",
+          "kind": "tip",
+          "title": "The habit",
+          "body_md": "Before looking at the options, Rafi says the main idea aloud in his own words. Then he searches the list for a heading that says the same thing, which is a paraphrase again (Day 3).",
+          "body_bn": "আগে নিজের ভাষায় মূল ভাব বলুন, তারপর তালিকা দেখুন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Matching words vs matching ideas",
+      "blocks": [
+        {
+          "id": "matching-words",
+          "kind": "mistake",
+          "title": "Matching words",
+          "body_md": "Paragraph C talks about electricity. A learner sees *Tall buildings that cost too much to build* and picks it, because the paragraph says *building*... but it was about energy bills, not building costs. The match was a word, not an idea."
+        },
+        {
+          "id": "matching-ideas",
+          "kind": "rule",
+          "title": "Matching ideas",
+          "body_md": "The paragraph says the lamps and cooling use power, vegetables cost more, and farms have closed over energy bills. The idea is: *electricity makes it expensive*. The right heading is **The price of electricity as a barrier**.",
+          "body_bn": "শব্দ নয়, ভাব মেলান।"
+        },
+        {
+          "id": "the-test",
+          "kind": "rule",
+          "title": "The test",
+          "body_md": "After choosing, read the heading and the paragraph together. Does **every** sentence still make sense under that heading? If a big part does not, try another."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Find the main idea of a paragraph from its first and last sentences",
+      "Tell main ideas from details and keyword traps",
+      "Match headings to paragraphs in order of difficulty"
+    ],
+    "warmup": {
+      "prompt": "Read this and name the main idea in six words: \"Many people find mornings difficult. They hit the snooze button, rush to work and skip breakfast. A calm routine, however, makes the whole day easier.\"",
+      "options": [],
+      "reveal": "Main idea: a calm morning routine improves the day (or: mornings go better with a routine). The details are snooze buttons, rushing and skipping breakfast."
+    },
+    "worked_example": {
+      "title": "Matching one paragraph",
+      "task": "Read Paragraph D in the Vertical Farms passage. Choose from the list of headings.",
+      "model": "iv. Limits on what can be grown.",
+      "notes": [
+        "The first sentence says vertical farms grow mostly leafy vegetables and herbs.",
+        "The next sentences say wheat and rice need too much space.",
+        "The last sentence says it is an addition, not a replacement, which fits \"limits\".",
+        "Heading vi (investors) is never mentioned, so it is a trap."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Paragraph B: no soil, roots in mist, water reused, computers adjust. Which heading fits best?",
+        "hint": "Which idea covers the whole paragraph?",
+        "answer": "ii. A soil-free system that saves water."
+      },
+      {
+        "prompt": "Paragraph A is about scarce land and stacking trays. Why is heading vii (tall buildings that cost too much to build) wrong?",
+        "hint": "Does the paragraph mention cost of construction?",
+        "answer": "The text mentions a warehouse but never building costs. It is a keyword trap."
+      },
+      {
+        "prompt": "You are unsure about paragraph C. What do you do?",
+        "hint": "Use elimination.",
+        "answer": "Match the other paragraphs first, cross out the used headings, and the remaining choice becomes clearer."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "main idea",
+        "back": "The central point of a paragraph; everything else supports it.",
+        "bn": "মূল ভাব"
+      },
+      {
+        "front": "topic sentence",
+        "back": "The sentence that states the paragraph's main idea; often the first.",
+        "bn": "বিষয়-বাক্য"
+      },
+      {
+        "front": "skim",
+        "back": "To read quickly to get the general idea.",
+        "bn": "দ্রুত চোখ বুলানো"
+      },
+      {
+        "front": "heading",
+        "back": "A short title for a section or paragraph.",
+        "bn": "শিরোনাম"
+      },
+      {
+        "front": "distractor",
+        "back": "A wrong option designed to look right.",
+        "bn": "বিভ্রান্তিকর বিকল্প"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write a heading (4 to 7 words) for each short paragraph. (1) \"Fishermen in the river town wake at four. They check their nets, sell the first catch at the dock and are home before noon.\" (2) \"Recently, the town has built a cold store at the dock. Fish now stay fresh for days, so fishermen can sell to distant cities and earn more.\"",
+      "min_words": 8,
+      "checklist": [
+        "Each heading states the main idea, not one detail",
+        "Each heading is short and specific",
+        "Your two headings are clearly different"
+      ],
+      "model_answer": "(1) A fisherman's early morning routine. (2) A cold store that widens the market.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Matching headings: skim headings, read each paragraph's first and last sentence, find the main idea, avoid keyword and detail traps, do easy ones first. Headings are about meaning, not matching words.",
+      "rule_bn": "শিরোনাম মেলানো: মূল ভাব খুঁজুন; কিওয়ার্ড বা খুঁটিনাটির ফাঁদ এড়ান।"
+    },
+    "hook": "Tomorrow in Writing: comparing data in a bar chart, so you can say more than \"A is higher than B\"."
+  },
+  "question_groups": [
+    {
+      "id": "match-the-heading",
+      "type": "mcq",
+      "skill_tag": "matching headings (Vertical Farms)",
+      "variants": [
+        {
+          "stem": "Which heading fits Paragraph A?",
+          "options": [
+            "Building up instead of out",
+            "A soil-free system that saves water",
+            "The price of electricity as a barrier",
+            "Limits on what can be grown",
+            "The history of farming in cities",
+            "Why investors are attracted to new technology",
+            "Tall buildings that cost too much to build"
+          ],
+          "answer": "Building up instead of out",
+          "explanation": "Paragraph A explains that scarce land makes farmers stack plants upwards.",
+          "passage": "Vertical Farms\n\nParagraph A. Land in big cities is scarce and expensive, so farmers who want to grow food near their customers must think differently. Instead of spreading across fields, vertical farms stack trays of plants on shelves, one above the other, inside a warehouse. A single building can grow as much lettuce as several hectares of farmland.\n\nParagraph B. The plants in these farms do not grow in soil. Their roots hang in a mist of water that contains the nutrients they need. Because the water is collected and reused, vertical farms can use up to ninety per cent less water than traditional farms. Computers monitor each tray and adjust the light and the nutrients automatically.\n\nParagraph C. The system has one serious weakness: electricity. The lamps must stay on for many hours a day, and the cooling system uses more power still. As a result, vegetables grown this way cost more to produce, and some farms have closed after failing to pay their energy bills. Critics argue that the technology only makes sense when the electricity comes from renewable sources.\n\nParagraph D. For the moment, vertical farms grow mostly leafy vegetables and herbs, which are light and fast-growing. Wheat and rice, which feed most of the world, need far more space and light than any building can provide. Supporters therefore see vertical farming as an addition to ordinary agriculture, not a replacement.\n\nList of headings: i Building up instead of out; ii A soil-free system that saves water; iii The price of electricity as a barrier; iv Limits on what can be grown; v The history of farming in cities; vi Why investors are attracted to new technology; vii Tall buildings that cost too much to build.",
+          "id": "a"
+        },
+        {
+          "stem": "Which heading fits Paragraph B?",
+          "options": [
+            "Building up instead of out",
+            "A soil-free system that saves water",
+            "The price of electricity as a barrier",
+            "Limits on what can be grown",
+            "The history of farming in cities",
+            "Why investors are attracted to new technology",
+            "Tall buildings that cost too much to build"
+          ],
+          "answer": "A soil-free system that saves water",
+          "explanation": "No soil, reused water and computer control: a soil-free system that saves water.",
+          "passage": "Vertical Farms\n\nParagraph A. Land in big cities is scarce and expensive, so farmers who want to grow food near their customers must think differently. Instead of spreading across fields, vertical farms stack trays of plants on shelves, one above the other, inside a warehouse. A single building can grow as much lettuce as several hectares of farmland.\n\nParagraph B. The plants in these farms do not grow in soil. Their roots hang in a mist of water that contains the nutrients they need. Because the water is collected and reused, vertical farms can use up to ninety per cent less water than traditional farms. Computers monitor each tray and adjust the light and the nutrients automatically.\n\nParagraph C. The system has one serious weakness: electricity. The lamps must stay on for many hours a day, and the cooling system uses more power still. As a result, vegetables grown this way cost more to produce, and some farms have closed after failing to pay their energy bills. Critics argue that the technology only makes sense when the electricity comes from renewable sources.\n\nParagraph D. For the moment, vertical farms grow mostly leafy vegetables and herbs, which are light and fast-growing. Wheat and rice, which feed most of the world, need far more space and light than any building can provide. Supporters therefore see vertical farming as an addition to ordinary agriculture, not a replacement.\n\nList of headings: i Building up instead of out; ii A soil-free system that saves water; iii The price of electricity as a barrier; iv Limits on what can be grown; v The history of farming in cities; vi Why investors are attracted to new technology; vii Tall buildings that cost too much to build.",
+          "id": "b"
+        },
+        {
+          "stem": "Which heading fits Paragraph C?",
+          "options": [
+            "Building up instead of out",
+            "A soil-free system that saves water",
+            "The price of electricity as a barrier",
+            "Limits on what can be grown",
+            "The history of farming in cities",
+            "Why investors are attracted to new technology",
+            "Tall buildings that cost too much to build"
+          ],
+          "answer": "The price of electricity as a barrier",
+          "explanation": "Electricity makes vertical farming expensive.",
+          "passage": "Vertical Farms\n\nParagraph A. Land in big cities is scarce and expensive, so farmers who want to grow food near their customers must think differently. Instead of spreading across fields, vertical farms stack trays of plants on shelves, one above the other, inside a warehouse. A single building can grow as much lettuce as several hectares of farmland.\n\nParagraph B. The plants in these farms do not grow in soil. Their roots hang in a mist of water that contains the nutrients they need. Because the water is collected and reused, vertical farms can use up to ninety per cent less water than traditional farms. Computers monitor each tray and adjust the light and the nutrients automatically.\n\nParagraph C. The system has one serious weakness: electricity. The lamps must stay on for many hours a day, and the cooling system uses more power still. As a result, vegetables grown this way cost more to produce, and some farms have closed after failing to pay their energy bills. Critics argue that the technology only makes sense when the electricity comes from renewable sources.\n\nParagraph D. For the moment, vertical farms grow mostly leafy vegetables and herbs, which are light and fast-growing. Wheat and rice, which feed most of the world, need far more space and light than any building can provide. Supporters therefore see vertical farming as an addition to ordinary agriculture, not a replacement.\n\nList of headings: i Building up instead of out; ii A soil-free system that saves water; iii The price of electricity as a barrier; iv Limits on what can be grown; v The history of farming in cities; vi Why investors are attracted to new technology; vii Tall buildings that cost too much to build.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "main-idea-or-detail",
+      "type": "mcq",
+      "skill_tag": "main idea vs detail",
+      "variants": [
+        {
+          "stem": "\"Many cities now have bike lanes. Cyclists feel safer, traffic is calmer, and shops report more customers. Cities that invest in cycling often benefit in several ways.\" What is the main idea?",
+          "options": [
+            "Bike lanes bring several benefits to cities.",
+            "Shops report more customers.",
+            "Cyclists feel safer.",
+            "Traffic is calmer."
+          ],
+          "answer": "Bike lanes bring several benefits to cities.",
+          "explanation": "The last sentence states the general idea; the others are details.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Sleep affects memory. People who sleep well recall more words the next day, and students who stay up all night remember less in exams. Teachers often advise a good night's sleep before a test.\" What is the main idea?",
+          "options": [
+            "Good sleep improves memory.",
+            "Students stay up all night.",
+            "Teachers give advice.",
+            "Exams are stressful."
+          ],
+          "answer": "Good sleep improves memory.",
+          "explanation": "The paragraph shows sleep helps memory.",
+          "id": "b"
+        },
+        {
+          "stem": "\"Tea is grown in hills with plenty of rain. Workers pick the leaves by hand, usually early in the morning. The leaves are then dried and sorted.\" What is the main idea?",
+          "options": [
+            "The process of producing tea",
+            "Hills have a lot of rain",
+            "Workers start early",
+            "Leaves are sorted"
+          ],
+          "answer": "The process of producing tea",
+          "explanation": "The paragraph describes the steps of making tea.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "why-wrong-heading",
+      "type": "mcq",
+      "skill_tag": "spotting the trap",
+      "variants": [
+        {
+          "stem": "Paragraph D is about wheat and rice needing too much space. Why is \"The history of farming in cities\" wrong?",
+          "options": [
+            "History is never discussed",
+            "It is too short",
+            "It is spelled wrongly",
+            "Wheat is not a crop"
+          ],
+          "answer": "History is never discussed",
+          "explanation": "The paragraph has no history, so it is an extra-idea trap.",
+          "passage": "Vertical Farms\n\nParagraph A. Land in big cities is scarce and expensive, so farmers who want to grow food near their customers must think differently. Instead of spreading across fields, vertical farms stack trays of plants on shelves, one above the other, inside a warehouse. A single building can grow as much lettuce as several hectares of farmland.\n\nParagraph B. The plants in these farms do not grow in soil. Their roots hang in a mist of water that contains the nutrients they need. Because the water is collected and reused, vertical farms can use up to ninety per cent less water than traditional farms. Computers monitor each tray and adjust the light and the nutrients automatically.\n\nParagraph C. The system has one serious weakness: electricity. The lamps must stay on for many hours a day, and the cooling system uses more power still. As a result, vegetables grown this way cost more to produce, and some farms have closed after failing to pay their energy bills. Critics argue that the technology only makes sense when the electricity comes from renewable sources.\n\nParagraph D. For the moment, vertical farms grow mostly leafy vegetables and herbs, which are light and fast-growing. Wheat and rice, which feed most of the world, need far more space and light than any building can provide. Supporters therefore see vertical farming as an addition to ordinary agriculture, not a replacement.\n\nList of headings: i Building up instead of out; ii A soil-free system that saves water; iii The price of electricity as a barrier; iv Limits on what can be grown; v The history of farming in cities; vi Why investors are attracted to new technology; vii Tall buildings that cost too much to build.",
+          "id": "a"
+        },
+        {
+          "stem": "Why is \"Tall buildings that cost too much to build\" not right for Paragraph A?",
+          "options": [
+            "The paragraph never discusses construction costs",
+            "Buildings are not mentioned at all",
+            "The heading is too short",
+            "It is a heading for Paragraph D"
+          ],
+          "answer": "The paragraph never discusses construction costs",
+          "explanation": "The word \"warehouse\" appears, but cost of building does not.",
+          "passage": "Vertical Farms\n\nParagraph A. Land in big cities is scarce and expensive, so farmers who want to grow food near their customers must think differently. Instead of spreading across fields, vertical farms stack trays of plants on shelves, one above the other, inside a warehouse. A single building can grow as much lettuce as several hectares of farmland.\n\nParagraph B. The plants in these farms do not grow in soil. Their roots hang in a mist of water that contains the nutrients they need. Because the water is collected and reused, vertical farms can use up to ninety per cent less water than traditional farms. Computers monitor each tray and adjust the light and the nutrients automatically.\n\nParagraph C. The system has one serious weakness: electricity. The lamps must stay on for many hours a day, and the cooling system uses more power still. As a result, vegetables grown this way cost more to produce, and some farms have closed after failing to pay their energy bills. Critics argue that the technology only makes sense when the electricity comes from renewable sources.\n\nParagraph D. For the moment, vertical farms grow mostly leafy vegetables and herbs, which are light and fast-growing. Wheat and rice, which feed most of the world, need far more space and light than any building can provide. Supporters therefore see vertical farming as an addition to ordinary agriculture, not a replacement.\n\nList of headings: i Building up instead of out; ii A soil-free system that saves water; iii The price of electricity as a barrier; iv Limits on what can be grown; v The history of farming in cities; vi Why investors are attracted to new technology; vii Tall buildings that cost too much to build.",
+          "id": "b"
+        },
+        {
+          "stem": "A heading \"Lettuce production\" fits only one sentence of Paragraph A. It is:",
+          "options": [
+            "a detail trap",
+            "the correct answer",
+            "an extra-idea trap",
+            "a grammar error"
+          ],
+          "answer": "a detail trap",
+          "explanation": "A heading that matches one detail is not the main idea.",
+          "passage": "Vertical Farms\n\nParagraph A. Land in big cities is scarce and expensive, so farmers who want to grow food near their customers must think differently. Instead of spreading across fields, vertical farms stack trays of plants on shelves, one above the other, inside a warehouse. A single building can grow as much lettuce as several hectares of farmland.\n\nParagraph B. The plants in these farms do not grow in soil. Their roots hang in a mist of water that contains the nutrients they need. Because the water is collected and reused, vertical farms can use up to ninety per cent less water than traditional farms. Computers monitor each tray and adjust the light and the nutrients automatically.\n\nParagraph C. The system has one serious weakness: electricity. The lamps must stay on for many hours a day, and the cooling system uses more power still. As a result, vegetables grown this way cost more to produce, and some farms have closed after failing to pay their energy bills. Critics argue that the technology only makes sense when the electricity comes from renewable sources.\n\nParagraph D. For the moment, vertical farms grow mostly leafy vegetables and herbs, which are light and fast-growing. Wheat and rice, which feed most of the world, need far more space and light than any building can provide. Supporters therefore see vertical farming as an addition to ordinary agriculture, not a replacement.\n\nList of headings: i Building up instead of out; ii A soil-free system that saves water; iii The price of electricity as a barrier; iv Limits on what can be grown; v The history of farming in cities; vi Why investors are attracted to new technology; vii Tall buildings that cost too much to build.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "where-is-the-main-idea",
+      "type": "mcq",
+      "skill_tag": "skimming",
+      "variants": [
+        {
+          "stem": "Where is the main idea of a paragraph usually found?",
+          "options": [
+            "in the first sentence (and often echoed in the last)",
+            "in the middle only",
+            "in the page number",
+            "in the longest word"
+          ],
+          "answer": "in the first sentence (and often echoed in the last)",
+          "explanation": "The topic sentence usually comes first.",
+          "id": "a"
+        },
+        {
+          "stem": "You read only the first and last sentence of a paragraph. This is called:",
+          "options": [
+            "skimming",
+            "proofreading",
+            "dictation",
+            "paraphrasing"
+          ],
+          "answer": "skimming",
+          "explanation": "Skimming gets the main idea quickly.",
+          "id": "b"
+        },
+        {
+          "stem": "What should you do FIRST in a matching headings task?",
+          "options": [
+            "Skim the headings",
+            "Read every word of the passage",
+            "Choose at random",
+            "Write the answers in order of the alphabet"
+          ],
+          "answer": "Skim the headings",
+          "explanation": "Knowing the headings helps you recognise the ideas.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "number-of-headings",
+      "type": "mcq",
+      "skill_tag": "task rules",
+      "variants": [
+        {
+          "stem": "There are 4 paragraphs and 7 headings. How many headings are NOT used?",
+          "options": [
+            "3",
+            "4",
+            "7",
+            "0"
+          ],
+          "answer": "3",
+          "explanation": "7 - 4 = 3 headings are extra.",
+          "id": "a"
+        },
+        {
+          "stem": "Can one heading be used for two paragraphs?",
+          "options": [
+            "No, each heading is used once",
+            "Yes, always",
+            "Only for the last paragraph",
+            "Only if it is short"
+          ],
+          "answer": "No, each heading is used once",
+          "explanation": "In this task each heading matches one paragraph.",
+          "id": "b"
+        },
+        {
+          "stem": "The example is already done for you. You should:",
+          "options": [
+            "not use that heading again",
+            "use it again",
+            "ignore the example",
+            "rewrite it"
+          ],
+          "answer": "not use that heading again",
+          "explanation": "The example heading is taken.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-16-22",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 22: \"opposite the library\" means:",
+          "options": [
+            "across from the library",
+            "beside the library",
+            "behind the library",
+            "inside the library"
+          ],
+          "answer": "across from the library",
+          "explanation": "Opposite = across from.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 16: in sentence completion you should:",
+          "options": [
+            "copy exactly from the passage",
+            "use your own word",
+            "write a sentence",
+            "change the form"
+          ],
+          "answer": "copy exactly from the passage",
+          "explanation": "Copy exactly.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 5: skimming is used to:",
+          "options": [
+            "get the general idea",
+            "find one exact number",
+            "check spelling",
+            "translate"
+          ],
+          "answer": "get the general idea",
+          "explanation": "Skim = general idea.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

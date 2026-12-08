@@ -1,0 +1,433 @@
+{
+  "id": "day-32-speaking-part2-people-places",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch05-saying-more",
+  "order": 4,
+  "day": 32,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "Speaking Part 2: describing people and places",
+  "title_bn": "স্পিকিং পার্ট ২: মানুষ ও স্থানের বর্ণনা",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "part-2-in-one-picture",
+      "kind": "rule",
+      "title": "Part 2 in one picture",
+      "body_md": "You receive a **cue card** with a topic and **four bullet points**. You have **one minute** to prepare and make notes, then you speak for **1 to 2 minutes** without interruption. The examiner stops you at two minutes.\n\nPeople and places are the most common topics: *Describe a person who helped you / a teacher / a friend / a place you like / a city you visited.*\n\nYour aim is a **two-minute story**, not a list of answers to the four bullets.",
+      "body_bn": "পার্ট ২: ১ মিনিট প্রস্তুতি, ২ মিনিট বলা। চারটি পয়েন্টের উত্তর নয়, একটি গল্প বলুন।"
+    },
+    {
+      "id": "the-one-minute-notes",
+      "kind": "rule",
+      "title": "The one-minute notes",
+      "body_md": "Do **not** write sentences. Write **keywords** in the order you will speak:\n\n*Person: my uncle Karim*\n*Who/where: father's brother, Chittagong*\n*Looks/character: tall, patient, funny*\n*Story: taught me to swim at 8*\n*Why important: confidence*\n\nUse the **bullet points as a skeleton**, then add one **specific story** (the example that makes it yours).",
+      "body_bn": "সংক্ষিপ্ত কিওয়ার্ড লিখুন, বাক্য নয়।"
+    },
+    {
+      "id": "structure-for-a-person-or-a-place",
+      "kind": "rule",
+      "title": "Structure for a person or a place",
+      "body_md": "1. **Introduce**: *I would like to talk about... He is... / It is a place in...*\n2. **Describe**: appearance, character or location, look and atmosphere.\n3. **Tell one specific story**: *I remember once when...* Use **past simple and past continuous**.\n4. **Explain why** it matters or what you feel: *what I admire most is...* / *it makes me feel...*\n5. **Finish** neatly: *So that is why he is so special to me.*",
+      "body_bn": "ভূমিকা → বর্ণনা → একটি গল্প → কেন গুরুত্বপূর্ণ → সমাপ্তি।"
+    },
+    {
+      "id": "language-for-people-and-places",
+      "kind": "rule",
+      "title": "Language for people and places",
+      "body_md": "**People:** *tall, slim, in his fifties* | *generous, patient, hard-working, easy-going, reliable, sociable* | *he has a great sense of humour* | *I look up to him* | *he taught me that...*\n**Places:** *peaceful, lively, crowded, spacious, scenic* | *it is surrounded by trees / located near...* | *the atmosphere is relaxed* | *I feel at ease there*\n**Story links:** *I remember once...*, *at that moment*, *what happened next was...*, *looking back...*",
+      "body_bn": "ব্যক্তিত্ব ও স্থানের বিশেষণ এবং গল্প বলার সংযোজক।"
+    },
+    {
+      "id": "common-part-2-problems",
+      "kind": "mistake",
+      "title": "Common Part 2 problems",
+      "body_md": "- **Stopping at 40 seconds** after answering the bullets only. Add a story.\n- **Memorised answers**: they sound unnatural and the examiner may ask different questions in Part 3.\n- **Silence**: if you stop, say *Let me think... another thing I should mention is...*\n- **Tense chaos**: switching between past and present without reason.\n- **Only facts, no feelings.** Add *I felt, it made me, what I admired*.",
+      "body_bn": "চল্লিশ সেকেন্ডে থামবেন না; একটি গল্প যোগ করুন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Tania describes her aunt",
+      "blocks": [
+        {
+          "id": "the-card",
+          "kind": "example",
+          "title": "The card",
+          "body_md": "The cue card says: *Describe a person who has helped you.* Tania has one minute. She writes: *Aunt Shirin / Dhaka / kind, strict / helped me study / why: courage.*"
+        },
+        {
+          "id": "the-speech",
+          "kind": "example",
+          "title": "The speech",
+          "body_md": "*I would like to talk about my aunt Shirin, who lives in Dhaka. She is in her fifties, quite tall, with a warm smile, and she is both kind and strict. I remember once, when I failed a maths test, she sat with me every evening for a month and explained the lessons patiently. At that moment I felt that someone believed in me. What I admire most is her courage, so that is why she is so important to me.*"
+        },
+        {
+          "id": "the-finish",
+          "kind": "tip",
+          "title": "The finish",
+          "body_md": "Tania counts 20 seconds of extra time by adding the feeling and the closing sentence. She does not need to rush: two minutes is long, but a specific story fills it naturally.",
+          "body_bn": "একটি নির্দিষ্ট গল্প সময় ভরিয়ে দেয়।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "List of answers vs a story",
+      "blocks": [
+        {
+          "id": "list",
+          "kind": "mistake",
+          "title": "List",
+          "body_md": "*She is my aunt. She is kind. She lives in Dhaka. She helped me. She is important.* This is thirty seconds of facts with no detail and no story."
+        },
+        {
+          "id": "story",
+          "kind": "rule",
+          "title": "Story",
+          "body_md": "*She is my aunt, and I remember once when I failed a test...* A story gives you time, detail, tenses and feelings: all things the examiner can mark.",
+          "body_bn": "গল্প মানে বেশি সময়, বেশি ভাষা।"
+        },
+        {
+          "id": "the-magic-question",
+          "kind": "rule",
+          "title": "The magic question",
+          "body_md": "For every bullet point, ask: **What exactly happened? What did I see, hear, feel?** The answer is your next sentence."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Make useful one-minute notes in keywords",
+      "Describe a person or place with a clear structure",
+      "Tell one specific past story with correct tenses"
+    ],
+    "warmup": {
+      "prompt": "Think of a person who helped you. In ten seconds, say three adjectives that describe their character.",
+      "options": [],
+      "reveal": "You may have said patient, generous, hard-working. Good Part 2 answers use precise character adjectives instead of \"good\" or \"nice\"."
+    },
+    "worked_example": {
+      "title": "From cue card to notes",
+      "task": "Cue card: \"Describe a place you like to visit. Say where it is, what it looks like, what you do there, and why you like it.\" Make one-minute notes.",
+      "model": "Place: riverside park | where: north of the city, near my home | looks: tall trees, long path, boats | do: walk, relax with friends | why: quiet, green | story: sat with friends and talked for hours last month",
+      "notes": [
+        "Keywords, not sentences.",
+        "The order of notes follows the order of speaking.",
+        "There is one specific story (last month).",
+        "There is a reason and a feeling."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Make notes for: \"Describe a teacher who influenced you.\" (five keywords)",
+        "hint": "Who, where, character, story, why.",
+        "answer": "Mr Rahman | school | patient, funny | explained algebra with games | made me love maths"
+      },
+      {
+        "prompt": "Fill the story link: \"I ____ once, when I was ten, getting lost at the market.\"",
+        "hint": "Start a memory.",
+        "answer": "remember: \"I remember once, when...\""
+      },
+      {
+        "prompt": "Choose the tense: \"When I (was entering / entered) the room, everyone stood up.\"",
+        "hint": "A short completed action.",
+        "answer": "entered (past simple), or was entering for a longer background action"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "cue card",
+        "back": "The card with the topic and four bullet points.",
+        "bn": "কিউ কার্ড"
+      },
+      {
+        "front": "look up to",
+        "back": "To admire and respect someone.",
+        "bn": "শ্রদ্ধা করা"
+      },
+      {
+        "front": "easy-going",
+        "back": "Relaxed and not easily upset.",
+        "bn": "সহজ-সরল স্বভাবের"
+      },
+      {
+        "front": "atmosphere",
+        "back": "The feeling of a place.",
+        "bn": "পরিবেশ"
+      },
+      {
+        "front": "I remember once",
+        "back": "A phrase that starts a personal story.",
+        "bn": "আমার মনে আছে একবার"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part2",
+      "prompt": "Part 2 with one minute to prepare. Describe a person who has helped you. You should say: who the person is, how you know them, how they helped you, and explain why their help was important. Speak for up to two minutes.",
+      "prep_seconds": 60,
+      "target_seconds": 110,
+      "checklist": [
+        "You made keyword notes first",
+        "You told one specific story in the past tense",
+        "You described the person with at least three adjectives",
+        "You said why it mattered and how you felt"
+      ],
+      "model_answer": "I would like to talk about my aunt Shirin, who lives in Dhaka. She is in her fifties, tall, with a warm smile, and she is both kind and strict. I remember once, when I failed a maths test, she sat with me every evening for a month and explained everything patiently. At that moment I felt that someone believed in me. What I admire most is her courage, so that is why she is so important to me.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Part 2: one minute of keyword notes, then a story: introduce, describe, tell one specific past story, explain why it matters, close. Do not stop after the bullets.",
+      "rule_bn": "পার্ট ২: কিওয়ার্ড নোট, তারপর একটি নির্দিষ্ট গল্প; বুলেট শেষ করে থামবেন না।"
+    },
+    "hook": "Tomorrow in Language: collocations, the word partners that make you sound like a Band 7 speaker."
+  },
+  "question_groups": [
+    {
+      "id": "good-notes",
+      "type": "mcq",
+      "skill_tag": "one-minute notes",
+      "variants": [
+        {
+          "stem": "Which is the best way to take notes in the minute?",
+          "options": [
+            "Write keywords in speaking order",
+            "Write full sentences",
+            "Write nothing",
+            "Copy the cue card"
+          ],
+          "answer": "Write keywords in speaking order",
+          "explanation": "Keywords are quick and flexible.",
+          "id": "a"
+        },
+        {
+          "stem": "How long should your Part 2 talk be?",
+          "options": [
+            "1 to 2 minutes",
+            "20 seconds",
+            "5 minutes",
+            "30 seconds"
+          ],
+          "answer": "1 to 2 minutes",
+          "explanation": "The examiner stops you at 2 minutes.",
+          "id": "b"
+        },
+        {
+          "stem": "You have finished the four bullets after 40 seconds. Best action?",
+          "options": [
+            "Add a specific story and your feelings",
+            "Stop",
+            "Repeat the first bullet",
+            "Ask the examiner"
+          ],
+          "answer": "Add a specific story and your feelings",
+          "explanation": "A story fills the time naturally.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "character-adjectives",
+      "type": "fill",
+      "skill_tag": "describing people",
+      "variants": [
+        {
+          "stem": "She never gets angry and always stays calm. She is very ____. (ONE WORD: p...)",
+          "answer": "patient",
+          "accepted": [
+            "easy-going",
+            "calm"
+          ],
+          "explanation": "patient = calm and tolerant.",
+          "id": "a"
+        },
+        {
+          "stem": "He gives his time and money to others freely. He is very ____. (ONE WORD: g...)",
+          "answer": "generous",
+          "accepted": [
+            "kind"
+          ],
+          "explanation": "generous = giving freely.",
+          "id": "b"
+        },
+        {
+          "stem": "She always arrives on time and does what she promises. She is very ____. (ONE WORD: r...)",
+          "answer": "reliable",
+          "accepted": [
+            "dependable"
+          ],
+          "explanation": "reliable = can be trusted to do what is expected.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "place-vocabulary",
+      "type": "mcq",
+      "skill_tag": "describing places",
+      "variants": [
+        {
+          "stem": "A \"peaceful\" place is:",
+          "options": [
+            "quiet and calm",
+            "noisy and busy",
+            "dangerous",
+            "very expensive"
+          ],
+          "answer": "quiet and calm",
+          "explanation": "Peaceful = calm.",
+          "id": "a"
+        },
+        {
+          "stem": "\"The atmosphere is relaxed\" describes:",
+          "options": [
+            "the feeling of the place",
+            "the weather only",
+            "the price",
+            "the size"
+          ],
+          "answer": "the feeling of the place",
+          "explanation": "Atmosphere = general feeling.",
+          "id": "b"
+        },
+        {
+          "stem": "\"It is surrounded by trees\" means:",
+          "options": [
+            "trees are all around it",
+            "it is inside a tree",
+            "there is one tree",
+            "it has no trees"
+          ],
+          "answer": "trees are all around it",
+          "explanation": "Surrounded = on all sides.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "story-links",
+      "type": "fill",
+      "skill_tag": "telling a story",
+      "variants": [
+        {
+          "stem": "I ____ once, when I was ten, getting lost in a crowded market. (ONE WORD)",
+          "answer": "remember",
+          "explanation": "\"I remember once\" opens a memory.",
+          "id": "a"
+        },
+        {
+          "stem": "At that ____, I realised I was not alone. (ONE WORD)",
+          "answer": "moment",
+          "accepted": [
+            "point"
+          ],
+          "explanation": "\"At that moment\" marks the key time.",
+          "id": "b"
+        },
+        {
+          "stem": "____ back, I think it was the best day of my childhood. (ONE WORD)",
+          "answer": "Looking",
+          "accepted": [
+            "looking"
+          ],
+          "explanation": "\"Looking back\" reflects on the past.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "past-tenses",
+      "type": "mcq",
+      "skill_tag": "tenses for the story",
+      "variants": [
+        {
+          "stem": "When she ____ the room, everyone stood up.",
+          "options": [
+            "entered",
+            "enters",
+            "has entered",
+            "enter"
+          ],
+          "answer": "entered",
+          "explanation": "Past simple for a completed past action.",
+          "id": "a"
+        },
+        {
+          "stem": "I ____ at the bus stop when I saw him.",
+          "options": [
+            "was waiting",
+            "wait",
+            "have waited",
+            "waiting"
+          ],
+          "answer": "was waiting",
+          "explanation": "Past continuous for background action.",
+          "id": "b"
+        },
+        {
+          "stem": "She ____ me every evening for a month.",
+          "options": [
+            "helped",
+            "helps",
+            "has helped",
+            "is helping"
+          ],
+          "answer": "helped",
+          "explanation": "Finished period in the past: past simple.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-25-31",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 25: speaking in clear groups of words is called:",
+          "options": [
+            "chunking",
+            "spelling",
+            "paraphrasing",
+            "skimming"
+          ],
+          "answer": "chunking",
+          "explanation": "Chunking = meaningful groups with small pauses.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 31: \"account for 40%\" means:",
+          "options": [
+            "make up 40% of the total",
+            "rise by 40%",
+            "fall to 40%",
+            "peak at 40%"
+          ],
+          "answer": "make up 40% of the total",
+          "explanation": "Account for = form a part of a whole.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 18: a good Part 1 answer includes a:",
+          "options": [
+            "reason and an example",
+            "long speech",
+            "one word",
+            "question to the examiner"
+          ],
+          "answer": "reason and an example",
+          "explanation": "Answer, reason, example.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "id": "day-39-speaking-when-you-are-stuck",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch06-structure-and-flow",
+  "order": 4,
+  "day": 39,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "Speaking: what to do when you are stuck",
+  "title_bn": "স্পিকিং: আটকে গেলে কী করবেন",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "everyone-gets-stuck-the-examiner-knows",
+      "kind": "rule",
+      "title": "Everyone gets stuck: the examiner knows",
+      "body_md": "Even native speakers pause, search for a word and restart a sentence. The examiner is **not** marking you for never getting stuck. They are marking **how you recover**. A candidate who stays silent for ten seconds loses Fluency. A candidate who says *Let me think... well, one thing I would say is...* and carries on keeps the score.\n\nSo you need a **small toolkit of recovery phrases**, practised until automatic.",
+      "body_bn": "আটকে যাওয়া স্বাভাবিক। গুরুত্বপূর্ণ হলো কীভাবে সামলান।"
+    },
+    {
+      "id": "tool-1-buy-time-not-silence",
+      "kind": "rule",
+      "title": "Tool 1: buy time (not silence)",
+      "body_md": "- *That is an interesting question. Let me think...*\n- *Well, I have never really thought about it, but I would say...*\n- *To be honest, it is hard to say, but...*\n- *It depends. For some people..., while for others...*\n- *Let me put it this way...*\n\nUse **one phrase and then a real idea**, not several in a row. Overusing *um* or *you know* sounds nervous.",
+      "body_bn": "চুপ না থেকে সময় কিনুন: \"Let me think...\"।"
+    },
+    {
+      "id": "tool-2-replace-the-missing-word",
+      "kind": "rule",
+      "title": "Tool 2: replace the missing word",
+      "body_md": "If you cannot find a word, **describe it**:\n\n- *It is a kind of... / It is something you use to... / It is the place where...*\n- *The opposite of... / a person who...*\n- *what do you call it? the thing that...*\n\nExample: you forget *umbrella*: *the thing you open when it rains.* This is **paraphrase**, a skill that **raises** your Lexical Resource score. Examiners often prefer a good description to a long silence.",
+      "body_bn": "শব্দ ভুলে গেলে বর্ণনা করুন; এটিই paraphrase।"
+    },
+    {
+      "id": "tool-3-fix-a-mistake-or-ask-for-help",
+      "kind": "rule",
+      "title": "Tool 3: fix a mistake or ask for help",
+      "body_md": "- **Self-correct**: *He go... sorry, he goes to school every day.* A quick self-correction is a **positive sign** of grammar awareness.\n- **Ask for repetition**: *Sorry, could you repeat that?* or *Do you mean...?* Fine **once or twice** in Part 1 and Part 3; not in Part 2.\n- **Re-start** a sentence rather than stopping: *What I wanted to say is...*",
+      "body_bn": "নিজের ভুল শুধরে নিলে তা ইতিবাচক।"
+    },
+    {
+      "id": "tool-4-find-ideas-fast-part-3-and-part-2",
+      "kind": "rule",
+      "title": "Tool 4: find ideas fast (Part 3 and Part 2)",
+      "body_md": "When you have no ideas, ask yourself **question words**: **Who** is affected? **Where** does it happen? **When** (now, in the past, in the future)? **Why** does it matter? **For example**, what happened to someone I know?\n\nOr use **two sides**: *On the one hand... on the other hand...* / *For young people..., for older people...* / *In cities..., in villages...*.",
+      "body_bn": "কে, কোথায়, কখন, কেন, উদাহরণ — এই প্রশ্নে ভাবুন।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi and the abstract question",
+      "blocks": [
+        {
+          "id": "stuck",
+          "kind": "example",
+          "title": "Stuck",
+          "body_md": "The examiner asks: *How can cities reduce traffic?* Rafi has no immediate idea. He says: *That is an interesting question. Let me think...*"
+        },
+        {
+          "id": "the-tools",
+          "kind": "example",
+          "title": "The tools",
+          "body_md": "He uses **who/where**: *In big cities like Dhaka, many people drive alone, so one solution could be better public transport.* He forgets *carpool* and says *when several people share one car*. Then he uses two sides: *Of course, it depends on the budget.*"
+        },
+        {
+          "id": "the-result",
+          "kind": "tip",
+          "title": "The result",
+          "body_md": "Rafi was stuck for three seconds, but his answer was fluent and complete. The examiner never noticed he did not know the word *carpool*.",
+          "body_bn": "তিন সেকেন্ড আটকে থাকলেও উত্তর স্বাভাবিক শোনাল।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Silence vs recovery",
+      "blocks": [
+        {
+          "id": "silence",
+          "kind": "mistake",
+          "title": "Silence",
+          "body_md": "The learner stops for eight seconds, says *um... um...* and finally *I do not know*. Fluency and Coherence drops sharply."
+        },
+        {
+          "id": "recovery",
+          "kind": "rule",
+          "title": "Recovery",
+          "body_md": "*Well, I have never thought about it deeply, but I suppose... for example, many people in Dhaka spend hours in traffic, so public transport could help.* A buying-time phrase, then an idea and an example.",
+          "body_bn": "বিরতির জায়গায় বাক্যাংশ ও ধারণা দিন।"
+        },
+        {
+          "id": "practice-rule",
+          "kind": "rule",
+          "title": "Practice rule",
+          "body_md": "Practise a **recovery phrase** until it comes automatically. In the exam your brain has no spare energy for choosing it."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use buying-time phrases instead of silence",
+      "Paraphrase a word you cannot remember",
+      "Generate ideas quickly with question words and two sides"
+    ],
+    "warmup": {
+      "prompt": "Describe an \"umbrella\" without using the word, to a friend who does not know it. How many seconds does it take?",
+      "options": [],
+      "reveal": "For example: \"It is something you open and hold over your head when it rains.\" A quick description is as good as the word."
+    },
+    "worked_example": {
+      "title": "A recovery in action",
+      "task": "Question: \"Do you think people read less than in the past?\" You have no immediate answer. Show three tools in one answer.",
+      "model": "That is an interesting question. Let me think... I would say it depends: for example, young people probably read fewer books, but they read a lot online. So, on the one hand, fewer printed books, and on the other hand, more short articles.",
+      "notes": [
+        "*That is an interesting question. Let me think...* buys time.",
+        "*It depends: for example* starts an idea fast.",
+        "*On the one hand... on the other hand* gives structure with two sides."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "You forget the word \"pharmacy\". What can you say?",
+        "hint": "Describe it.",
+        "answer": "It is a shop where you buy medicine."
+      },
+      {
+        "prompt": "You say a wrong tense: \"Yesterday I go...\". What do you say next?",
+        "hint": "Correct yourself.",
+        "answer": "Sorry, I went to the market yesterday."
+      },
+      {
+        "prompt": "You have no idea for \"Why do people travel?\" Choose a question word to start.",
+        "hint": "Who/Why/Where.",
+        "answer": "Why: people travel to relax, to see new places and to meet people."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "buy time",
+        "back": "Say something useful while you think.",
+        "bn": "সময় নেওয়া"
+      },
+      {
+        "front": "paraphrase",
+        "back": "Say the same thing in different words.",
+        "bn": "অন্যভাবে বলা"
+      },
+      {
+        "front": "self-correct",
+        "back": "To fix your own mistake as you speak.",
+        "bn": "নিজে শুধরে নেওয়া"
+      },
+      {
+        "front": "it depends",
+        "back": "A phrase that shows there is no single answer.",
+        "bn": "পরিস্থিতির ওপর নির্ভর করে"
+      },
+      {
+        "front": "to be honest",
+        "back": "A phrase that introduces your true opinion.",
+        "bn": "সত্যি বলতে"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Part 3. Answer aloud for about one minute: \"How could a city reduce traffic congestion?\" If you get stuck, use a buying-time phrase, describe a word you cannot remember, and give one example.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You used a buying-time phrase instead of silence",
+        "You gave at least two ideas with reasons",
+        "You gave an example",
+        "You paraphrased a word if you got stuck"
+      ],
+      "model_answer": "That is an interesting question. Let me think... I would say the main solution is better public transport. For example, in Dhaka many people drive alone, so a good metro line could take thousands of cars off the road. Another idea is to charge drivers who enter the centre, which is what some European cities do. Of course, it depends on the budget.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "When stuck: buy time with a phrase (not silence), paraphrase a missing word, self-correct, ask for repetition only once, and generate ideas with who/where/when/why/example or two sides.",
+      "rule_bn": "আটকে গেলে: চুপ নয়, সময় কিনুন; শব্দ ভুললে বর্ণনা করুন; প্রশ্ন-শব্দে ধারণা খুঁজুন।"
+    },
+    "hook": "Tomorrow in Language: complex sentences, the key to the Band 7 Grammar criterion."
+  },
+  "question_groups": [
+    {
+      "id": "buy-time-phrases",
+      "type": "mcq",
+      "skill_tag": "recovery phrases",
+      "variants": [
+        {
+          "stem": "Which phrase buys time naturally?",
+          "options": [
+            "That is an interesting question. Let me think...",
+            "I do not know.",
+            "Um... um... um...",
+            "Next question, please."
+          ],
+          "answer": "That is an interesting question. Let me think...",
+          "explanation": "It fills the pause and shows control.",
+          "id": "a"
+        },
+        {
+          "stem": "Which phrase introduces an honest opinion?",
+          "options": [
+            "To be honest, ...",
+            "In conclusion, ...",
+            "Firstly, ...",
+            "For instance, ..."
+          ],
+          "answer": "To be honest, ...",
+          "explanation": "To be honest signals a personal view.",
+          "id": "b"
+        },
+        {
+          "stem": "Which phrase shows there is more than one view?",
+          "options": [
+            "It depends...",
+            "Never...",
+            "Always...",
+            "Sure, sure..."
+          ],
+          "answer": "It depends...",
+          "explanation": "It depends opens two possibilities.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-missing-word",
+      "type": "mcq",
+      "skill_tag": "describing a word",
+      "variants": [
+        {
+          "stem": "You forget \"umbrella\". The best way to continue is:",
+          "options": [
+            "the thing you open when it rains",
+            "stop speaking",
+            "say \"I do not know the word\" and stop",
+            "switch to Bangla"
+          ],
+          "answer": "the thing you open when it rains",
+          "explanation": "Paraphrase keeps the flow.",
+          "id": "a"
+        },
+        {
+          "stem": "You forget \"carpool\". The best way is:",
+          "options": [
+            "when several people share one car",
+            "stay silent",
+            "skip the topic",
+            "repeat the question"
+          ],
+          "answer": "when several people share one car",
+          "explanation": "Describe the idea.",
+          "id": "b"
+        },
+        {
+          "stem": "You forget \"pharmacy\". The best way is:",
+          "options": [
+            "a shop where you buy medicine",
+            "a thing",
+            "it",
+            "nothing"
+          ],
+          "answer": "a shop where you buy medicine",
+          "explanation": "A clear description.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fill-recovery",
+      "type": "fill",
+      "skill_tag": "completing recovery phrases",
+      "variants": [
+        {
+          "stem": "That is an interesting ____. Let me think. (ONE WORD)",
+          "answer": "question",
+          "explanation": "Interesting question.",
+          "id": "a"
+        },
+        {
+          "stem": "To be ____, I have never thought about it. (ONE WORD)",
+          "answer": "honest",
+          "explanation": "To be honest.",
+          "id": "b"
+        },
+        {
+          "stem": "It ____ on the situation. (ONE WORD)",
+          "answer": "depends",
+          "explanation": "It depends on...",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "idea-generators",
+      "type": "mcq",
+      "skill_tag": "finding ideas fast",
+      "variants": [
+        {
+          "stem": "Which question word helps you find a reason?",
+          "options": [
+            "Why?",
+            "Where?",
+            "When?",
+            "Who?"
+          ],
+          "answer": "Why?",
+          "explanation": "Why leads to reasons.",
+          "id": "a"
+        },
+        {
+          "stem": "\"For young people..., for older people...\" is a:",
+          "options": [
+            "two-sides structure",
+            "conclusion",
+            "greeting",
+            "correction"
+          ],
+          "answer": "two-sides structure",
+          "explanation": "It gives two perspectives.",
+          "id": "b"
+        },
+        {
+          "stem": "When you need an example, you can say:",
+          "options": [
+            "For instance, a friend of mine...",
+            "I have nothing",
+            "Stop",
+            "No"
+          ],
+          "answer": "For instance, a friend of mine...",
+          "explanation": "A personal example is easy to produce.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "correct-yourself",
+      "type": "mcq",
+      "skill_tag": "self-correction",
+      "variants": [
+        {
+          "stem": "\"He go... sorry, he goes.\" This is:",
+          "options": [
+            "a good self-correction",
+            "a mistake that loses marks",
+            "a silent pause",
+            "a new topic"
+          ],
+          "answer": "a good self-correction",
+          "explanation": "Self-correction shows awareness.",
+          "id": "a"
+        },
+        {
+          "stem": "How often can you ask the examiner to repeat in Part 1?",
+          "options": [
+            "Once or twice is fine",
+            "Every question",
+            "Never",
+            "Five times"
+          ],
+          "answer": "Once or twice is fine",
+          "explanation": "It is allowed, in moderation.",
+          "id": "b"
+        },
+        {
+          "stem": "In Part 2 you should:",
+          "options": [
+            "keep speaking until stopped",
+            "ask the examiner to repeat",
+            "stay silent",
+            "change topic"
+          ],
+          "answer": "keep speaking until stopped",
+          "explanation": "Part 2 is a long turn.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-32-38",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 32: in Part 2, you should include:",
+          "options": [
+            "one specific story",
+            "only four short answers",
+            "a list of facts",
+            "a memorised text"
+          ],
+          "answer": "one specific story",
+          "explanation": "A story gives you time and language.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 33: \"a wide range of\" is a:",
+          "options": [
+            "collocation",
+            "tense",
+            "article",
+            "proverb"
+          ],
+          "answer": "collocation",
+          "explanation": "Natural word partners.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 25: pausing between chunks sounds:",
+          "options": [
+            "natural",
+            "robotic",
+            "wrong",
+            "slow"
+          ],
+          "answer": "natural",
+          "explanation": "Chunk pauses are natural.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "id": "day-21-checkpoint-3",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch03-details-that-score",
+  "order": 7,
+  "day": 21,
+  "kind": "checkpoint",
+  "skill": "strategy",
+  "title": "Checkpoint 3: Chapter 3 review",
+  "title_bn": "চেকপয়েন্ট ৩: অধ্যায় ৩ রিভিউ",
+  "estimated_minutes": 35,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "task"
+  ],
+  "blocks": [
+    {
+      "id": "today-a-short-mock-across-days-15-to-20",
+      "kind": "rule",
+      "title": "Today: a short mock across Days 15 to 20",
+      "body_md": "This checkpoint has **10 question groups**: two Listening, two Reading, two Writing, one Speaking, one Grammar, one Vocabulary and one test-skills group. **No new teaching.** The goal is to see what you really remember a few days later: that is the evidence that learning has happened.\n\nAim for **70% or more** on the first try. If a group goes wrong, open the day it comes from and redo its guided steps.",
+      "body_bn": "নতুন কিছু শেখানো নেই। কী মনে আছে তা যাচাই করার দিন।"
+    },
+    {
+      "id": "chapter-3-in-ten-lines",
+      "kind": "rule",
+      "title": "Chapter 3 in ten lines",
+      "body_md": "1. **Listening form completion**: predict each gap, answers come in order, the final version after a correction is the answer, obey the word limit.\n2. **Sentence completion (Reading)**: predict word type, scan for keywords or synonyms, copy exactly, check grammar.\n3. **Task 1 change over time**: introduction, overview without numbers, grouped detail.\n4. **Trend language**: rose sharply, fell slightly, fluctuated, remained stable, peaked at.\n5. **Prepositions**: *from...to* (levels), *by* (amount), *at* (peak).\n6. **Part 1 answers**: answer, reason, example, extra; two to four sentences.\n7. **Agreement**: find the real subject; the number of = singular, a number of = plural.\n8. **Uncountables**: information, news, advice, equipment: singular.\n9. **Health vocabulary** as chunks.\n10. **Reading caution**: *may, might, suggest* are not proof.",
+      "body_bn": "অধ্যায় ৩-এর দশটি মূল সূত্র।"
+    },
+    {
+      "id": "what-comes-next",
+      "kind": "tip",
+      "title": "What comes next",
+      "body_md": "Chapter 4, **Seeing the shape**, starts tomorrow: maps and plans in Listening, matching headings in Reading, comparisons in Task 1, word stress in Speaking, and articles in Grammar. Everything you learned this week becomes the base for it.",
+      "body_bn": "আগামীকাল থেকে অধ্যায় ৪।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi checks his progress",
+      "blocks": [
+        {
+          "id": "looking-back",
+          "kind": "example",
+          "title": "Looking back",
+          "body_md": "Rafi writes the week's ten rules on a card and covers them one at a time, saying each aloud. He gets seven at once and checks three. Those three are the ones he will revise today."
+        },
+        {
+          "id": "why-a-checkpoint-works",
+          "kind": "tip",
+          "title": "Why a checkpoint works",
+          "body_md": "Trying to remember something is the strongest way to remember it. A checkpoint is practice, not just a test.",
+          "body_bn": "মনে করার চেষ্টাই শেখার সবচেয়ে শক্তিশালী উপায়।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Rereading vs testing yourself",
+      "blocks": [
+        {
+          "id": "rereading",
+          "kind": "mistake",
+          "title": "Rereading",
+          "body_md": "Looking at the notes again feels easy and productive, but you only recognise the page. A week later you cannot use the rule."
+        },
+        {
+          "id": "self-testing",
+          "kind": "rule",
+          "title": "Self-testing",
+          "body_md": "Cover the page and try to recall. It is harder and feels slower, but it builds memory you can use in the exam.",
+          "body_bn": "ঢেকে রেখে নিজেকে পরীক্ষা করুন।"
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Show what you remember from Days 15 to 20",
+      "Find which rules need one more review",
+      "Give a Part 1 answer with a reason and an example"
+    ],
+    "warmup": {
+      "prompt": "Before the quiz: write down, from memory, the five things to do before the Section 1 audio starts. How many can you list?",
+      "options": [],
+      "reveal": "Read the instruction and word limit, predict the type of each gap, underline keywords, and read the words before and after each gap. Prediction is the heart of Section 1."
+    },
+    "worked_example": {
+      "title": "How to review a wrong answer",
+      "task": "You answered a Reading sentence completion wrongly. What are the three review steps?",
+      "model": "1. Find the answer in the passage. 2. Name the paraphrase or trap that fooled you. 3. Write one rule in your notebook.",
+      "notes": [
+        "Finding the answer proves you can locate it.",
+        "Naming the trap turns a mistake into a pattern you can avoid.",
+        "The notebook rule is the thing you will see again in Day 89."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "You hear \"Monday... sorry, Tuesday\". Which day is the answer?",
+        "hint": "Which version comes last?",
+        "answer": "Tuesday"
+      },
+      {
+        "prompt": "Rewrite: \"Sales rose from 10 to 30.\" Show the amount of change.",
+        "hint": "Use \"by\".",
+        "answer": "Sales rose by 20 (from 10 to 30)."
+      },
+      {
+        "prompt": "Choose: \"The number of students ____ increased.\"",
+        "hint": "The number of = singular.",
+        "answer": "has"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "checkpoint",
+        "back": "A short test that shows what you remember.",
+        "bn": "চেকপয়েন্ট"
+      },
+      {
+        "front": "review",
+        "back": "To study something again.",
+        "bn": "পুনরায় অধ্যয়ন"
+      },
+      {
+        "front": "trap",
+        "back": "A detail in a question that makes you choose the wrong answer.",
+        "bn": "ফাঁদ"
+      },
+      {
+        "front": "overview",
+        "back": "One or two sentences that describe the main trends in Task 1.",
+        "bn": "ওভারভিউ"
+      },
+      {
+        "front": "agreement",
+        "back": "The verb matches its subject: singular with singular.",
+        "bn": "মিল"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part1",
+      "prompt": "Part 1 mini-test. Answer aloud: (1) What do you do, work or study? (2) Do you like it? Why? (3) Do you live in a house or a flat? Give two to four sentences each, with a reason and an example.",
+      "prep_seconds": 0,
+      "target_seconds": 75,
+      "checklist": [
+        "Each answer has a reason",
+        "You gave at least one example",
+        "Your verbs agree with their subjects"
+      ],
+      "model_answer": "I am a student of Business Administration. I like my course because it is practical, for example we run a small project every semester. I live in a flat with my family, which is convenient because it is close to the university.",
+      "ai_mark": true
+    },
+    "notebook": {
+      "rule": "Chapter 3 summary: predict gaps, copy answers exactly, report data with from-to/by/at, give Part 1 answers with a reason and an example, and make verbs agree with the real subject.",
+      "rule_bn": "অধ্যায় ৩: অনুমান করুন, হুবহু লিখুন, ডেটা রিপোর্ট করুন, কারণ ও উদাহরণ দিন, কর্তা-ক্রিয়া মেলান।"
+    },
+    "hook": "Chapter 4, Seeing the shape, begins on Day 22 with maps and plans in Listening."
+  },
+  "question_groups": [
+    {
+      "id": "mock-listen-details",
+      "type": "fill",
+      "skill_tag": "listening: form details",
+      "variants": [
+        {
+          "stem": "Listen. Surname: ____",
+          "answer": "Ahmed",
+          "accepted": [
+            "ahmed"
+          ],
+          "explanation": "Spelled A, H, M, E, D.",
+          "audio_script": "My name is Ayesha Ahmed. That is A, H, M, E, D.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Membership fee: £ ____ a month",
+          "answer": "18",
+          "accepted": [
+            "eighteen",
+            "£18"
+          ],
+          "explanation": "Eighteen, stressed at the end.",
+          "audio_script": "The monthly fee for students is eighteen pounds.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Postcode: ____",
+          "answer": "SW12 4RT",
+          "accepted": [
+            "sw124rt",
+            "SW12 4RT"
+          ],
+          "explanation": "S, W, one two, four, R, T.",
+          "audio_script": "The postcode is S, W, one two, four, R, T.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-listen-correction",
+      "type": "fill",
+      "skill_tag": "listening: corrections",
+      "variants": [
+        {
+          "stem": "Listen. The new start date is ____ (A MONTH)",
+          "answer": "May",
+          "accepted": [
+            "may"
+          ],
+          "explanation": "April is the old date; the new date is May.",
+          "audio_script": "The course was due to start in April, but because of the holiday it will now begin in May.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. Number of guests: ____",
+          "answer": "25",
+          "accepted": [
+            "twenty-five",
+            "twenty five"
+          ],
+          "explanation": "Twenty is corrected to twenty-five.",
+          "audio_script": "We expect twenty... no sorry, twenty-five guests.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. Meeting room: ____ (ONE WORD)",
+          "answer": "Blue",
+          "accepted": [
+            "blue"
+          ],
+          "explanation": "The Green room is full, so the Blue room.",
+          "audio_script": "We booked the Green room, but it is being repaired, so you are in the Blue room.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-read-completion",
+      "type": "fill",
+      "skill_tag": "reading: sentence completion",
+      "variants": [
+        {
+          "stem": "Members may keep a bicycle for up to ____ weeks. (ONE WORD)",
+          "answer": "two",
+          "accepted": [
+            "2"
+          ],
+          "explanation": "Paragraph: \"may keep a bike for up to two weeks\".",
+          "passage": "Bicycle Libraries\n\nIn several European cities, residents can borrow a bicycle from a bicycle library in the same way they borrow a book. Membership costs a small yearly fee, and members may keep a bike for up to two weeks. The scheme began in a university town, where staff noticed that many students could not afford a bicycle of their own. Today most libraries are run by volunteers, who also teach members how to repair a puncture. A recent survey found that people who joined the scheme cycled twice as often as before, and that one in four had stopped using their car for short journeys.",
+          "id": "a"
+        },
+        {
+          "stem": "Most bicycle libraries are run by ____. (ONE WORD)",
+          "answer": "volunteers",
+          "explanation": "Passage: \"most libraries are run by volunteers\".",
+          "passage": "Bicycle Libraries\n\nIn several European cities, residents can borrow a bicycle from a bicycle library in the same way they borrow a book. Membership costs a small yearly fee, and members may keep a bike for up to two weeks. The scheme began in a university town, where staff noticed that many students could not afford a bicycle of their own. Today most libraries are run by volunteers, who also teach members how to repair a puncture. A recent survey found that people who joined the scheme cycled twice as often as before, and that one in four had stopped using their car for short journeys.",
+          "id": "b"
+        },
+        {
+          "stem": "Volunteers teach members how to repair a ____. (ONE WORD)",
+          "answer": "puncture",
+          "explanation": "Passage: \"teach members how to repair a puncture\".",
+          "passage": "Bicycle Libraries\n\nIn several European cities, residents can borrow a bicycle from a bicycle library in the same way they borrow a book. Membership costs a small yearly fee, and members may keep a bike for up to two weeks. The scheme began in a university town, where staff noticed that many students could not afford a bicycle of their own. Today most libraries are run by volunteers, who also teach members how to repair a puncture. A recent survey found that people who joined the scheme cycled twice as often as before, and that one in four had stopped using their car for short journeys.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-read-paraphrase",
+      "type": "mcq",
+      "skill_tag": "reading: paraphrase",
+      "variants": [
+        {
+          "stem": "Which sentence means: \"Students often had no money to buy a bike\"?",
+          "options": [
+            "Many students could not afford a bicycle of their own",
+            "Students liked to cycle",
+            "Staff were not paid",
+            "The town was small"
+          ],
+          "answer": "Many students could not afford a bicycle of their own",
+          "explanation": "\"could not afford\" = had no money.",
+          "passage": "Bicycle Libraries\n\nIn several European cities, residents can borrow a bicycle from a bicycle library in the same way they borrow a book. Membership costs a small yearly fee, and members may keep a bike for up to two weeks. The scheme began in a university town, where staff noticed that many students could not afford a bicycle of their own. Today most libraries are run by volunteers, who also teach members how to repair a puncture. A recent survey found that people who joined the scheme cycled twice as often as before, and that one in four had stopped using their car for short journeys.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence means: \"People who joined cycled more\"?",
+          "options": [
+            "People who joined cycled twice as often as before",
+            "Membership costs a small fee",
+            "Libraries are in Europe",
+            "Members may borrow a bike"
+          ],
+          "answer": "People who joined cycled twice as often as before",
+          "explanation": "\"cycled twice as often\" = cycled more.",
+          "passage": "Bicycle Libraries\n\nIn several European cities, residents can borrow a bicycle from a bicycle library in the same way they borrow a book. Membership costs a small yearly fee, and members may keep a bike for up to two weeks. The scheme began in a university town, where staff noticed that many students could not afford a bicycle of their own. Today most libraries are run by volunteers, who also teach members how to repair a puncture. A recent survey found that people who joined the scheme cycled twice as often as before, and that one in four had stopped using their car for short journeys.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence means: \"Some members stopped driving for short trips\"?",
+          "options": [
+            "One in four had stopped using their car for short journeys",
+            "Cars are expensive",
+            "The survey was recent",
+            "Most libraries use volunteers"
+          ],
+          "answer": "One in four had stopped using their car for short journeys",
+          "explanation": "\"stopped using their car for short journeys\".",
+          "passage": "Bicycle Libraries\n\nIn several European cities, residents can borrow a bicycle from a bicycle library in the same way they borrow a book. Membership costs a small yearly fee, and members may keep a bike for up to two weeks. The scheme began in a university town, where staff noticed that many students could not afford a bicycle of their own. Today most libraries are run by volunteers, who also teach members how to repair a puncture. A recent survey found that people who joined the scheme cycled twice as often as before, and that one in four had stopped using their car for short journeys.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-write-trends",
+      "type": "mcq",
+      "skill_tag": "writing: trend language",
+      "variants": [
+        {
+          "stem": "Which means \"stayed at the same level\"?",
+          "options": [
+            "remained stable",
+            "fluctuated",
+            "soared",
+            "plunged"
+          ],
+          "answer": "remained stable",
+          "explanation": "Remained stable = no change.",
+          "id": "a"
+        },
+        {
+          "stem": "Which phrase shows a small fall?",
+          "options": [
+            "fell slightly",
+            "plummeted",
+            "doubled",
+            "peaked"
+          ],
+          "answer": "fell slightly",
+          "explanation": "Slightly = a little.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is an overview sentence?",
+          "options": [
+            "Overall, car use fell while cycling rose.",
+            "In 2015, 40% drove.",
+            "The chart is about transport.",
+            "I think cycling is better."
+          ],
+          "answer": "Overall, car use fell while cycling rose.",
+          "explanation": "Overview = main trends, no numbers.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-write-prepositions",
+      "type": "fill",
+      "skill_tag": "writing: prepositions",
+      "variants": [
+        {
+          "stem": "Prices rose ____ $5 to $9. (ONE WORD)",
+          "answer": "from",
+          "explanation": "from gives the starting level.",
+          "id": "a"
+        },
+        {
+          "stem": "Sales increased ____ 40 units. (ONE WORD)",
+          "answer": "by",
+          "explanation": "by gives the amount.",
+          "id": "b"
+        },
+        {
+          "stem": "The figure peaked ____ 60%. (ONE WORD)",
+          "answer": "at",
+          "explanation": "at gives the level.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-speak-part1",
+      "type": "mcq",
+      "skill_tag": "speaking: Part 1",
+      "variants": [
+        {
+          "stem": "Which Part 1 answer has a reason and an example?",
+          "options": [
+            "I like my town because it is quiet, for example I can walk by the river in the evening.",
+            "Yes.",
+            "My town. Good.",
+            "I like."
+          ],
+          "answer": "I like my town because it is quiet, for example I can walk by the river in the evening.",
+          "explanation": "Reason + example.",
+          "id": "a"
+        },
+        {
+          "stem": "How long is a good Part 1 answer?",
+          "options": [
+            "2 to 4 sentences",
+            "One word",
+            "Five minutes",
+            "Ten sentences"
+          ],
+          "answer": "2 to 4 sentences",
+          "explanation": "Long enough to show range.",
+          "id": "b"
+        },
+        {
+          "stem": "You do not know a word. Best action?",
+          "options": [
+            "Explain it another way and keep going",
+            "Stop talking",
+            "Say nothing",
+            "Switch language"
+          ],
+          "answer": "Explain it another way and keep going",
+          "explanation": "Paraphrase and continue.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-agreement",
+      "type": "mcq",
+      "skill_tag": "grammar: agreement",
+      "variants": [
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "Everyone has a chance.",
+            "Everyone have a chance.",
+            "Everyone are having a chance.",
+            "Everyone having a chance."
+          ],
+          "answer": "Everyone has a chance.",
+          "explanation": "Everyone is singular.",
+          "id": "a"
+        },
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "The news is good.",
+            "The news are good.",
+            "The newses are good.",
+            "The new is good."
+          ],
+          "answer": "The news is good.",
+          "explanation": "News is singular.",
+          "id": "b"
+        },
+        {
+          "stem": "Choose the correct sentence.",
+          "options": [
+            "A number of students are absent.",
+            "A number of students is absent.",
+            "A number of student are absent.",
+            "A numbers of students are absent."
+          ],
+          "answer": "A number of students are absent.",
+          "explanation": "A number of + plural noun = plural verb.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-health-words",
+      "type": "mcq",
+      "skill_tag": "vocabulary: health",
+      "variants": [
+        {
+          "stem": "\"Malnutrition\" means:",
+          "options": [
+            "not enough healthy food",
+            "too much exercise",
+            "a type of medicine",
+            "a hospital"
+          ],
+          "answer": "not enough healthy food",
+          "explanation": "Malnutrition = lack of proper nutrition.",
+          "id": "a"
+        },
+        {
+          "stem": "\"Preventive measures\" are:",
+          "options": [
+            "actions to stop illness before it starts",
+            "treatments after an illness",
+            "hospital fees",
+            "exam rules"
+          ],
+          "answer": "actions to stop illness before it starts",
+          "explanation": "Preventive = stopping before it happens.",
+          "id": "b"
+        },
+        {
+          "stem": "Choose the natural phrase.",
+          "options": [
+            "maintain a healthy weight",
+            "keep a healthy size-weight",
+            "make a healthy weight",
+            "do a healthy weight"
+          ],
+          "answer": "maintain a healthy weight",
+          "explanation": "maintain a healthy weight is the collocation.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "mock-test-skills",
+      "type": "mcq",
+      "skill_tag": "test skills",
+      "variants": [
+        {
+          "stem": "The instruction says NO MORE THAN TWO WORDS. Your answer \"the new library\" is:",
+          "options": [
+            "too long",
+            "correct",
+            "too short",
+            "a number"
+          ],
+          "answer": "too long",
+          "explanation": "Three words breaks the limit.",
+          "id": "a"
+        },
+        {
+          "stem": "\"May\" or \"might\" in a passage means the writer is:",
+          "options": [
+            "not certain",
+            "completely sure",
+            "angry",
+            "giving a number"
+          ],
+          "answer": "not certain",
+          "explanation": "May/might signal possibility, not proof.",
+          "id": "b"
+        },
+        {
+          "stem": "In Section 1 the answers come:",
+          "options": [
+            "in the same order as the questions",
+            "in random order",
+            "in reverse order",
+            "only at the end"
+          ],
+          "answer": "in the same order as the questions",
+          "explanation": "They follow the order of the questions.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

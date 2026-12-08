@@ -1,0 +1,454 @@
+{
+  "id": "day-25-speaking-word-stress-chunking",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch04-seeing-the-shape",
+  "order": 4,
+  "day": 25,
+  "kind": "lesson",
+  "skill": "speaking",
+  "title": "Speaking: word stress, sentence stress and chunking",
+  "title_bn": "স্পিকিং: শব্দ ও বাক্যের স্ট্রেস, চাংকিং",
+  "estimated_minutes": 40,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "grammar"
+  ],
+  "blocks": [
+    {
+      "id": "why-pronunciation-is-a-quarter-of-your-score",
+      "kind": "rule",
+      "title": "Why pronunciation is a quarter of your score",
+      "body_md": "The Pronunciation criterion is **25% of the Speaking band**. It is not about having a British or American accent. Examiners ask: **can I understand this person easily?** and **does the speech sound natural: stress, rhythm and intonation?**\n\nThree things move the score most: **word stress**, **sentence stress and rhythm**, and **chunking** (speaking in meaningful groups).",
+      "body_bn": "উচ্চারণ স্কোরের ২৫%। বিদেশি টান থাকা সমস্যা নয়; সহজে বোঝা যাওয়া ও স্বাভাবিক ছন্দ জরুরি।"
+    },
+    {
+      "id": "word-stress",
+      "kind": "rule",
+      "title": "Word stress",
+      "body_md": "In English words of two or more syllables, **one syllable is stronger**: louder, longer, higher. Wrong stress can make a word hard to recognise.\n\n- **PHO**-to-graph, pho-**TO**-gra-phy, pho-to-**GRAPH**-ic: the stress **moves** when the word changes.\n- *edu-**CA**-tion, en-**VI**-ron-ment, **VO**-cab-u-lar-y, im-**POR**-tant, de-**VE**-lop, e-**CO**-no-my, en-gi-**NEER***.\n- **Noun/verb pairs:** **RE**cord (noun) vs re**CORD** (verb); **IN**crease (noun) vs in**CREASE** (verb); **PRE**sent vs pre**SENT**.\n\nTip: **look up the stress** of every new word in a dictionary, and say it aloud with the stress marked.",
+      "body_bn": "ইংরেজি শব্দে একটি অক্ষরে জোর পড়ে: edu-CA-tion।"
+    },
+    {
+      "id": "sentence-stress-and-rhythm",
+      "kind": "rule",
+      "title": "Sentence stress and rhythm",
+      "body_md": "In a sentence, **content words** (nouns, main verbs, adjectives, adverbs, negatives) are **stressed**. **Function words** (a, the, to, of, and, is) are short and weak.\n\n*I **WANT** to **GO** to the **LIBrary** to **STUDY** for my **EXAM**.*\n\nThe stressed words are evenly spaced in time, so the small words are squeezed between them. This gives English its **rhythm**. Speaking every word with equal weight sounds robotic and is hard to follow.",
+      "body_bn": "প্রধান শব্দে জোর, ছোট শব্দগুলো দ্রুত ও হালকা।"
+    },
+    {
+      "id": "chunking-and-pausing",
+      "kind": "rule",
+      "title": "Chunking and pausing",
+      "body_md": "Speak in **chunks** of three to seven words, with a tiny pause between them, at a natural meaning break:\n\n*I live in Dhaka / with my family / because my work / is nearby.*\n\nPause **between ideas**, not in the middle of a phrase. Do not pause after *I live in / Dhaka*. Chunking makes you easier to understand and improves **fluency** at the same time.",
+      "body_bn": "অর্থপূর্ণ অংশে ভাগ করে বলুন; বাক্যের মাঝখানে থামবেন না।"
+    },
+    {
+      "id": "intonation-the-voice-melody",
+      "kind": "tip",
+      "title": "Intonation: the voice melody",
+      "body_md": "- **Falling** at the end of a statement or a finished idea: *I live in Dhaka.* ↘\n- **Rising** on the early items of a list, **falling** on the last: *I like football ↗, cricket ↗ and tennis ↘.*\n- **Rising** for a question that expects yes/no, **falling** for question words.\n- A **flat voice** makes you sound bored. Raise your pitch on the most important word.",
+      "body_bn": "তালিকায় আগের শব্দে উঠে, শেষটিতে নামে।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi records himself",
+      "blocks": [
+        {
+          "id": "the-recording",
+          "kind": "example",
+          "title": "The recording",
+          "body_md": "Rafi records his answer on his phone: *I think education is important*. When he plays it back he hears flat, equal syllables: *I-think-ed-u-ca-tion-is-im-por-tant.* It sounds like a list of separate words."
+        },
+        {
+          "id": "the-fix",
+          "kind": "example",
+          "title": "The fix",
+          "body_md": "He marks the stress: *I **THINK** edu**CA**tion is im**POR**tant.* He squeezes *I*, *is* and the end of each word, and groups it as one chunk. The second recording is shorter, clearer and sounds like speech."
+        },
+        {
+          "id": "a-weekly-habit",
+          "kind": "tip",
+          "title": "A weekly habit",
+          "body_md": "Rafi records one answer a day and compares it with a model. Ten days later his friends say, *you sound much more fluent*. He did not change his words, only his stress and chunks.",
+          "body_bn": "প্রতিদিন একটি উত্তর রেকর্ড করে শুনুন।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Flat speech vs stressed speech",
+      "blocks": [
+        {
+          "id": "flat",
+          "kind": "mistake",
+          "title": "Flat",
+          "body_md": "*I - want - to - go - to - the - library - to - study - for - my - exam.* Every word is equal. The examiner struggles to find the important words."
+        },
+        {
+          "id": "stressed",
+          "kind": "rule",
+          "title": "Stressed",
+          "body_md": "*I WANT to GO to the LIBrary to STUDY for my eXAM.* The content words stand out, and the small words are quick: it sounds natural and is easier to understand.",
+          "body_bn": "জরুরি শব্দে জোর, ছোট শব্দ দ্রুত।"
+        },
+        {
+          "id": "chunked",
+          "kind": "rule",
+          "title": "Chunked",
+          "body_md": "*I want to go to the library / to study for my exam.* Two chunks with one small pause: clean and fluent."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Mark the stress on common IELTS words",
+      "Stress the content words in a sentence",
+      "Speak in clear chunks with natural intonation"
+    ],
+    "warmup": {
+      "prompt": "Say these aloud: \"photograph\", \"photography\". Where does the stress fall in each? Clap on the strong syllable.",
+      "options": [
+        "The same place in both",
+        "It moves"
+      ],
+      "reveal": "It moves: PHOtograph, phoTOgraphy. When the word changes, the stress often moves too."
+    },
+    "worked_example": {
+      "title": "Marking a sentence",
+      "task": "Mark the stress and the chunks: \"I think education is very important for the future of my country.\"",
+      "model": "I THINK / eduCAtion is very imPORtant / for the FUture / of my COUNtry.",
+      "notes": [
+        "*think*, *education*, *important*, *future* and *country* are the content words.",
+        "The small words *is*, *for*, *the*, *of*, *my* are weak.",
+        "Three or four chunks make it easy to follow."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Mark the stress: \"environment\".",
+        "hint": "Four syllables: en-VI-ron-ment.",
+        "answer": "enVIronment"
+      },
+      {
+        "prompt": "Which words are stressed: \"She works in a big hospital\"?",
+        "hint": "Nouns, verbs and adjectives.",
+        "answer": "WORKS, BIG, HOSpital"
+      },
+      {
+        "prompt": "Chunk it: \"I live in Dhaka with my family because my work is nearby\".",
+        "hint": "Pause at meaning breaks.",
+        "answer": "I live in Dhaka / with my family / because my work is nearby."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "stress",
+        "back": "The strong syllable or word that is louder and longer.",
+        "bn": "জোর/স্ট্রেস"
+      },
+      {
+        "front": "syllable",
+        "back": "A unit of sound: \"pho-to-graph\" has three.",
+        "bn": "অক্ষর/সিলেবল"
+      },
+      {
+        "front": "intonation",
+        "back": "The rise and fall of the voice.",
+        "bn": "সুর/ইন্টোনেশন"
+      },
+      {
+        "front": "chunk",
+        "back": "A group of words spoken together before a pause.",
+        "bn": "শব্দগুচ্ছ"
+      },
+      {
+        "front": "content word",
+        "back": "A noun, verb, adjective or adverb that carries meaning.",
+        "bn": "অর্থবহ শব্দ"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "",
+      "prompt": "Record yourself reading this aloud twice. First flat, then with stress and chunks: \"I think education is very important / because it opens doors / to better jobs / and a better life.\" Then say a sentence of your own with three stressed content words.",
+      "prep_seconds": 0,
+      "target_seconds": 40,
+      "checklist": [
+        "You marked or planned the stressed words",
+        "You paused only between chunks",
+        "The second reading sounded more natural than the first"
+      ],
+      "model_answer": "I THINK eduCAtion is very imPORtant / because it OPens DOORS / to BETter JOBS / and a BETter LIFE.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Pronunciation: stress the right syllable of each word, stress the content words and weaken the small words, and speak in chunks of 3 to 7 words with natural intonation.",
+      "rule_bn": "উচ্চারণ: শব্দের সঠিক অক্ষরে জোর, প্রধান শব্দে জোর, ছোট ছোট অংশে ভাগ করে বলা।"
+    },
+    "hook": "Tomorrow in Language: articles, the small words that cause many Band 6 errors."
+  },
+  "question_groups": [
+    {
+      "id": "word-stress",
+      "type": "mcq",
+      "skill_tag": "syllable stress",
+      "variants": [
+        {
+          "stem": "Which shows the correct stress for \"education\"?",
+          "options": [
+            "eduCAtion",
+            "EDucation",
+            "educaTION",
+            "eDUcation"
+          ],
+          "answer": "eduCAtion",
+          "explanation": "edu-CA-tion: stress on the third syllable from the end.",
+          "id": "a"
+        },
+        {
+          "stem": "Which shows the correct stress for \"environment\"?",
+          "options": [
+            "enVIronment",
+            "ENvironment",
+            "environMENT",
+            "envirONment"
+          ],
+          "answer": "enVIronment",
+          "explanation": "en-VI-ron-ment.",
+          "id": "b"
+        },
+        {
+          "stem": "Which shows the correct stress for \"important\"?",
+          "options": [
+            "imPORtant",
+            "IMportant",
+            "importANT",
+            "imporTANT"
+          ],
+          "answer": "imPORtant",
+          "explanation": "im-POR-tant.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "stress-moves",
+      "type": "mcq",
+      "skill_tag": "noun and verb pairs",
+      "variants": [
+        {
+          "stem": "The noun \"record\" (\"a record of sales\") is stressed on the:",
+          "options": [
+            "first syllable: RECord",
+            "second syllable: reCORD",
+            "both equally",
+            "neither"
+          ],
+          "answer": "first syllable: RECord",
+          "explanation": "Noun: stress the first syllable.",
+          "id": "a"
+        },
+        {
+          "stem": "The verb \"increase\" (\"prices increase\") is stressed on the:",
+          "options": [
+            "second syllable: inCREASE",
+            "first syllable: INcrease",
+            "both equally",
+            "neither"
+          ],
+          "answer": "second syllable: inCREASE",
+          "explanation": "Verb: stress the second syllable.",
+          "id": "b"
+        },
+        {
+          "stem": "\"photograph\" vs \"photography\": the stress in \"photography\" is on:",
+          "options": [
+            "TO: phoTOgraphy",
+            "PHO: PHOtography",
+            "GRA: photoGRAphy",
+            "PHY: photograPHY"
+          ],
+          "answer": "TO: phoTOgraphy",
+          "explanation": "pho-TO-gra-phy.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "sentence-stress",
+      "type": "mcq",
+      "skill_tag": "content words",
+      "variants": [
+        {
+          "stem": "Which words are normally stressed in \"I want to go to the library\"?",
+          "options": [
+            "want, go, library",
+            "I, to, the",
+            "to, the, to",
+            "I, want, the"
+          ],
+          "answer": "want, go, library",
+          "explanation": "Content words (verbs and nouns) are stressed.",
+          "id": "a"
+        },
+        {
+          "stem": "Which words are normally weak in \"She works in a big hospital\"?",
+          "options": [
+            "She, in, a",
+            "works, big, hospital",
+            "works, hospital",
+            "big, in"
+          ],
+          "answer": "She, in, a",
+          "explanation": "Pronouns, prepositions and articles are weak.",
+          "id": "b"
+        },
+        {
+          "stem": "Equal stress on every word makes speech sound:",
+          "options": [
+            "robotic and hard to follow",
+            "native-like",
+            "faster",
+            "more polite"
+          ],
+          "answer": "robotic and hard to follow",
+          "explanation": "English rhythm needs strong and weak words.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "chunking",
+      "type": "mcq",
+      "skill_tag": "speaking in chunks",
+      "variants": [
+        {
+          "stem": "Which has natural chunking?",
+          "options": [
+            "I live in Dhaka / with my family / because my work is nearby.",
+            "I live in / Dhaka with / my family because / my work is / nearby.",
+            "I / live / in / Dhaka / with / my / family.",
+            "I live in Dhaka with my family because my work is nearby (without any pause)."
+          ],
+          "answer": "I live in Dhaka / with my family / because my work is nearby.",
+          "explanation": "Pause at meaning breaks.",
+          "id": "a"
+        },
+        {
+          "stem": "Where is it unnatural to pause?",
+          "options": [
+            "between \"in\" and \"Dhaka\"",
+            "after \"Dhaka\"",
+            "after \"family\"",
+            "before \"because\""
+          ],
+          "answer": "between \"in\" and \"Dhaka\"",
+          "explanation": "Do not break a phrase like \"in Dhaka\".",
+          "id": "b"
+        },
+        {
+          "stem": "A good chunk is usually about:",
+          "options": [
+            "3 to 7 words",
+            "1 word",
+            "20 words",
+            "2 syllables"
+          ],
+          "answer": "3 to 7 words",
+          "explanation": "Short meaningful groups.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "intonation",
+      "type": "mcq",
+      "skill_tag": "voice melody",
+      "variants": [
+        {
+          "stem": "In the list \"football, cricket and tennis\", the voice:",
+          "options": [
+            "rises on the first items and falls on the last",
+            "falls on every item",
+            "rises on every item",
+            "stays flat"
+          ],
+          "answer": "rises on the first items and falls on the last",
+          "explanation": "This signals that more items follow, then the end.",
+          "id": "a"
+        },
+        {
+          "stem": "At the end of a finished statement, the voice usually:",
+          "options": [
+            "falls",
+            "rises",
+            "stays flat",
+            "shouts"
+          ],
+          "answer": "falls",
+          "explanation": "Falling intonation signals the end of an idea.",
+          "id": "b"
+        },
+        {
+          "stem": "A flat voice makes the examiner think you are:",
+          "options": [
+            "not engaged and harder to follow",
+            "very advanced",
+            "honest",
+            "nervous only"
+          ],
+          "answer": "not engaged and harder to follow",
+          "explanation": "Use pitch to highlight key words.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-18-24",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 18: a good Part 1 answer includes:",
+          "options": [
+            "a reason and an example",
+            "only yes or no",
+            "a memorised speech",
+            "ten minutes of talk"
+          ],
+          "answer": "a reason and an example",
+          "explanation": "Answer + reason + example.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 24: whereas shows:",
+          "options": [
+            "contrast",
+            "time",
+            "cause",
+            "purpose"
+          ],
+          "answer": "contrast",
+          "explanation": "Whereas links two different facts.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 19: \"The number of students has risen\" uses:",
+          "options": [
+            "a singular verb",
+            "a plural verb",
+            "no verb",
+            "the past perfect only"
+          ],
+          "answer": "a singular verb",
+          "explanation": "The number = singular.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

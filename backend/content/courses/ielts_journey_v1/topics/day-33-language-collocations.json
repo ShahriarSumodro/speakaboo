@@ -1,0 +1,425 @@
+{
+  "id": "day-33-language-collocations",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch05-saying-more",
+  "order": 5,
+  "day": 33,
+  "kind": "lesson",
+  "skill": "vocabulary",
+  "title": "Language: collocations, the word partners",
+  "title_bn": "ভাষা: কলোকেশন, শব্দের জুটি",
+  "estimated_minutes": 35,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "what-a-collocation-is",
+      "kind": "rule",
+      "title": "What a collocation is",
+      "body_md": "A **collocation** is a pair or group of words that **naturally go together**. English speakers say **heavy rain**, not *strong rain*; **make a decision**, not *do a decision*; **commit a crime**, not *do a crime*.\n\nThere is often **no logical reason**. It is simply what native speakers say. IELTS examiners listen for natural collocations in **Lexical Resource**: they are one of the clearest signals of Band 7.",
+      "body_bn": "কলোকেশন = যে শব্দগুলো একসাথে স্বাভাবিকভাবে ব্যবহার হয়। এর কোনো যুক্তি নেই; শুধু মুখস্থ নয়, জুটি আকারে শিখুন।"
+    },
+    {
+      "id": "the-four-patterns-to-learn-first",
+      "kind": "rule",
+      "title": "The four patterns to learn first",
+      "body_md": "1. **Verb + noun:** *make a decision, take a risk, pay attention, have an impact on, do research, catch a cold*.\n2. **Adjective + noun:** *heavy traffic, strong evidence, severe weather, a serious problem, fierce competition*.\n3. **Adverb + adjective:** *highly likely, deeply concerned, widely available, fully aware*.\n4. **Noun + preposition / phrase:** *a lack of, a wide range of, an increase in, a solution to, the cost of living*.",
+      "body_bn": "চারটি প্রধান ছক শিখুন।"
+    },
+    {
+      "id": "make-do-take-have",
+      "kind": "rule",
+      "title": "Make, do, take, have",
+      "body_md": "- **make**: *a decision, a mistake, progress, an effort, money, a suggestion, a plan, a difference*\n- **do**: *homework, research, exercise, business, your best, the shopping, someone a favour*\n- **take**: *a risk, a break, a photo, advice, an exam, responsibility, place, part in*\n- **have**: *a look, a meeting, an effect on, a discussion, a good time, an impact*\n\nLearn them as **whole chunks**, and test yourself on the verb.",
+      "body_bn": "make/do/take/have এর সাথে কোন noun যায় তা জুটি হিসেবে শিখুন।"
+    },
+    {
+      "id": "prepositions-are-collocations-too",
+      "kind": "rule",
+      "title": "Prepositions are collocations too",
+      "body_md": "*depend **on**, responsible **for**, interested **in**, good **at**, afraid **of**, different **from**, increase **in**, solution **to**, reason **for**, at **risk**, in **danger**, by **mistake**, on **purpose**, in **fact**.*\n\nA wrong preposition is a small error, but it appears again and again in a Band 6 script.",
+      "body_bn": "ভুল preposition ও collocation ত্রুটি।"
+    },
+    {
+      "id": "how-to-learn-them",
+      "kind": "tip",
+      "title": "How to learn them",
+      "body_md": "- Write **chunks**, not single words: *make progress*, not *progress*.\n- Use a **collocation dictionary** or the examples in a good dictionary.\n- Notice them while you **read**: underline a verb + noun pair on each page.\n- **Use each new chunk** in a sentence about your own life, in writing and speaking, within 24 hours.\n- Check Bangla translations: *do a mistake* comes from direct translation, but English says *make a mistake*.",
+      "body_bn": "বাংলা থেকে সরাসরি অনুবাদ করলে ভুল collocation হয়: make a mistake।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi upgrades one paragraph",
+      "blocks": [
+        {
+          "id": "the-first-draft",
+          "kind": "example",
+          "title": "The first draft",
+          "body_md": "Rafi writes: *Many people have big problems because of strong traffic and do many mistakes when they decide.* It is understandable, but the words feel foreign."
+        },
+        {
+          "id": "the-upgrade",
+          "kind": "example",
+          "title": "The upgrade",
+          "body_md": "He changes it to: *Many people face serious problems because of heavy traffic and make many mistakes when they decide.* *face a problem*, *serious problem*, *heavy traffic*, *make mistakes*: four collocations, all natural."
+        },
+        {
+          "id": "the-result",
+          "kind": "tip",
+          "title": "The result",
+          "body_md": "His writing teacher says the paragraph now sounds like English, not like translated Bangla. The ideas were the same. Only the word partners changed.",
+          "body_bn": "ভাব একই; শুধু শব্দের জুটি বদলেছে।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Translated words vs natural partners",
+      "blocks": [
+        {
+          "id": "translated-words",
+          "kind": "mistake",
+          "title": "Translated words",
+          "body_md": "*do a mistake, big pollution, strong rain, take a decision about it, say a lie, increase of price.* Each word is correct, but together they are not what English says."
+        },
+        {
+          "id": "natural-partners",
+          "kind": "rule",
+          "title": "Natural partners",
+          "body_md": "*make a mistake, severe pollution, heavy rain, make a decision, tell a lie, an increase in prices.*",
+          "body_bn": "স্বাভাবিক জুটি ব্যবহার করুন।"
+        },
+        {
+          "id": "the-notebook-method",
+          "kind": "rule",
+          "title": "The notebook method",
+          "body_md": "Keep a page headed *make / do* and a page headed *adjective + noun*. Add three chunks a day from your own reading."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Choose make, do, take or have with common nouns",
+      "Use natural adjective + noun and adverb + adjective pairs",
+      "Use the right preposition after common words"
+    ],
+    "warmup": {
+      "prompt": "Which sounds right? \"heavy rain\" or \"strong rain\"? \"strong tea\" or \"heavy tea\"? Say them aloud.",
+      "options": [
+        "heavy rain",
+        "strong rain"
+      ],
+      "reveal": "\"heavy rain\" and \"strong tea\". There is no logic; you just have to learn the pairs."
+    },
+    "worked_example": {
+      "title": "Improving a paragraph",
+      "task": "Improve with collocations: \"I have big knowledge about computers and I do many researches. My decision was very strong to study IT.\"",
+      "model": "I have extensive knowledge of computers and I do a lot of research. My decision to study IT was very firm.",
+      "notes": [
+        "*big knowledge* → *extensive knowledge*.",
+        "*knowledge about* → *knowledge of*.",
+        "*researches* is uncountable: *do research* / *a lot of research*.",
+        "*strong decision* → *firm decision* or *I made a firm decision*."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Choose: \"She ____ a mistake in her essay.\" (make/do)",
+        "hint": "Mistake takes which verb?",
+        "answer": "made"
+      },
+      {
+        "prompt": "Choose: \"She is interested ____ music.\" (in/at/of)",
+        "hint": "Think of the common pair.",
+        "answer": "in"
+      },
+      {
+        "prompt": "Choose: \"heavy / strong / big traffic\".",
+        "hint": "Which adjective naturally goes with traffic?",
+        "answer": "heavy traffic"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "collocation",
+        "back": "Words that are naturally used together.",
+        "bn": "শব্দের স্বাভাবিক জুটি"
+      },
+      {
+        "front": "make a decision",
+        "back": "To choose after thinking.",
+        "bn": "সিদ্ধান্ত নেওয়া"
+      },
+      {
+        "front": "pay attention",
+        "back": "To listen or look carefully.",
+        "bn": "মনোযোগ দেওয়া"
+      },
+      {
+        "front": "a wide range of",
+        "back": "Many different kinds of.",
+        "bn": "বিভিন্ন ধরনের"
+      },
+      {
+        "front": "at risk",
+        "back": "In a situation where something bad may happen.",
+        "bn": "ঝুঁকিতে"
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "prompt": "Write five sentences about your studies or work. Use at least five collocations from today: for example make progress, do research, take part in, pay attention to, a wide range of. Underline them.",
+      "min_words": 45,
+      "checklist": [
+        "You used five different collocations",
+        "The collocations are natural English",
+        "Each sentence is about your own life"
+      ],
+      "model_answer": "I am making steady progress in my English studies. I do a lot of research online and I pay attention to how native speakers use words. Our class takes part in a wide range of activities. Sometimes I make mistakes, but I learn from them.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Collocations: learn word partners, not single words. Make a decision/mistake/progress; do research/homework; take a risk/part; heavy traffic; a lack of; depend on. Avoid direct translation.",
+      "rule_bn": "কলোকেশন: শব্দ জুটিতে শিখুন; বাংলা থেকে হুবহু অনুবাদ নয়।"
+    },
+    "hook": "Tomorrow is a Mixed day on Travel and tourism."
+  },
+  "question_groups": [
+    {
+      "id": "make-do-take-have",
+      "type": "fill",
+      "skill_tag": "the four basic verbs",
+      "variants": [
+        {
+          "stem": "She ____ a mistake in her test. (make/do/take/have)",
+          "answer": "made",
+          "accepted": [
+            "makes",
+            "make"
+          ],
+          "explanation": "make a mistake.",
+          "id": "a"
+        },
+        {
+          "stem": "We should ____ more research before we decide. (make/do/take/have)",
+          "answer": "do",
+          "accepted": [
+            "carry out",
+            "conduct"
+          ],
+          "explanation": "do research.",
+          "id": "b"
+        },
+        {
+          "stem": "Students must ____ responsibility for their learning. (make/do/take/have)",
+          "answer": "take",
+          "explanation": "take responsibility.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "adjective-collocations",
+      "type": "mcq",
+      "skill_tag": "adjective + noun",
+      "variants": [
+        {
+          "stem": "Which is the natural collocation?",
+          "options": [
+            "heavy traffic",
+            "strong traffic",
+            "big traffic",
+            "tall traffic"
+          ],
+          "answer": "heavy traffic",
+          "explanation": "Heavy traffic.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is the natural collocation?",
+          "options": [
+            "strong evidence",
+            "heavy evidence",
+            "big evidence",
+            "tall evidence"
+          ],
+          "answer": "strong evidence",
+          "explanation": "Strong evidence.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is the natural collocation?",
+          "options": [
+            "severe pollution",
+            "strong pollution",
+            "tall pollution",
+            "big pollution"
+          ],
+          "answer": "severe pollution",
+          "explanation": "Severe pollution is the most natural.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "adverb-adjective",
+      "type": "mcq",
+      "skill_tag": "adverb + adjective",
+      "variants": [
+        {
+          "stem": "Which is natural?",
+          "options": [
+            "highly likely",
+            "strongly likely",
+            "heavily likely",
+            "deeply likely"
+          ],
+          "answer": "highly likely",
+          "explanation": "highly likely.",
+          "id": "a"
+        },
+        {
+          "stem": "Which is natural?",
+          "options": [
+            "deeply concerned",
+            "lightly concerned",
+            "heavily concerned",
+            "tall concerned"
+          ],
+          "answer": "deeply concerned",
+          "explanation": "deeply concerned.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is natural?",
+          "options": [
+            "widely available",
+            "loudly available",
+            "sharply available",
+            "long available"
+          ],
+          "answer": "widely available",
+          "explanation": "widely available.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "prepositions",
+      "type": "fill",
+      "skill_tag": "prepositions with words",
+      "variants": [
+        {
+          "stem": "The result depends ____ the weather. (ONE WORD)",
+          "answer": "on",
+          "explanation": "depend on.",
+          "id": "a"
+        },
+        {
+          "stem": "She is responsible ____ the project. (ONE WORD)",
+          "answer": "for",
+          "explanation": "responsible for.",
+          "id": "b"
+        },
+        {
+          "stem": "There has been an increase ____ the number of cars. (ONE WORD)",
+          "answer": "in",
+          "explanation": "an increase in.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "fix-the-collocation",
+      "type": "mcq",
+      "skill_tag": "choose the correct sentence",
+      "variants": [
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "I made a mistake in the exam.",
+            "I did a mistake in the exam.",
+            "I took a mistake in the exam.",
+            "I had a mistake in the exam."
+          ],
+          "answer": "I made a mistake in the exam.",
+          "explanation": "make a mistake.",
+          "id": "a"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "We should take a break.",
+            "We should make a break.",
+            "We should do a break.",
+            "We should put a break."
+          ],
+          "answer": "We should take a break.",
+          "explanation": "take a break.",
+          "id": "b"
+        },
+        {
+          "stem": "Which sentence is correct?",
+          "options": [
+            "A wide range of subjects is available.",
+            "A thick range of subjects is available.",
+            "A high range of subjects is available.",
+            "A strong range of subjects is available."
+          ],
+          "answer": "A wide range of subjects is available.",
+          "explanation": "a wide range of.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-26-32",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 26: \"I saw ____ accident. ____ accident was serious.\"",
+          "options": [
+            "an / The",
+            "a / The",
+            "the / The",
+            "an / An"
+          ],
+          "answer": "an / The",
+          "explanation": "First mention an (vowel sound), then the.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 32: Part 2 lasts:",
+          "options": [
+            "1 to 2 minutes",
+            "10 seconds",
+            "5 minutes",
+            "30 minutes"
+          ],
+          "answer": "1 to 2 minutes",
+          "explanation": "One to two minutes.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 19: \"One of the reasons ____ cost.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have been"
+          ],
+          "answer": "is",
+          "explanation": "One of the + plural noun takes a singular verb.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}

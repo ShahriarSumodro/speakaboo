@@ -1,0 +1,419 @@
+{
+  "id": "day-41-mixed-media-communication",
+  "course_id": "ielts_journey_v1",
+  "chapter_id": "ch06-structure-and-flow",
+  "order": 6,
+  "day": 41,
+  "kind": "mixed",
+  "skill": "vocabulary",
+  "title": "Mixed day: Media and communication, across all four skills",
+  "title_bn": "মিক্সড ডে: মিডিয়া ও যোগাযোগ, চার দক্ষতায়",
+  "estimated_minutes": 45,
+  "review_status": "draft",
+  "source_ref": "Speakaboo original",
+  "focus": [
+    "vocabulary"
+  ],
+  "blocks": [
+    {
+      "id": "why-media-is-a-big-ielts-theme",
+      "kind": "rule",
+      "title": "Why media is a big IELTS theme",
+      "body_md": "Media, technology and communication appear everywhere: Task 2 (*Does social media do more harm than good?*), Task 1 (internet-use charts), Speaking Part 3 (*How has the way people get news changed?*), and Reading passages on news, advertising and privacy. You use social media every day, so the **ideas** are easy: today we prepare the **English**.",
+      "body_bn": "আপনি প্রতিদিন সোশ্যাল মিডিয়া ব্যবহার করেন; আজ ইংরেজি শব্দ শিখবেন।"
+    },
+    {
+      "id": "core-vocabulary-in-chunks",
+      "kind": "rule",
+      "title": "Core vocabulary in chunks",
+      "body_md": "- **mass media, news outlets, social media platforms, an online community, to go viral**\n- **fake news, misinformation, to spread rumours, fact-checking, a reliable source**\n- **to access information, to stay in touch, to share content, digital literacy**\n- **targeted advertising, to influence public opinion, to protect your privacy, data protection**\n- **screen time, to be addicted to, to waste time online, to be glued to your phone**",
+      "body_bn": "মিডিয়া ও যোগাযোগের শব্দগুচ্ছ।"
+    },
+    {
+      "id": "balanced-language-for-essays",
+      "kind": "rule",
+      "title": "Balanced language for essays",
+      "body_md": "Task 2 media questions need **both sides**. Use balanced structures:\n\n- *Social media **enables** people to stay in touch, **but** it can also spread misinformation.*\n- *While online platforms make information widely available, **not all of it is reliable**.*\n- ***On the one hand**, ... **on the other hand**, ...*\n- ***Although** screen time has increased, **many** people use it productively.*\n\nThis uses the complex sentences from Day 40.",
+      "body_bn": "দুই দিক: although, while, on the one hand।"
+    },
+    {
+      "id": "speaking-changes-over-time",
+      "kind": "rule",
+      "title": "Speaking: changes over time",
+      "body_md": "Part 3 often asks **how something has changed**. Use the **present perfect** for change up to now (*has become, has increased*), **used to** for past habits (*people used to read newspapers*), and comparatives (*faster, more convenient*).\n\n*These days, more people get their news online than from newspapers, which has made information faster but less reliable.*",
+      "body_bn": "পরিবর্তন বোঝাতে present perfect ও used to।"
+    },
+    {
+      "id": "common-errors",
+      "kind": "mistake",
+      "title": "Common errors",
+      "body_md": "- *The social media are harmful.* → *Social media is...* (treated as uncountable; plural is also used, but be consistent)\n- *People are addicted of phones.* → *addicted to*\n- *I always use internet.* → *the internet*\n- *Information are shared.* → *Information is shared.*\n- *fake news is spread* is correct; *fake newses* is wrong.",
+      "body_bn": "addicted to; the internet; information is।"
+    }
+  ],
+  "explanations": [
+    {
+      "style": "scenario",
+      "title": "Rafi studies the news",
+      "blocks": [
+        {
+          "id": "listening",
+          "kind": "example",
+          "title": "Listening",
+          "body_md": "Rafi hears the radio schedule: *a documentary about online privacy at half past seven, the weather at a quarter to nine.* He writes **privacy**, **7.30** and **8.45**, using the time tips from earlier days."
+        },
+        {
+          "id": "reading",
+          "kind": "example",
+          "title": "Reading",
+          "body_md": "He reads that 65 per cent check social media daily and sees the claim *newspaper readers are less informed*: not stated, so **NOT GIVEN** (Day 10). The sentence *the correction reached more people* contradicts the text: **FALSE**."
+        },
+        {
+          "id": "speaking-and-writing",
+          "kind": "example",
+          "title": "Speaking and writing",
+          "body_md": "In Part 3 he says: *People used to rely on newspapers, but these days most people get news online, which has made information faster but less reliable.* In his essay: *Although social media enables people to stay in touch, it can also spread misinformation.*",
+          "body_bn": "বলা ও লেখায় একই ভাব।"
+        }
+      ]
+    },
+    {
+      "style": "contrast",
+      "title": "Opinion only vs balanced",
+      "blocks": [
+        {
+          "id": "one-sided",
+          "kind": "mistake",
+          "title": "One-sided",
+          "body_md": "*Social media is very bad. It makes people lazy and spreads lies.* Strong words, no evidence, no other side."
+        },
+        {
+          "id": "balanced",
+          "kind": "rule",
+          "title": "Balanced",
+          "body_md": "*Although social media can spread misinformation, it also gives ordinary people a voice and makes information widely available.* A concession, two clear points and measured language.",
+          "body_bn": "যুক্তি দুই দিক দেখান।"
+        },
+        {
+          "id": "target",
+          "kind": "rule",
+          "title": "Target",
+          "body_md": "Write one **balanced sentence** about technology using although, while or whereas."
+        }
+      ]
+    }
+  ],
+  "class_plan": {
+    "can_do": [
+      "Use ten media and communication chunks accurately",
+      "Handle listening and reading tasks on a media theme",
+      "Write a balanced sentence and talk about change over time"
+    ],
+    "warmup": {
+      "prompt": "Say aloud one thing that was different in your parents' time with the phrase \"used to\". For example: \"People used to ... \".",
+      "options": [],
+      "reveal": "For example: \"People used to write letters.\" Used to describes a habit in the past that no longer happens."
+    },
+    "worked_example": {
+      "title": "Balanced sentence in two registers",
+      "task": "Say a balanced sentence about social media for Speaking and a formal version for Writing.",
+      "model": "Speaking: Social media is great for staying in touch, but there is a lot of fake news too. Writing: Although social media enables people to stay in touch, it also facilitates the spread of misinformation.",
+      "notes": [
+        "Speaking is simpler: *great, but, a lot of*.",
+        "Writing is formal: *although, enables, facilitates*.",
+        "Both show two sides."
+      ]
+    },
+    "guided": [
+      {
+        "prompt": "Fix: \"People are addicted of their phones.\"",
+        "hint": "Preposition after addicted.",
+        "answer": "People are addicted to their phones."
+      },
+      {
+        "prompt": "Complete: \"Fake news can ____ viral.\" (go/become)",
+        "hint": "Natural collocation.",
+        "answer": "go viral"
+      },
+      {
+        "prompt": "Rewrite with \"used to\": \"People wrote letters in the past.\"",
+        "hint": "Past habit.",
+        "answer": "People used to write letters."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "go viral",
+        "back": "To spread very quickly online.",
+        "bn": "ভাইরাল হওয়া"
+      },
+      {
+        "front": "misinformation",
+        "back": "False or wrong information.",
+        "bn": "ভুল তথ্য"
+      },
+      {
+        "front": "reliable source",
+        "back": "A place that gives trustworthy information.",
+        "bn": "নির্ভরযোগ্য উৎস"
+      },
+      {
+        "front": "digital literacy",
+        "back": "The ability to use technology and judge information.",
+        "bn": "ডিজিটাল সাক্ষরতা"
+      },
+      {
+        "front": "targeted advertising",
+        "back": "Ads shown to people based on their interests.",
+        "bn": "লক্ষ্যভিত্তিক বিজ্ঞাপন"
+      }
+    ],
+    "produce": {
+      "mode": "speak",
+      "part": "part3",
+      "prompt": "Talk for about a minute: \"How has the way people get news changed in your country? Is the change good or bad?\" Use \"used to\", the present perfect and at least two media phrases.",
+      "prep_seconds": 0,
+      "target_seconds": 60,
+      "checklist": [
+        "You used \"used to\" for the past",
+        "You used the present perfect for change up to now",
+        "You gave both a positive and a negative point"
+      ],
+      "model_answer": "People used to read newspapers and watch the evening news on television, but these days most people get news from their phones. That has made information much faster, though it has also made fake news more common. I think the change is mostly good, as long as people check reliable sources.",
+      "ai_mark": false
+    },
+    "notebook": {
+      "rule": "Media theme: chunks (go viral, misinformation, reliable source, digital literacy); balanced language (although, while, on the one hand); present perfect and used to for change; addicted to, the internet.",
+      "rule_bn": "মিডিয়া: chunk শিখুন; দুই দিক; পরিবর্তনের জন্য present perfect ও used to।"
+    },
+    "hook": "Tomorrow is Checkpoint 6, the end of Part 3 (Range): a bigger review of Days 29 to 41."
+  },
+  "question_groups": [
+    {
+      "id": "media-vocabulary",
+      "type": "mcq",
+      "skill_tag": "topic vocabulary",
+      "variants": [
+        {
+          "stem": "\"Misinformation\" means:",
+          "options": [
+            "false or wrong information",
+            "a news channel",
+            "a type of app",
+            "a password"
+          ],
+          "answer": "false or wrong information",
+          "explanation": "Mis- means wrong.",
+          "id": "a"
+        },
+        {
+          "stem": "\"To go viral\" means:",
+          "options": [
+            "to spread very quickly online",
+            "to become ill",
+            "to be deleted",
+            "to be famous in one town"
+          ],
+          "answer": "to spread very quickly online",
+          "explanation": "Viral content spreads fast.",
+          "id": "b"
+        },
+        {
+          "stem": "A \"reliable source\" is one that is:",
+          "options": [
+            "trustworthy",
+            "very long",
+            "new",
+            "free"
+          ],
+          "answer": "trustworthy",
+          "explanation": "Reliable = can be trusted.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "listen-radio",
+      "type": "fill",
+      "skill_tag": "listening: the schedule",
+      "variants": [
+        {
+          "stem": "Listen. The documentary is about online ____ (ONE WORD)",
+          "answer": "privacy",
+          "explanation": "Online privacy.",
+          "audio_script": "Good evening. Here is tonight's radio schedule. The news is at seven, followed at half past seven by a documentary about online privacy. After that, at a quarter to nine, there is the weather forecast, and the evening ends with a music programme at nine.",
+          "id": "a"
+        },
+        {
+          "stem": "Listen. The documentary starts at ____ (a time)",
+          "answer": "7.30",
+          "accepted": [
+            "7:30",
+            "half past seven",
+            "730",
+            "19.30"
+          ],
+          "explanation": "Half past seven.",
+          "audio_script": "Good evening. Here is tonight's radio schedule. The news is at seven, followed at half past seven by a documentary about online privacy. After that, at a quarter to nine, there is the weather forecast, and the evening ends with a music programme at nine.",
+          "id": "b"
+        },
+        {
+          "stem": "Listen. The weather forecast is at ____ (a time)",
+          "answer": "8.45",
+          "accepted": [
+            "8:45",
+            "a quarter to nine",
+            "quarter to nine",
+            "845"
+          ],
+          "explanation": "A quarter to nine = 8.45.",
+          "audio_script": "Good evening. Here is tonight's radio schedule. The news is at seven, followed at half past seven by a documentary about online privacy. After that, at a quarter to nine, there is the weather forecast, and the evening ends with a music programme at nine.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "read-news-social-media",
+      "type": "tfng",
+      "skill_tag": "reading: true / false / not given",
+      "variants": [
+        {
+          "stem": "65 per cent of the young adults surveyed checked social media for news every day.",
+          "answer": "TRUE",
+          "explanation": "The survey found 65 per cent checked daily.",
+          "passage": "News in the Social Media Age\n\nMany young adults now get their news from social media rather than from newspapers or television. A survey of 2,000 people aged 18 to 30 found that 65 per cent checked social media for news every day, compared with 20 per cent who read a newspaper. Researchers warn, however, that stories spread faster than corrections. In one test, a false report reached ten thousand users within an hour, while the correction reached fewer than two thousand. Some platforms now add warning labels to disputed stories, but critics say that the labels appear too late to make a difference.",
+          "id": "a"
+        },
+        {
+          "stem": "People who read newspapers are better informed than social media users.",
+          "answer": "NOT GIVEN",
+          "explanation": "The text does not compare how well informed they are.",
+          "passage": "News in the Social Media Age\n\nMany young adults now get their news from social media rather than from newspapers or television. A survey of 2,000 people aged 18 to 30 found that 65 per cent checked social media for news every day, compared with 20 per cent who read a newspaper. Researchers warn, however, that stories spread faster than corrections. In one test, a false report reached ten thousand users within an hour, while the correction reached fewer than two thousand. Some platforms now add warning labels to disputed stories, but critics say that the labels appear too late to make a difference.",
+          "id": "b"
+        },
+        {
+          "stem": "The correction reached more users than the false report.",
+          "answer": "FALSE",
+          "explanation": "The false report reached 10,000; the correction under 2,000.",
+          "passage": "News in the Social Media Age\n\nMany young adults now get their news from social media rather than from newspapers or television. A survey of 2,000 people aged 18 to 30 found that 65 per cent checked social media for news every day, compared with 20 per cent who read a newspaper. Researchers warn, however, that stories spread faster than corrections. In one test, a false report reached ten thousand users within an hour, while the correction reached fewer than two thousand. Some platforms now add warning labels to disputed stories, but critics say that the labels appear too late to make a difference.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "write-balanced",
+      "type": "fill",
+      "skill_tag": "writing: balanced sentences",
+      "variants": [
+        {
+          "stem": "____ social media can spread misinformation, it also gives people a voice. (ONE WORD)",
+          "answer": "Although",
+          "accepted": [
+            "While",
+            "Whereas"
+          ],
+          "explanation": "Although introduces the concession.",
+          "id": "a"
+        },
+        {
+          "stem": "Many people are addicted ____ their phones. (ONE WORD)",
+          "answer": "to",
+          "explanation": "addicted to.",
+          "id": "b"
+        },
+        {
+          "stem": "Fake news can go ____ within hours. (ONE WORD)",
+          "answer": "viral",
+          "explanation": "go viral.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "speak-change-answers",
+      "type": "mcq",
+      "skill_tag": "speaking: describing change",
+      "variants": [
+        {
+          "stem": "Which is the best sentence about change?",
+          "options": [
+            "People used to read newspapers, but these days most get news online.",
+            "People read newspaper before.",
+            "News is changed.",
+            "Newspaper is dead no."
+          ],
+          "answer": "People used to read newspapers, but these days most get news online.",
+          "explanation": "Used to for the past, \"these days\" for now.",
+          "id": "a"
+        },
+        {
+          "stem": "Which tense shows change up to now?",
+          "options": [
+            "present perfect: has become",
+            "past perfect only",
+            "future simple",
+            "present simple only"
+          ],
+          "answer": "present perfect: has become",
+          "explanation": "Present perfect connects past to present.",
+          "id": "b"
+        },
+        {
+          "stem": "Which is a balanced answer?",
+          "options": [
+            "It has made news faster, but it has also made fake news more common.",
+            "It is all good.",
+            "It is all bad.",
+            "I do not know."
+          ],
+          "answer": "It has made news faster, but it has also made fake news more common.",
+          "explanation": "Two sides.",
+          "id": "c"
+        }
+      ]
+    },
+    {
+      "id": "recall-days-34-40",
+      "type": "mcq",
+      "skill_tag": "review: earlier days",
+      "variants": [
+        {
+          "stem": "Day 40: \"Although it is expensive, ____ people buy it.\"",
+          "options": [
+            "many",
+            "but many",
+            "however many",
+            "so many"
+          ],
+          "answer": "many",
+          "explanation": "No but after although.",
+          "id": "a"
+        },
+        {
+          "stem": "Day 33: \"do ____ research\" uses:",
+          "options": [
+            "do",
+            "make",
+            "take",
+            "have"
+          ],
+          "answer": "do",
+          "explanation": "do research.",
+          "id": "b"
+        },
+        {
+          "stem": "Day 36: a signpost for a conclusion is:",
+          "options": [
+            "to sum up",
+            "for instance",
+            "however",
+            "firstly"
+          ],
+          "answer": "to sum up",
+          "explanation": "To sum up.",
+          "id": "c"
+        }
+      ]
+    }
+  ]
+}
