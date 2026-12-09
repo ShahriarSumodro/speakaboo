@@ -122,6 +122,14 @@ describe('Vad (hands-free turn taking)', () => {
     const e = run(new Vad(), [...quiet, ...talk(10), ...hush(7), ...talk(10), ...hush(20)]);
     expect(e.filter((x) => x.startsWith('speech_end'))).toHaveLength(1);
   });
+  it('hears you even if you start talking the instant listening begins', () => {
+    const e = run(new Vad(), [...talk(15), ...hush(20)]);
+    expect(e.map((x) => x.split('@')[0])).toEqual(['speech_start', 'speech_end']);
+  });
+  it('ends your turn in a moderately noisy room by comparing with your own voice', () => {
+    const e = run(new Vad(), [...Array(8).fill(-45), ...Array(15).fill(-14), ...Array(20).fill(-36)]);
+    expect(e.map((x) => x.split('@')[0])).toEqual(['speech_start', 'speech_end']);
+  });
   it('adapts to a noisy room instead of hearing speech all the time', () => {
     const e = run(new Vad(), Array(60).fill(-38)); // steady fan noise
     expect(e).toEqual([]);

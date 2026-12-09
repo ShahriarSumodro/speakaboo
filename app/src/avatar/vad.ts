@@ -12,54 +12,65 @@ export interface VadOptions {
   maxSpeechMs: number; // safety: cut very long turns
   marginDb: number; // how far above the room noise counts as speech
   minThresholdDb: number;
+  ceilingDb: number; // the threshold never goes above this
 }
 
-export const VAD_DEFAULTS: VadOptions = { startFrames: 3, endSilenceMs: 1150, minSpeechMs: 400, maxSpeechMs: 45_000, marginDb: 11, minThresholdDb: -50 };
+export const VAD_DEFAULTS: VadOptions = { startFrames: 3, endSilenceMs: 1150, minSpeechMs: 400, maxSpeechMs: 30_000, marginDb: 11, minThresholdDb: -50, ceilingDb: -32 };
 
 export class Vad {
-  private floor = -60;
-  private seeded = 0;
+  private recent: number[] = []; // the quietest recent readings = the room's noise (never updated while you speak)
   private loud = 0;
   private speaking = false;
   private speechStart = 0;
   private lastLoud = 0;
+  private peak = -160;
 
   constructor(private o: VadOptions = VAD_DEFAULTS) {}
 
   reset() {
-    this.seeded = 0;
+    this.recent = [];
     this.loud = 0;
     this.speaking = false;
+    this.peak = -160;
   }
 
   get isSpeaking() {
     return this.speaking;
   }
 
+  get floor() {
+    return this.recent.length ? Math.min(...this.recent) : -60;
+  }
+
+  /** Louder than the room by a margin, but never above `ceilingDb`, so starting to talk straight away is still heard. */
   get threshold() {
-    return Math.max(this.floor + this.o.marginDb, this.o.minThresholdDb);
+    return Math.min(Math.max(this.floor + this.o.marginDb, this.o.minThresholdDb), this.o.ceilingDb);
   }
 
   push(levelDb: number, nowMs: number): VadEvent {
     if (!Number.isFinite(levelDb)) return null;
-    if (this.seeded < 4) { // learn the room's noise during the first fraction of a second
-      this.floor = this.seeded === 0 ? levelDb : Math.min(this.floor, levelDb) * 0.5 + this.floor * 0.5;
-      this.seeded += 1;
+    if (this.recent.length < 4) { // listen to the room for the first fraction of a second
+      this.recent.push(levelDb);
       return null;
     }
     const isLoud = levelDb > this.threshold;
     if (!this.speaking) {
-      if (!isLoud && levelDb < this.floor + 6) this.floor += (levelDb - this.floor) * 0.05; // drift with the room
+      this.recent.push(levelDb);
+      if (this.recent.length > 40) this.recent.shift(); // about 3 seconds of memory
       this.loud = isLoud ? this.loud + 1 : 0;
       if (this.loud >= this.o.startFrames) {
         this.speaking = true;
         this.speechStart = nowMs;
         this.lastLoud = nowMs;
+        this.peak = levelDb;
         return 'speech_start';
       }
       return null;
     }
-    if (levelDb > this.threshold - 3) this.lastLoud = nowMs; // a little hysteresis so a soft word does not end the turn
+    this.peak = Math.max(this.peak, levelDb);
+    // Quiet = well below your own voice, and below the room-noise threshold (a little hysteresis).
+    const quietBelow = Math.max(this.threshold - 3, this.peak - 20);
+    if (levelDb > quietBelow) this.lastLoud = nowMs;
     const spoke = nowMs - this.speechStart;
     if (nowMs - this.lastLoud >= this.o.endSilenceMs || spoke >= this.o.maxSpeechMs) {
       this.speaking = false;

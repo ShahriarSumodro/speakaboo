@@ -16,19 +16,19 @@ const R = (x: number, y: number, w: number, h: number, fill: string, key?: strin
 
 function Scene() {
   const out: React.ReactNode[] = [];
-  out.push(R(0, 0, W, GROUND, '#7EC8F2', 'sky'), R(0, 120, W, 90, '#98D4F5', 'sky2'), R(0, 160, W, 50, '#B4DFF7', 'sky3'));
+  out.push(R(-1200, 0, W + 2400, GROUND, '#7EC8F2', 'sky'), R(-1200, 120, W + 2400, 90, '#98D4F5', 'sky2'), R(-1200, 160, W + 2400, 50, '#B4DFF7', 'sky3'));
   // sun
   out.push(R(118, 22, 22, 22, '#FFE066', 'sun'), R(122, 18, 14, 4, '#FFE066', 's1'), R(122, 46, 14, 4, '#FFE066', 's2'), R(114, 26, 4, 14, '#FFE066', 's3'), R(142, 26, 4, 14, '#FFE066', 's4'));
   // blocky clouds
   const cloud = (x: number, y: number, k: string) => [R(x + 6, y, 18, 6, WH, k + 'a'), R(x, y + 6, 32, 8, WH, k + 'b'), R(x + 8, y + 14, 16, 4, '#E8F4FB', k + 'c')];
   out.push(...cloud(14, 40, 'c1'), ...cloud(80, 70, 'c2'), ...cloud(-6, 100, 'c3'));
   // far hills, stepped
-  [[0, 170, 40, 38], [40, 180, 30, 28], [70, 164, 36, 44], [106, 176, 54, 32]].forEach(([x, y, w, h], i) => out.push(R(x, y, w, h, i % 2 ? '#6DB35A' : '#5FA64E', 'h' + i)));
+  [[-1200, 176, 1240, 32], [0, 170, 40, 38], [40, 180, 30, 28], [70, 164, 36, 44], [106, 176, 54, 32], [160, 176, 1200, 32]].forEach(([x, y, w, h], i) => out.push(R(x, y, w, h, i % 2 ? '#6DB35A' : '#5FA64E', 'h' + i)));
   // trees
   const tree = (x: number, k: string) => [R(x + 8, 162, 8, 46, '#6B4423', k + 't'), R(x, 136, 24, 26, '#2F8F3A', k + 'l1'), R(x + 4, 126, 16, 12, '#3AA546', k + 'l2'), R(x + 8, 150, 4, 4, '#2A7D33', k + 'l3'), R(x + 14, 142, 4, 4, '#2A7D33', k + 'l4')];
   out.push(...tree(4, 'tr1'), ...tree(134, 'tr2'));
   // ground: grass strip then dirt with pixel noise
-  out.push(R(0, GROUND, W, 8, '#5DB84A', 'g1'), R(0, GROUND + 8, W, 4, '#4DA03C', 'g2'), R(0, GROUND + 12, W, H - GROUND - 12, '#8A5A34', 'dirt'));
+  out.push(R(-1200, GROUND, W + 2400, 8, '#5DB84A', 'g1'), R(-1200, GROUND + 8, W + 2400, 4, '#4DA03C', 'g2'), R(-1200, GROUND + 12, W + 2400, H - GROUND - 12, '#8A5A34', 'dirt'));
   for (let i = 0; i < 70; i++) {
     const x = (i * 37) % 152, y = GROUND + 14 + ((i * 53) % 70);
     out.push(R(x, y, 8, 8, i % 3 === 0 ? '#7A4B28' : i % 3 === 1 ? '#9A6A40' : '#6E4424', 'd' + i));
@@ -84,6 +84,7 @@ function Critter({ p, t }: { p: PixelPose; t: number }) {
 export function Stage2D({ director }: { director: Director }) {
   const [state, setState] = useState<{ p: PixelPose; t: number; present: boolean }>(() => ({ p: pixelPose(director.frame(Date.now()), 0, false), t: 0, present: false }));
   const blink = useRef({ next: 1.5, until: 0 });
+  const [box, setBox] = useState({ w: 0, h: 0 });
   useEffect(() => {
     let raf = 0;
     let last = 0;
@@ -102,9 +103,13 @@ export function Stage2D({ director }: { director: Director }) {
     return () => cancelAnimationFrame(raf);
   }, [director]);
 
+  // On a wide window show more of the world to the sides instead of zooming into the middle of it.
+  const aspect = box.h > 0 ? box.w / box.h : W / H;
+  const vw = Math.max(W, H * aspect);
+  const viewBox = `${W / 2 - vw / 2} 0 ${vw} ${H}`;
   return (
-    <View style={{ flex: 1, backgroundColor: '#7EC8F2' }}>
-      <Svg width="100%" height="100%" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMax slice">
+    <View style={{ flex: 1, backgroundColor: '#7EC8F2' }} onLayout={(e) => setBox({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}>
+      <Svg width="100%" height="100%" viewBox={viewBox} preserveAspectRatio="xMidYMax slice">
         <Scene />
         {state.present ? <Critter p={state.p} t={state.t} /> : null}
       </Svg>
