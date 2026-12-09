@@ -225,6 +225,10 @@ class BaseRepository(ABC):
     async def get_checkpoint(self, user_id: str, session_key: str) -> Optional[Dict[str, Any]]: ...
     @abstractmethod
     async def delete_checkpoint(self, user_id: str, session_key: str) -> bool: ...
+    @abstractmethod
+    async def get_learner_notes(self, user_id: str) -> Optional[Dict[str, Any]]: ...
+    @abstractmethod
+    async def save_learner_notes(self, user_id: str, notes: list, follow_up: str, mood: str) -> None: ...
 
 
 class SqliteRepository(BaseRepository):
@@ -392,6 +396,15 @@ class SqliteRepository(BaseRepository):
                 updated_at REAL,
                 PRIMARY KEY (user_id, character_id),
                 FOREIGN KEY (user_id) REFERENCES users(id)
+            );
+
+            -- What the characters remember about the learner's life (shared by every character)
+            CREATE TABLE IF NOT EXISTS learner_notes (
+                user_id TEXT PRIMARY KEY,
+                notes TEXT DEFAULT '[]',
+                follow_up TEXT DEFAULT '',
+                mood TEXT DEFAULT '',
+                updated_at REAL
             );
 
             -- Phase 6: Referrals & Viral Growth Loop
@@ -1119,6 +1132,24 @@ class SqliteRepository(BaseRepository):
         )
         self._conn.commit()
 
+    async def get_learner_notes(self, user_id: str) -> Optional[Dict[str, Any]]:
+        row = self._conn.execute("SELECT * FROM learner_notes WHERE user_id = ?", (user_id,)).fetchone()
+        if not row:
+            return None
+        try:
+            notes = json.loads(row["notes"] or "[]")
+        except ValueError:
+            notes = []
+        return {"notes": notes, "follow_up": row["follow_up"] or "", "mood": row["mood"] or "", "updated_at": row["updated_at"]}
+
+    async def save_learner_notes(self, user_id: str, notes: list, follow_up: str, mood: str) -> None:
+        self._conn.execute(
+            """INSERT INTO learner_notes (user_id, notes, follow_up, mood, updated_at) VALUES (?, ?, ?, ?, ?)
+               ON CONFLICT(user_id) DO UPDATE SET notes = excluded.notes, follow_up = excluded.follow_up, mood = excluded.mood, updated_at = excluded.updated_at""",
+            (user_id, json.dumps(notes[:30], ensure_ascii=False), follow_up[:300], mood[:20], time.time()),
+        )
+        self._conn.commit()
+
     async def get_character_memory(self, user_id: str, character_id: str) -> Optional[dict]:
         """Retrieve stored companion memory for personalized greetings."""
         row = self._conn.execute(
@@ -1504,6 +1535,7 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM user_profiles WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM character_trials WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM character_memories WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM learner_notes WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM referrals WHERE referrer_user_id = ? OR referee_user_id = ?", (user_id, user_id))
         cursor.execute("DELETE FROM product_events WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM payments WHERE user_id = ?", (user_id,))

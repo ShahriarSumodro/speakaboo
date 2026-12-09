@@ -71,6 +71,7 @@ export class Director {
   readonly clock = new ClockSync();
   private perf: Performance | null = null;
   private localStart = 0; // when the performance began on this device (ms)
+  private queue: { perf: Performance; start: number }[] = []; // later pieces of the same reply, waiting their turn
   private live: AvatarState = 'idle';
   private shownAt: number | null = null; // when the character walked in
   private forcedPresent = false;
@@ -87,13 +88,27 @@ export class Director {
   play(perf: Performance, localStartMs?: number) {
     this.perf = perf;
     this.localStart = localStartMs ?? this.clock.toLocal(perf.start_at_ms);
+    this.queue = [];
     this.live = 'idle';
+  }
+
+  /** One piece of a streamed reply: plays when its start time comes, right after the previous piece. */
+  queueSegment(perf: Performance, localStartMs?: number) {
+    const start = localStartMs ?? this.clock.toLocal(perf.start_at_ms);
+    this.live = 'idle';
+    if (!this.perf) {
+      this.perf = perf;
+      this.localStart = start;
+      return;
+    }
+    this.queue.push({ perf, start });
+    this.queue.sort((a, b) => a.start - b.start);
   }
 
   /** The learner is talking or the character is thinking (not part of a performance). */
   setLive(state: AvatarState) {
     this.live = state;
-    if (state !== 'idle' && this.perf) this.perf = null; // a new turn starts: drop the finished line
+    if (state !== 'idle' && this.perf) { this.perf = null; this.queue = []; } // a new turn starts: drop the finished line
   }
 
   /** With no welcome performance (offline), still show the character. */
@@ -106,6 +121,11 @@ export class Director {
   }
 
   frame(nowMs: number): RigFrame {
+    while (this.queue.length && nowMs >= this.queue[0].start) { // the next piece of the reply has begun
+      const next = this.queue.shift()!;
+      this.perf = next.perf;
+      this.localStart = next.start;
+    }
     const perf = this.perf;
     const t = perf ? nowMs - this.localStart : -1;
     const started = !!perf && t >= 0;

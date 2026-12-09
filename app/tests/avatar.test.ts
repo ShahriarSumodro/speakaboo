@@ -155,3 +155,21 @@ describe('pixelPose (2D block creature)', () => {
     expect(pixelPose(frame({ walkIn: 1 }), 1, false).x).toBe(0);
   });
 });
+
+describe('Director with a streamed reply', () => {
+  it('plays queued pieces one after another at their own start times', () => {
+    const d = new Director();
+    d.clock.offsetMs = 0;
+    const seg = (id: string, start: number) => ({ ...perfFor(id), start_at_ms: start });
+    d.queueSegment(seg('a', 1000));
+    d.queueSegment(seg('b', 3000));
+    expect(d.frame(1500).speaking).toBe(true);
+    expect(d.current?.id).toBe('a');
+    d.frame(3100);
+    expect(d.current?.id).toBe('b');
+  });
+});
+
+function perfFor(id: string) {
+  return { id, conversation_id: 'c', character_id: 'dr_theo', kind: 'reply', text: 'Hi there friend.', start_at_ms: 0, audio_offset_ms: 0, duration_ms: 1500, events: [{ t: 0, state: 'speaking' }, { t: 1500, state: 'idle' }], gestures: [], mouth: { fps: 25, offset_ms: 0, values: [50, 50] } };
+}

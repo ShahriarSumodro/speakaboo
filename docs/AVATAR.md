@@ -65,3 +65,14 @@ voice-activity detector as conversation mode). Each burst under 7 s is sent to `
 within the first few words, so a sentence merely mentioning Theo does not wake him). If a character is called, they answer with one of their `wake_replies` and the conversation
 starts hands-free; if it is the other character, the screen switches to them first. After 60 s of nobody talking, the conversation ends and wake listening resumes.
 Adding a character: add `wake_words` and `wake_replies` to its JSON; no code. Privacy: audio leaves the device only while the switch is on; the transcript is not stored; 40 checks per minute per user.
+
+## Live turns (low latency), memory and care (2026-12-09)
+- **Live turns** (`POST /api/avatar/turn`, `backend/engine/talk/live.py`): the AI reply is streamed; the first complete sentence goes to the voice at once and is
+  published as its own timed `performance` segment while the rest is generated. Then `turn_done` (with `ends_at_ms`) or `turn_error`. The app uses this whenever the
+  shared WebSocket is connected and falls back to `POST /api/conversation/turn`. Measured in Chrome on Groq's free tier: about 3 s from the end of speech to the character
+  talking (was about 6 s when healthy). True sub-second needs a self-hosted streaming stack (speech-to-text, LLM and voice on one GPU server).
+- **Memory** (`backend/engine/talk/memory.py`, table `learner_notes`): every 3 turns (and whenever the learner seems low) a small AI pass updates up to 25 short notes about
+  the learner's life and one follow-up. Shared by every character, injected into the prompt, and used for a personal greeting when the app opens. Deleted with the account.
+- **Care** (`backend/engine/talk/care.py`): sad or stressed learners get listening, not teaching (no corrections that turn). Possible crisis (self-harm words or the AI's mood
+  tag): the character answers warmly and the app always adds the Kaan Pete Roi helpline (09612-119911) and 999. Speakaboo is a friend to talk to, not therapy;
+  re-confirm helpline details before launch.

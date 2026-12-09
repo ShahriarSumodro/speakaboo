@@ -96,6 +96,16 @@ class LlmProvider(ABC):
         """Generate a chat completion."""
         ...
 
+    async def chat_stream(
+        self,
+        messages: list[Message],
+        max_tokens: int = 256,
+        temperature: float = 0.7,
+    ):
+        """Yield the reply text in pieces as it is generated. Providers that cannot stream yield it once."""
+        result = await self.chat(messages=messages, max_tokens=max_tokens, temperature=temperature)
+        yield result.content
+
     @property
     @abstractmethod
     def name(self) -> str:

@@ -101,6 +101,11 @@ class ResilientBrain(LlmProvider):
                     await asyncio.sleep(delay)
         raise RateLimitError("Our AI is busy right now. Please try again shortly.", provider=self.name)
 
+    async def chat_stream(self, messages: list[Message], max_tokens: int = 256, temperature: float = 0.7):
+        async with self._sem:
+            async for piece in self._inner.chat_stream(messages=messages, max_tokens=max_tokens, temperature=temperature):
+                yield piece
+
     @property
     def name(self) -> str:
         return self._inner.name

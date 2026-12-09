@@ -80,6 +80,49 @@ export function useAvatar(characterId = 'dr_theo') {
     [director],
   );
 
+  // ---- streamed replies: each piece is scheduled at its own start time and plays right after the previous one ----
+  const segTimers = useRef<ReturnType<typeof setTimeout>[]>([]);
+  const segClips = useRef<PreparedClip[]>([]);
+  const pendingTurn = useRef<{ id: string; timeout: ReturnType<typeof setTimeout> } | null>(null);
+
+  const cancelSegments = () => {
+    segTimers.current.forEach(clearTimeout);
+    segTimers.current = [];
+    segClips.current.forEach((c) => c.cancel());
+    segClips.current = [];
+  };
+
+  const performSegment = useCallback(async (perf: Performance & { segment?: number }, audio?: string[]) => {
+    if (!director.isNew(perf.id)) return;
+    setThinking(false);
+    setSpeaking(true);
+    busy.current = true;
+    setCaption((c) => (perf.segment ? `${c} ${perf.text}` : perf.text));
+    last.current = { perf, audio: audio ?? [] };
+    const voiceAt = director.clock.toLocal(perf.start_at_ms + perf.audio_offset_ms);
+    if (!audio?.length) { director.queueSegment(perf); return; }
+    try {
+      const prepared = await prepareWav(b64ToBytes(audio[0]));
+      if (!alive.current) { prepared.cancel(); return; }
+      segClips.current.push(prepared);
+      const wait = Math.max(0, voiceAt - Date.now());
+      director.queueSegment(perf, Date.now() + wait - perf.audio_offset_ms);
+      segTimers.current.push(setTimeout(() => {
+        prepared.start().catch((e) => { console.warn('voice blocked', e); setNeedsTap(true); });
+      }, wait));
+    } catch (e) {
+      console.warn('could not prepare a reply piece', e);
+      director.queueSegment(perf);
+    }
+  }, [director]);
+
+  /** The whole reply has been sent: listen again once its last piece has finished playing. */
+  const finishTurn = useCallback((endsAtServerMs: number) => {
+    if (pendingTurn.current) { clearTimeout(pendingTurn.current.timeout); pendingTurn.current = null; }
+    const wait = Math.max(0, director.clock.toLocal(endsAtServerMs) - Date.now());
+    segTimers.current.push(setTimeout(() => { segClips.current = []; afterSpeakRef.current?.(); }, wait + 250));
+  }, [director]);
+
   // Open the app -> the character greets you (or picks up your last conversation).
   useEffect(() => {
     alive.current = true;
@@ -142,7 +185,17 @@ export function useAvatar(characterId = 'dr_theo') {
       let m: any;
       try { m = JSON.parse(String(ev.data)); } catch { return; }
       if (m.type === 'pong') director.clock.sample(sent, m.server_time_ms, Date.now());
+      else if (m.type === 'performance' && m.turn_id) void performSegment(m, m.audio);
       else if (m.type === 'performance') perform(m as Performance, m.audio);
+      else if (m.type === 'transcript') setHeard(m.text || '');
+      else if (m.type === 'turn_done') finishTurn(m.ends_at_ms ?? 0);
+      else if (m.type === 'turn_error') {
+        if (pendingTurn.current) { clearTimeout(pendingTurn.current.timeout); pendingTurn.current = null; }
+        setThinking(false);
+        director.setLive('idle');
+        setError(new Error(m.message || 'Something went wrong.'));
+        afterSpeakRef.current?.(1200);
+      }
       else if (m.type === 'state' && ['listening', 'thinking', 'idle'].includes(m.state)) {
         director.setLive(m.state);
         setThinking(m.state === 'thinking');
@@ -236,6 +289,19 @@ export function useAvatar(characterId = 'dr_theo') {
       sfx.recStop();
       director.setLive('thinking');
       setThinking(true);
+      if (socket.current?.readyState === 1) {
+        // Fast path: the reply streams back over the shared connection, piece by piece.
+        await api.avatarTurn(conversation.current!, uri);
+        const timeout = setTimeout(() => {
+          pendingTurn.current = null;
+          setThinking(false);
+          director.setLive('idle');
+          setError(new Error('That took too long. Please say it again.'));
+          afterSpeakRef.current?.(500);
+        }, 45000);
+        pendingTurn.current = { id: 'live', timeout };
+        return;
+      }
       const res = await Promise.race([
         api.turn(conversation.current!, uri),
         new Promise<never>((_, reject) => setTimeout(() => reject(new Error('That took too long. Please say it again.')), 45000)),
@@ -284,6 +350,8 @@ export function useAvatar(characterId = 'dr_theo') {
   }, [listen]);
 
   function endConversation() {
+    cancelSegments();
+    if (pendingTurn.current) { clearTimeout(pendingTurn.current.timeout); pendingTurn.current = null; }
     on.current = false;
     busy.current = false;
     setSpeaking(false);
@@ -347,6 +415,7 @@ export function useAvatar(characterId = 'dr_theo') {
     if (!on.current) return;
     if (timer.current) clearTimeout(timer.current);
     clip.current?.cancel();
+    cancelSegments();
     stopAudio();
     director.setLive('listening');
     busy.current = false;

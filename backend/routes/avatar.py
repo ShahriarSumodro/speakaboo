@@ -11,6 +11,7 @@ A phone, the website and a physical pixel display all subscribe to the same conv
 together. The screen with `audio=1` is the one that plays the voice.
 """
 
+import asyncio
 import base64
 import logging
 import random
@@ -21,12 +22,16 @@ from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Upload
 from pydantic import BaseModel
 
 from backend.engine.account.auth_token import get_current_user_id, verify_device_token
-from backend.engine.talk.avatar import hub, merge_wavs, now_ms, publish_performance
+from backend.engine.talk.avatar import hub, merge_wavs, now_ms, publish, publish_performance, publish_state
+from backend.engine.talk.conversation import TurnResult
+from backend.engine.talk.live import live_turn
+from backend.engine.talk.memory import personal_greeting, update_notes
+from backend.repositories import get_repository
 from backend.engine.talk.characters import list_characters, load_character
 from backend.engine.talk.wake import find_wake
 from backend.providers.base import ProviderError
 from backend.providers.registry import get_ai_switchboard
-from backend.routes.conversation import StartConversationRequest, get_engine, start_conversation
+from backend.routes.conversation import StartConversationRequest, _check_entitlements_and_caps, _record_turn_metrics, get_engine, start_conversation
 
 logger = logging.getLogger("speakaboo.routes.avatar")
 router = APIRouter(prefix="/api/avatar", tags=["avatar"])
@@ -73,6 +78,14 @@ async def welcome(req: WelcomeRequest, current_user_id: str = Depends(get_curren
         conversation_id, greeting, resumed = started.conversation_id, started.greeting, False
     if req.wake and character.wake_replies:
         greeting = random.choice(character.wake_replies)
+    else:
+        remembered = await (await get_repository()).get_learner_notes(current_user_id)
+        if remembered and (remembered["notes"] or remembered["follow_up"]):
+            try:  # a friend remembers: "Hi Rafi! How did the physics exam go?"
+                personal = await asyncio.wait_for(personal_greeting(engine._llm, character, remembered["notes"], remembered["follow_up"]), timeout=5)
+                greeting = personal or greeting
+            except asyncio.TimeoutError:
+                logger.info("personal greeting took too long; using the standard one")
     tts_error: Optional[str] = None
     chunks: list[bytes] = []
     try:
@@ -90,6 +103,68 @@ async def welcome(req: WelcomeRequest, current_user_id: str = Depends(get_curren
         "tts_error": tts_error,
         "server_time_ms": now_ms(),
     }
+
+
+_live_tasks: set = set()
+MEMORY_EVERY_TURNS = 3
+
+
+async def _run_live(conversation_id: str, user_id: str, character, audio: bytes, audio_format: str) -> None:
+    engine = get_engine()
+    state = engine.get_conversation(conversation_id)
+    repo = await get_repository()
+    remembered = await repo.get_learner_notes(user_id) or {"notes": [], "follow_up": "", "mood": ""}
+
+    async def emit(message: dict, audio_chunks):
+        await publish(conversation_id, message, audio_chunks)
+
+    try:
+        out = await live_turn(engine, state, character, audio, audio_format, emit, remembered["notes"], remembered["follow_up"])
+    except Exception as e:  # noqa: BLE001 - tell every screen, never leave the character frozen
+        logger.exception("live turn crashed: %s", e)
+        await publish(conversation_id, {"type": "turn_error", "message": "Something went wrong. Please say that again."})
+        return
+    if out.get("error") or out.get("empty"):
+        return
+    if out.get("response") is not None:
+        await _record_turn_metrics(state, TurnResult(
+            conversation_id=conversation_id, turn_id=out["turn_id"], user_transcript=out["user_text"], response=out["response"],
+            audio_chunks=out.get("audio", []), level=out.get("level", "intermediate"), stt_seconds=out.get("stt_seconds", 0.0),
+            latency_ms=out.get("latency_ms", 0.0), cost_usd=out.get("cost_usd", 0.0),
+        ))
+    mood = out.get("mood", "ok")
+    if state.turn_count % MEMORY_EVERY_TURNS == 0 or mood != "ok":
+        recent = [("Learner" if m.role == "user" else character.name, m.content) for m in state.history[-12:]]
+        updated = await update_notes(engine._llm, remembered["notes"], recent)
+        if updated:
+            await repo.save_learner_notes(user_id, updated["notes"], updated["follow_up"], mood)
+            if updated["name"]:
+                await repo.save_character_memory(user_id, character.id, learner_name=updated["name"])
+
+
+@router.post("/turn", status_code=202)
+async def live_turn_route(
+    conversation_id: str = Form(...),
+    audio: UploadFile = File(...),
+    audio_format: str = Form("wav"),
+    current_user_id: str = Depends(get_current_user_id),
+) -> dict[str, Any]:
+    """Low-latency turn. Returns at once; the reply arrives over `WS /api/avatar/stream` as timed speech segments
+    (`performance` messages), then `turn_done` (or `turn_error`). Every screen watching the conversation gets them."""
+    engine = get_engine()
+    state = engine.get_conversation(conversation_id)
+    if state is None or state.user_id != current_user_id:
+        raise HTTPException(status_code=404, detail="Conversation not found. Reopen the Talk screen.")
+    character = load_character(state.character_id)
+    await _check_entitlements_and_caps(state, character)
+    data = await audio.read()
+    if len(data) < 1000:
+        raise HTTPException(status_code=400, detail="I did not hear anything. Try again.")
+    await publish_state(conversation_id, "thinking")
+    task = asyncio.create_task(_run_live(conversation_id, current_user_id, character, data, audio_format))
+    _live_tasks.add(task)
+    task.add_done_callback(_live_tasks.discard)
+    return {"accepted": True}
 
 
 _wake_calls: dict[str, list[float]] = {}
