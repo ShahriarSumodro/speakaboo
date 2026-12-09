@@ -90,3 +90,12 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by the 
 - Quota errors are `429 {"detail": {"code": "quota_exceeded", "feature", "limit", "paid", "message"}}`
 - `POST /api/group/start`, `POST /api/group/turn` (feature flag `MULTI_CHARACTER_GROUP_CHAT`)
 - `WS /api/device/stream?token=&conversation_id=` — push-to-talk audio protocol documented in `backend/routes/device.py`
+
+
+## Avatar (the animated character) — see [AVATAR.md](AVATAR.md)
+
+| Method | Path | Purpose |
+|---|---|---|
+| GET | `/api/avatar/time` | Server clock in ms, for syncing screens |
+| POST | `/api/avatar/welcome` | Open the app: start or resume the conversation; returns the greeting performance (timeline + audio) |
+| WS | `/api/avatar/stream?token&conversation_id[&audio=1]` | Every screen watching a conversation receives `performance` and `state` messages |

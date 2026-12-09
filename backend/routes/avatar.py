@@ -19,7 +19,7 @@ from fastapi import APIRouter, Depends, Query, WebSocket, WebSocketDisconnect
 from pydantic import BaseModel
 
 from backend.engine.account.auth_token import get_current_user_id, verify_device_token
-from backend.engine.talk.avatar import hub, now_ms, publish_performance
+from backend.engine.talk.avatar import hub, merge_wavs, now_ms, publish_performance
 from backend.engine.talk.characters import load_character
 from backend.providers.base import ProviderError
 from backend.routes.conversation import StartConversationRequest, get_engine, start_conversation
@@ -78,8 +78,7 @@ async def welcome(req: WelcomeRequest, current_user_id: str = Depends(get_curren
         "character": {"id": character.id, "name": character.name, "tagline": character.tagline},
         "resumed": resumed,
         "greeting": greeting,
-        "performance": perf,
-        "audio_base64": [base64.b64encode(c).decode() for c in chunks],
+        "performance": {**perf, "audio": [base64.b64encode(merge_wavs(chunks)).decode()] if chunks else []},
         "tts_error": tts_error,
         "server_time_ms": now_ms(),
     }

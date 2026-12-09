@@ -1,118 +1,63 @@
 import React from 'react';
-import { RefreshControl, View } from 'react-native';
+import { Platform, Pressable, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { LinearGradient } from 'expo-linear-gradient';
+import { Feather } from '@expo/vector-icons';
 import { useAuth } from '../../src/auth';
-import { api, JOURNEY_COURSE_ID } from '../../src/api';
-import { useAsync, useRefreshOnFocus } from '../../src/lib/useAsync';
-import { chapterOfDay, daysUntil, nextClass, partOfDay, skillIcon } from '../../src/lib/journey';
-import { TrackCard } from '../../src/features/TrackCard';
-import { Badge, Button, ErrorView, ListRow, Loading, ProgressBar, Row, Screen, Txt } from '../../src/ui';
-import { radius, space, useLayout, useTheme } from '../../src/theme';
+import { Stage } from '../../src/avatar/Stage';
+import { useAvatar } from '../../src/avatar/useAvatar';
+import { Button, Txt } from '../../src/ui';
+import { fonts, radius, space, useLayout } from '../../src/theme';
 
-function greeting(name: string) {
-  const h = new Date().getHours();
-  const part = h < 5 ? 'Late night' : h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening';
-  return name && name !== 'Learner' ? `${part}, ${name}` : part;
-}
+const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
-export default function Today() {
-  const { c } = useTheme();
-  const { isWide } = useLayout();
+/** Home: the character is already in the room when you open the app, and the first thing you do is talk. */
+export default function Talk() {
   const router = useRouter();
-  const { profile, userId } = useAuth();
-  const journey = useAsync(() => api.journey(JOURNEY_COURSE_ID), []);
-  const progress = useAsync(() => api.progress(userId), [userId]);
-  const due = useAsync(() => api.dueVocabulary(userId).catch(() => []), [userId]);
-
-  useRefreshOnFocus(journey.reload);
-  useRefreshOnFocus(progress.reload);
-  useRefreshOnFocus(due.reload);
-  const j = journey.data;
-  const next = j ? nextClass(j) : undefined;
-  const exam = daysUntil(profile?.exam_date ?? '');
-  const streak = progress.data?.current_streak ?? 0;
-
-  let eyebrow = 'Your IELTS journey';
-  let headline = 'Loading your next class';
-  let detail = '';
-  let cta = 'Open';
-  let go: () => void = () => router.push('/journey');
-  if (j) {
-    const part = j.next_day ? partOfDay(j, j.next_day) : undefined;
-    const chapter = j.next_day ? chapterOfDay(j, j.next_day) : undefined;
-    if (j.done_count === 0 && next) {
-      eyebrow = 'Start here';
-      headline = 'Start your IELTS journey';
-      detail = `${j.total_days} days, one class a day, like reading a book. Part 1 (${j.free_days} days) is free.\nDay 1: ${next.title} · ${next.minutes} min`;
-      cta = 'Start Day 1';
-      go = () => router.push(`/class/${next.topic_id}`);
-    } else if (next?.locked) {
-      eyebrow = 'Part 1 complete';
-      headline = 'You finished Part 1. Ready for Part 2?';
-      detail = `Day ${next.day} onwards is part of the IELTS Pass, which unlocks the whole journey.`;
-      cta = 'See the IELTS Pass';
-      go = () => router.push('/paywall');
-    } else if (next) {
-      eyebrow = `Day ${next.day} of ${j.total_days}`;
-      headline = next.title;
-      detail = [part ? `Part ${part.number}: ${part.title}` : '', chapter?.title ?? '', `${next.minutes} min`].filter(Boolean).join(' · ');
-      cta = `Continue Day ${next.day}`;
-      go = () => router.push(`/class/${next.topic_id}`);
-    } else if (j.next_day) {
-      eyebrow = `Day ${j.next_day} of ${j.total_days}`;
-      headline = `Day ${j.next_day} is coming soon`;
-      detail = 'You are up to date. Review your notebook while the next class is being written.';
-      cta = 'Open my notebook';
-      go = () => router.push('/notebook');
-    } else {
-      eyebrow = 'Book complete';
-      headline = 'You finished the whole journey';
-      detail = 'Every class is done. Your notebook is your summary of the book.';
-      cta = 'Open my notebook';
-      go = () => router.push('/notebook');
-    }
-  }
+  const { isWide } = useLayout();
+  const { profile } = useAuth();
+  const a = useAvatar('dr_theo');
+  const label = a.recording ? `Listening… ${fmt(a.seconds)}  ·  tap to send` : a.thinking ? `${a.name || 'Theo'} is thinking…` : 'Tap and talk';
 
   return (
-    <Screen>
-      <View style={{ gap: 4 }}>
-        <Txt v="label" color={c.primaryText}>Today</Txt>
-        <Txt v="h1" style={{ fontSize: isWide ? 34 : 28 }}>{greeting(profile?.display_name ?? '')}</Txt>
+    <View style={{ flex: 1, backgroundColor: '#2B2230' }}>
+      <View style={{ flex: 1 }}>
+        <Stage director={a.director} />
       </View>
 
-      <Row wrap gap={8}>
-        <Badge icon="zap" tone={streak > 0 ? 'accent' : 'muted'} label={streak === 0 ? 'Start your streak' : `${streak}-day streak`} />
-        {exam != null ? <Badge icon="calendar" tone="muted" label={exam === 0 ? 'Exam is today' : `${exam} days to your exam`} /> : null}
-        {profile ? <Badge icon="flag" tone="muted" label={`Target ${profile.target_band.toFixed(1)}`} /> : null}
-      </Row>
-
-      {journey.loading && !j ? (
-        <Loading />
-      ) : journey.error && !j ? (
-        <ErrorView error={journey.error} onRetry={journey.reload} />
-      ) : j ? (
-        <>
-          <LinearGradient colors={[c.heroFrom, c.heroTo]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ borderRadius: radius.xl, padding: isWide ? 32 : 22, gap: 14, boxShadow: '0 20px 48px rgba(43,35,128,0.30)' } as any}>
-            <Txt v="label" color="rgba(255,255,255,0.72)">{eyebrow}</Txt>
-            <Txt v="h1" color="#FFFFFF" style={{ fontSize: isWide ? 32 : 26, lineHeight: isWide ? 38 : 32 }}>{headline}</Txt>
-            {detail ? <Txt color="rgba(255,255,255,0.82)" style={{ lineHeight: 22 }}>{detail}</Txt> : null}
-            <View style={{ alignSelf: 'flex-start', marginTop: 4 }}>
-              <Button label={cta} variant="accent" size="lg" icon="arrow-right" onPress={go} />
-            </View>
-          </LinearGradient>
-          <TrackCard j={j} onPress={() => router.navigate('/journey')} />
-        </>
-      ) : null}
-
-      <View style={{ flexDirection: isWide ? 'row' : 'column', gap: space.md }}>
-        <View style={{ flex: 1 }}>
-          <ListRow icon="layers" tone="accent" title="Words to review" subtitle={(due.data?.length ?? 0) > 0 ? `${due.data!.length} due today` : 'All caught up'} onPress={() => router.push('/practice/words')} />
+      <View pointerEvents="box-none" style={{ position: 'absolute', top: space.md, left: space.lg, right: space.lg, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <View style={{ backgroundColor: 'rgba(0,0,0,0.38)', borderRadius: radius.pill, paddingHorizontal: 14, paddingVertical: 7 }}>
+          <Txt style={{ fontFamily: fonts.semibold, fontSize: 14 }} color="#FFFFFF">{a.name || 'Dr. Theo'}{a.phase === 'offline' ? '  ·  offline' : ''}</Txt>
         </View>
-        <View style={{ flex: 1 }}>
-          <ListRow icon="bookmark" title="My notebook" subtitle="A card for every class you finish" onPress={() => router.push('/notebook')} />
-        </View>
+        {profile?.display_name && profile.display_name !== 'Learner' ? (
+          <Txt v="small" color="rgba(255,255,255,0.75)">Hi, {profile.display_name}</Txt>
+        ) : null}
       </View>
-    </Screen>
+
+      <LinearGradient pointerEvents="box-none" colors={['rgba(20,14,26,0)', 'rgba(20,14,26,0.88)']} style={{ position: 'absolute', left: 0, right: 0, bottom: 0, paddingTop: 60, paddingHorizontal: space.lg, paddingBottom: space.lg, alignItems: 'center', gap: 12 }}>
+        {a.heard ? <Txt v="small" color="rgba(255,255,255,0.65)" style={{ maxWidth: 560, textAlign: 'center' }} numberOfLines={2}>You: {a.heard}</Txt> : null}
+        {a.caption ? (
+          <View style={{ maxWidth: 560, width: '100%', backgroundColor: 'rgba(255,255,255,0.1)', borderRadius: radius.lg, padding: 14 }}>
+            <Txt color="#FFFFFF" style={{ fontSize: isWide ? 18 : 16.5, lineHeight: isWide ? 26 : 24, textAlign: 'center' }}>{a.caption}</Txt>
+          </View>
+        ) : null}
+        {a.error ? <Txt v="small" color="#FF9A9A" style={{ textAlign: 'center' }} numberOfLines={3}>{(a.error as Error).message}</Txt> : null}
+        {a.needsTap ? <Button label="Tap to hear Theo" icon="volume-2" variant="accent" onPress={a.resumeSound} /> : null}
+        <Pressable
+          onPress={a.toggleTalk}
+          disabled={a.phase !== 'ready' || a.thinking}
+          accessibilityRole="button"
+          accessibilityLabel={a.recording ? 'Stop and send' : 'Start talking'}
+          style={{ width: 78, height: 78, borderRadius: 39, backgroundColor: a.recording ? '#D94A4A' : '#7C6BFF', alignItems: 'center', justifyContent: 'center', opacity: a.phase !== 'ready' || a.thinking ? 0.5 : 1, boxShadow: a.recording ? '0 0 0 12px rgba(217,74,74,0.25)' : '0 10px 26px rgba(124,107,255,0.5)' } as any}
+        >
+          <Feather name={a.recording ? 'square' : 'mic'} size={30} color="#fff" />
+        </Pressable>
+        <Txt v="small" color="rgba(255,255,255,0.8)">{label}</Txt>
+        <Pressable onPress={() => router.push('/ielts')} accessibilityRole="button" style={{ flexDirection: 'row', gap: 6, alignItems: 'center', paddingVertical: 6 }}>
+          <Feather name="book-open" size={14} color="rgba(255,255,255,0.7)" />
+          <Txt v="small" color="rgba(255,255,255,0.7)">Open my IELTS journey</Txt>
+        </Pressable>
+      </LinearGradient>
+    </View>
   );
 }

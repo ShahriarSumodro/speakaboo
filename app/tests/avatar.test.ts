@@ -1,0 +1,98 @@
+import { describe, expect, it } from 'vitest';
+import { ClockSync, Director, Performance } from '../src/avatar/performance';
+
+const perf = (over: Partial<Performance> = {}): Performance => ({
+  id: 'p1',
+  conversation_id: 'c',
+  character_id: 'dr_theo',
+  kind: 'reply',
+  text: 'Fun fact! Hello?',
+  start_at_ms: 10_000,
+  audio_offset_ms: 0,
+  duration_ms: 2000,
+  events: [{ t: 0, state: 'speaking' }, { t: 2000, state: 'idle' }],
+  gestures: [{ t: 500, gesture: 'fun_fact' }],
+  mouth: { fps: 25, offset_ms: 0, values: [0, 100, 50, 0] },
+  ...over,
+});
+
+describe('ClockSync', () => {
+  it('keeps the quickest round trip and converts both ways', () => {
+    const c = new ClockSync();
+    c.sample(1000, 5100, 1200); // rtt 200 -> server 5000 at local 1100 ... offset 4000
+    c.sample(2000, 6500, 2600); // slower, ignored
+    expect(c.offsetMs).toBe(5100 + 100 - 1200);
+    expect(c.toLocal(c.serverNow(777))).toBe(777);
+  });
+});
+
+describe('Director', () => {
+  it('shows what the server timeline says at a given moment, the same on every screen', () => {
+    const d = new Director();
+    d.clock.offsetMs = 0;
+    d.play(perf());
+    expect(d.frame(9_900).speaking).toBe(false); // not started yet
+    const mid = d.frame(10_040); // frame 1 of the mouth track: fully open
+    expect(mid.speaking && mid.state === 'speaking').toBe(true);
+    expect(mid.mouth).toBeCloseTo(1, 1);
+    expect(d.frame(10_600).gestures.map((g) => g.name)).toEqual(['fun_fact']);
+    expect(d.frame(12_100).state).toBe('idle');
+  });
+
+  it('applies the clock gap between this device and the server', () => {
+    const phone = new Director();
+    const display = new Director();
+    phone.clock.offsetMs = 250; // the phone is 250 ms behind the server
+    display.clock.offsetMs = -100; // the display is 100 ms ahead
+    phone.play(perf());
+    display.play(perf());
+    // the same server moment (10 040) seen from each device's own clock
+    expect(phone.frame(10_040 - 250).mouth).toBeCloseTo(display.frame(10_040 + 100).mouth, 5);
+  });
+
+  it('keeps the room empty until the welcome walks in, then walks in over its duration', () => {
+    const d = new Director();
+    expect(d.frame(0).present).toBe(false);
+    d.play(perf({ kind: 'welcome', gestures: [{ t: 0, gesture: 'walk_in' }] }));
+    expect(d.frame(9_000).present).toBe(false);
+    const half = d.frame(10_550);
+    expect(half.present && half.walkIn > 0.3 && half.walkIn < 0.7).toBe(true);
+    expect(d.frame(11_500).walkIn).toBe(1);
+  });
+
+  it('shows him anyway if there is no welcome, plays a line once, and follows live states', () => {
+    const d = new Director();
+    d.showNow();
+    expect(d.frame(0).present).toBe(true);
+    expect(d.isNew('a')).toBe(true);
+    expect(d.isNew('a')).toBe(false);
+    d.setLive('listening');
+    expect(d.frame(1).state).toBe('listening');
+  });
+});
+
+import { approach, restPose, targetPose } from '../src/avatar/pose';
+
+describe('pose', () => {
+  const frame = (over: object = {}) => ({ present: true, walkIn: 1, state: 'idle' as const, mouth: 0, gestures: [], speaking: false, ...over });
+  it('opens the jaw with the voice and shuts it in silence', () => {
+    expect(targetPose(frame({ state: 'speaking', speaking: true, mouth: 0.9 }), 1).open).toBeGreaterThan(0.8);
+    expect(targetPose(frame({ state: 'speaking', speaking: true, mouth: 0 }), 1).open).toBe(0);
+  });
+  it('raises both arms to celebrate and lifts one finger for a fun fact', () => {
+    const c = targetPose(frame({ gestures: [{ name: 'celebrate', p: 0.4 }] }), 1);
+    expect(c.armL.sx).toBeLessThan(-1.2); expect(c.armR.sx).toBeLessThan(-1.2);
+    const f = targetPose(frame({ gestures: [{ name: 'fun_fact', p: 0.5 }] }), 1);
+    expect(f.armR.point).toBeGreaterThan(0.9); expect(f.armL.point).toBe(0);
+  });
+  it('walks in from the back of the room and ends at the centre', () => {
+    expect(targetPose(frame({ walkIn: 0.1 }), 1).bodyZ).toBeLessThan(-1.5);
+    expect(targetPose(frame({ walkIn: 1 }), 1).bodyZ).toBe(0);
+  });
+  it('moves smoothly toward a target without overshooting', () => {
+    const cur = restPose();
+    const target = { ...restPose(), open: 1 };
+    approach(cur, target, 0.016);
+    expect(cur.open).toBeGreaterThan(0.3); expect(cur.open).toBeLessThanOrEqual(1);
+  });
+});

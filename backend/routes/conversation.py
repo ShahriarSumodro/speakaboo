@@ -16,7 +16,7 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
 
 from backend.config import load_settings
-from backend.engine.talk.avatar import publish_performance, publish_state
+from backend.engine.talk.avatar import merge_wavs, publish_performance, publish_state
 from backend.engine.talk.characters import load_character
 from backend.engine.talk.conversation import ConversationEngine, TurnResult
 from backend.engine.talk.correction import TurnResponse, categorize_error
@@ -409,7 +409,7 @@ async def process_turn(
         trial_seconds_remaining=trial_seconds_remaining,
         tts_error=result.tts_error,
         audio_unavailable=result.audio_unavailable,
-        performance=performance,
+        performance={**performance, "audio": [base64.b64encode(merge_wavs(result.audio_chunks)).decode()] if result.audio_chunks else []},
     )
 
 

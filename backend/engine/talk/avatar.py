@@ -40,6 +40,34 @@ def wav_duration_ms(wav: bytes) -> int:
         return 0
 
 
+def merge_wavs(chunks: list[bytes]) -> bytes:
+    """Join WAV chunks (same format) into one file, so a screen plays a single clip with no gaps between sentences."""
+    if len(chunks) <= 1:
+        return chunks[0] if chunks else b""
+    out = io.BytesIO()
+    params = None
+    frames = []
+    for c in chunks:
+        try:
+            with wave.open(io.BytesIO(c)) as w:
+                if params is None:
+                    params = w.getparams()
+                elif (w.getnchannels(), w.getsampwidth(), w.getframerate()) != (params.nchannels, params.sampwidth, params.framerate):
+                    logger.warning("avatar: audio chunks differ in format; playing the first only")
+                    break
+                frames.append(w.readframes(w.getnframes()))
+        except (wave.Error, EOFError):
+            logger.warning("avatar: skipped an unreadable audio chunk")
+    if params is None:
+        return chunks[0]
+    with wave.open(out, "wb") as w:
+        w.setnchannels(params.nchannels)
+        w.setsampwidth(params.sampwidth)
+        w.setframerate(params.framerate)
+        w.writeframes(b"".join(frames))
+    return out.getvalue()
+
+
 def mouth_envelope(wav: bytes, fps: int = MOUTH_FPS) -> list[int]:
     """Mouth openness 0-100 for every 1/fps second, from the loudness of the actual speech."""
     try:
@@ -182,7 +210,7 @@ hub = AvatarHub()
 async def publish(conversation_id: str, message: dict[str, Any], audio_chunks: Optional[list[bytes]] = None, with_audio: bool = True) -> int:
     """Send a message to everyone watching this conversation. Audio goes only to watchers that asked for it."""
     sent = 0
-    audio_b64 = [base64.b64encode(c).decode() for c in audio_chunks] if audio_chunks and with_audio else []
+    audio_b64 = [base64.b64encode(merge_wavs(audio_chunks)).decode()] if audio_chunks and with_audio else []
     for w in hub.snapshot(conversation_id):
         payload = {**message, "audio": audio_b64} if (w.audio and audio_b64) else message
         try:

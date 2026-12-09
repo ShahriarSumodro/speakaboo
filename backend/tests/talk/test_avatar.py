@@ -7,7 +7,7 @@ import struct
 import uuid
 import wave
 
-from backend.engine.talk.avatar import build_performance, mouth_envelope, pick_gestures, wav_duration_ms
+from backend.engine.talk.avatar import build_performance, merge_wavs, mouth_envelope, pick_gestures, wav_duration_ms
 
 
 def _tone_wav(seconds: float = 1.0, loud: float = 0.6, rate: int = 16000) -> bytes:
@@ -76,6 +76,7 @@ def test_welcome_starts_then_resumes_and_every_screen_gets_the_same_timeline(cli
     assert first["character"]["id"] == "dr_theo" and not first["resumed"]
     cid = first["conversation_id"]
     assert first["performance"]["gestures"][0]["gesture"] == "walk_in" and first["greeting"]
+    assert "audio" in first["performance"]
 
     with client.websocket_connect(f"/api/avatar/stream?token={token}&conversation_id={cid}&audio=1") as speaker, \
             client.websocket_connect(f"/api/avatar/stream?token={token}&conversation_id={cid}") as display:
@@ -85,7 +86,7 @@ def test_welcome_starts_then_resumes_and_every_screen_gets_the_same_timeline(cli
         heard, seen = speaker.receive_json(), display.receive_json()
         assert heard["type"] == seen["type"] == "performance" and heard["id"] == seen["id"] == again["performance"]["id"]
         assert heard["start_at_ms"] == seen["start_at_ms"]  # one timeline, so one moment
-        assert "audio" in heard and "audio" not in seen  # only the speaker screen gets the voice
+        assert len(heard["audio"]) == 1 and "audio" not in seen  # only the speaker screen gets the voice
         speaker.send_text(json.dumps({"type": "ping"}))
         assert speaker.receive_json()["type"] == "pong"
 
@@ -97,3 +98,9 @@ def test_stream_rejects_a_bad_token(client):
     with pytest.raises(WebSocketDisconnect):
         with client.websocket_connect("/api/avatar/stream?token=bad&conversation_id=x"):
             pass
+
+
+def test_chunks_merge_into_one_gapless_clip():
+    merged = merge_wavs([_tone_wav(0.5), _tone_wav(0.25)])
+    assert wav_duration_ms(merged) == 750
+    assert merge_wavs([]) == b"" and merge_wavs([_tone_wav(0.1)]) == _tone_wav(0.1)

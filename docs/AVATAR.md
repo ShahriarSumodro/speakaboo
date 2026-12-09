@@ -1,0 +1,39 @@
+# The animated character (Dr. Theo) and the synchronized display
+
+The product's core goal is to get people talking English more and more ([[ROADMAP]]). The home screen is therefore a
+conversation with a character who is already in the room when the app opens. IELTS is a separate section (the IELTS tab).
+
+## Character
+`backend/content/characters/dr_theo.json`: an ORIGINAL character (a warm, nerdy museum palaeontologist: sweater vest, round
+glasses, "Fun fact!", "Okay, okay, here's the thing..."). Not a likeness of any real person or TV character. Further characters
+are a JSON file plus a model; nothing else changes.
+
+## One timeline for every screen
+The server owns the character. A **performance** is one spoken line: `start_at_ms` (SERVER clock), `audio_offset_ms`, `duration_ms`,
+`events` (state changes), `gestures` (timed: wave, walk_in, hold_on, fun_fact, excited, celebrate, sigh, adjust_glasses,
+adjust_tie, laugh, tilt, nod) and `mouth` (openness 0-100 at 25 fps, **measured from the actual TTS audio**, so lips match the voice).
+Engine: `backend/engine/talk/avatar.py`. Client: `app/src/avatar/performance.ts` (`Director`, `ClockSync`), `pose.ts`, `Theo.tsx`, `Stage.tsx`.
+
+Each screen estimates the gap between its own clock and the server's (WebSocket ping/pong, quickest round trip wins) and plays the
+timeline at `start_at_ms`, so a phone and a physical display move, talk and gesture together. Unit tests assert that two devices with
+different clock offsets show the same frame at the same server moment.
+
+## API
+- `GET /api/avatar/time`: server clock.
+- `POST /api/avatar/welcome` `{character_id?, conversation_id?}`: open the app. Starts a conversation (the character's memory gives a "welcome back,
+  continue about X" greeting) or resumes the saved one (no extra quota). Returns the greeting performance with audio.
+- `WS /api/avatar/stream?token=&conversation_id=[&audio=1]`: every screen watching a conversation. Messages: `hello`, `performance`
+  (audio, one merged WAV, only for `audio=1` watchers), `state` (`listening` | `thinking` | `idle`), `pong`. Send `{"type":"ping"}` to measure the clock gap.
+- `POST /api/conversation/turn` now also returns `performance`; the same performance is broadcast to every watcher. A turn that starts from
+  the physical device (`WS /api/device/stream`) is broadcast silently to the phone/website, so they animate while the device speaks.
+
+## The pixel display (hardware)
+The display is just another watcher: connect to `WS /api/avatar/stream?token=...&conversation_id=...` (`audio=1` if the display's speaker
+plays the voice; otherwise the phone does). Draw a pixel-art sprite for each `state` and `gesture`, and pick the mouth frame from
+`mouth.values` at `((now_server - start_at_ms - mouth.offset_ms) / 1000) * mouth.fps`. **Not built yet**: it needs the display size and chip.
+
+## The 3D character
+`Theo.tsx` is built in code (tapered head with chin, eyes with lids, brows, nose, ears, lips and teeth, neck, torso, jointed arms with
+hands and fingers, legs). It runs on Android, iPhone and the web through `@react-three/fiber` (`expo-gl` on phones), with no model file.
+A professionally modelled glTF with face blend-shapes can replace it later; the pose maths (`pose.ts`) is independent of the mesh.
+Verified in headless Chrome only; not yet on a physical phone.

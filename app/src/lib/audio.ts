@@ -26,37 +26,56 @@ export function stopAudio() {
   current = null;
 }
 
-/** Play WAV bytes from the server. Resolves when playback ends. */
-export async function playWav(bytes: Uint8Array): Promise<void> {
-  stopAudio();
+/** A WAV clip that is loaded and ready, so `start()` begins playback at an exact moment (used to sync the character's lips). */
+export interface PreparedClip {
+  start: () => Promise<void>; // resolves when playback ends; rejects if the browser blocks sound until the user taps
+  cancel: () => void;
+}
+
+export async function prepareWav(bytes: Uint8Array): Promise<PreparedClip> {
   if (Platform.OS === 'web') {
     const url = URL.createObjectURL(new Blob([bytes as BlobPart], { type: 'audio/wav' }));
     const el = new Audio(url);
-    await new Promise<void>((resolve, reject) => {
-      current = { stop: () => { el.pause(); resolve(); } };
-      el.onended = () => resolve();
-      el.onerror = () => reject(new Error('The browser could not play this audio.'));
-      el.play().catch(reject);
-    });
-    URL.revokeObjectURL(url);
-    return;
+    el.preload = 'auto';
+    let finish: (() => void) | null = null;
+    const done = () => { URL.revokeObjectURL(url); finish?.(); };
+    return {
+      start: () =>
+        new Promise<void>((resolve, reject) => {
+          finish = resolve;
+          el.onended = done;
+          el.onerror = () => reject(new Error('The browser could not play this audio.'));
+          current = { stop: () => { el.pause(); done(); } };
+          el.play().catch(reject);
+        }),
+      cancel: () => { el.pause(); URL.revokeObjectURL(url); },
+    };
   }
   await setAudioModeAsync({ playsInSilentMode: true, allowsRecording: false });
-  const file = new File(Paths.cache, `speakaboo-${Date.now()}.wav`);
+  const file = new File(Paths.cache, `speakaboo-${Date.now()}-${Math.floor(Math.random() * 1e6)}.wav`);
   await file.write(bytes);
   const player = createAudioPlayer({ uri: file.uri });
-  await new Promise<void>((resolve) => {
-    current = { stop: () => { player.pause(); resolve(); } };
-    const sub = player.addListener('playbackStatusUpdate', (s: any) => {
-      if (s.didJustFinish) {
-        sub.remove();
-        resolve();
-      }
-    });
-    player.play();
-  });
-  player.release();
-  file.delete();
+  let resolveEnd: (() => void) | null = null;
+  const cleanup = () => { try { player.release(); file.delete(); } catch (e) { console.warn('audio cleanup', e); } };
+  return {
+    start: () =>
+      new Promise<void>((resolve) => {
+        resolveEnd = resolve;
+        current = { stop: () => { player.pause(); resolve(); } };
+        const sub = player.addListener('playbackStatusUpdate', (st: any) => {
+          if (st.didJustFinish) { sub.remove(); resolve(); }
+        });
+        player.play();
+      }).then(cleanup),
+    cancel: () => { resolveEnd?.(); cleanup(); },
+  };
+}
+
+/** Play WAV bytes from the server. Resolves when playback ends. */
+export async function playWav(bytes: Uint8Array): Promise<void> {
+  stopAudio();
+  const clip = await prepareWav(bytes);
+  await clip.start();
 }
 
 /** Microphone recording that works in the browser and on phones. */

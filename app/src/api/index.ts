@@ -42,6 +42,16 @@ export async function audioForm(uri: string, fields: Record<string, string> = {}
   return form;
 }
 
+export interface AvatarWelcome {
+  conversation_id: string;
+  character: { id: string; name: string; tagline: string };
+  resumed: boolean;
+  greeting: string;
+  performance: import('../avatar/performance').Performance;
+  tts_error: string | null;
+  server_time_ms: number;
+}
+
 const qs = (o: Record<string, string | undefined>) => {
   const parts = Object.entries(o).filter(([, v]) => v).map(([k, v]) => `${k}=${encodeURIComponent(v!)}`);
   return parts.length ? `?${parts.join('&')}` : '';
@@ -110,6 +120,8 @@ export const api = {
   startConversation: (b: { user_id: string; character_id: string }) => client.json<any>('POST', '/api/conversation/start', b),
   hint: (conversation_id: string) => client.json<any>('POST', '/api/conversation/hint', { conversation_id }),
   summary: (conversation_id: string) => client.json<any>('POST', '/api/conversation/summary', { conversation_id }),
+  avatarWelcome: (b: { character_id?: string; conversation_id?: string }) => client.json<AvatarWelcome>('POST', '/api/avatar/welcome', b),
+  avatarTime: () => client.json<{ server_time_ms: number }>('GET', '/api/avatar/time'),
   turn: async (conversationId: string, uri: string) =>
     client.form<any>('/api/conversation/turn', await audioForm(uri, { conversation_id: conversationId })),
 

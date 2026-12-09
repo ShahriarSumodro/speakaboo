@@ -60,3 +60,9 @@ Principles: characters are data (`backend/content/characters/*.json`); a new cha
 3. Choose and open the real payment path (Play Billing, or a licensed bKash aggregator) and set `MANUAL_BKASH_NUMBER` for now.
 4. Turn `MULTI_CHARACTER_GROUP_CHAT=true` after building the group-chat screen.
 5. Read `GET /api/reliability/metrics` (owner login) weekly; the launch gates are in docs/V6_PLAN.md.
+
+
+## Avatar home (2026-12-09)
+Home is now a conversation with Dr. Theo (original animated character); IELTS moved to its own tab. Done: shared timeline engine, welcome/resume, lip-sync from audio,
+procedural 3D character and room (web verified). Next: test on a physical phone, pixel-display sprite client (needs display size and chip), a modelled glTF, more characters,
+a "text instead of mic" option, and a speaking-minutes streak. See [AVATAR.md](AVATAR.md).
