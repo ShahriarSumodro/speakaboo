@@ -23,18 +23,27 @@ if (-not (Get-NetTCPConnection -LocalPort 8000 -State Listen -ErrorAction Silent
 }
 
 $log = Join-Path $env:TEMP "speakaboo_tunnel.log"
-Remove-Item $log -ErrorAction SilentlyContinue
-$tunnel = Start-Process -FilePath $cf -ArgumentList "tunnel", "--url", "http://localhost:8000", "--logfile", $log -PassThru -WindowStyle Hidden
-
-$url = $null
-for ($i = 0; $i -lt 30 -and -not $url; $i++) {
-    Start-Sleep 1
-    if (Test-Path $log) {
-        $m = Select-String -Path $log -Pattern "https://[a-z0-9-]+\.trycloudflare\.com" | Select-Object -First 1
-        if ($m) { $url = $m.Matches[0].Value }
+$tunnel = $null
+$url = $env:SPEAKABOO_TUNNEL_URL   # set this to reuse a tunnel that is already running
+# Cloudflare sometimes answers "429" when asked for a free tunnel too often; wait and try again.
+for ($try = 1; $try -le 5 -and -not $url; $try++) {
+    Remove-Item $log -ErrorAction SilentlyContinue
+    $tunnel = Start-Process -FilePath $cf -ArgumentList "tunnel", "--url", "http://localhost:8000", "--logfile", $log -PassThru -WindowStyle Hidden
+    for ($i = 0; $i -lt 25 -and -not $url -and -not $tunnel.HasExited; $i++) {
+        Start-Sleep 1
+        if (Test-Path $log) {
+            $m = Select-String -Path $log -Pattern "https://[a-z0-9-]+\.trycloudflare\.com" | Select-Object -First 1
+            if ($m) { $url = $m.Matches[0].Value }
+        }
+    }
+    if (-not $url) {
+        Write-Host "Tunnel attempt $try failed (Cloudflare is rate-limiting free tunnels); waiting 30 s ..." -ForegroundColor Yellow
+        if (-not $tunnel.HasExited) { Stop-Process -Id $tunnel.Id -Force -ErrorAction SilentlyContinue }
+        $tunnel = $null
+        if ($try -lt 5) { Start-Sleep 30 }
     }
 }
-if (-not $url) { Write-Host "The tunnel did not start; see $log" -ForegroundColor Red; Stop-Process -Id $tunnel.Id -Force; exit 1 }
+if (-not $url) { Write-Host "No tunnel after 5 tries; see $log. Try again in a few minutes." -ForegroundColor Red; exit 1 }
 
 Write-Host "Backend is public at $url" -ForegroundColor Green
 $env:EXPO_PUBLIC_API_URL = $url
