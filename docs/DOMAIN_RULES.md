@@ -20,6 +20,23 @@
    - Verification is idempotent on `payments.status == "completed"`.
    - Manual TrxID verification enforces global uniqueness of `transaction_id`.
 
+## Care and topic safety (every talk path: live, `/conversation/turn`, group chat)
+One function decides, `safety_with_care()` in `backend/engine/talk/care.py`:
+- **Crisis** (wide pattern `CRISIS_PATTERN`: "don't want to live", "not wanting to live", "wish I was dead", "can't go on"…): the learner is always
+  answered with care plus the Kaan Pete Roi helpline (09612-119911) and 999, never with a topic redirect. If the AI is unavailable, a fixed `CRISIS_REPLY`
+  is spoken instead. The rest of that conversation stays gentle (no corrections, no catchphrases), the saved mood is the worst of the conversation, and the
+  next greeting first asks how they are feeling.
+- **Low** (sad, lonely, stressed): listening, no corrections, never a canned redirect even if a word trips the topic filter.
+- **Topic filter** (`safety.py`): violence means violence against others ("kill someone", "how to make a bomb"), not ordinary words ("my heart hurts",
+  "this exam is killing me", "a fight with my sister"). These rules came from a real simulated conversation in which "setbacks can hurt a lot", inside a
+  disclosure of suicidal thoughts, got "let's keep our chat friendly".
+- **Characters** never invent news or current events, stay neutral on politics, elections and religion, never claim a life outside their description,
+  never write homework (they help the learner talk it through), and say honestly that they are AI characters.
+
+## Corrections in live talk
+Only real mistakes reach the learner (`clean_correction()` in `live.py`): never while the learner is low, never for answers under 4 words, never for
+spelling, contractions ("It's" -> "It is") or one re-spelled name or acronym (speech-to-text errors, not the learner's).
+
 ## Accounts (website + app)
 - A learner is a guest (device id) or has an email account. Registering from a guest device keeps that learner and all progress; logging in on another device or on the website returns the same learner.
 - Passwords are stored only as scrypt hashes. Login errors never reveal whether an email exists. An email maps to exactly one learner, and a device that already has an account cannot be re-claimed by a new registration.

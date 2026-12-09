@@ -159,8 +159,9 @@ def build_performance(
         env = mouth_envelope(chunk)
         mouth.extend(env)
         duration += wav_duration_ms(chunk)
-    if not audio_chunks:  # no voice available: still move, using a reading-speed estimate
-        duration = int(len(text.split()) * 380)
+    if not audio_chunks:  # no voice available: still move, using a reading-speed estimate (slower voice, longer line)
+        rate = max(0.3, float((device_voice or {}).get("rate", 1.0) or 1.0))
+        duration = int(len(text.split()) * 380 / rate)
     start = start_at_ms if start_at_ms is not None else now_ms() + LEAD_MS
     lead_in = 900 if kind == "welcome" else 0  # the welcome starts with the character walking in
     events = [{"t": 0, "state": "speaking"}, {"t": duration + lead_in, "state": "idle"}]

@@ -20,6 +20,7 @@ from backend.providers.base import (
 from backend.engine.talk.characters import Character, build_system_prompt
 from backend.engine.talk.voice import say as say_in_voice
 from backend.engine.talk.correction import parse_turn_response, TurnResponse
+from backend.engine.talk.care import CRISIS_REPLY, safety_with_care
 from backend.engine.talk.safety import check_content_safety, get_redirect_message
 from backend.engine.talk.level import estimate_level
 
@@ -92,6 +93,7 @@ class ConversationState:
     user_words_count: int = 0
     corrections_list: list[dict] = field(default_factory=list)
     new_words_learned: list[str] = field(default_factory=list)
+    slow_speech: bool = False  # the learner asked the character to speak slowly: simpler words and a slower voice from then on
     created_at: float = field(default_factory=time.time)
     last_turn_at: float = field(default_factory=time.time)
 
@@ -240,9 +242,9 @@ class ConversationEngine:
             )
 
         # --- Step 2: Safety check on user message ---
-        blocked_category = check_content_safety(user_text, is_user_message=True, age_band=state.age_band)
+        blocked_category, _mood = safety_with_care(check_content_safety(user_text, is_user_message=True, age_band=state.age_band), user_text)
         if blocked_category:
-            redirect = get_redirect_message(blocked_category, character_id=character.id)
+            redirect = CRISIS_REPLY if blocked_category == "self_harm" else get_redirect_message(blocked_category, character_id=character.id)
             redirect_audio = []
             try:
                 redirect_audio = await self._synthesize_chunks(redirect, character.voice_id)
@@ -491,9 +493,9 @@ class ConversationEngine:
             return
 
         # 2. Safety Check
-        blocked_category = check_content_safety(user_text, is_user_message=True, age_band=state.age_band)
+        blocked_category, _mood = safety_with_care(check_content_safety(user_text, is_user_message=True, age_band=state.age_band), user_text)
         if blocked_category:
-            redirect = get_redirect_message(blocked_category, character_id=character.id)
+            redirect = CRISIS_REPLY if blocked_category == "self_harm" else get_redirect_message(blocked_category, character_id=character.id)
             yield {
                 "event": "safety",
                 "data": {

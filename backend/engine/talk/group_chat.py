@@ -18,6 +18,7 @@ from dataclasses import dataclass, field
 from typing import Any, Optional
 
 from backend.engine.talk.characters import Character, load_character
+from backend.engine.talk.care import CRISIS_REPLY, safety_with_care
 from backend.engine.talk.safety import SafetyError, check_content_safety
 from backend.providers.base import Message
 
@@ -116,7 +117,11 @@ def _system_prompt(speaker: Character, session: GroupSession) -> str:
 async def run_turn(brain: Any, session: GroupSession, user_text: str, age_band: str = "adult") -> list[dict[str, Any]]:
     """Run one learner message through the turn-taker and the brain. Returns [{speaker_id, speaker, text, voice_id}]."""
     text = user_text.strip()
-    if check_content_safety(text, is_user_message=True, age_band=age_band):
+    blocked, _mood = safety_with_care(check_content_safety(text, is_user_message=True, age_band=age_band), text)
+    if blocked == "self_harm" and session.characters:  # someone in crisis gets care and the helpline, never an error
+        first = session.characters[0]
+        return [{"speaker_id": first.id, "speaker": first.name, "text": CRISIS_REPLY, "voice_id": first.voice_id}]
+    if blocked:
         raise ValueError("That message can't be used in the chat. Please try something else.")
     session.transcript.append(("You", text[:500]))
     replies: list[dict[str, Any]] = []

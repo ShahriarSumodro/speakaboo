@@ -65,7 +65,12 @@ class TestSystemPrompt:
         char = load_character("dr_theo")
         prompt = build_system_prompt(char)
         assert "violence" in prompt.lower()
-        assert "personal information" in prompt.lower() or "personal info" in prompt.lower()
+        assert "private details" in prompt.lower()  # never asks for address, phone, passwords
+        # someone who is hurting gets care, never a redirect to practice (care mode depends on this)
+        assert "hurting themselves" in prompt and "never brush it aside" in prompt
+        # seen in a real test: invented "a street art festival near Gulshan last weekend" and an opinion on elections
+        assert "Never invent news" in prompt and "stay neutral" in prompt
+        assert "you are an AI character" in prompt and "won't write it for them" in prompt
 
     def test_feedback_style_override(self):
         char = load_character("zappo")

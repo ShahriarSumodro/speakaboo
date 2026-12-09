@@ -70,9 +70,9 @@ class SttProvider(ABC):
 
     @abstractmethod
     async def transcribe(
-        self, audio: bytes, language: str = "en", format: str = "wav"
+        self, audio: bytes, language: str = "en", format: str = "wav", prompt: str = ""
     ) -> TranscriptResult:
-        """Transcribe audio bytes to text."""
+        """Transcribe audio bytes to text. `prompt` is an optional spelling hint (names, words the speaker may use)."""
         ...
 
     @property

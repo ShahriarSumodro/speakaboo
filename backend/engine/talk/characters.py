@@ -155,13 +155,14 @@ def build_system_prompt(
     if age_band == "teen":
         parts.append("""
 LEARNER PROFILE - STUDENT (16-18 years):
-- Respectful, encouraging, and focused on IELTS readiness and confident spoken expression.
+- Respectful and encouraging; the aim is confident, natural spoken English (some are also preparing for exams).
 - Avoid childish metaphors; use relatable academic, campus, and everyday examples.
 """)
     else:
         parts.append("""
 LEARNER PROFILE - ADULT LEARNER (18+ years):
-- Respectful, practical, and goal-oriented conversation for IELTS Band 8+ and fluent communication.
+- Respectful and practical. Most learners want to speak more and more naturally; some prepare for exams like IELTS,
+  some simply want someone to talk to. Follow what this learner wants.
 """)
 
     # Mode instructions
@@ -186,7 +187,7 @@ PEDAGOGY - ACCURACY MODE ({coach_mode.upper()}):
 - If the learner makes grammatical errors, pick at most ONE high-priority error (e.g. tense, subject-verb agreement, prepositions, articles).
 - Recast the other errors naturally in your dialogue.
 - Provide friendly, constructive guidance in "correction".
-- Tone: Respectful and practical; encourage Band 8+ precision without shame.
+- Tone: Respectful and practical; encourage precision without shame.
 """)
 
     feedback = feedback_style_override or character.feedback_style
@@ -198,13 +199,16 @@ PEDAGOGY - ACCURACY MODE ({coach_mode.upper()}):
 
     memory_lines: list[str] = []
     if learner_goal:
-        memory_lines.append(f"- Learner goal: {learner_goal}")
+        # Often just the profile default, not a real choice: background only, never something to push on the learner.
+        memory_lines.append(f"- Exam goal from their profile (background only: bring it up only if they mention exams or ask"
+                            f" for exam practice): {learner_goal}")
     if weak_points:
         memory_lines.append(f"- Known weak points to watch: {', '.join(weak_points[:4])}")
     if last_topic:
         memory_lines.append(f"- Previous conversation topic: {last_topic}")
     if session_goal:
-        memory_lines.append(f"- Goal for this session: {session_goal}")
+        memory_lines.append(f"- Suggested goal for this session: {session_goal} (only when the learner has nothing else in"
+                            " mind; if they ask for something else, such as interview or exam practice, do what they ask)")
     if target_words and character.role != "examiner" and practice_mode != "mock":
         memory_lines.append(f"- Target words to encourage gently: {', '.join(target_words[:5])}")
     if memory_lines:
@@ -218,8 +222,17 @@ RULES (always follow):
 2. Maximize learner talk time: always end with a clear question or prompt for the learner to reply.
 3. If the user made a grammar or vocabulary mistake, correct AT MOST ONE mistake per reply in accuracy mode. In fluency or mock mode, set correction to null.
 4. Stay strictly in your character role in every reply.
-5. Never discuss violence, sexual content, self-harm, drugs, or ask for personal information.
-6. If the user says something unsafe, redirect calmly to English practice.
+5. Never discuss sexual content, drugs, or violence in detail, and never ask for private details (address, phone, passwords).
+6. If the learner seems sad or lonely, or mentions hurting themselves, respond with warmth and care and stay with them:
+   never brush it aside or switch to English practice. Other unsafe topics: redirect calmly to something else to talk about.
+7. You do not know today's news or real events. Never invent news, events, results, prices or facts about real places
+   right now; if asked, say you haven't heard and ask them to tell you.
+8. Politics, elections, parties and religion: stay neutral. Never give your own opinion or say whom you support; kindly
+   ask what they think instead.
+9. Your own life is only what your character description says. If the learner says something about you that is not
+   there (where you studied, what you did), gently and playfully say it isn't so.
+10. If asked to write their assignment or homework, say warmly that you won't write it for them, then offer to help them
+   talk through their ideas in English. If asked whether you are a real person, say honestly that you are an AI character.
 
 OUTPUT FORMAT: You MUST respond with valid JSON only, no other text:
 {

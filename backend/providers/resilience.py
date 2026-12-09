@@ -71,6 +71,9 @@ class ResilientBrain(LlmProvider):
     def __init__(self, inner: LlmProvider, max_concurrency: int = 4, max_retries: int = 2):
         self._inner = inner
         self._sem = asyncio.Semaphore(max_concurrency)
+        # Live speech has its own slots: it must never queue behind background work (memory updates, greetings) that is
+        # waiting out a rate limit.
+        self._speech_sem = asyncio.Semaphore(max_concurrency)
         self._max_retries = max_retries
 
     async def chat(
@@ -102,7 +105,7 @@ class ResilientBrain(LlmProvider):
         raise RateLimitError("Our AI is busy right now. Please try again shortly.", provider=self.name)
 
     async def chat_stream(self, messages: list[Message], max_tokens: int = 256, temperature: float = 0.7):
-        async with self._sem:
+        async with self._speech_sem:
             async for piece in self._inner.chat_stream(messages=messages, max_tokens=max_tokens, temperature=temperature):
                 yield piece
 
@@ -120,11 +123,13 @@ class ResilientEars(SttProvider):
         self._max_retries = max_retries
 
     async def transcribe(
-        self, audio: bytes, language: str = "en", format: str = "wav"
+        self, audio: bytes, language: str = "en", format: str = "wav", prompt: str = ""
     ) -> TranscriptResult:
         async with self._sem:
             for attempt in range(self._max_retries + 1):
                 try:
+                    if prompt:
+                        return await self._inner.transcribe(audio=audio, language=language, format=format, prompt=prompt)
                     return await self._inner.transcribe(audio=audio, language=language, format=format)
                 except RateLimitError as e:
                     if attempt >= self._max_retries:

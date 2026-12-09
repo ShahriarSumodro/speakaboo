@@ -7,24 +7,19 @@ import uuid
 import pytest
 from fastapi.testclient import TestClient
 
-from backend.engine.talk.characters import CHARACTERS_DIR
 from backend.main import app
 from backend.repositories import get_repository
 from backend.models.user import Entitlement
 
 client = TestClient(app)
 
-_LOCKED = CHARACTERS_DIR / "locked_pal.json"
-
 
 @pytest.fixture(autouse=True)
-def locked_character():
+def locked_character(characters_dir):
     """The product ships two free characters, so the paid-character rules are tested with a temporary locked one."""
-    data = json.loads((CHARACTERS_DIR / "zappo.json").read_text(encoding="utf-8"))
+    data = json.loads((characters_dir / "zappo.json").read_text(encoding="utf-8"))
     data.update({"id": "locked_pal", "name": "Locked Pal", "locked": True, "price_bdt": 350, "personality_traits": ["Observant", "Calm"]})
-    _LOCKED.write_text(json.dumps(data), encoding="utf-8")
-    yield
-    _LOCKED.unlink(missing_ok=True)
+    (characters_dir / "locked_pal.json").write_text(json.dumps(data), encoding="utf-8")
 
 
 @pytest.mark.asyncio

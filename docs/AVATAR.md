@@ -77,6 +77,28 @@ Adding a character: add `wake_words` and `wake_replies` to its JSON; no code. Pr
   tag): the character answers warmly and the app always adds the Kaan Pete Roi helpline (09612-119911) and 999. Speakaboo is a friend to talk to, not therapy;
   re-confirm helpline details before launch.
 
+## What 15 simulated learners taught us (2026-12-09)
+`scripts/simulate_learners.py` plays real conversations: an AI plays a learner from `scripts/sim/personas.json`, the Windows voice speaks the line, and it
+goes through the real `/api/avatar/turn` and stream; every turn is checked and an AI reviewer scores the transcript (reports in `scripts/sim/out/`, not
+committed). Run one at a time: `python scripts/simulate_learners.py --only p03`. Fixes that came from it:
+- **Model choice under the free tier** (`providers/groq_llm.py`): reasoning models had spent the whole reply budget "thinking" (replies shrank to
+  "Zap! You"); thinking is now off for live speech (`reasoning_params`). When a model is rate limited, the next free model is used at once; when all are,
+  only the first one to free up is awaited; when all need minutes (daily token limit), the learner is told how long ("I need a short rest... about 3
+  minutes") and hands-free listening pauses. Live speech has its own slots, so it never queues behind memory updates.
+- **Prompt and format**: the teaching-notes line is kept by showing earlier replies in the full format and a short reminder beside the learner's words;
+  only the last ~3,000 characters of history are sent (older facts come from memory notes); a reply that just repeats the learner is caught before any
+  voice is made and asked again once.
+- **Conversation**: characters have a small consistent life to answer "what's your favourite book?"; they follow what the learner wants (interview
+  practice, not the default "five sentences" goal), let people go when they say goodbye or need to study, switch to light topics for one-word answers,
+  never repeat their greeting question, and never treat the profile's IELTS default as the learner's goal.
+- **Slow mode**: "you talk slow, yes?" turns on very short, simple sentences and a slower device voice for the rest of the conversation.
+- **Speech-to-text hint**: the learner's notes and common Bangladeshi names (Shakib, Mirpur, Sylhet...) are passed to Whisper.
+- **Server restarts**: the app sends `character_id` with each turn and stream connection, so a conversation lost in a restart is picked up again under
+  the same id instead of "Conversation not found".
+- **Personal greeting**: given room for a reasoning model (80 tokens returned an empty greeting from gpt-oss-120b).
+- **Limits found**: Groq's free tier allows ~8,000 tokens a minute per model and a daily token allowance per model; one day of 15 simulated learners used
+  the daily allowance of all three models. Real users need a paid tier or a self-hosted model.
+
 ## When the server voice runs out (free tiers)
 Groq's free TTS has a quota; when it is used up it answers "retry in ~26 minutes". The voice layer now fails fast (no long sleeps in `groq_tts.py` or
 `ResilientVoice`), pauses itself (`voice_available()` in `backend/engine/talk/voice.py`) and marks lines `voice_fallback` with the character's `device_voice`

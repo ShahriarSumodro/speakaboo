@@ -28,7 +28,7 @@ class MockSttProvider(SttProvider):
         self._next_text = text
 
     async def transcribe(
-        self, audio: bytes, language: str = "en", format: str = "wav"
+        self, audio: bytes, language: str = "en", format: str = "wav", prompt: str = ""
     ) -> TranscriptResult:
         if not audio:
             raise ProviderError("Empty audio input", provider=self.name)

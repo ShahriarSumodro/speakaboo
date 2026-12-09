@@ -192,16 +192,18 @@ export function useAvatar(characterId = 'dr_theo') {
 
   function connect(conversationId: string, attempt = 0) {
     if (!alive.current || !client.token) return;
-    const url = `${client.baseUrl.replace(/^http/, 'ws')}/api/avatar/stream?token=${encodeURIComponent(client.token)}&conversation_id=${encodeURIComponent(conversationId)}&audio=1`;
+    const url = `${client.baseUrl.replace(/^http/, 'ws')}/api/avatar/stream?token=${encodeURIComponent(client.token)}&conversation_id=${encodeURIComponent(conversationId)}&character_id=${encodeURIComponent(characterId)}&audio=1`;
     const ws = new WebSocket(url);
     socket.current = ws;
     let pings: ReturnType<typeof setInterval> | null = null;
     let sent = 0;
+    let opened = false;
     const ping = () => {
       sent = Date.now();
       if (ws.readyState === 1) ws.send(JSON.stringify({ type: 'ping' }));
     };
     ws.onopen = () => {
+      opened = true;
       ping();
       let n = 0;
       pings = setInterval(() => { ping(); if (++n === 4) { clearInterval(pings!); pings = setInterval(ping, 15000); } }, 400);
@@ -219,7 +221,10 @@ export function useAvatar(characterId = 'dr_theo') {
         setThinking(false);
         director.setLive('idle');
         setError(new Error(m.message || 'Something went wrong.'));
-        afterSpeakRef.current?.(1200);
+        // The free AI quota needs minutes: stop the hands-free loop (tap the mic to try again) instead of listening
+        // and failing again and again.
+        if ((m.retry_after_s ?? 0) >= 45) endConversationRef.current?.();
+        else afterSpeakRef.current?.(1200);
       }
       else if (m.type === 'state' && ['listening', 'thinking', 'idle'].includes(m.state)) {
         director.setLive(m.state);
@@ -228,7 +233,9 @@ export function useAvatar(characterId = 'dr_theo') {
     };
     ws.onclose = () => {
       if (pings) clearInterval(pings);
-      if (alive.current && socket.current === ws) setTimeout(() => connect(conversationId, attempt + 1), Math.min(8000, 800 * 2 ** attempt));
+      // A connection that worked and then dropped (e.g. the server restarted) retries quickly; repeated failures back off.
+      const next = opened ? 0 : attempt + 1;
+      if (alive.current && socket.current === ws) setTimeout(() => connect(conversationId, next), Math.min(8000, 800 * 2 ** next));
     };
     ws.onerror = () => ws.close();
   }
@@ -316,7 +323,7 @@ export function useAvatar(characterId = 'dr_theo') {
       setThinking(true);
       if (socket.current?.readyState === 1) {
         // Fast path: the reply streams back over the shared connection, piece by piece.
-        await api.avatarTurn(conversation.current!, uri);
+        await api.avatarTurn(conversation.current!, uri, characterId);
         const timeout = setTimeout(() => {
           pendingTurn.current = null;
           setThinking(false);
@@ -342,7 +349,7 @@ export function useAvatar(characterId = 'dr_theo') {
       afterSpeak(1200); // e.g. "I did not hear anything": just listen again
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [director, perform]);
+  }, [characterId, director, perform]);
 
   // After he finishes speaking (or a turn fails), go back to listening.
   function afterSpeak(delayMs = 350) {

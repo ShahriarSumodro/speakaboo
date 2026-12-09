@@ -51,3 +51,4 @@ logs/
 backend/audio/
 eval/live_eval_output.txt
 work/
+scripts/sim/out/

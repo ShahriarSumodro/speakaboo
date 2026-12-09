@@ -31,7 +31,7 @@ class GroqSttProvider(SttProvider):
         self._model = model
 
     async def transcribe(
-        self, audio: bytes, language: str = "en", format: str = "wav"
+        self, audio: bytes, language: str = "en", format: str = "wav", prompt: str = ""
     ) -> TranscriptResult:
         if not audio:
             raise ProviderError("Empty audio input", provider=self.name)
@@ -54,6 +54,7 @@ class GroqSttProvider(SttProvider):
                             "model": self._model,
                             "language": language,
                             "response_format": "verbose_json",
+                            **({"prompt": prompt[:400]} if prompt else {}),  # Whisper reads ~224 tokens of hint
                         },
                     )
 

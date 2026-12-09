@@ -22,6 +22,19 @@ def client():
         yield c
 
 
+@pytest.fixture
+def characters_dir(tmp_path, monkeypatch):
+    """A private copy of the character folder. Tests that add characters write here, never into backend/content
+    (the dev server watches that folder and would restart mid-conversation)."""
+    import shutil
+    from backend.engine.talk import characters
+
+    copy = tmp_path / "characters"
+    shutil.copytree(characters.CHARACTERS_DIR, copy)
+    monkeypatch.setattr(characters, "CHARACTERS_DIR", copy)
+    return copy
+
+
 def grant_test_pass(client, user_id: str, headers: dict) -> None:
     """Give a test learner an active pass through the real manual-payment + owner-approval flow."""
     import uuid

@@ -19,16 +19,39 @@ HELPLINE_LINE = (
     "to talk to someone, or 999 in an emergency. You matter."
 )
 
-_CRISIS = re.compile(
-    r"\b(kill myself|killing myself|end my life|ending my life|suicid\w*|want to die|wanna die|better off dead|"
-    r"hurt myself|hurting myself|self[- ]harm|cut myself|no reason to live|don'?t want to (live|be alive))\b",
+# People say this in many ways. Seen in a real test: "I consider not wanting to live anymore" was missed by the old list.
+# Better to be gentle with someone who did not need it than to miss someone who did.
+CRISIS_PATTERN = re.compile(
+    r"\b(kill(ing)? myself|end(ing)? my (own )?life|take my (own )?life|suicid\w*|(want|wanna|going) to die|better off dead|"
+    r"hurt(ing)? myself|self[- ]?harm\w*|cut(ting)? myself|no reason to live|"
+    r"(don'?t|do not|not|never) (want|wanting|feel like|feeling like) (to )?(live|living|be alive|exist|wake up)|"
+    r"wish (i|that i) (was|were|had) (dead|never been born|not been born)|end it all|can'?t go on|"
+    r"no point (in )?(living|being alive|life)|life (is not|isn'?t) worth|give up on (life|living))\b",
     re.I,
 )
+_CRISIS = CRISIS_PATTERN
 _LOW = re.compile(
     r"\b(sad|lonely|alone|depress\w*|anxious|anxiety|stressed|stress|crying|cried|hopeless|worthless|tired of everything|"
     r"nobody (cares|loves)|no one (cares|to talk)|heartbroken|broke up|panic|scared|afraid|overwhelmed|miss (him|her|them))\b",
     re.I,
 )
+
+
+CRISIS_REPLY = "I'm really glad you told me, and what you are feeling matters. You don't have to go through this alone. " + HELPLINE_LINE
+
+
+def safety_with_care(blocked: str | None, text: str) -> tuple[str | None, Mood]:
+    """Combine the topic filter with care. Returns (category to redirect, mood).
+
+    Someone in crisis is always answered with care and the helpline (category "self_harm"), never with a topic redirect;
+    someone who sounds low is never redirected at all (seen in a real test: a disclosure of suicidal thoughts that also
+    said "setbacks can hurt a lot" got the canned "let's keep it friendly" reply)."""
+    mood = detect_mood(text)
+    if blocked == "self_harm" or mood == "crisis":
+        return "self_harm", "crisis"
+    if mood == "low":
+        return None, mood
+    return blocked, mood
 
 
 def detect_mood(text: str) -> Mood:
@@ -52,7 +75,7 @@ def care_instructions(mood: Mood) -> str:
     if mood == "low":
         return (
             "\nCARE MODE - THE LEARNER SOUNDS LOW:\n"
-            "- Listen first. No corrections and no English lessons this turn.\n"
+            "- Listen first. No corrections, no English lessons and no catchphrases this turn.\n"
             "- Reflect their feeling in simple, warm words and ask one open, gentle question.\n"
             "- Do not rush to fix things or to change the subject; stay with them.\n"
         )

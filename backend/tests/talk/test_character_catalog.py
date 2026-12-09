@@ -6,11 +6,11 @@ import uuid
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..")))
 
 from fastapi.testclient import TestClient
-from backend.engine.talk.characters import CHARACTERS_DIR, build_system_prompt, list_characters, load_character
+from backend.engine.talk.characters import build_system_prompt, list_characters, load_character
 from backend.main import app
 
 
-def test_two_characters_ship_and_a_third_is_one_json_file_with_zero_code():
+def test_two_characters_ship_and_a_third_is_one_json_file_with_zero_code(characters_dir):
     # 1. The product ships exactly two characters, loaded dynamically from JSON
     chars = list_characters(include_mascot=True)
     by_id = {c.id: c for c in chars}
@@ -22,7 +22,7 @@ def test_two_characters_ship_and_a_third_is_one_json_file_with_zero_code():
 
     # 2. Prove adding a 3rd playable character = 1 JSON file, ZERO code changes, then remove cleanly
     temp_id = f"temp_zaman_{uuid.uuid4().hex[:6]}"
-    temp_path = CHARACTERS_DIR / f"{temp_id}.json"
+    temp_path = characters_dir / f"{temp_id}.json"  # a private copy: the real content folder is never touched
     try:
         temp_path.write_text(
             json.dumps({

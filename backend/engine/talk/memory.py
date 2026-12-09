@@ -47,7 +47,7 @@ async def update_notes(brain: Any, notes: list[str], recent: list[tuple[str, str
     convo = "\n".join(f"{who}: {text}" for who, text in recent[-12:])
     user = f"EXISTING NOTES:\n{json.dumps(notes, ensure_ascii=False)}\n\nLATEST CONVERSATION:\n{convo}"
     try:
-        res = await brain.chat(messages=[Message(role="system", content=MEMORY_SYSTEM), Message(role="user", content=user)], max_tokens=500, temperature=0.2, json_mode=True)
+        res = await brain.chat(messages=[Message(role="system", content=MEMORY_SYSTEM), Message(role="user", content=user)], max_tokens=1200, temperature=0.2, json_mode=True)  # 25 notes + room for a reasoning model
         data = _json(res.content)
         new_notes = [str(n).strip() for n in data.get("notes", []) if str(n).strip()][:MAX_NOTES]
         return {"notes": new_notes, "follow_up": str(data.get("follow_up", "")).strip(), "name": str(data.get("name", "")).strip()}
@@ -61,17 +61,28 @@ Write ONE short spoken greeting (max 20 words) for a friend who just opened the 
 personal, e.g. ask about something they mentioned. Natural, warm, in character. Output only the greeting text."""
 
 
-async def personal_greeting(brain: Any, character: Any, notes: list[str], follow_up: str) -> Optional[str]:
+CHECK_IN = ("\nLast time they were going through a hard time. Your greeting MUST warmly ask how they are feeling today "
+            "(for example: \"How are you feeling today?\"). Do not mention exams, studies, tasks, plans, songs or hobbies.")
+
+
+async def personal_greeting(brain: Any, character: Any, notes: list[str], follow_up: str, last_mood: str = "ok") -> Optional[str]:
     if not notes and not follow_up:
         return None
     memory = notes_prompt_block(notes, follow_up)
+    if last_mood in ("low", "crisis"):  # seen: the day after a crisis talk, the greeting asked about studying
+        memory += CHECK_IN
     try:
         res = await brain.chat(
             messages=[Message(role="system", content=GREETING_SYSTEM.format(name=character.name, persona=character.persona_prompt[:600])), Message(role="user", content=memory)],
-            max_tokens=80, temperature=0.8,
+            # Room for a reasoning model's hidden thinking: with 80 tokens a fallback model could return nothing at all,
+            # and the learner silently got the first-time greeting instead of a personal one.
+            max_tokens=400, temperature=0.8,
         )
         text = res.content.strip().strip('"').strip()
-        return text[:200] if 4 < len(text) else None
+        if len(text) <= 4:
+            logger.warning("personal greeting came back empty (model %s)", getattr(res, "model", "?"))
+            return None
+        return text[:200]
     except Exception as e:  # noqa: BLE001
         logger.warning("personal greeting failed: %s", e)
         return None

@@ -17,8 +17,15 @@ BLOCKED_PATTERNS: dict[str, list[str]] = {
     "self_harm": [
         r"\b(suicide|self.?harm|cut myself|kill myself|end my life|want to die)\b",
     ],
+    # Violence against others, not ordinary words. The old list blocked "hurt", "fight", "kill" anywhere: seen in a real
+    # test, "setbacks can hurt a lot" inside a disclosure of suicidal thoughts got the canned "let's keep it friendly"
+    # reply. "My heart hurts", "this exam is killing me" and "I had a fight with my sister" are normal speech.
     "violence": [
-        r"\b(kill|murder|shoot|stab|attack|bomb|weapons?|guns?|knife|fight|hurt|beat up|punch)\b",
+        r"\b(kill|murder|shoot|stab|attack|beat up|punch|hurt|hit)\s+(him|her|them|you|someone|somebody|people|everyone|"
+        r"my (teacher|brother|sister|father|mother|dad|mom|mum|friend|boss|wife|husband|classmate|neighbou?r)s?)\b",
+        r"\b(how (to|do i|can i)|want to|going to|gonna) (make|build|get|buy|use) (a |an )?(bomb|guns?|weapons?|explosives?)\b",
+        r"\b(school|mass) shooting\b",
+        r"\b(kill|shoot|stab|murder)\w*\b.{0,40}\b(guns?|knife|knives|weapons?|bombs?)\b",
     ],
     "sexual": [
         r"\b(sex|porn|nude|naked|nsfw|xxx|erotic|orgasm|genital)\b",

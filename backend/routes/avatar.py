@@ -83,7 +83,7 @@ async def welcome(req: WelcomeRequest, current_user_id: str = Depends(get_curren
         remembered = await (await get_repository()).get_learner_notes(current_user_id)
         if remembered and (remembered["notes"] or remembered["follow_up"]):
             try:  # a friend remembers: "Hi Rafi! How did the physics exam go?"
-                personal = await asyncio.wait_for(personal_greeting(engine._llm, character, remembered["notes"], remembered["follow_up"]), timeout=5)
+                personal = await asyncio.wait_for(personal_greeting(engine._llm, character, remembered["notes"], remembered["follow_up"], remembered.get("mood") or "ok"), timeout=5)
                 greeting = personal or greeting
             except asyncio.TimeoutError:
                 logger.info("personal greeting took too long; using the standard one")
@@ -108,6 +108,29 @@ async def welcome(req: WelcomeRequest, current_user_id: str = Depends(get_curren
 
 _live_tasks: set = set()
 MEMORY_EVERY_TURNS = 3
+MOOD_RANK = ["ok", "low", "crisis"]
+_worst_mood: dict[str, str] = {}  # conversation id -> worst mood seen in it (small: one short string per conversation)
+
+
+async def _conversation_or_pick_up(conversation_id: str, user_id: str, character_id: str):
+    """The conversation, or (after the server lost it) the same conversation picked up again.
+
+    A restart (a deploy, a crash, a dev reload) loses the conversations held in memory; seen in a real test conversation:
+    the next turn failed with "Conversation not found". When the app says which character it is talking to, carry on
+    under the same id instead. Who the learner is survives in their notes; only the last few lines of this chat are lost.
+    Conversation ids are random UUIDs, so one cannot be claimed by guessing; a conversation still in memory keeps its owner.
+    """
+    engine = get_engine()
+    state = engine.get_conversation(conversation_id)
+    if state is not None or not (conversation_id and character_id and user_id):
+        return state
+    try:
+        load_character(character_id)
+    except FileNotFoundError:
+        return None
+    await start_conversation(StartConversationRequest(user_id=user_id, character_id=character_id, conversation_id=conversation_id), user_id)
+    logger.warning("conversation %s was not in memory (server restart?); picked it up again", conversation_id)
+    return engine.get_conversation(conversation_id)
 
 
 async def _run_live(conversation_id: str, user_id: str, character, audio: bytes, audio_format: str) -> None:
@@ -120,7 +143,8 @@ async def _run_live(conversation_id: str, user_id: str, character, audio: bytes,
         await publish(conversation_id, message, audio_chunks)
 
     try:
-        out = await live_turn(engine, state, character, audio, audio_format, emit, remembered["notes"], remembered["follow_up"])
+        out = await live_turn(engine, state, character, audio, audio_format, emit, remembered["notes"], remembered["follow_up"],
+                              session_mood=_worst_mood.get(conversation_id, "ok"))
     except Exception as e:  # noqa: BLE001 - tell every screen, never leave the character frozen
         logger.exception("live turn crashed: %s", e)
         await publish(conversation_id, {"type": "turn_error", "message": "Something went wrong. Please say that again."})
@@ -134,11 +158,15 @@ async def _run_live(conversation_id: str, user_id: str, character, audio: bytes,
             latency_ms=out.get("latency_ms", 0.0), cost_usd=out.get("cost_usd", 0.0),
         ))
     mood = out.get("mood", "ok")
+    # Remember the worst mood of this conversation, not the last one: seen, a crisis at turn 2 was overwritten by "ok"
+    # at turn 6, and the next day's greeting asked about studying instead of how they feel.
+    worst = max(_worst_mood.get(conversation_id, "ok"), mood, key=MOOD_RANK.index)
+    _worst_mood[conversation_id] = worst
     if state.turn_count % MEMORY_EVERY_TURNS == 0 or mood != "ok":
         recent = [("Learner" if m.role == "user" else character.name, m.content) for m in state.history[-12:]]
         updated = await update_notes(engine._llm, remembered["notes"], recent)
         if updated:
-            await repo.save_learner_notes(user_id, updated["notes"], updated["follow_up"], mood)
+            await repo.save_learner_notes(user_id, updated["notes"], updated["follow_up"], worst)
             if updated["name"]:
                 await repo.save_character_memory(user_id, character.id, learner_name=updated["name"])
 
@@ -148,12 +176,13 @@ async def live_turn_route(
     conversation_id: str = Form(...),
     audio: UploadFile = File(...),
     audio_format: str = Form("wav"),
+    character_id: str = Form(""),
     current_user_id: str = Depends(get_current_user_id),
 ) -> dict[str, Any]:
     """Low-latency turn. Returns at once; the reply arrives over `WS /api/avatar/stream` as timed speech segments
     (`performance` messages), then `turn_done` (or `turn_error`). Every screen watching the conversation gets them."""
     engine = get_engine()
-    state = engine.get_conversation(conversation_id)
+    state = await _conversation_or_pick_up(conversation_id, current_user_id, character_id)
     if state is None or state.user_id != current_user_id:
         raise HTTPException(status_code=404, detail="Conversation not found. Reopen the Talk screen.")
     character = load_character(state.character_id)
@@ -202,13 +231,18 @@ async def wake(
 
 
 @router.websocket("/stream")
-async def avatar_stream(ws: WebSocket, token: str = Query(default=""), conversation_id: str = Query(default=""), audio: int = Query(default=0)):
+async def avatar_stream(ws: WebSocket, token: str = Query(default=""), conversation_id: str = Query(default=""), audio: int = Query(default=0),
+                        character_id: str = Query(default="")):
     try:
         user_id = verify_device_token(token)["sub"]
     except ValueError:
         await ws.close(code=4401, reason="invalid token")
         return
-    state = get_engine().get_conversation(conversation_id)
+    try:
+        state = await _conversation_or_pick_up(conversation_id, user_id, character_id)
+    except HTTPException as e:  # e.g. a daily limit when the conversation has to be started again
+        logger.info("stream: could not pick up conversation %s: %s", conversation_id, e.detail)
+        state = None
     if state is None or state.user_id != user_id:
         await ws.close(code=4404, reason="unknown conversation")
         return
