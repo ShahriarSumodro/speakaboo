@@ -60,8 +60,29 @@ def pitch_shift_wav(wav_bytes: bytes, factor: float) -> bytes:
     return buf.getvalue()
 
 
+def normalize_wav(wav_bytes: bytes) -> bytes:
+    """Rewrite a WAV with a correct header.
+
+    Some TTS services stream WAVs whose header says "unknown length" (0xFFFFFFFF). Players cope, but anything that
+    reads the length (the character's timeline) would think the clip lasts about 25 hours.
+    """
+    try:
+        with wave.open(io.BytesIO(wav_bytes)) as w:
+            params = w.getparams()
+            frames = w.readframes(w.getnframes())  # reads only what is really there
+    except (wave.Error, EOFError):
+        return wav_bytes
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as out:
+        out.setnchannels(params.nchannels)
+        out.setsampwidth(params.sampwidth)
+        out.setframerate(params.framerate)
+        out.writeframes(frames)
+    return buf.getvalue()
+
+
 async def say(tts: Any, text: str, voice_spec: str) -> bytes:
-    """Synthesize text in a character's voice (provider voice plus optional pitch) and return WAV bytes."""
+    """Synthesize text in a character's voice (provider voice plus optional pitch) and return a well-formed WAV."""
     base, pitch = split_voice(voice_spec)
     result = await tts.synthesize(text, base)
-    return pitch_shift_wav(result.audio, pitch)
+    return pitch_shift_wav(normalize_wav(result.audio), pitch)

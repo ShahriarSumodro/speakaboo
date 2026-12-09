@@ -141,3 +141,18 @@ def test_testing_mode_lifts_every_daily_limit(client, monkeypatch):
     more = [client.post("/api/conversation/start", headers=headers, json={"user_id": uid, "character_id": "zappo"}).status_code for _ in range(8)]
     assert set(more) == {200}
     assert 429 in codes or set(codes) == {200}  # the limit exists when the switch is off (or the test identity is exempt)
+
+
+def test_a_streamed_wav_with_an_unknown_length_header_gets_its_real_length():
+    """Groq's TTS sends RIFF/data sizes of 0xFFFFFFFF; the timeline must not think the clip lasts 25 hours."""
+    from backend.engine.talk.voice import normalize_wav
+
+    good = _tone_wav(1.0)
+    broken = bytearray(good)
+    broken[4:8] = b"\xff\xff\xff\xff"
+    data_at = bytes(broken).find(b"data")
+    broken[data_at + 4 : data_at + 8] = b"\xff\xff\xff\xff"
+    broken = bytes(broken)
+    assert wav_duration_ms(broken) == 1000
+    fixed = normalize_wav(broken)
+    assert fixed[4:8] != b"\xff\xff\xff\xff" and wav_duration_ms(fixed) == 1000

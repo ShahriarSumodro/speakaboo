@@ -33,9 +33,12 @@ def now_ms() -> int:
 
 
 def wav_duration_ms(wav: bytes) -> int:
+    """Length from the audio actually present, not the header (some services write "unknown length" there)."""
     try:
         with wave.open(io.BytesIO(wav)) as w:
-            return int(1000 * w.getnframes() / max(1, w.getframerate()))
+            frame_bytes = max(1, w.getsampwidth() * w.getnchannels())
+            data = w.readframes(w.getnframes())
+            return int(1000 * (len(data) // frame_bytes) / max(1, w.getframerate()))
     except (wave.Error, EOFError):
         return 0
 
