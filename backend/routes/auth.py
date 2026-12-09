@@ -52,6 +52,13 @@ class DeviceAuthResponse(BaseModel):
     profile: ProfileResponse
 
 
+# What the learner wants English for. Only "ielts" learners are exam learners; the others get everyday talk first.
+LEARNER_GOALS = {"ielts", "everyday", "school", "job", "company", "ielts_academic", "ielts_general"}  # the last two are older values
+
+
+LEARNER_LEVELS = {"beginner", "intermediate", "advanced"}  # how the learner describes their English; sets the default level of shadowing
+
+
 class UpdateProfileRequest(BaseModel):
     display_name: Optional[str] = None
     age_band: Optional[str] = None
@@ -254,9 +261,15 @@ async def update_profile(
         profile.age_band = AgeBand(normalized_band)
 
     if request.goal is not None:
-        profile.goal = request.goal.strip()
+        goal = request.goal.strip().lower()
+        if goal and goal not in LEARNER_GOALS:
+            raise HTTPException(status_code=400, detail=f"Invalid goal: {request.goal}. Use one of: {', '.join(sorted(LEARNER_GOALS))}.")
+        profile.goal = goal
     if request.level is not None:
-        profile.level = request.level.strip()
+        level = request.level.strip().lower()
+        if level and level not in LEARNER_LEVELS:
+            raise HTTPException(status_code=400, detail=f"Invalid level: {request.level}. Use one of: {', '.join(sorted(LEARNER_LEVELS))}.")
+        profile.level = level
     if request.daily_goal_minutes is not None:
         profile.daily_goal_minutes = max(1, min(180, request.daily_goal_minutes))
     if request.reminder_time is not None:

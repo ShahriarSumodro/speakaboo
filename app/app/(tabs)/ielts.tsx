@@ -24,7 +24,9 @@ export default function IeltsHome() {
   const journey = useAsync(() => api.journey(JOURNEY_COURSE_ID), []);
   const progress = useAsync(() => api.progress(userId), [userId]);
   const due = useAsync(() => api.dueVocabulary(userId).catch(() => []), [userId]);
+  const review = useAsync(() => api.dailyReview(JOURNEY_COURSE_ID, 8).catch(() => ({ items: [], available: 0 })), [userId]);
 
+  useRefreshOnFocus(review.reload);
   useRefreshOnFocus(journey.reload);
   useRefreshOnFocus(progress.reload);
   useRefreshOnFocus(due.reload);
@@ -106,6 +108,14 @@ export default function IeltsHome() {
       ) : null}
 
       <ListRow icon="map" tone="primary" title="My journey" subtitle={j ? `${j.done_count} of ${j.total_days} days done. See the whole 90-day roadmap` : 'See the whole 90-day roadmap'} onPress={() => router.push('/journey')} />
+
+      <ListRow
+        icon="rotate-ccw"
+        tone="accent"
+        title="Daily review"
+        subtitle={(review.data?.available ?? 0) > 0 ? `${review.data!.available} questions from classes you finished. A few minutes keeps them in your memory` : 'Appears after you finish your first class'}
+        onPress={() => router.push('/review')}
+      />
 
       <View style={{ flexDirection: isWide ? 'row' : 'column', gap: space.md }}>
         <View style={{ flex: 1 }}>

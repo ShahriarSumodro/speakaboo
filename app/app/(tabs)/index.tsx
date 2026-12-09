@@ -41,7 +41,7 @@ function Talk({ characterId }: { characterId: string }) {
 
   return (
     <View style={{ flex: 1, backgroundColor: '#2B2230' }}>
-      <Pressable style={{ flex: 1 }} onPress={a.active && a.speaking ? a.interrupt : undefined} accessibilityLabel="Interrupt">
+      <Pressable style={{ flex: 1 }} onPress={a.active && a.speaking ? a.interrupt : undefined} accessibilityRole="button" accessibilityLabel={a.active && a.speaking ? 'Interrupt, stop the character talking' : `${a.name || 'The character'} on screen`}>
         <AvatarStage style={style} director={a.director} name={a.name || info?.name || ''} />
       </Pressable>
 
@@ -88,7 +88,7 @@ function Talk({ characterId }: { characterId: string }) {
           </View>
         ) : null}
         {a.wakeOn && !a.active ? <Txt v="small" color="rgba(255,255,255,0.55)" style={{ textAlign: 'center', maxWidth: 420 }}>Listens only while this screen is open. Short clips are sent to our server to hear the name, and nothing is saved.</Txt> : null}
-        {!a.active ? (
+        {!a.active && !(profile && ['everyday', 'school', 'job', 'company'].includes(profile.goal)) ? (
           <Pressable onPress={() => router.push('/ielts')} accessibilityRole="button" style={{ flexDirection: 'row', gap: 6, alignItems: 'center', paddingVertical: 6 }}>
             <Feather name="book-open" size={14} color="rgba(255,255,255,0.7)" />
             <Txt v="small" color="rgba(255,255,255,0.7)">Open my IELTS journey</Txt>

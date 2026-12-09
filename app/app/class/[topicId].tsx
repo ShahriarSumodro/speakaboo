@@ -4,7 +4,7 @@ import { Pressable, ScrollView, Switch, View } from 'react-native';
 import { Stack as RouterStack, useLocalSearchParams, useRouter } from 'expo-router';
 import { Feather } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { api, ApiError, JOURNEY_COURSE_ID, TopicContent } from '../../src/api';
+import { api, ApiError, JOURNEY_COURSE_ID, TopicContent, WritingCheck } from '../../src/api';
 import { useAuth } from '../../src/auth';
 import { useAsync } from '../../src/lib/useAsync';
 import { speak, stopSpeaking } from '../../src/lib/audio';
@@ -13,6 +13,10 @@ import { QuestionCard } from '../../src/features/QuestionCard';
 import { ResponseBox, SpeakAnswer } from '../../src/features/Speak';
 import { Badge, Button, Card, Chip, Empty, ErrorView, Input, Loading, ProgressBar, Row, Stack, Txt } from '../../src/ui';
 import { fonts, radius, space, useLayout, useTheme } from '../../src/theme';
+import { setPendingPractice, useSelectedCharacter } from '../../src/lib/character';
+import { storage } from '../../src/lib/storage';
+
+const CHARACTER_NAMES: Record<string, string> = { dr_theo: 'Dr. Theo', zappo: 'Zappo' };
 
 const styleLabel = (s: string) => (s === 'scenario' ? 'Real-life story' : s === 'contrast' ? 'Wrong vs right' : 'Step by step');
 
@@ -34,9 +38,11 @@ export default function ClassPage() {
   const router = useRouter();
   const { c } = useTheme();
   const { isWide } = useLayout();
+  const characterId = useSelectedCharacter();
   const { data, error, loading, reload } = useAsync(() => api.classContent(JOURNEY_COURSE_ID, topicId), [topicId]);
   const [step, setStep] = useState(0);
   const [correct, setCorrect] = useState<Record<string, boolean>>({});
+  const [reward, setReward] = useState({ xp: 0, words: 0, done: false });
   const [qi, setQi] = useState(0);
   const scroller = useRef<{ scrollTo: (o: { y: number; animated: boolean }) => void } | null>(null);
   const [styleIdx, setStyleIdx] = useState(0);
@@ -89,12 +95,31 @@ export default function ClassPage() {
   };
   const last = step === steps.length - 1;
   const answered = Object.keys(correct).length;
+  const practiceIdx = steps.indexOf('practice');
+  // More questions on this class: the server shows the question variants the learner has not seen yet (no extra XP, so it cannot be farmed).
+  const morePractice = async () => {
+    stopSpeaking();
+    setCorrect({});
+    setQi(0);
+    await reload();
+    setStep(practiceIdx);
+  };
+  // Speak it: a new conversation with the chosen character about this class and its key words.
+  const practiseAloud = () => {
+    stopSpeaking();
+    setPendingPractice({ title: data.topic.title, can_do: data.class_plan?.can_do ?? [], words: (data.class_plan?.flashcards ?? []).map((f) => f.front).slice(0, 5) });
+    router.replace('/');
+  };
 
   const body = (
     <View style={{ gap: space.lg }}>
-      <View style={{ gap: 4 }}>
+      <Row style={{ justifyContent: 'space-between' }}>
         <Txt v="label" color={c.primaryText}>{data.day ? `Day ${data.day} · ` : ''}{stepMeta[key].label}</Txt>
-      </View>
+        {practiceIdx > step ? (
+          // Someone who knows this already (or has little time) can go straight to the questions; the lesson stays one tap back.
+          <Button label="Skip to practice" variant="ghost" size="sm" icon="skip-forward" onPress={() => { stopSpeaking(); setStep(practiceIdx); }} />
+        ) : null}
+      </Row>
       {key === 'welcome' && <Welcome data={data} />}
       {key === 'warmup' && <Warmup data={data} />}
       {key === 'lesson' && <Lesson data={data} idx={styleIdx} setIdx={setStyleIdx} page={page} setPage={setPage} />}
@@ -105,17 +130,26 @@ export default function ClassPage() {
         <Stack gap={16}>
           <Row style={{ justifyContent: 'space-between' }}>
             <Txt soft>Question {Math.min(qi + 1, data.questions.length)} of {data.questions.length}</Txt>
-            <Row gap={5}>
-              {data.questions.map((q, i) => (
-                <View key={q.group_id} style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: q.group_id in correct ? (correct[q.group_id] ? c.success : c.accent) : i === qi ? c.primary : c.line }} />
-              ))}
-            </Row>
+            <View accessible accessibilityLabel={`${answered} of ${data.questions.length} answered, ${Object.values(correct).filter(Boolean).length} correct`}><Row gap={5}>
+              {data.questions.map((q, i) => {
+                const done = q.group_id in correct;
+                // a tick or a cross as well as the colour, so the dots do not rely on colour alone
+                return (
+                  <View key={q.group_id} style={{ width: 16, height: 16, borderRadius: 8, alignItems: 'center', justifyContent: 'center', backgroundColor: done ? (correct[q.group_id] ? c.success : c.accent) : i === qi ? c.primary : c.line }}>
+                    {done ? <Feather name={correct[q.group_id] ? 'check' : 'x'} size={11} color="#FFFFFF" /> : null}
+                  </View>
+                );
+              })}
+            </Row></View>
           </Row>
-          <QuestionCard key={data.questions[qi].group_id} q={data.questions[qi]} index={qi} courseId={JOURNEY_COURSE_ID} topicId={topicId} style={data.style} onAnswered={(g, ok) => setCorrect((m) => ({ ...m, [g]: ok }))} />
+          <QuestionCard key={data.questions[qi].group_id} q={data.questions[qi]} index={qi} courseId={JOURNEY_COURSE_ID} topicId={topicId} style={data.style} onAnswered={(g, ok, res) => {
+            setCorrect((m) => ({ ...m, [g]: ok }));
+            setReward((r) => ({ xp: r.xp + (res.xp_earned ?? 0), words: r.words + (res.words_added ?? 0), done: r.done || !!res.day_completed }));
+          }} />
         </Stack>
       )}
-      {key === 'produce' && <Produce data={data} />}
-      {key === 'recap' && <Recap data={data} score={Object.values(correct).filter(Boolean).length} total={data.questions.length} answered={answered} />}
+      {key === 'produce' && <Produce data={data} topicId={topicId} />}
+      {key === 'recap' && <Recap data={data} score={Object.values(correct).filter(Boolean).length} total={data.questions.length} answered={answered} reward={reward} onMore={data.questions.length ? morePractice : undefined} onTalk={practiseAloud} talkWith={CHARACTER_NAMES[characterId] ?? 'your character'} onReview={() => router.push('/review')} />}
     </View>
   );
 
@@ -126,7 +160,7 @@ export default function ClassPage() {
         <View style={{ width: 260, padding: space.xl, gap: 6, borderRightWidth: 1, borderRightColor: c.line, backgroundColor: c.surface }}>
           <Txt v="label" faint style={{ marginBottom: 8 }}>This class</Txt>
           {steps.map((s, i) => (
-            <Pressable key={s} onPress={() => setStep(i)} style={({ hovered }: any) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 10, paddingHorizontal: 12, borderRadius: radius.md, backgroundColor: i === step ? c.primarySoft : hovered ? c.surfaceMuted : 'transparent' })}>
+            <Pressable key={s} onPress={() => setStep(i)} accessibilityRole="button" accessibilityLabel={`${stepMeta[s].label}, step ${i + 1} of ${steps.length}${i < step ? ', done' : ''}`} accessibilityState={{ selected: i === step }} style={({ hovered }: any) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 10, paddingHorizontal: 12, borderRadius: radius.md, backgroundColor: i === step ? c.primarySoft : hovered ? c.surfaceMuted : 'transparent' })}>
               <Feather name={i < step ? 'check-circle' : stepMeta[s].icon} size={18} color={i === step ? c.primaryText : i < step ? c.success : c.textFaint} />
               <Txt style={{ fontFamily: i === step ? fonts.semibold : fonts.medium, color: i === step ? c.primaryText : c.textSoft }}>{stepMeta[s].label}</Txt>
             </Pressable>
@@ -321,7 +355,7 @@ function Words({ data }: { data: TopicContent }) {
       <Txt soft>Tap a card to flip it.</Txt>
       <Row gap={12} wrap align="stretch">
         {cards.map((f, i) => (
-          <Pressable key={i} onPress={() => { sfx.flip(); setFlipped((s) => ({ ...s, [i]: !s[i] })); }} style={{ flexGrow: 1, flexBasis: 240, minHeight: 130 }}>
+          <Pressable key={i} onPress={() => { sfx.flip(); setFlipped((s) => ({ ...s, [i]: !s[i] })); }} accessibilityRole="button" accessibilityLabel={flipped[i] ? `${f.front}. Meaning: ${f.back}` : `Word: ${f.front}. Double tap to see the meaning`} style={{ flexGrow: 1, flexBasis: 240, minHeight: 130 }}>
             <Card tone={flipped[i] ? 'primary' : 'default'} style={{ flex: 1, justifyContent: 'center', gap: 6 }}>
               <Txt v="label" faint>{flipped[i] ? 'Meaning' : 'Word'}</Txt>
               <Txt v={flipped[i] ? 'body' : 'h2'} style={{ lineHeight: 24 }}>{flipped[i] ? f.back : f.front}</Txt>
@@ -334,12 +368,31 @@ function Words({ data }: { data: TopicContent }) {
   );
 }
 
-function Produce({ data }: { data: TopicContent }) {
+function Produce({ data, topicId }: { data: TopicContent; topicId: string }) {
   const p = data.class_plan!.produce!;
   const { c } = useTheme();
   const [text, setText] = useState('');
   const [ticked, setTicked] = useState<Record<number, boolean>>({});
   const [showModel, setShowModel] = useState(false);
+  const [fb, setFb] = useState<WritingCheck | null>(null);
+  const [checking, setChecking] = useState(false);
+  const [fbErr, setFbErr] = useState<unknown>(null);
+  // the draft is kept on this device, so leaving the screen does not lose what was written
+  useEffect(() => { void storage.get(`draft_${topicId}`).then((v) => { if (v) setText(v); }); }, [topicId]);
+  useEffect(() => { const t = setTimeout(() => { void storage.set(`draft_${topicId}`, text); }, 600); return () => clearTimeout(t); }, [text, topicId]);
+  const check = async () => {
+    setChecking(true);
+    setFbErr(null);
+    try {
+      const r = await api.checkWriting(JOURNEY_COURSE_ID, topicId, text.trim());
+      setFb(r);
+      setTicked(Object.fromEntries(p.checklist.map((item, i) => [i, !!r.checklist.find((x) => x.item.trim().toLowerCase() === item.trim().toLowerCase())?.met])));
+    } catch (e) {
+      setFbErr(e);
+    } finally {
+      setChecking(false);
+    }
+  };
   const words = text.trim().split(/\s+/).filter(Boolean).length;
   return (
     <Stack gap={16}>
@@ -354,13 +407,31 @@ function Produce({ data }: { data: TopicContent }) {
       ) : (
         <Stack gap={8}>
           <Input value={text} onChangeText={setText} multiline placeholder="Write here…" style={{ minHeight: 160 }} />
-          <Txt v="small" color={p.min_words && words >= p.min_words ? c.success : c.textFaint}>{words} words{p.min_words ? ` · aim for ${p.min_words}+` : ''}</Txt>
+          <Txt v="small" color={p.min_words && words >= p.min_words ? c.success : c.textFaint}>{words} words{p.min_words ? ` · aim for ${p.min_words}+` : ''} · saved on this phone</Txt>
+          <Button label={checking ? 'Checking…' : 'Check my writing'} icon="check-circle" variant="secondary" loading={checking} disabled={words < 8} onPress={check} />
+          {fbErr ? <ErrorView error={fbErr} /> : null}
+          {fb ? (
+            <Card tone="accent" style={{ gap: 8 }}>
+              <Txt v="h2">Feedback</Txt>
+              {fb.strengths.map((s, i) => (
+                <Row key={i} gap={8} align="flex-start"><Feather name="thumbs-up" size={16} color={c.success} style={{ marginTop: 3 }} /><Txt style={{ flex: 1, lineHeight: 22 }}>{s}</Txt></Row>
+              ))}
+              {fb.fixes.map((f, i) => (
+                <View key={i} style={{ gap: 2 }}>
+                  <Txt style={{ lineHeight: 22 }}>{f.original}  →  <Txt style={{ fontFamily: fonts.semibold }}>{f.better}</Txt></Txt>
+                  <Txt v="small" soft>{f.why}</Txt>
+                </View>
+              ))}
+              {fb.fixes.length === 0 ? <Txt soft>No mistakes to fix here. Nicely done.</Txt> : null}
+              <Txt v="small" faint>{fb.remaining_today} checks left today. This is feedback, not a band score.</Txt>
+            </Card>
+          ) : null}
         </Stack>
       )}
       <Card style={{ gap: 10 }}>
         <Txt v="h2">Check yourself</Txt>
         {p.checklist.map((item, i) => (
-          <Pressable key={i} onPress={() => { sfx.select(); setTicked((t) => ({ ...t, [i]: !t[i] })); }}>
+          <Pressable key={i} onPress={() => { sfx.select(); setTicked((t) => ({ ...t, [i]: !t[i] })); }} accessibilityRole="checkbox" accessibilityLabel={item} accessibilityState={{ checked: !!ticked[i] }}>
             <Row gap={10} align="flex-start">
               <Feather name={ticked[i] ? 'check-square' : 'square'} size={20} color={ticked[i] ? c.success : c.textFaint} />
               <Txt style={{ flex: 1, lineHeight: 23 }}>{item}</Txt>
@@ -383,12 +454,19 @@ function Produce({ data }: { data: TopicContent }) {
   );
 }
 
-function Recap({ data, score, total, answered }: { data: TopicContent; score: number; total: number; answered: number }) {
+function Recap({ data, score, total, answered, reward, onMore, onTalk, talkWith, onReview }: { data: TopicContent; score: number; total: number; answered: number; reward: { xp: number; words: number; done: boolean }; onMore?: () => void; onTalk: () => void; talkWith: string; onReview: () => void }) {
   const plan = data.class_plan;
   const { c } = useTheme();
   return (
     <Stack gap={16}>
       <Txt v="h1">{answered >= total && total > 0 ? 'Class complete' : 'Nearly there'}</Txt>
+      {reward.xp > 0 || reward.words > 0 ? (
+        <Row gap={8} wrap>
+          {reward.xp > 0 ? <Badge icon="zap" tone="accent" label={`+${reward.xp} XP`} /> : null}
+          {reward.done ? <Badge icon="trending-up" tone="accent" label="Counts for your streak" /> : null}
+          {reward.words > 0 ? <Badge icon="layers" tone="primary" label={`${reward.words} words added to Words to review`} /> : null}
+        </Row>
+      ) : null}
       {total > 0 ? (
         <Card style={{ gap: 6 }}>
           <Txt v="label" faint>Practice</Txt>
@@ -409,6 +487,12 @@ function Recap({ data, score, total, answered }: { data: TopicContent; score: nu
           <Txt style={{ lineHeight: 24 }}>{plan.hook}</Txt>
         </Card>
       ) : null}
+      <Card style={{ gap: 10 }}>
+        <Txt v="h2">Want more today?</Txt>
+        <Button label={`Say it out loud with ${talkWith}`} icon="mic" onPress={onTalk} full />
+        {onMore ? <Button label="More questions on this class" icon="refresh-cw" variant="secondary" onPress={onMore} full /> : null}
+        <Button label="Daily review of earlier classes" icon="rotate-ccw" variant="secondary" onPress={onReview} full />
+      </Card>
     </Stack>
   );
 }

@@ -6,8 +6,9 @@ Implements tight CORS, request size enforcement, rate limiting, and structured l
 
 import logging
 import time
-from collections import defaultdict, deque
+from collections import deque
 from contextlib import asynccontextmanager
+from typing import Optional
 
 from fastapi import FastAPI, Request, HTTPException
 from fastapi.encoders import jsonable_encoder
@@ -23,7 +24,9 @@ from backend.config import load_settings, validate_providers
 from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, owner, ielts_speaking, ielts_writing, ielts_listening, ielts_reading, ielts_drills, exams, course, progress, group_chat, device, avatar
 from backend.engine.account.telemetry import telemetry
 from backend.engine.ielts.rubric_scoring import ScoringUnavailable
-from backend.engine.account.auth_token import assert_secret_configured
+from backend.engine.account.auth_token import assert_secret_configured, verify_device_token
+from backend.engine.account.rate_limit import RateLimiter
+from backend.engine.account.testing_mode import unlimited
 
 # Ring buffer of last 30 HTTP requests for /api/debug/last_requests
 _last_requests: deque[dict] = deque(maxlen=30)
@@ -44,10 +47,19 @@ logging.basicConfig(
 )
 logger = logging.getLogger("speakaboo")
 
-# In-memory sliding window rate limiter: {ip: [timestamps]}
-_rate_limits: dict[str, list[float]] = defaultdict(list)
-MAX_REQUESTS_PER_MINUTE = 120
+_limiter = RateLimiter()
 MAX_CONTENT_LENGTH = 10 * 1024 * 1024  # 10 MB maximum upload
+
+
+def _user_of(request: Request) -> Optional[str]:
+    """The signed-in learner of this request, if its token is valid (anonymous otherwise)."""
+    header = request.headers.get("authorization", "")
+    if not header.lower().startswith("bearer "):
+        return None
+    try:
+        return verify_device_token(header[7:].strip())["sub"]
+    except Exception:  # noqa: BLE001 - a bad token is simply counted as anonymous; the route itself will reject it
+        return None
 
 
 @asynccontextmanager
@@ -110,15 +122,10 @@ async def security_and_rate_limit_middleware(request: Request, call_next):
             },
         )
 
-    # 2. Rate limiting (bypassed in test mode)
-    if not settings.server.test_mode:
+    # 2. Rate limiting (bypassed in test mode and in owner testing mode). Per signed-in learner, not per network address.
+    if not settings.server.test_mode and not unlimited():
         client_ip = request.client.host if request.client else "unknown"
-        now = time.time()
-        window_start = now - 60.0
-
-        # Clean timestamps older than 60s
-        timestamps = [t for t in _rate_limits[client_ip] if t > window_start]
-        if len(timestamps) >= MAX_REQUESTS_PER_MINUTE:
+        if not _limiter.check(_user_of(request), client_ip):
             return JSONResponse(
                 status_code=429,
                 content={
@@ -127,8 +134,6 @@ async def security_and_rate_limit_middleware(request: Request, call_next):
                 },
                 headers={"Retry-After": "10"},
             )
-        timestamps.append(now)
-        _rate_limits[client_ip] = timestamps
 
     # 3. Log request timing and capture to ring buffer
     start = time.time()

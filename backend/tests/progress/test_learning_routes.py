@@ -54,15 +54,18 @@ def test_learning_routes(seeded_repo, client):
     assert sh_res.status_code == 200
     assert len(sh_res.json()) >= 3
 
-    eval_res = client.post(
-        "/api/learning/shadowing/evaluate",
-        json={
-            "user_id": "learner-101",
-            "script_id": "script_morning_market",
-            "transcript": "Early every morning the town bazaar fills with fresh tea and fruits",
-            "duration_seconds": 6.0,
-        },
-    )
+    from backend.engine.account.auth_token import create_device_token
+
+    body = {
+        "user_id": "learner-101",
+        "script_id": "script_morning_market",
+        "transcript": "Early every morning the town bazaar fills with fresh tea and fruits",
+        "duration_seconds": 6.0,
+    }
+    # naming a learner in the body is not enough to give them XP
+    assert client.post("/api/learning/shadowing/evaluate", json=body).json()["xp_earned"] == 0
+    token = create_device_token("learner-101", "test-device")
+    eval_res = client.post("/api/learning/shadowing/evaluate", json=body, headers={"Authorization": f"Bearer {token}"})
     assert eval_res.status_code == 200
     eval_data = eval_res.json()
     assert "accuracy_score" in eval_data

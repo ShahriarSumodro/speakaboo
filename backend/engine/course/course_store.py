@@ -19,6 +19,8 @@ from typing import Any, Literal, Optional
 
 from pydantic import BaseModel, Field, field_validator, model_validator
 
+from backend.engine.answer_norm import answers_match
+
 logger = logging.getLogger("speakaboo.engine.course_store")
 
 COURSES_ROOT = Path(__file__).resolve().parents[2] / "content" / "courses"
@@ -284,6 +286,17 @@ def lint_topic(topic: Topic) -> list[str]:
                     warnings.append(f"{g.id}/{v.id}: answer appears {v.options.count(v.answer)}x in options")
     if sum(len(b.body_md.split()) for b in topic.blocks) < 40:
         warnings.append("lesson text under 40 words")
+    # The advertised minutes must be true (see engine/course/timing.py; fix with scripts/recompute_minutes.py).
+    from backend.engine.course.timing import estimate_minutes
+
+    real = estimate_minutes(topic.model_dump())
+    if abs(real - topic.estimated_minutes) >= max(10, 0.4 * real):
+        warnings.append(f"advertised {topic.estimated_minutes} min but the class takes about {real} min (run scripts/recompute_minutes.py)")
+    # A learner who always picks the longest option should score no better than chance (about 25-33%).
+    mcq = [v for g in topic.question_groups if g.type == "mcq" for v in g.variants if len(v.options) >= 3]
+    longest = sum(1 for v in mcq if sorted(v.options, key=len)[-1] == v.answer and len(v.answer) >= 1.25 * sorted(len(o) for o in v.options)[-2])
+    if len(mcq) >= 6 and longest / len(mcq) > 0.5:
+        warnings.append(f"in {longest} of {len(mcq)} multiple-choice questions the correct answer is clearly the longest option: lengthen the other options")
     return warnings
 
 
@@ -390,11 +403,4 @@ def get_course_store() -> CourseStore:
 
 def grade_variant(group_type: str, variant: Variant, answer: str) -> bool:
     """Case/space-insensitive grading for auto-graded types."""
-    def norm(s: str) -> str:
-        return re.sub(r"\s+", " ", re.sub(r"[^\w\s'%.:-]", "", s.lower())).strip()
-
-    given = norm(answer)
-    if not given:
-        return False
-    accepted: list[Any] = [variant.answer, *variant.accepted]
-    return given in {norm(a) for a in accepted}
+    return answers_match(answer, [variant.answer, *variant.accepted])

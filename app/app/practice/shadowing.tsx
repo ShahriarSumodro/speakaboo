@@ -10,14 +10,20 @@ import { useTheme } from '../../src/theme';
 
 export default function Shadowing() {
   const { c } = useTheme();
-  const { userId } = useAuth();
+  const { userId, profile } = useAuth();
   const list = useAsync(() => api.shadowing(), []);
+  const levels = ['beginner', 'intermediate', 'advanced'];
+  const [level, setLevel] = useState<string>(levels.includes(profile?.level ?? '') ? profile!.level : 'beginner');
   const rec = useRecorder();
-  const [idx, setIdx] = useState(0);
+  const [pick, setPick] = useState<number | null>(null);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<unknown>(null);
   const [res, setRes] = useState<any>(null);
-  const script = list.data?.[idx];
+  const shown = (list.data ?? []).filter((s: any) => s.difficulty === level);
+  // a different script is suggested each day; the learner can choose any other at their level
+  const today = Math.floor(Date.now() / 86400000);
+  const idx = Math.min(pick ?? (shown.length ? today % shown.length : 0), Math.max(shown.length - 1, 0));
+  const script = shown[idx];
 
   const toggle = async () => {
     setErr(null);
@@ -44,7 +50,11 @@ export default function Shadowing() {
       {list.loading ? <Loading /> : list.error ? <ErrorView error={list.error} onRetry={list.reload} /> : script ? (
         <>
           <Row gap={8} wrap>
-            {list.data!.map((s: any, i: number) => <Chip key={s.id} label={s.title} selected={i === idx} onPress={() => { setIdx(i); setRes(null); }} />)}
+            {levels.map((l) => <Chip key={l} label={l[0].toUpperCase() + l.slice(1)} selected={l === level} onPress={() => { setLevel(l); setPick(null); setRes(null); }} />)}
+          </Row>
+          <Txt v="small" faint>{shown.length} scripts at this level. Today's suggestion is first.</Txt>
+          <Row gap={8} wrap>
+            {shown.map((s: any, i: number) => <Chip key={s.id} label={i === (pick ?? today % shown.length) && pick === null ? `Today: ${s.title}` : s.title} selected={i === idx} onPress={() => { setPick(i); setRes(null); }} />)}
           </Row>
           <Card tone="primary" style={{ gap: 12 }}>
             <Row gap={8}><Badge label={script.difficulty} tone="accent" /><Badge label={`${script.target_wpm} wpm`} tone="muted" icon="activity" /></Row>
@@ -63,7 +73,7 @@ export default function Shadowing() {
               <Txt v="small" soft>{Math.round(res.pace_wpm)} words per minute</Txt>
               {res.feedback ? <Txt>{res.feedback}</Txt> : null}
               {res.missed_words?.length ? <Txt v="small" color={c.danger}>Missed: {res.missed_words.join(', ')}</Txt> : null}
-              {res.xp_earned ? <Badge label={`+${res.xp_earned} XP`} tone="success" icon="zap" /> : null}
+              {res.xp_earned ? <Badge label={`+${res.xp_earned} XP`} tone="success" icon="zap" /> : res.accuracy_score >= 30 ? <Txt v="small" faint>You have already earned XP for this script twice today. Try another one for more.</Txt> : null}
             </Card>
           ) : null}
         </>

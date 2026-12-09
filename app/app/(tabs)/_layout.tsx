@@ -19,14 +19,19 @@ const tabs = [
   { href: '/me', match: (p: string) => p.startsWith('/me'), label: 'Me', icon: 'user' },
 ] as const;
 
-function Sidebar({ path }: { path: string }) {
+type Tab = (typeof tabs)[number];
+
+// Learners who did not choose IELTS as their goal do not see an IELTS tab (the course is still reachable from Practice).
+const NON_EXAM_GOALS = ['everyday', 'school', 'job', 'company'];
+
+function Sidebar({ path, items }: { path: string; items: readonly Tab[] }) {
   const { c } = useTheme();
   const router = useRouter();
   return (
     <View style={{ width: 248, backgroundColor: c.surface, borderRightWidth: 1, borderRightColor: c.line, padding: space.xl, gap: space.xxl }}>
       <Wordmark />
       <View style={{ gap: 4 }}>
-        {tabs.map((t) => {
+        {items.map((t) => {
           const on = t.match(path);
           return (
             <Pressable
@@ -45,16 +50,16 @@ function Sidebar({ path }: { path: string }) {
   );
 }
 
-function BottomBar({ path }: { path: string }) {
+function BottomBar({ path, items }: { path: string; items: readonly Tab[] }) {
   const { c } = useTheme();
   const router = useRouter();
   const insets = useSafeAreaInsets();
   return (
     <View style={{ flexDirection: 'row', backgroundColor: c.surface, borderTopWidth: 1, borderTopColor: c.line, paddingBottom: Math.max(insets.bottom, 8), paddingTop: 8 }}>
-      {tabs.map((t) => {
+      {items.map((t) => {
         const on = t.match(path);
         return (
-          <Pressable key={t.href} onPress={() => { sfx.tap(); router.navigate(t.href as any); }} accessibilityRole="button" style={{ flex: 1, alignItems: 'center', gap: 3, paddingVertical: 4 }}>
+          <Pressable key={t.href} onPress={() => { sfx.tap(); router.navigate(t.href as any); }} accessibilityRole="button" accessibilityLabel={t.label} accessibilityState={{ selected: on }} style={{ flex: 1, alignItems: 'center', gap: 3, paddingVertical: 4 }}>
             <View style={{ paddingHorizontal: 18, paddingVertical: 5, borderRadius: radius.pill, backgroundColor: on ? c.primarySoft : 'transparent' }}>
               <Feather name={t.icon} size={20} color={on ? c.primaryText : c.textFaint} />
             </View>
@@ -72,17 +77,18 @@ export default function TabsLayout() {
   const path = usePathname();
   const { c } = useTheme();
   const insets = useSafeAreaInsets();
+  const items = profile && NON_EXAM_GOALS.includes(profile.goal) ? tabs.filter((t) => t.href !== '/ielts') : tabs;
   if (status === 'loading') return <Loading />;
   if (status === 'signedOut') return <Redirect href="/welcome" />;
   if (profile && !profile.onboarding_completed && !onboardingSkipped()) return <Redirect href="/onboarding" />;
   return (
     <View style={{ flex: 1, flexDirection: isWide ? 'row' : 'column', backgroundColor: c.bg }}>
-      {isWide ? <Sidebar path={path} /> : null}
+      {isWide ? <Sidebar path={path} items={items} /> : null}
       <View style={{ flex: 1, paddingTop: isWide ? 0 : insets.top }}>
         <ServerStatus />
         <Slot />
       </View>
-      {isWide ? null : <BottomBar path={path} />}
+      {isWide ? null : <BottomBar path={path} items={items} />}
     </View>
   );
 }

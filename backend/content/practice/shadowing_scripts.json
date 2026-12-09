@@ -19,5 +19,166 @@
     "target_text": "The rolling hills are draped in endless layers of emerald tea bushes. Gentle morning mist blankets the valleys, creating a tranquil landscape.",
     "target_wpm": 120,
     "difficulty": "advanced"
+  },
+  {
+    "id": "script_introduce_yourself",
+    "title": "Introducing Yourself",
+    "target_text": "Hello, my name is Rina. I live in Dhaka with my family. I like cooking, and I want to speak English well.",
+    "target_wpm": 95,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "script_tea_stall",
+    "title": "At the Tea Stall",
+    "target_text": "Can I have two cups of tea, please? One with sugar and one without. Thank you very much.",
+    "target_wpm": 95,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "script_directions",
+    "title": "Asking the Way",
+    "target_text": "Excuse me, where is the bus stop? Go straight, then turn left at the school. It is next to the pharmacy.",
+    "target_wpm": 100,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "script_my_family",
+    "title": "My Family",
+    "target_text": "There are five people in my family. My father works in a bank, and my mother is a teacher. I have one younger brother.",
+    "target_wpm": 100,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "script_daily_routine",
+    "title": "My Day",
+    "target_text": "I wake up at six every day. I have breakfast, then I go to college by bus. In the evening, I study at home.",
+    "target_wpm": 100,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "script_weather",
+    "title": "The Weather",
+    "target_text": "Today is hot and sunny. Tomorrow it will rain, so I will take my umbrella. I love the sound of the rain.",
+    "target_wpm": 100,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "script_at_the_doctor",
+    "title": "At the Doctor",
+    "target_text": "Good morning, doctor. I have a headache and a sore throat since yesterday. Should I take some medicine?",
+    "target_wpm": 100,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "script_call_the_teacher",
+    "title": "Calling the School",
+    "target_text": "Hello, this is Rina's mother. Rina is not well today, so she cannot come to school. She will come back tomorrow.",
+    "target_wpm": 100,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "script_interview_intro",
+    "title": "Interview: About Me",
+    "target_text": "Thank you for inviting me. I graduated in commerce two years ago, and I have worked at a local bank since then. I enjoy helping customers solve their problems.",
+    "target_wpm": 120,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "script_interview_strength",
+    "title": "Interview: My Strength",
+    "target_text": "My greatest strength is that I stay calm under pressure. When a deadline is close, I make a list, finish the most important task first, and ask for help if I need it.",
+    "target_wpm": 120,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "script_riverbank",
+    "title": "My Favourite Place",
+    "target_text": "My favourite place is the riverbank near my village. In the evening, the water turns golden, and the fishermen return home. It always makes me feel peaceful.",
+    "target_wpm": 120,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "script_online_learning",
+    "title": "Learning Online",
+    "target_text": "Learning online is convenient because you can study at any time. However, it needs discipline, since no one is there to remind you to open the book.",
+    "target_wpm": 120,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "script_dhaka_traffic",
+    "title": "Traffic in Dhaka",
+    "target_text": "Traffic in Dhaka can be very heavy, especially in the evening. Many people leave home early so that they can arrive on time. Better public transport would help everyone.",
+    "target_wpm": 120,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "script_eid",
+    "title": "My Favourite Festival",
+    "target_text": "Eid is my favourite festival. The whole family gathers, we wear new clothes, and the house smells of delicious food. The best part is meeting relatives I rarely see.",
+    "target_wpm": 120,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "script_smartphones",
+    "title": "Phones and Learning",
+    "target_text": "I believe smartphones are useful for learning, but they can also be a distraction. The key is to decide when to use them and when to put them away.",
+    "target_wpm": 125,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "script_polite_complaint",
+    "title": "A Polite Complaint",
+    "target_text": "I am sorry to bother you, but my order has not arrived yet. I placed it three days ago. Could you please check what happened and let me know?",
+    "target_wpm": 125,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "script_ielts_teacher",
+    "title": "IELTS Part 2: A Teacher",
+    "target_text": "I would like to talk about my old English teacher, Mr. Karim. He was patient, funny, and incredibly well prepared. What I remember most is that he never laughed at our mistakes. Instead, he encouraged us to try again, and that changed how I felt about speaking.",
+    "target_wpm": 135,
+    "difficulty": "advanced"
+  },
+  {
+    "id": "script_ielts_education",
+    "title": "IELTS Part 3: Education",
+    "target_text": "In my opinion, schools should focus less on memorising facts and more on developing critical thinking. Facts can be searched in seconds, whereas the ability to analyse information and form an independent opinion takes years of practice.",
+    "target_wpm": 140,
+    "difficulty": "advanced"
+  },
+  {
+    "id": "script_climate",
+    "title": "Climate and Coasts",
+    "target_text": "Climate change is no longer a distant threat. Rising sea levels already affect coastal communities in Bangladesh, and unless governments and individuals act together, millions of people could be forced to leave their homes within the next few decades.",
+    "target_wpm": 140,
+    "difficulty": "advanced"
+  },
+  {
+    "id": "script_remote_work",
+    "title": "Working from Home",
+    "target_text": "Remote work has transformed the way companies operate. Employees save hours of commuting and enjoy greater flexibility, although some feel isolated and find it difficult to separate their working hours from their personal lives.",
+    "target_wpm": 140,
+    "difficulty": "advanced"
+  },
+  {
+    "id": "script_health_habits",
+    "title": "Healthy Habits",
+    "target_text": "Maintaining good health is not about extreme diets or expensive gym memberships. Small, consistent habits, such as walking daily, sleeping enough, and eating more vegetables, produce far better results over time than short bursts of intense effort.",
+    "target_wpm": 140,
+    "difficulty": "advanced"
+  },
+  {
+    "id": "script_city_village",
+    "title": "City or Village?",
+    "target_text": "Although cities offer better jobs and modern facilities, they are often crowded and expensive. Villages, on the other hand, provide fresh air and a strong sense of community, which is why some people choose to move back after years in the city.",
+    "target_wpm": 140,
+    "difficulty": "advanced"
+  },
+  {
+    "id": "script_speaking_confidence",
+    "title": "Speaking with Confidence",
+    "target_text": "Confidence in speaking English does not come from knowing every word. It comes from speaking often, making mistakes without fear, and learning from them. Every conversation, however short, is a step forward.",
+    "target_wpm": 135,
+    "difficulty": "advanced"
   }
 ]

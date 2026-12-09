@@ -37,6 +37,10 @@ export default function Words() {
     }
   };
   const next = due.data?.[0];
+  const [query, setQuery] = useState('');
+  const [shownCount, setShownCount] = useState(40);
+  const q = query.trim().toLowerCase();
+  const deck = (all.data ?? []).filter((w: any) => !q || w.word_or_phrase.toLowerCase().includes(q) || (w.context_sentence ?? '').toLowerCase().includes(q));
 
   return (
     <Screen maxWidth={720}>
@@ -61,7 +65,7 @@ export default function Words() {
           )}
         </Card>
       ) : (
-        <Empty icon="check-circle" title="All caught up" message="Nothing is due. Words you save from conversations and drills come back here at the right time to stick." />
+        <Empty icon="check-circle" title="All caught up" message="Nothing is due. The words from every class you finish, and the ones you save from conversations, come back here at the right time to stick." />
       )}
       {err ? <ErrorView error={err} /> : null}
 
@@ -74,14 +78,19 @@ export default function Words() {
 
       <Stack gap={8}>
         <SectionTitle title={`Your deck (${all.data?.length ?? 0})`} />
-        {(all.data ?? []).map((w: any) => (
-          <Card key={w.id} padding={12}>
+        {(all.data?.length ?? 0) > 8 ? <Input value={query} onChangeText={setQuery} placeholder="Search your words" autoCapitalize="none" accessibilityLabel="Search your words" /> : null}
+        {deck.slice(0, shownCount).map((w: any) => (
+          <Card key={w.id} padding={12} style={{ gap: 4 }}>
             <Row style={{ justifyContent: 'space-between' }}>
               <Txt style={{ fontFamily: 'Inter_600SemiBold' }}>{w.word_or_phrase}</Txt>
               <Badge label={`Box ${w.box}`} tone="muted" />
             </Row>
+            {w.context_sentence ? <Txt soft style={{ lineHeight: 22 }}>{w.context_sentence}</Txt> : null}
+            {w.correction_notes ? <Txt v="small" faint>{w.correction_notes}</Txt> : null}
           </Card>
         ))}
+        {deck.length === 0 && query ? <Txt soft>No saved word matches "{query}".</Txt> : null}
+        {deck.length > shownCount ? <Button label={`Show more (${deck.length - shownCount} left)`} variant="secondary" onPress={() => setShownCount((n) => n + 40)} /> : null}
       </Stack>
     </Screen>
   );

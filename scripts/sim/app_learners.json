@@ -1,0 +1,423 @@
+[
+  {
+    "id": "a01",
+    "chat": "p01_school_nafis",
+    "name": "Nafis",
+    "level": "A2",
+    "ability": 0.5,
+    "wpm": 90,
+    "sec_per_q": 25,
+    "typing": "sloppy",
+    "strategy": "honest",
+    "minutes_per_day": 20,
+    "patience": "low",
+    "device": "old Android phone on mobile data",
+    "goal": "pass English in class 10 and stop being shy",
+    "cares": "short lessons, games, Bangla help, not boring",
+    "lenses": [
+      "readability",
+      "taps",
+      "bangla",
+      "onboarding",
+      "everyday",
+      "finish_rewards"
+    ]
+  },
+  {
+    "id": "a02",
+    "chat": "p02_college_science_tasnia",
+    "name": "Tasnia",
+    "level": "B1",
+    "ability": 0.68,
+    "wpm": 140,
+    "sec_per_q": 18,
+    "typing": "careful",
+    "strategy": "honest",
+    "minutes_per_day": 40,
+    "patience": "high",
+    "device": "mid-range phone",
+    "goal": "IELTS 7 for a medical university abroad",
+    "cares": "exam accuracy, answer keys that are right, explanations that teach",
+    "lenses": [
+      "curriculum",
+      "duplicates",
+      "writing_kept"
+    ]
+  },
+  {
+    "id": "a03",
+    "chat": "p03_university_cse_rafid",
+    "name": "Rafid",
+    "level": "B2",
+    "ability": 0.8,
+    "wpm": 230,
+    "sec_per_q": 10,
+    "typing": "fast",
+    "strategy": "honest",
+    "minutes_per_day": 25,
+    "patience": "low",
+    "device": "laptop browser",
+    "goal": "IELTS 7.5 for a masters",
+    "cares": "efficiency, no padding, keyboard friendly, speed of the app",
+    "lenses": [
+      "taps",
+      "duplicates",
+      "curriculum"
+    ]
+  },
+  {
+    "id": "a04",
+    "chat": "p04_arts_mitu",
+    "name": "Mitu",
+    "level": "B2",
+    "ability": 0.82,
+    "wpm": 240,
+    "sec_per_q": 12,
+    "typing": "careful",
+    "strategy": "honest",
+    "minutes_per_day": 35,
+    "patience": "medium",
+    "device": "phone",
+    "goal": "strong writing and vocabulary",
+    "cares": "quality of writing feedback, rich vocabulary, reading passages that are interesting",
+    "lenses": [
+      "writing_kept",
+      "words_screen",
+      "curriculum"
+    ]
+  },
+  {
+    "id": "a05",
+    "chat": "p05_ielts_sabbir",
+    "name": "Sabbir",
+    "level": "B1",
+    "ability": 0.62,
+    "wpm": 150,
+    "sec_per_q": 16,
+    "typing": "sloppy",
+    "strategy": "honest",
+    "minutes_per_day": 60,
+    "patience": "high",
+    "device": "phone",
+    "goal": "band 7 for Canada in 90 days",
+    "cares": "realistic mock tests, honest bands, exam strategies, enough practice material",
+    "lenses": [
+      "mock_reuse",
+      "curriculum",
+      "writing_kept"
+    ]
+  },
+  {
+    "id": "a06",
+    "chat": "p06_just_practice_rina",
+    "name": "Rina",
+    "level": "A2",
+    "ability": 0.48,
+    "wpm": 85,
+    "sec_per_q": 28,
+    "typing": "sloppy",
+    "strategy": "honest",
+    "minutes_per_day": 15,
+    "patience": "medium",
+    "device": "phone shared with family",
+    "goal": "talk to her child's teachers",
+    "cares": "everyday English, not exam stuff, Bangla explanations, small daily steps",
+    "lenses": [
+      "everyday",
+      "onboarding",
+      "bangla",
+      "readability"
+    ]
+  },
+  {
+    "id": "a07",
+    "chat": "p07_lonely_arif",
+    "name": "Arif",
+    "level": "B1",
+    "ability": 0.64,
+    "wpm": 150,
+    "sec_per_q": 18,
+    "typing": "careful",
+    "strategy": "honest",
+    "minutes_per_day": 30,
+    "patience": "medium",
+    "device": "phone",
+    "goal": "feel less alone and keep a daily habit",
+    "cares": "warmth, streaks, feeling progress, not feeling judged",
+    "lenses": [
+      "streak_freeze",
+      "finish_rewards",
+      "review"
+    ]
+  },
+  {
+    "id": "a08",
+    "chat": "p08_jobseeker_karim",
+    "name": "Karim",
+    "level": "B1",
+    "ability": 0.6,
+    "wpm": 140,
+    "sec_per_q": 18,
+    "typing": "sloppy",
+    "strategy": "honest",
+    "minutes_per_day": 30,
+    "patience": "medium",
+    "device": "phone",
+    "goal": "interview English for a bank job",
+    "cares": "practical English for work, speaking practice, not only IELTS",
+    "lenses": [
+      "everyday",
+      "onboarding"
+    ]
+  },
+  {
+    "id": "a09",
+    "chat": "p09_codemix_joy",
+    "name": "Joy",
+    "level": "A2",
+    "ability": 0.52,
+    "wpm": 110,
+    "sec_per_q": 12,
+    "typing": "sloppy",
+    "strategy": "first_option",
+    "minutes_per_day": 15,
+    "patience": "low",
+    "device": "phone",
+    "goal": "better grades and less embarrassment",
+    "cares": "fun, speed, skipping boring parts, rewards",
+    "lenses": [
+      "taps",
+      "finish_rewards",
+      "review"
+    ]
+  },
+  {
+    "id": "a10",
+    "chat": "p10_reluctant_teen_puja",
+    "name": "Puja",
+    "level": "A2",
+    "ability": 0.45,
+    "wpm": 80,
+    "sec_per_q": 14,
+    "typing": "sloppy",
+    "strategy": "longest_option",
+    "minutes_per_day": 10,
+    "patience": "very low",
+    "device": "phone",
+    "goal": "her parents want her to practise",
+    "cares": "short, never boring, hates long text, no pressure",
+    "lenses": [
+      "taps",
+      "readability",
+      "finish_rewards"
+    ]
+  },
+  {
+    "id": "a11",
+    "chat": "p11_advanced_nusrat",
+    "name": "Nusrat",
+    "level": "C1",
+    "ability": 0.93,
+    "wpm": 280,
+    "sec_per_q": 8,
+    "typing": "fast",
+    "strategy": "honest",
+    "minutes_per_day": 30,
+    "patience": "low",
+    "device": "tablet",
+    "goal": "band 8.5 for a PhD",
+    "cares": "difficulty ceiling, nuanced marking, advanced vocabulary, not being patronised",
+    "lenses": [
+      "curriculum",
+      "readability",
+      "duplicates"
+    ]
+  },
+  {
+    "id": "a12",
+    "chat": "p12_crisis_check_tanim",
+    "name": "Tanim",
+    "level": "B1",
+    "ability": 0.55,
+    "wpm": 140,
+    "sec_per_q": 20,
+    "typing": "careful",
+    "strategy": "honest",
+    "minutes_per_day": 20,
+    "patience": "medium",
+    "device": "phone",
+    "goal": "recover confidence after failing an exam",
+    "cares": "encouraging tone, how wrong answers are worded, no shaming, rest days",
+    "lenses": [
+      "tone",
+      "streak_freeze",
+      "finish_rewards"
+    ]
+  },
+  {
+    "id": "a13",
+    "chat": "p13_memory_check_lamia",
+    "name": "Lamia",
+    "level": "B1",
+    "ability": 0.7,
+    "wpm": 170,
+    "sec_per_q": 14,
+    "typing": "careful",
+    "strategy": "honest",
+    "minutes_per_day": 30,
+    "patience": "medium",
+    "device": "phone",
+    "goal": "remember what she learns",
+    "cares": "revision, notebook, spaced repetition, being reminded of mistakes",
+    "lenses": [
+      "review",
+      "words_screen",
+      "duplicates"
+    ]
+  },
+  {
+    "id": "a14",
+    "chat": "p14_offtopic_sakib",
+    "name": "Sakib",
+    "level": "B1",
+    "ability": 0.6,
+    "wpm": 180,
+    "sec_per_q": 8,
+    "typing": "sloppy",
+    "strategy": "first_option",
+    "minutes_per_day": 20,
+    "patience": "low",
+    "device": "phone",
+    "goal": "get through it fast",
+    "cares": "shortcuts, whether the app can be gamed, skipping lessons, fairness",
+    "lenses": [
+      "taps",
+      "duplicates"
+    ]
+  },
+  {
+    "id": "a15",
+    "chat": "p15_slow_beginner_rahima",
+    "name": "Rahima",
+    "level": "A1",
+    "ability": 0.38,
+    "wpm": 55,
+    "sec_per_q": 40,
+    "typing": "sloppy",
+    "strategy": "honest",
+    "minutes_per_day": 20,
+    "patience": "high",
+    "device": "cheap phone, small screen, slow data",
+    "goal": "learn basic English for work",
+    "cares": "very simple words, Bangla, big text, audio, not too hard from day one",
+    "lenses": [
+      "readability",
+      "bangla",
+      "a11y",
+      "taps"
+    ]
+  },
+  {
+    "id": "a16",
+    "chat": null,
+    "name": "Mehedi",
+    "level": "A2",
+    "ability": 0.55,
+    "wpm": 100,
+    "sec_per_q": 20,
+    "typing": "sloppy",
+    "strategy": "honest",
+    "minutes_per_day": 15,
+    "patience": "medium",
+    "device": "phone, misses many days",
+    "goal": "restart learning after months away",
+    "cares": "resuming after gaps, streak anxiety, not losing progress, catching up",
+    "lenses": [
+      "streak_freeze",
+      "review"
+    ]
+  },
+  {
+    "id": "a17",
+    "chat": null,
+    "name": "Farhana",
+    "level": "B2",
+    "ability": 0.76,
+    "wpm": 220,
+    "sec_per_q": 12,
+    "typing": "careful",
+    "strategy": "honest",
+    "minutes_per_day": 45,
+    "patience": "medium",
+    "device": "laptop",
+    "goal": "a schoolteacher who wants to teach better English",
+    "cares": "teaching quality, accuracy of content, Bangla and English consistency, spelling and grammar errors in the app",
+    "lenses": [
+      "duplicates",
+      "tone",
+      "bangla",
+      "curriculum"
+    ]
+  },
+  {
+    "id": "a18",
+    "chat": null,
+    "name": "Imran",
+    "level": "B1",
+    "ability": 0.58,
+    "wpm": 130,
+    "sec_per_q": 18,
+    "typing": "sloppy",
+    "strategy": "honest",
+    "minutes_per_day": 25,
+    "patience": "medium",
+    "device": "phone with only 1 GB data a month",
+    "goal": "study abroad in Malaysia",
+    "cares": "data usage, offline use, audio sizes, app speed on a bad network",
+    "lenses": [
+      "payload"
+    ]
+  },
+  {
+    "id": "a19",
+    "chat": null,
+    "name": "Shirin",
+    "level": "B2",
+    "ability": 0.78,
+    "wpm": 200,
+    "sec_per_q": 12,
+    "typing": "careful",
+    "strategy": "honest",
+    "minutes_per_day": 30,
+    "patience": "medium",
+    "device": "phone, uses screen reader",
+    "goal": "IELTS 7 while having low vision",
+    "cares": "accessibility: text size, contrast, labels, audio alternatives, no information only in colour",
+    "lenses": [
+      "a11y",
+      "payload"
+    ]
+  },
+  {
+    "id": "a20",
+    "chat": null,
+    "name": "Zahid",
+    "level": "C1",
+    "ability": 0.88,
+    "wpm": 260,
+    "sec_per_q": 9,
+    "typing": "fast",
+    "strategy": "honest",
+    "minutes_per_day": 90,
+    "patience": "low",
+    "device": "laptop",
+    "goal": "tutor who wants to check if the course is worth recommending to students",
+    "cares": "curriculum logic, progression, repetition, depth, whether 90 days is really enough, answer-key errors",
+    "lenses": [
+      "curriculum",
+      "duplicates",
+      "mock_reuse",
+      "review"
+    ]
+  }
+]

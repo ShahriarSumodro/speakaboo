@@ -48,6 +48,7 @@ function RootStack() {
         <Stack.Screen name="register" options={{ title: 'Create your account' }} />
         <Stack.Screen name="(tabs)" options={{ headerShown: false, headerLeft: undefined }} />
         <Stack.Screen name="class/[topicId]" options={{ title: 'Class' }} />
+        <Stack.Screen name="review" options={{ title: 'Daily review' }} />
         <Stack.Screen name="paywall" options={{ title: 'IELTS Pass', presentation: 'modal' }} />
         <Stack.Screen name="notebook" options={{ title: "Notebook" }} />
       </Stack>

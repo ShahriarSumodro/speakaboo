@@ -8,7 +8,7 @@
   "skill": "speaking",
   "title": "Speaking Part 1: answer, reason, example",
   "title_bn": "স্পিকিং পার্ট ১: উত্তর, কারণ, উদাহরণ",
-  "estimated_minutes": 40,
+  "estimated_minutes": 15,
   "review_status": "ai_checked",
   "source_ref": "Speakaboo original",
   "focus": ["coherence"],
@@ -210,7 +210,7 @@
       "type": "mcq",
       "skill_tag": "linking phrases",
       "variants": [
-        {"id": "a", "stem": "Which phrase introduces an example?", "options": ["For instance,", "However,", "In conclusion,", "On the other hand,"], "answer": "For instance,", "explanation": "'For instance' means 'for example'."},
+        {"id": "a", "stem": "Which phrase introduces an example?", "options": ["For instance,", "However,", "In conclusion,", "On the other hand,"], "answer": "For instance,", "explanation": "'For instance' is a direct synonym for 'for example,' so it introduces a specific case. 'However' and 'On the other hand' show contrast, while 'In conclusion' summarizes your main idea."},
         {"id": "b", "stem": "Which phrase introduces a reason?", "options": ["The main reason is that", "For example,", "In conclusion,", "Having said that,"], "answer": "The main reason is that", "explanation": "'The main reason is that ...' gives the 'why'."},
         {"id": "c", "stem": "Which phrase adds a contrast after a positive point?", "options": ["Having said that,", "For example,", "Because", "Firstly,"], "answer": "Having said that,", "explanation": "'I love rain. Having said that, the traffic is terrible.'"}
       ]

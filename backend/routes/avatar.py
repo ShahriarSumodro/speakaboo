@@ -19,7 +19,7 @@ import time
 from typing import Any, Optional
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, UploadFile, WebSocket, WebSocketDisconnect
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 from backend.engine.account.auth_token import get_current_user_id, verify_device_token
 from backend.engine.talk.avatar import hub, merge_wavs, now_ms, publish, publish_performance, publish_state
@@ -56,10 +56,30 @@ async def server_time() -> dict[str, int]:
     return {"server_time_ms": now_ms()}
 
 
+class PracticeClass(BaseModel):
+    """A finished class the learner wants to practise out loud with the character."""
+    title: str = Field(max_length=120)
+    can_do: list[str] = Field(default_factory=list, max_length=6)
+    words: list[str] = Field(default_factory=list, max_length=8)
+
+
+PRACTICE_LEADS = {"dr_theo": "Okay, okay, let's put today's class to work!", "zappo": "Zap-zap! Practice quest time!"}
+
+
+def practice_greeting(character_id: str, practice: PracticeClass) -> str:
+    """One short spoken line (the voice takes at most 200 characters) that names the class and the words to try."""
+    lead = PRACTICE_LEADS.get(character_id, "Let's practise what you just learned!")
+    words = [w.strip() for w in practice.words if w.strip()][:3]
+    tail = f" Try to use: {', '.join(words)}." if words else ""
+    line = f"{lead} Today was {practice.title.strip().rstrip('.')}.{tail} Ready? Tell me about it in your own words."
+    return line if len(line) <= 200 else f"{lead} Let's practise: {practice.title.strip()[:70]}.{tail}"[:200]
+
+
 class WelcomeRequest(BaseModel):
     user_id: str = ""
     character_id: str = DEFAULT_CHARACTER
     conversation_id: Optional[str] = None
+    practice: Optional[PracticeClass] = None  # start a new conversation about this finished class
     wake: bool = False  # the learner called the character by name: answer with a short "I'm here" line instead of a greeting
     in_place: bool = False  # the character is already on screen (no walk-in)
 
@@ -69,16 +89,27 @@ async def welcome(req: WelcomeRequest, current_user_id: str = Depends(get_curren
     """The character greets the learner as the app opens: a fresh hello, or a pick-up from the last chat."""
     engine = get_engine()
     character = load_character(req.character_id)
-    existing = engine.get_conversation(req.conversation_id) if req.conversation_id else None
+    existing = engine.get_conversation(req.conversation_id) if (req.conversation_id and not req.practice) else None
     if existing is not None and existing.user_id == current_user_id and existing.character_id == character.id:
         conversation_id = existing.id
         greeting = BACK_LINES[existing.turn_count % len(BACK_LINES)]
         resumed = True
+    elif req.practice:
+        # Practising a class: a fresh conversation whose goal is that class, using its key words.
+        can_do = "; ".join(x.strip() for x in req.practice.can_do if x.strip())
+        goal = f"Practise today's class '{req.practice.title.strip()}' out loud." + (f" By the end the learner can: {can_do}." if can_do else "")
+        started = await start_conversation(
+            StartConversationRequest(user_id=current_user_id, character_id=character.id, session_goal=goal[:300], target_words=[w.strip() for w in req.practice.words if w.strip()][:8]),
+            current_user_id,
+        )
+        conversation_id, greeting, resumed = started.conversation_id, practice_greeting(character.id, req.practice), False
     else:
         started = await start_conversation(StartConversationRequest(user_id=current_user_id, character_id=character.id), current_user_id)
         conversation_id, greeting, resumed = started.conversation_id, started.greeting, False
     if req.wake and character.wake_replies:
         greeting = random.choice(character.wake_replies)
+    elif req.practice:
+        pass  # the greeting names the class: no "welcome back, how did X go" line over the top of it
     else:
         remembered = await (await get_repository()).get_learner_notes(current_user_id)
         if remembered and (remembered["notes"] or remembered["follow_up"]):

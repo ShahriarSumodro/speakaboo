@@ -1,7 +1,7 @@
 import { sfx } from '../lib/sound';
 import React, { useState } from 'react';
 import { View } from 'react-native';
-import { api, ClassQuestion } from '../api';
+import { AnswerResult, api, ClassQuestion } from '../api';
 import { speak, stopSpeaking } from '../lib/audio';
 import { Badge, Button, Card, ErrorView, Icon, Input, Row, Stack, Txt } from '../ui';
 import { Pressable } from 'react-native';
@@ -26,7 +26,7 @@ export function QuestionCard({
   courseId: string;
   topicId: string;
   style: string;
-  onAnswered?: (groupId: string, correct: boolean) => void;
+  onAnswered?: (groupId: string, correct: boolean, result: AnswerResult) => void;
 }) {
   const { c } = useTheme();
   const v = q.variant;
@@ -48,7 +48,7 @@ export function QuestionCard({
       setResult(r);
       setPicked(answer);
       if (r.correct) sfx.correct(); else sfx.wrong();
-      onAnswered?.(q.group_id, r.correct);
+      onAnswered?.(q.group_id, r.correct, r);
     } catch (e) {
       setError(e);
     } finally {
@@ -93,7 +93,7 @@ export function QuestionCard({
             {playing ? <Button label="Stop" variant="ghost" size="sm" onPress={() => { stopSpeaking(); setPlaying(false); }} /> : null}
           </Row>
           {result ? (
-            <Pressable onPress={() => setShowScript((s) => !s)}>
+            <Pressable onPress={() => setShowScript((s) => !s)} accessibilityRole="button">
               <Txt v="small" color={c.primaryText} style={{ fontFamily: fonts.semibold }}>{showScript ? 'Hide' : 'Show'} what was said</Txt>
             </Pressable>
           ) : null}
@@ -127,6 +127,8 @@ export function QuestionCard({
                 disabled={!!result || busy}
                 onPress={() => submit(o)}
                 accessibilityRole="button"
+                accessibilityLabel={result ? `${o}${right ? ', the correct answer' : wrong ? ', your answer, not correct' : ''}` : o}
+                accessibilityState={{ disabled: !!result || busy, selected: chosen }}
                 style={({ hovered }: any) => ({
                   borderWidth: 1.5,
                   borderColor: right ? c.success : wrong ? c.danger : chosen ? c.primary : c.line,
@@ -136,7 +138,10 @@ export function QuestionCard({
                   paddingHorizontal: 16,
                 })}
               >
-                <Txt style={{ fontFamily: fonts.medium }}>{o}</Txt>
+                <Row gap={10} style={{ justifyContent: 'space-between' }}>
+                  <Txt style={{ fontFamily: fonts.medium, flex: 1 }}>{o}</Txt>
+                  {right ? <Icon name="check-circle" color={c.success} /> : wrong ? <Icon name="x-circle" color={c.danger} /> : null}
+                </Row>
               </Pressable>
             );
           })}

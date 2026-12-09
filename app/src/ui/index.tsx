@@ -321,6 +321,7 @@ export function Input({ label, style, multiline, ...rest }: TextInputProps & { l
       {label ? <Txt v="small" soft style={{ fontFamily: fonts.medium }}>{label}</Txt> : null}
       <TextInput
         {...rest}
+        accessibilityLabel={rest.accessibilityLabel ?? label ?? rest.placeholder}
         multiline={multiline}
         onFocus={(e) => {
           setFocus(true);

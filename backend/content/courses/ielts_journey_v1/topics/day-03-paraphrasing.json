@@ -8,7 +8,7 @@
   "skill": "vocabulary",
   "title": "Paraphrasing: the master skill",
   "title_bn": "প্যারাফ্রেজিং: সব অংশের মূল দক্ষতা",
-  "estimated_minutes": 40,
+  "estimated_minutes": 15,
   "review_status": "ai_checked",
   "source_ref": "Speakaboo original",
   "focus": ["vocabulary"],
@@ -171,7 +171,7 @@
       "variants": [
         {"id": "a", "stem": "Original: 'More young people are moving to cities to find work.' Which paraphrase keeps the meaning?", "options": ["A growing number of young adults are relocating to urban areas for jobs.", "All young people now live in cities.", "Young people are leaving their jobs in cities.", "Cities are moving young people to find work."], "answer": "A growing number of young adults are relocating to urban areas for jobs.", "explanation": "'More young people' = 'a growing number of young adults'; 'moving to cities' = 'relocating to urban areas'; 'find work' = 'for jobs'."},
         {"id": "b", "stem": "Original: 'The government should spend more money on public transport.' Which paraphrase keeps the meaning?", "options": ["Public transport deserves greater funding from the government.", "The government spends too much on public transport.", "People should use public transport more often.", "Public transport should be free for everyone."], "answer": "Public transport deserves greater funding from the government.", "explanation": "'Spend more money on' = 'greater funding for'. The others change the meaning."},
-        {"id": "c", "stem": "Original: 'Many students find it difficult to manage their time.' Which paraphrase keeps the meaning?", "options": ["Time management is a challenge for a large number of students.", "Students never have enough time to study.", "Many teachers find time management difficult.", "Managing money is hard for students."], "answer": "Time management is a challenge for a large number of students.", "explanation": "'Find it difficult to manage their time' = 'time management is a challenge'."}
+        {"id": "c", "stem": "Original: 'Many students find it difficult to manage their time.' Which paraphrase keeps the meaning?", "options": ["Time management is a challenge for a large number of students.", "Financial planning is a struggle for a significant group of employees.", "Physical fitness is a difficulty for a considerable number of athletes.", "Language acquisition is a hurdle for a substantial amount of immigrants."], "answer": "Time management is a challenge for a large number of students.", "explanation": "'Find it difficult to manage their time' = 'time management is a challenge'."}
       ]
     },
     {

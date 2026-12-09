@@ -89,7 +89,25 @@ export interface AnswerResult {
   explanation: string;
   attempt_no: number;
   recorded: boolean;
+  xp_earned?: number;
+  day_completed?: boolean;
+  words_added?: number;
 }
+
+/** A question from the daily review: a question from a class the learner has finished. */
+export interface ReviewItem extends ClassQuestion {
+  topic_id: string;
+  day: number;
+  title: string;
+}
+
+export interface DailyReview {
+  items: ReviewItem[];
+  available: number;
+  answered_today?: number;
+}
+
+export type LearnerGoal = 'everyday' | 'school' | 'job' | 'company' | 'ielts';
 
 export interface JourneyDay {
   day: number;
@@ -155,4 +173,12 @@ export interface Health {
   status: string;
   environment: string;
   providers: Record<string, { provider: string; model?: string; connected?: boolean }>;
+}
+
+/** Feedback on a class's short writing task. Never a band: a few sentences cannot be banded. */
+export interface WritingCheck {
+  checklist: { item: string; met: boolean; note: string }[];
+  strengths: string[];
+  fixes: { original: string; better: string; why: string }[];
+  remaining_today: number;
 }

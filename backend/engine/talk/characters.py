@@ -200,8 +200,8 @@ PEDAGOGY - ACCURACY MODE ({coach_mode.upper()}):
     memory_lines: list[str] = []
     if learner_goal:
         # Often just the profile default, not a real choice: background only, never something to push on the learner.
-        memory_lines.append(f"- Exam goal from their profile (background only: bring it up only if they mention exams or ask"
-                            f" for exam practice): {learner_goal}")
+        memory_lines.append(f"- What they want English for, from their profile (background only: bring up exams only if they"
+                            f" mention exams or ask for exam practice): {learner_goal}")
     if weak_points:
         memory_lines.append(f"- Known weak points to watch: {', '.join(weak_points[:4])}")
     if last_topic:

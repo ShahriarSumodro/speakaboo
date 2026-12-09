@@ -3,11 +3,13 @@ import { File } from 'expo-file-system';
 import { client } from './client';
 import type {
   AnswerResult,
+  DailyReview,
   Health,
   Journey,
   Profile,
   Session,
   SpeakingReport,
+  WritingCheck,
   TopicContent,
   WritingReport,
 } from './types';
@@ -70,6 +72,10 @@ export const api = {
   // ---- journey and classes
   journey: (courseId: string) => client.json<Journey>('GET', `/api/course/${courseId}/journey`),
   classContent: (courseId: string, topicId: string) => client.json<TopicContent>('GET', `/api/course/${courseId}/topics/${topicId}`),
+  /** AI feedback on the short writing task of a class (no band; capped per day). */
+  checkWriting: (courseId: string, topicId: string, text: string) => client.json<WritingCheck>('POST', '/api/course/check-writing', { course_id: courseId, topic_id: topicId, text }),
+  /** A few questions from classes already finished (spaced review). */
+  dailyReview: (courseId: string, count = 8) => client.json<DailyReview>('GET', `/api/course/${courseId}/review?count=${count}`),
   answer: (b: { course_id: string; topic_id: string; group_id: string; variant_id: string; answer: string; style: string }) =>
     client.json<AnswerResult>('POST', '/api/course/answer', b),
   explain: (b: { course_id: string; topic_id: string; mode: string; group_id?: string; variant_id?: string; learner_answer?: string }) =>
@@ -120,7 +126,7 @@ export const api = {
   startConversation: (b: { user_id: string; character_id: string }) => client.json<any>('POST', '/api/conversation/start', b),
   hint: (conversation_id: string) => client.json<any>('POST', '/api/conversation/hint', { conversation_id }),
   summary: (conversation_id: string) => client.json<any>('POST', '/api/conversation/summary', { conversation_id }),
-  avatarWelcome: (b: { character_id?: string; conversation_id?: string; wake?: boolean; in_place?: boolean }) => client.json<AvatarWelcome>('POST', '/api/avatar/welcome', b),
+  avatarWelcome: (b: { character_id?: string; conversation_id?: string; wake?: boolean; in_place?: boolean; practice?: { title: string; can_do: string[]; words: string[] } }) => client.json<AvatarWelcome>('POST', '/api/avatar/welcome', b),
   // character_id lets the server pick the conversation up again if it restarted mid-chat
   avatarTurn: async (conversationId: string, uri: string, characterId: string) =>
     client.form<{ accepted: boolean }>('/api/avatar/turn', await audioForm(uri, { conversation_id: conversationId, character_id: characterId })),

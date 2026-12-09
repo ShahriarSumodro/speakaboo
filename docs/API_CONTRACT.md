@@ -14,7 +14,7 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by the 
 - `POST /api/auth/login` — Email + password, same response as `/device`. Same 401 for unknown email and wrong password
 - `GET /api/auth/me` — `{user_id, has_account, email}` (lets the apps offer "Save your progress")
 - `GET /api/auth/profile` — Get authenticated user's profile
-- `PUT /api/auth/profile` — Update profile fields
+- `PUT /api/auth/profile` — Update profile fields. `goal` is one of `ielts | everyday | school | job | company` (what the learner wants English for; only `ielts` learners see the IELTS tab) and `level` one of `beginner | intermediate | advanced`; other values are refused with 400
 
 ## Characters (`/api/characters`)
 - `GET /api/characters/` — List all characters
@@ -32,8 +32,8 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by the 
 ## Progress, Vocabulary, Shadowing, Referrals (`/api/learning`)
 - `GET /api/learning/progress/{user_id}` — XP, level, current/longest streak, freezes
 - `GET /api/learning/shadowing` & `GET /api/learning/shadowing/scripts` — List scripts
-- `POST /api/learning/shadowing/evaluate` — Evaluate transcript + duration vs target script
-- `POST /api/learning/shadowing/evaluate-audio` — Transcribe recorded audio via STT & evaluate vs script
+- `POST /api/learning/shadowing/evaluate` — Evaluate transcript + duration vs target script. The learner is the signed-in one (a `user_id` in the body is ignored); XP only for the first 2 attempts per script per day (anonymous calls earn none)
+- `POST /api/learning/shadowing/evaluate-audio` — Transcribe recorded audio via STT & evaluate vs script (sign-in required: it spends speech-recognition quota)
 - `GET /api/learning/vocabulary/{user_id}` — Full vocabulary notebook
 - `GET /api/learning/vocabulary/{user_id}/due` — Due Leitner review cards
 - `POST /api/learning/vocabulary/{user_id}` — Add word/phrase
@@ -68,7 +68,9 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by the 
 
 ## Course / IELTS journey (`/api/course`)
 - `GET /api/course/{course_id}/topics/{topic_id}` — Lesson blocks ordered by the learner's best teaching style + ONE rotated variant per question group (answers never sent)
-- `POST /api/course/answer` — Grade `mcq/tfng/ynng/fill`; records progress; returns correct answer + explanation. `speak/write` groups return 400 (they go to the AI examiner screens)
+- `POST /api/course/answer` — Grade `mcq/tfng/ynng/fill` (case, spaces, a trailing full stop and `7` vs `7.0` do not matter: `engine/answer_norm.py`); records progress; returns correct answer + explanation, plus `xp_earned` (10 for a right first answer to a question, 3 for trying, +50 the first time a class is completed; none for repeats), `day_completed` and `words_added` (the class flashcards go into the learner's word list on completion). `style: "review"` marks a daily-review answer (2 XP, up to 10 a day, counts for the streak). `speak/write` groups return 400 (they go to the AI examiner screens)
+- `GET /api/course/{course_id}/review?count=8` (auth) — Daily review: questions from classes the learner has finished (missed recently first, then longest unseen, at most 2 per class), same shape as class questions plus `topic_id`, `day`, `title`
+- `POST /api/course/check-writing` (auth) — AI feedback on a class's short writing task: the class checklist, up to 2 strengths and 3 fixes, never a band; 6 a day
 - `POST /api/course/explain` — AI re-explanation (`simpler | example | why_wrong`), capped at 8/day per learner (auth)
 
 ## IELTS AI marking (v5 behaviour)
@@ -97,5 +99,5 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by the 
 | Method | Path | Purpose |
 |---|---|---|
 | GET | `/api/avatar/time` | Server clock in ms, for syncing screens |
-| POST | `/api/avatar/welcome` | Open the app: start or resume the conversation; returns the greeting performance (timeline + audio) |
+| POST | `/api/avatar/welcome` | Open the app: start or resume the conversation; returns the greeting performance (timeline + audio). With `practice: {title, can_do, words}` it starts a NEW conversation whose goal is that finished class |
 | WS | `/api/avatar/stream?token&conversation_id[&audio=1]` | Every screen watching a conversation receives `performance` and `state` messages |

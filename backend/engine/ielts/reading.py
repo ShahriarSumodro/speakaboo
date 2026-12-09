@@ -13,6 +13,7 @@ from pathlib import Path
 import re
 from typing import Any, Optional
 
+from backend.engine.answer_norm import normalize_answer
 from backend.engine.ielts.band import convert_raw_score_to_band
 
 
@@ -87,10 +88,7 @@ def load_reading_test(test_id: str, include_answers: bool = False) -> Optional[d
     }
 
 
-def _norm_reading_answer(val: str) -> str:
-    cleaned = val.strip().lower()
-    cleaned = re.sub(r"[^\w\s:%.-]", "", cleaned)
-    return re.sub(r"\s+", " ", cleaned).strip()
+_norm_reading_answer = normalize_answer  # one shared rule for every typed answer (engine/answer_norm.py)
 
 
 def grade_reading_submission(test_id: str, answers: dict[str, str]) -> dict[str, Any]:

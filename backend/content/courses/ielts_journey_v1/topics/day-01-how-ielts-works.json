@@ -8,7 +8,7 @@
   "skill": "strategy",
   "title": "How IELTS works: the map of the exam",
   "title_bn": "IELTS কীভাবে চলে: পরীক্ষার মানচিত্র",
-  "estimated_minutes": 35,
+  "estimated_minutes": 15,
   "review_status": "ai_checked",
   "source_ref": "Speakaboo original",
   "focus": ["task"],
@@ -178,7 +178,7 @@
       "type": "mcq",
       "skill_tag": "choosing a version",
       "variants": [
-        {"id": "a", "stem": "Rumana will study engineering at a university in Canada. Which IELTS version does she most likely need?", "options": ["Academic", "General Training", "Either one; universities do not mind", "Speaking only"], "answer": "Academic", "explanation": "Universities ask for IELTS Academic."},
+        {"id": "a", "stem": "Rumana will study engineering at a university in Canada. Which IELTS version does she most likely need?", "options": ["Academic", "General Training", "Either one; universities do not mind", "Speaking only"], "answer": "Academic", "explanation": "Universities ask for IELTS Academic because it assesses the academic English needed for university study; General Training is for immigration or work, not for study."},
         {"id": "b", "stem": "Kamal wants to move to Canada as a skilled worker through Express Entry. Which version does he need?", "options": ["Academic", "General Training", "Either one", "Listening only"], "answer": "General Training", "explanation": "Canada's economic immigration programmes ask for IELTS General Training."},
         {"id": "c", "stem": "Which two papers are exactly the same in Academic and General Training?", "options": ["Listening and Speaking", "Reading and Writing", "Writing and Speaking", "All four papers"], "answer": "Listening and Speaking", "explanation": "Only Reading and Writing differ between the two versions."}
       ]
@@ -218,9 +218,9 @@
       "type": "mcq",
       "skill_tag": "time management",
       "variants": [
-        {"id": "a", "stem": "Which Writing task should get more of your 60 minutes?", "options": ["Task 1, because it comes first", "Task 2, because it is worth twice as much", "Both get exactly 30 minutes", "It does not matter"], "answer": "Task 2, because it is worth twice as much", "explanation": "Task 2 counts twice as much as Task 1, so give it about 40 minutes."},
+        {"id": "a", "stem": "Which Writing task should get more of your 60 minutes?", "options": ["Task 1, because it comes first in the exam sequence", "Task 2, because it is worth twice as much", "Both get exactly 30 minutes allocated by the test", "It does not matter which one you prioritize"], "answer": "Task 2, because it is worth twice as much", "explanation": "Task 2 counts twice as much as Task 1, so give it about 40 minutes."},
         {"id": "b", "stem": "About how long should you spend on Writing Task 1?", "options": ["5 minutes", "20 minutes", "40 minutes", "60 minutes"], "answer": "20 minutes", "explanation": "About 20 minutes for Task 1 leaves about 40 minutes for Task 2."},
-        {"id": "c", "stem": "On the paper test, what are the extra 10 minutes at the end of Listening for?", "options": ["Hearing the recording again", "Copying your answers onto the answer sheet", "Starting Reading early", "Talking to the examiner"], "answer": "Copying your answers onto the answer sheet", "explanation": "On paper you get 10 minutes to transfer your answers. On computer you get about 2 minutes to check."}
+        {"id": "c", "stem": "On the paper test, what are the extra 10 minutes at the end of Listening for?", "options": ["Hearing the recording again to check your work", "Copying your answers onto the answer sheet", "Starting Reading early to gain a time advantage", "Talking to the examiner about your performance"], "answer": "Copying your answers onto the answer sheet", "explanation": "On paper you get 10 minutes to transfer your answers. On computer you get about 2 minutes to check."}
       ]
     }
   ]

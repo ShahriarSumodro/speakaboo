@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { api, client } from '../api';
 import { useAuth } from '../auth';
 import { PreparedClip, prepareWav, speakQueued, stopAudio, stopSpeaking, useRecorder } from '../lib/audio';
-import { consumePendingWake, selectCharacter } from '../lib/character';
+import { consumePendingPractice, consumePendingWake, selectCharacter } from '../lib/character';
 import { storage } from '../lib/storage';
 import { sfx } from '../lib/sound';
 import { Director, Performance } from './performance';
@@ -157,7 +157,8 @@ export function useAvatar(characterId = 'dr_theo') {
       try {
         const saved = await storage.get(`avatar_conversation_${characterId}`);
         const woke = consumePendingWake();
-        const res = await api.avatarWelcome({ character_id: characterId, conversation_id: saved ?? undefined, wake: woke });
+        const practice = consumePendingPractice(); // "Practise this class out loud": a new conversation about the class just finished
+        const res = await api.avatarWelcome({ character_id: characterId, conversation_id: practice ? undefined : saved ?? undefined, wake: woke, practice: practice ?? undefined });
         if (cancelled) return;
         director.clock.sample(t0, res.server_time_ms, Date.now());
         conversation.current = res.conversation_id;

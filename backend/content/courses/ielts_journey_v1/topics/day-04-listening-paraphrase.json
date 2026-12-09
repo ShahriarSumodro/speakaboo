@@ -8,7 +8,7 @@
   "skill": "listening",
   "title": "Listening: catching the answer in other words",
   "title_bn": "লিসেনিং: ভিন্ন শব্দে বলা উত্তর ধরা",
-  "estimated_minutes": 40,
+  "estimated_minutes": 15,
   "review_status": "ai_checked",
   "source_ref": "Speakaboo original",
   "focus": ["vocabulary"],
@@ -185,7 +185,7 @@
       "skill_tag": "predicting answers",
       "variants": [
         {"id": "a", "stem": "Gap: 'Phone number: ________'. What type of answer do you expect?", "options": ["A number", "A person's name", "A place", "An adjective"], "answer": "A number", "explanation": "A phone number is a number, so you listen for digits."},
-        {"id": "b", "stem": "Gap: 'The library is next to the ________.' What type of answer do you expect?", "options": ["A noun, such as a place or building", "A verb", "A number", "An adverb"], "answer": "A noun, such as a place or building", "explanation": "After 'next to the' you need a noun, probably a place."},
+        {"id": "b", "stem": "Gap: 'The library is next to the ________.' What type of answer do you expect?", "options": ["A noun, such as a place or building", "A verb, such as an action or state", "A number, such as a quantity or date", "An adverb, such as a manner or time"], "answer": "A noun, such as a place or building", "explanation": "After 'next to the' you need a noun, probably a place."},
         {"id": "c", "stem": "Gap: 'The tour starts on ________ morning.' What type of answer do you expect?", "options": ["A day of the week", "A price", "A person's name", "A colour"], "answer": "A day of the week", "explanation": "'____ morning' needs a day, such as Monday or Sunday."}
       ]
     },
@@ -194,7 +194,7 @@
       "type": "mcq",
       "skill_tag": "word limits",
       "variants": [
-        {"id": "a", "stem": "Instruction: NO MORE THAN TWO WORDS. Which answer is NOT allowed?", "options": ["city centre", "the city centre", "centre", "main square"], "answer": "the city centre", "explanation": "'The city centre' is three words. 'The' counts."},
+        {"id": "a", "stem": "Instruction: NO MORE THAN TWO WORDS. Which answer is NOT allowed?", "options": ["city centre", "the city centre", "main square", "central plaza"], "answer": "the city centre", "explanation": "'The city centre' is three words. 'The' counts."},
         {"id": "b", "stem": "Instruction: ONE WORD ONLY. You hear 'a beautiful old library'. The gap is 'The meeting is in the ____.' What do you write?", "options": ["library", "old library", "beautiful old library", "a library"], "answer": "library", "explanation": "Only one word is allowed, and 'library' completes the sentence."},
         {"id": "c", "stem": "Instruction: ONE WORD AND/OR A NUMBER. Which answer is allowed?", "options": ["15 May", "on 15 May", "the fifteenth of May", "May the 15th please"], "answer": "15 May", "explanation": "'15 May' is one word plus a number. The others are too long."}
       ]

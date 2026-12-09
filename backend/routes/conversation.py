@@ -61,6 +61,14 @@ def set_engine(engine: ConversationEngine) -> None:
     _engine = engine
 
 
+GOAL_SENTENCES = {
+    "everyday": "wants to speak everyday English with confidence (not an exam learner)",
+    "school": "wants to do better in English at school or college (not an exam learner)",
+    "job": "wants English for job interviews and work (not an exam learner)",
+    "company": "mostly wants someone friendly to talk to in English (not an exam learner)",
+}
+
+
 class StartConversationRequest(BaseModel):
     user_id: str
     character_id: str
@@ -287,7 +295,11 @@ async def start_conversation(
 
     learner_goal = ""
     if prof:
-        learner_goal = f"{prof.exam_type} (target Band {prof.target_band})" if getattr(prof, "goal", "") == "" else f"{prof.goal} ({prof.exam_type}, Band {prof.target_band})"
+        wants = GOAL_SENTENCES.get(getattr(prof, "goal", ""))
+        if wants:  # a learner who chose a non-exam goal is never described as an exam candidate
+            learner_goal = wants
+        else:
+            learner_goal = f"{prof.exam_type} (target Band {prof.target_band})" if getattr(prof, "goal", "") == "" else f"{prof.goal} ({prof.exam_type}, Band {prof.target_band})"
     last_topic = (memory or {}).get("last_topic", "") or ""
     session_goal = request.session_goal or (character.missions[0] if character.missions else "")
     target_words = list(request.target_words or [])

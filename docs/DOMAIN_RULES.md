@@ -37,11 +37,21 @@ One function decides, `safety_with_care()` in `backend/engine/talk/care.py`:
 Only real mistakes reach the learner (`clean_correction()` in `live.py`): never while the learner is low, never for answers under 4 words, never for
 spelling, contractions ("It's" -> "It is") or one re-spelled name or acronym (speech-to-text errors, not the learner's).
 
+## Rewards and review (90-day course)
+- XP and streak: the first answer to each question earns 10 XP if right, 3 if wrong (trying counts); the first completion of a class adds 50 XP and saves
+  the class's flashcard words to the learner's word list. Retaking a class or answering another variant of a question already answered earns nothing.
+- Daily review answers (`style: "review"`) earn 2 XP, up to 10 answers a day, and count for the streak. Shadowing earns XP for the first 2 attempts per
+  script per day. Nothing here may be farmed by repeating.
+- Advertised class minutes are computed from the class (`engine/course/timing.py`); a test fails when they drift. They are for a typical B1 learner.
+- Typed answers are compared with `engine/answer_norm.py` everywhere (course, listening, reading): case, spaces, trailing punctuation, apostrophes,
+  hyphens and `7` vs `7.0` do not matter.
+- Writing feedback (`/api/course/check-writing`) is never a band score and the learner's text is not stored.
+- Requests are rate limited per signed-in learner (240 a minute), per address only for anonymous calls (120). Owner testing mode switches the limit off.
 ## Accounts (website + app)
 - A learner is a guest (device id) or has an email account. Registering from a guest device keeps that learner and all progress; logging in on another device or on the website returns the same learner.
 - Passwords are stored only as scrypt hashes. Login errors never reveal whether an email exists. An email maps to exactly one learner, and a device that already has an account cannot be re-claimed by a new registration.
 
 ## Owner testing mode
 `REVIEW_UNLOCK_ALL=true` (set by `scripts/dev.ps1`) removes every limit: daily conversation/marking/recording quotas, the daily minutes and cost caps, the
-2-minute trial on locked characters, the extra-explanation cap, the IELTS Pass lock on course days and the in-order lock. Code: `backend/engine/account/testing_mode.py`.
+2-minute trial on locked characters, the extra-explanation cap, the IELTS Pass lock on course days, the in-order lock and the request rate limit. Code: `backend/engine/account/testing_mode.py`.
 Never enable it on a deployment with paying learners.

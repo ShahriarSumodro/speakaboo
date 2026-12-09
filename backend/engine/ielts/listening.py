@@ -22,6 +22,7 @@ import struct
 from typing import Any, Optional
 
 from backend.engine.talk.conversation import ConversationEngine
+from backend.engine.answer_norm import normalize_answer
 from backend.engine.ielts.band import convert_raw_score_to_band
 
 
@@ -199,10 +200,7 @@ async def build_listening_part_audio(
     return out
 
 
-def _norm_answer(val: str) -> str:
-    cleaned = val.strip().lower()
-    cleaned = re.sub(r"[^\w\s:%.-]", "", cleaned)
-    return re.sub(r"\s+", " ", cleaned).strip()
+_norm_answer = normalize_answer  # one shared rule for every typed answer (engine/answer_norm.py)
 
 
 def grade_listening_submission(

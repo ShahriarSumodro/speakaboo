@@ -25,6 +25,22 @@ export function consumePendingWake(): boolean {
   return w;
 }
 
+export interface PracticeClass {
+  title: string;
+  can_do: string[];
+  words: string[];
+}
+let pendingPractice: PracticeClass | null = null;
+/** Set by a finished class ("Practise this out loud"); the Talk screen reads it once and opens a conversation about that class. */
+export function setPendingPractice(p: PracticeClass | null) {
+  pendingPractice = p;
+}
+export function consumePendingPractice(): PracticeClass | null {
+  const p = pendingPractice;
+  pendingPractice = null;
+  return p;
+}
+
 export async function selectCharacter(id: string, opts: { wake?: boolean } = {}) {
   pendingWake = !!opts.wake;
   current = id;

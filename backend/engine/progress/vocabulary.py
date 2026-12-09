@@ -34,7 +34,7 @@ class VocabularyEngine:
         clean_word = word_or_phrase.strip().lower()
 
         # Check if already in user's notebook
-        existing = await self.repo.get_vocabulary(user_id, limit=200)
+        existing = await self.repo.get_vocabulary(user_id, limit=2000)  # the 90-day course alone adds ~380 words
         for item in existing:
             if item.word_or_phrase.lower() == clean_word:
                 # Word already tracked, return existing
@@ -83,8 +83,8 @@ class VocabularyEngine:
         return added
 
     async def get_notebook(self, user_id: str) -> List[VocabularyItem]:
-        """Get all words in user's vocabulary notebook."""
-        return await self.repo.get_vocabulary(user_id)
+        """Get all words in user's vocabulary notebook (the 90-day course alone adds ~380; the old cap of 100 hid most of them)."""
+        return await self.repo.get_vocabulary(user_id, limit=2000)
 
     async def get_due_words(
         self, user_id: str, date: Optional[str] = None

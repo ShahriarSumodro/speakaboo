@@ -11,7 +11,7 @@ from pydantic import BaseModel
 
 from backend.repositories import get_repository
 from backend.repositories.sqlite_repo import BaseRepository
-from backend.engine.account.auth_token import get_current_user_id, verify_user_access
+from backend.engine.account.auth_token import get_current_user_id, get_optional_user_id, verify_user_access
 from backend.engine.progress.gamification import GamificationEngine
 from backend.engine.talk.shadowing import ShadowingEngine
 from backend.engine.progress.vocabulary import VocabularyEngine
@@ -122,9 +122,25 @@ async def list_shadowing_scripts():
     ]
 
 
+SHADOWING_XP_ATTEMPTS_PER_SCRIPT_PER_DAY = 2  # a keen learner may repeat a script, but repeating one text all day is not a way to level up
+
+
+async def _award_shadowing_xp(repo: BaseRepository, user_id: str, script_id: str, result) -> int:
+    """XP for the first two attempts per script per day, and only for a real attempt (accuracy 30%+). Anonymous calls earn nothing."""
+    if user_id == "anonymous":
+        return 0
+    attempts_today = await repo.log_shadowing_attempt(user_id, script_id, result.overall_score)
+    if result.accuracy_score < 30.0 or attempts_today > SHADOWING_XP_ATTEMPTS_PER_SCRIPT_PER_DAY:
+        return 0
+    _, xp = await GamificationEngine(repo).on_shadowing_completed(user_id=user_id, accuracy_score=result.accuracy_score)
+    return xp
+
+
 @router.post("/shadowing/evaluate", response_model=ShadowingEvaluateResponse)
 async def evaluate_shadowing(
-    request: ShadowingEvaluateRequest, repo: BaseRepository = Depends(get_repository)
+    request: ShadowingEvaluateRequest,
+    repo: BaseRepository = Depends(get_repository),
+    current_user: Optional[str] = Depends(get_optional_user_id),
 ):
     """Evaluate shadowing attempt, score accuracy and pace, award XP."""
     target_script_id = request.script_id or request.item_id
@@ -136,7 +152,8 @@ async def evaluate_shadowing(
         if request.duration_seconds is not None
         else (request.duration_sec if request.duration_sec is not None else 1.0)
     )
-    user_id = request.user_id or "anonymous"
+    # Whose attempt this is comes from the sign-in, never from the request body (anyone could name any learner there).
+    user_id = current_user or "anonymous"
 
     try:
         eval_result = shadowing_engine.evaluate(
@@ -147,11 +164,7 @@ async def evaluate_shadowing(
     except ValueError as e:
         raise HTTPException(status_code=404, detail=str(e))
 
-    gamification = GamificationEngine(repo)
-
-    prog, xp_earned = await gamification.on_shadowing_completed(
-        user_id=user_id, accuracy_score=eval_result.accuracy_score
-    )
+    xp_earned = await _award_shadowing_xp(repo, user_id, target_script_id, eval_result)
 
     return ShadowingEvaluateResponse(
         script_id=eval_result.script_id,
@@ -172,9 +185,9 @@ async def evaluate_shadowing_audio(
     audio: UploadFile = File(...),
     script_id: str = Form(...),
     duration_seconds: float = Form(1.0),
-    user_id: str = Form("anonymous"),
     audio_format: str = Form("wav"),
     repo: BaseRepository = Depends(get_repository),
+    user_id: str = Depends(get_current_user_id),  # this spends real speech-recognition quota: signed-in learners only
 ):
     """Transcribe learner audio with real STT and evaluate against the shadowing script."""
     from backend.providers.registry import get_ai_switchboard
@@ -218,12 +231,7 @@ async def evaluate_shadowing_audio(
         duration_seconds=max(1.0, real_duration),
     )
 
-    xp_earned = 0
-    if eval_result.accuracy_score >= 30.0:
-        gamification = GamificationEngine(repo)
-        _, xp_earned = await gamification.on_shadowing_completed(
-            user_id=user_id, accuracy_score=eval_result.accuracy_score
-        )
+    xp_earned = await _award_shadowing_xp(repo, user_id, script_id, eval_result)
 
     return ShadowingEvaluateResponse(
         script_id=eval_result.script_id,

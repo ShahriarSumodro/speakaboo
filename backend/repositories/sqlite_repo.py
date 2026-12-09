@@ -230,6 +230,11 @@ class BaseRepository(ABC):
     @abstractmethod
     async def save_learner_notes(self, user_id: str, notes: list, follow_up: str, mood: str) -> None: ...
 
+    @abstractmethod
+    async def log_shadowing_attempt(self, user_id: str, script_id: str, score: float) -> int:
+        """Record an attempt; returns how many attempts this learner has made on this script today (Dhaka), counting this one."""
+        ...
+
 
 class SqliteRepository(BaseRepository):
     """SQLite implementation of the repository with full Phase 3 capabilities."""
@@ -406,6 +411,17 @@ class SqliteRepository(BaseRepository):
                 mood TEXT DEFAULT '',
                 updated_at REAL
             );
+
+            -- Shadowing attempts: so XP can be limited per script per day
+            CREATE TABLE IF NOT EXISTS shadowing_attempts (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                script_id TEXT NOT NULL,
+                score REAL NOT NULL,
+                date TEXT NOT NULL,
+                created_at REAL NOT NULL
+            );
+            CREATE INDEX IF NOT EXISTS idx_shadowing_user_day ON shadowing_attempts(user_id, date, script_id);
 
             -- Phase 6: Referrals & Viral Growth Loop
             CREATE TABLE IF NOT EXISTS referrals (
@@ -1142,6 +1158,19 @@ class SqliteRepository(BaseRepository):
             notes = []
         return {"notes": notes, "follow_up": row["follow_up"] or "", "mood": row["mood"] or "", "updated_at": row["updated_at"]}
 
+    async def log_shadowing_attempt(self, user_id: str, script_id: str, score: float) -> int:
+        import uuid
+
+        today = dhaka_today()
+        self._conn.execute(
+            "INSERT INTO shadowing_attempts (id, user_id, script_id, score, date, created_at) VALUES (?, ?, ?, ?, ?, ?)",
+            (str(uuid.uuid4()), user_id, script_id, float(score), today, time.time()),
+        )
+        self._conn.commit()
+        return int(self._conn.execute(
+            "SELECT COUNT(*) AS n FROM shadowing_attempts WHERE user_id = ? AND script_id = ? AND date = ?", (user_id, script_id, today)
+        ).fetchone()["n"])
+
     async def save_learner_notes(self, user_id: str, notes: list, follow_up: str, mood: str) -> None:
         self._conn.execute(
             """INSERT INTO learner_notes (user_id, notes, follow_up, mood, updated_at) VALUES (?, ?, ?, ?, ?)
@@ -1536,6 +1565,8 @@ class SqliteRepository(BaseRepository):
         cursor.execute("DELETE FROM character_trials WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM character_memories WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM learner_notes WHERE user_id = ?", (user_id,))
+        cursor.execute("DELETE FROM course_answers WHERE user_id = ?", (user_id,))  # was forgotten: the whole 90-day history stayed behind
+        cursor.execute("DELETE FROM shadowing_attempts WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM referrals WHERE referrer_user_id = ? OR referee_user_id = ?", (user_id, user_id))
         cursor.execute("DELETE FROM product_events WHERE user_id = ?", (user_id,))
         cursor.execute("DELETE FROM payments WHERE user_id = ?", (user_id,))
