@@ -15,6 +15,11 @@ const b64ToBytes = (b64: string) => Uint8Array.from(atob(b64), (c) => c.charCode
  * server, plays every line (voice + lips + gestures) at the server's start time, and records your turns.
  * A physical display subscribes to the same stream, so both show the same thing at the same moment.
  */
+/** Runs a background step (playing a segment, restarting the microphone) without letting a refusal from the phone escape as an uncaught error: it is logged and the conversation carries on. */
+function safe(p: Promise<unknown>) {
+  p.catch((e) => { console.warn('avatar: a background step failed', e); });
+}
+
 export function useAvatar(characterId = 'dr_theo') {
   const { userId } = useAuth();
   const director = useRef(new Director()).current;
@@ -170,7 +175,7 @@ export function useAvatar(characterId = 'dr_theo') {
         const wakeSaved = await storage.get('wake_mode');
         if (wakeSaved === '1') { wakeRef.current = true; setWakeOn(true); }
         await perform(res.performance, res.performance.audio);
-        if (!woke && wakeRef.current && !on.current) setTimeout(() => void listen('wake'), 600);
+        if (!woke && wakeRef.current && !on.current) setTimeout(() => safe(listen('wake')), 600);
       } catch (e) {
         if (cancelled) return;
         console.warn('avatar welcome failed', e);
@@ -213,7 +218,7 @@ export function useAvatar(characterId = 'dr_theo') {
       let m: any;
       try { m = JSON.parse(String(ev.data)); } catch { return; }
       if (m.type === 'pong') director.clock.sample(sent, m.server_time_ms, Date.now());
-      else if (m.type === 'performance' && m.turn_id) void performSegment(m, m.audio);
+      else if (m.type === 'performance' && m.turn_id) safe(performSegment(m, m.audio));
       else if (m.type === 'performance') perform(m as Performance, m.audio);
       else if (m.type === 'transcript') setHeard(m.text || '');
       else if (m.type === 'turn_done') finishTurn(m.ends_at_ms ?? 0);
@@ -296,9 +301,9 @@ export function useAvatar(characterId = 'dr_theo') {
       setLevel(Math.max(0, Math.min(1, (lv + 55) / 40)));
       const ev = vad.push(lv, Date.now());
       if (ev === 'speech_start') { setUserSpeaking(true); lastActivity.current = Date.now(); speechStartedAt.current = Date.now(); }
-      else if (ev === 'speech_end') { if (modeRef.current === 'wake') void sendWake(Date.now() - speechStartedAt.current); else void sendTurn(); }
-      else if (ev === 'discard') void restartListening();
-      else if (!vad.isSpeaking && Date.now() - listenSince.current > 20000) void restartListening(); // keep the file small while waiting
+      else if (ev === 'speech_end') { if (modeRef.current === 'wake') safe(sendWake(Date.now() - speechStartedAt.current)); else safe(sendTurn()); }
+      else if (ev === 'discard') safe(restartListening());
+      else if (!vad.isSpeaking && Date.now() - listenSince.current > 20000) safe(restartListening()); // keep the file small while waiting
       else if (modeRef.current === 'conversation' && !vad.isSpeaking && Date.now() - lastActivity.current > IDLE_MS) endConversation(); // nobody is talking: go back to sleep (wake by name still works)
     }, 80);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -359,10 +364,10 @@ export function useAvatar(characterId = 'dr_theo') {
     lastActivity.current = Date.now();
     if (!alive.current) return;
     if (!on.current) {
-      if (wakeRef.current) setTimeout(() => void listen('wake'), delayMs);
+      if (wakeRef.current) setTimeout(() => safe(listen('wake')), delayMs);
       return;
     }
-    setTimeout(() => { if (on.current && !busy.current) { sfx.recStart(); void listen(); } }, delayMs);
+    setTimeout(() => { if (on.current && !busy.current) { sfx.recStart(); safe(listen()); } }, delayMs);
   }
   afterSpeakRef.current = afterSpeak;
   endConversationRef.current = endConversation;
@@ -396,7 +401,7 @@ export function useAvatar(characterId = 'dr_theo') {
     clip.current?.cancel();
     stopAudio();
     director.setLive('idle');
-    void recRef.current.abort().then(() => { if (alive.current && wakeRef.current) void listen('wake'); });
+    safe(recRef.current.abort().then(() => { if (alive.current && wakeRef.current) safe(listen('wake')); }));
   }
 
   /** A short clip heard while waiting: was a character called by name? If so, they answer and the conversation starts. */
