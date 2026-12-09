@@ -1,3 +1,4 @@
+import { sfx } from '../../src/lib/sound';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { View } from 'react-native';
 import { useRouter } from 'expo-router';
@@ -29,6 +30,7 @@ export default function JourneyTab() {
       if (!j) return;
       if (d.state === 'pass') return router.push('/paywall');
       if ((d.state === 'done' || d.state === 'current' || d.state === 'open') && d.topicId) return router.push(`/class/${d.topicId}`);
+      sfx.locked();
       setToast(tapMessage(d, j));
     },
     [j, router],

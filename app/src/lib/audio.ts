@@ -3,6 +3,7 @@ import { Platform } from 'react-native';
 import * as Speech from 'expo-speech';
 import { AudioModule, RecordingPresets, createAudioPlayer, setAudioModeAsync, useAudioRecorder } from 'expo-audio';
 import { File, Paths } from 'expo-file-system';
+import { sfx } from './sound';
 
 /** Speak text with the device's own voice (works offline, on the web and on phones). */
 export function speak(text: string, opts: { rate?: number } = {}): Promise<void> {
@@ -75,6 +76,7 @@ export function useRecorder() {
     await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true });
     await recorder.prepareToRecordAsync();
     recorder.record();
+    sfx.recStart();
     setSeconds(0);
     setRecording(true);
     timer.current = setInterval(() => setSeconds((s) => s + 1), 1000);
@@ -83,6 +85,7 @@ export function useRecorder() {
   const stop = useCallback(async (): Promise<{ uri: string; seconds: number }> => {
     if (timer.current) clearInterval(timer.current);
     await recorder.stop();
+    sfx.recStop();
     setRecording(false);
     await setAudioModeAsync({ allowsRecording: false });
     const uri = recorder.uri;

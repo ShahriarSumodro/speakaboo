@@ -132,10 +132,19 @@ export default function Me() {
       <Stack gap={12}>
         <SectionTitle title="Account" />
         <ListRow icon="award" tone="accent" title="IELTS Pass" subtitle="Unlock the whole 90-day journey" onPress={() => router.push('/paywall')} />
-        <Card>
+        <Card style={{ gap: 12 }}>
           <Row style={{ justifyContent: 'space-between' }}>
-            <Txt v="title">Sounds</Txt>
-            <Switch value={sound} onValueChange={async (on) => { setSound(on); await setSoundEnabled(on); if (on) sfx.correct(); }} />
+            <Stack gap={2} style={{ flex: 1 }}>
+              <Txt v="title">Sound effects</Txt>
+              <Txt v="small" soft>Taps, right and wrong answers, recording, and finishing a class.</Txt>
+            </Stack>
+            <Switch value={sound} onValueChange={async (on) => { setSound(on); await setSoundEnabled(on); if (on) sfx.preview('correct'); }} />
+          </Row>
+          <Txt v="label" faint>Preview</Txt>
+          <Row gap={8} wrap>
+            {([['tap', 'Tap'], ['select', 'Select'], ['correct', 'Right'], ['wrong', 'Wrong'], ['reveal', 'Reveal'], ['flip', 'Flip'], ['locked', 'Locked'], ['recStart', 'Record'], ['complete', 'Finish']] as const).map(([k, label]) => (
+              <Chip key={k} label={label} onPress={() => sfx.preview(k)} />
+            ))}
           </Row>
         </Card>
         <Card style={{ gap: 10 }}>

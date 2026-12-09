@@ -1,4 +1,5 @@
 import React from 'react';
+import { sfx } from '../../src/lib/sound';
 import { Platform, Pressable, View } from 'react-native';
 import { Redirect, Slot, usePathname, useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -29,7 +30,7 @@ function Sidebar({ path }: { path: string }) {
           return (
             <Pressable
               key={t.href}
-              onPress={() => router.navigate(t.href as any)}
+              onPress={() => { sfx.tap(); router.navigate(t.href as any); }}
               accessibilityRole="button"
               style={({ hovered }: any) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 11, paddingHorizontal: 14, borderRadius: radius.md, backgroundColor: on ? c.primarySoft : hovered ? c.surfaceMuted : 'transparent' })}
             >
@@ -52,7 +53,7 @@ function BottomBar({ path }: { path: string }) {
       {tabs.map((t) => {
         const on = t.match(path);
         return (
-          <Pressable key={t.href} onPress={() => router.navigate(t.href as any)} accessibilityRole="button" style={{ flex: 1, alignItems: 'center', gap: 3, paddingVertical: 4 }}>
+          <Pressable key={t.href} onPress={() => { sfx.tap(); router.navigate(t.href as any); }} accessibilityRole="button" style={{ flex: 1, alignItems: 'center', gap: 3, paddingVertical: 4 }}>
             <View style={{ paddingHorizontal: 18, paddingVertical: 5, borderRadius: radius.pill, backgroundColor: on ? c.primarySoft : 'transparent' }}>
               <Feather name={t.icon} size={20} color={on ? c.primaryText : c.textFaint} />
             </View>

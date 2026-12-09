@@ -191,7 +191,7 @@ function Warmup({ data }: { data: TopicContent }) {
       <Txt soft>Think first. There is no wrong answer here.</Txt>
       <Stack gap={8}>
         {w.options.map((o) => (
-          <Chip key={o} label={o} selected={pick === o} onPress={() => setPick(o)} />
+          <Chip key={o} label={o} selected={pick === o} onPress={() => { sfx.select(); setPick(o); }} />
         ))}
       </Stack>
       {pick ? (
@@ -304,7 +304,7 @@ function Guided({ data }: { data: TopicContent }) {
             <ResponseBox value={mine[i] ?? ''} onChange={(v) => setMine((m) => ({ ...m, [i]: v }))} />
             {lvl >= 1 ? <Card tone="accent" padding={12}><Txt>Hint: {g.hint}</Txt></Card> : null}
             {lvl >= 2 ? <Card tone="success" padding={12}><Txt v="label">A good answer</Txt><Txt style={{ fontFamily: fonts.semibold }}>{g.answer}</Txt></Card> : null}
-            {lvl < 2 ? <Button label={lvl === 0 ? 'Show a hint' : 'Show the answer'} variant="secondary" size="sm" onPress={() => setHints((h) => ({ ...h, [i]: lvl + 1 }))} /> : null}
+            {lvl < 2 ? <Button label={lvl === 0 ? 'Show a hint' : 'Show the answer'} variant="secondary" size="sm" onPress={() => { sfx.reveal(); setHints((h) => ({ ...h, [i]: lvl + 1 })); }} /> : null}
           </Card>
         );
       })}
@@ -321,7 +321,7 @@ function Words({ data }: { data: TopicContent }) {
       <Txt soft>Tap a card to flip it.</Txt>
       <Row gap={12} wrap align="stretch">
         {cards.map((f, i) => (
-          <Pressable key={i} onPress={() => setFlipped((s) => ({ ...s, [i]: !s[i] }))} style={{ flexGrow: 1, flexBasis: 240, minHeight: 130 }}>
+          <Pressable key={i} onPress={() => { sfx.flip(); setFlipped((s) => ({ ...s, [i]: !s[i] })); }} style={{ flexGrow: 1, flexBasis: 240, minHeight: 130 }}>
             <Card tone={flipped[i] ? 'primary' : 'default'} style={{ flex: 1, justifyContent: 'center', gap: 6 }}>
               <Txt v="label" faint>{flipped[i] ? 'Meaning' : 'Word'}</Txt>
               <Txt v={flipped[i] ? 'body' : 'h2'} style={{ lineHeight: 24 }}>{flipped[i] ? f.back : f.front}</Txt>
@@ -360,7 +360,7 @@ function Produce({ data }: { data: TopicContent }) {
       <Card style={{ gap: 10 }}>
         <Txt v="h2">Check yourself</Txt>
         {p.checklist.map((item, i) => (
-          <Pressable key={i} onPress={() => setTicked((t) => ({ ...t, [i]: !t[i] }))}>
+          <Pressable key={i} onPress={() => { sfx.select(); setTicked((t) => ({ ...t, [i]: !t[i] })); }}>
             <Row gap={10} align="flex-start">
               <Feather name={ticked[i] ? 'check-square' : 'square'} size={20} color={ticked[i] ? c.success : c.textFaint} />
               <Txt style={{ flex: 1, lineHeight: 23 }}>{item}</Txt>
@@ -376,7 +376,7 @@ function Produce({ data }: { data: TopicContent }) {
             <Markdown text={p.model_answer} />
           </Card>
         ) : (
-          <Button label="Show a model answer" variant="secondary" onPress={() => setShowModel(true)} />
+          <Button label="Show a model answer" variant="secondary" onPress={() => { sfx.reveal(); setShowModel(true); }} />
         )
       ) : null}
     </Stack>
