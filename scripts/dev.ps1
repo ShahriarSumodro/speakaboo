@@ -13,7 +13,7 @@ $python = "C:\Users\User\AppData\Local\Python\bin\python.exe"
 if (-not (Test-Path $python)) { $python = "python" }
 
 if ($Offline) { $env:TEST_MODE = "true" }
-# Review mode: every day opens in any order, so the owner can inspect all 90 classes. Remove this line to restore the locks.
+# Owner testing mode: every course day opens, and there are no daily limits or free-trial cut-offs. Remove this line to restore them.
 $env:REVIEW_UNLOCK_ALL = "true"
 
 Write-Host "Starting the backend on http://localhost:8000 ..." -ForegroundColor Cyan

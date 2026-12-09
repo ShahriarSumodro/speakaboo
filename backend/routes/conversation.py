@@ -16,6 +16,7 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
 
 from backend.config import load_settings
+from backend.engine.account.testing_mode import unlimited
 from backend.engine.talk.avatar import merge_wavs, publish_performance, publish_state
 from backend.engine.talk.characters import load_character
 from backend.engine.talk.conversation import ConversationEngine, TurnResult
@@ -121,6 +122,8 @@ class TurnResponseModel(BaseModel):
 
 async def _check_entitlements_and_caps(state, character):
     """Enforce character unlock entitlements and daily practice limits."""
+    if unlimited():
+        return
     settings = load_settings()
     repo = await get_repository()
 
@@ -251,7 +254,7 @@ async def start_conversation(
 
     is_trial = False
     trial_seconds_remaining = None
-    if character.locked:
+    if character.locked and not unlimited():
         repo = await get_repository()
         ents = await repo.get_entitlements(request.user_id)
         now = time.time()

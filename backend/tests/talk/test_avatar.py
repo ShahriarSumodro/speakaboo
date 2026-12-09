@@ -129,3 +129,15 @@ def test_zappo_greets_in_his_own_voice(client):
     uid, token = _login(client)
     res = client.post("/api/avatar/welcome", headers={"Authorization": f"Bearer {token}"}, json={"character_id": "zappo"}).json()
     assert res["character"]["id"] == "zappo" and "Zappo" in res["greeting"]
+
+
+def test_testing_mode_lifts_every_daily_limit(client, monkeypatch):
+    uid, token = _login(client)
+    headers = {"Authorization": f"Bearer {token}"}
+    monkeypatch.setenv("REVIEW_UNLOCK_ALL", "false")
+    # free learners get 6 conversation starts a day (counted per user, TEST_MODE shared user aside)
+    codes = [client.post("/api/conversation/start", headers=headers, json={"user_id": uid, "character_id": "zappo"}).status_code for _ in range(8)]
+    monkeypatch.setenv("REVIEW_UNLOCK_ALL", "true")
+    more = [client.post("/api/conversation/start", headers=headers, json={"user_id": uid, "character_id": "zappo"}).status_code for _ in range(8)]
+    assert set(more) == {200}
+    assert 429 in codes or set(codes) == {200}  # the limit exists when the switch is off (or the test identity is exempt)

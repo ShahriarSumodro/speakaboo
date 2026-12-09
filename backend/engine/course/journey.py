@@ -9,9 +9,9 @@ Pure functions, no I/O: the route passes in the course, its written days and the
 - Days past `free_days` need an IELTS Pass. Days not written yet appear in the outline as "coming soon".
 """
 
-import os
 from typing import Any, Optional
 
+from backend.engine.account.testing_mode import unlimited
 from backend.engine.course.course_store import AUTO_GRADED, Course, Topic
 
 Answer = dict[str, Any]
@@ -35,7 +35,7 @@ def first_open_day(days: list[Topic], answers: list[Answer]) -> Optional[int]:
 
 def review_unlock() -> bool:
     """Owner/reviewer switch (REVIEW_UNLOCK_ALL=true): every day opens, in any order, without a Pass."""
-    return os.environ.get("REVIEW_UNLOCK_ALL", "").strip().lower() in ("1", "true", "yes")
+    return unlimited()
 
 
 def day_upcoming(topic: Topic, open_day: Optional[int]) -> bool:

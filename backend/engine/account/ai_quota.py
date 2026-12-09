@@ -11,6 +11,7 @@ import os
 import time
 from fastapi import HTTPException
 
+from backend.engine.account.testing_mode import unlimited
 from backend.repositories import get_repository
 
 # feature -> (free per day, paid per day)
@@ -47,6 +48,8 @@ async def consume_ai_quota(user_id: str, feature: str) -> int:
     if feature not in QUOTAS:
         raise ValueError(f"Unknown quota feature: {feature}")
     free_limit, paid_limit = QUOTAS[feature]
+    if unlimited():
+        return paid_limit
     # TEST_MODE's shared anonymous identity is not a real learner; its counts would leak across test runs.
     if user_id == "test-user" and os.environ.get("TEST_MODE", "").lower() in ("true", "1", "yes"):
         return paid_limit

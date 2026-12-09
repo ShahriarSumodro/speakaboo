@@ -14,6 +14,7 @@ from pydantic import BaseModel, Field
 
 from backend.engine.course import adaptive
 from backend.engine.account.ai_quota import has_active_pass
+from backend.engine.account.testing_mode import unlimited
 from backend.engine.course.journey import build_journey_overview, day_locked, day_upcoming, first_open_day
 from backend.engine.account.auth_token import get_current_user_id, get_optional_user_id
 from backend.engine.course.course_store import AUTO_GRADED, CourseStore, Topic, get_course_store, grade_variant
@@ -210,7 +211,7 @@ async def explain(req: ExplainRequest, user_id: str = Depends(get_current_user_i
     topic = _topic_or_404(req.course_id, req.topic_id)
     repo = await get_repository()
     used = await repo.count_ai_feature_uses(user_id, EXPLAIN_FEATURE)
-    if used >= EXPLAIN_DAILY_LIMIT:
+    if used >= EXPLAIN_DAILY_LIMIT and not unlimited():
         raise HTTPException(
             status_code=429,
             detail=f"You've used today's {EXPLAIN_DAILY_LIMIT} extra explanations. They reset tomorrow (Asia/Dhaka).",

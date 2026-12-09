@@ -23,3 +23,8 @@
 ## Accounts (website + app)
 - A learner is a guest (device id) or has an email account. Registering from a guest device keeps that learner and all progress; logging in on another device or on the website returns the same learner.
 - Passwords are stored only as scrypt hashes. Login errors never reveal whether an email exists. An email maps to exactly one learner, and a device that already has an account cannot be re-claimed by a new registration.
+
+## Owner testing mode
+`REVIEW_UNLOCK_ALL=true` (set by `scripts/dev.ps1`) removes every limit: daily conversation/marking/recording quotas, the daily minutes and cost caps, the
+2-minute trial on locked characters, the extra-explanation cap, the IELTS Pass lock on course days and the in-order lock. Code: `backend/engine/account/testing_mode.py`.
+Never enable it on a deployment with paying learners.
