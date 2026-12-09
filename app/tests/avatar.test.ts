@@ -128,3 +128,22 @@ describe('Vad (hands-free turn taking)', () => {
     expect(run(new Vad(), [...Array(8).fill(-38), ...Array(15).fill(-18), ...Array(20).fill(-38)])[0].startsWith('speech_start')).toBe(true);
   });
 });
+
+import { pixelPose } from '../src/avatar/pixelPose';
+
+describe('pixelPose (2D block creature)', () => {
+  const frame = (over: object = {}) => ({ present: true, walkIn: 1, state: 'idle' as const, mouth: 0, gestures: [], speaking: false, ...over });
+  it('opens its mouth with the voice and closes it in silence', () => {
+    expect(pixelPose(frame({ state: 'speaking', speaking: true, mouth: 0.8 }), 1, false).mouth).toBeCloseTo(0.8);
+    expect(pixelPose(frame(), 1, false).mouth).toBe(0);
+  });
+  it('hops and sparks when it celebrates, and blinks', () => {
+    const c = pixelPose(frame({ gestures: [{ name: 'celebrate', p: 0.4 }] }), 1, false);
+    expect(c.sparks).toBeGreaterThan(0.5); expect(c.y).toBeLessThan(-1);
+    expect(pixelPose(frame(), 1, true).eye).toBeLessThan(0.2);
+  });
+  it('hops in from the left and ends in the middle', () => {
+    expect(pixelPose(frame({ walkIn: 0.05 }), 1, false).x).toBeLessThan(-50);
+    expect(pixelPose(frame({ walkIn: 1 }), 1, false).x).toBe(0);
+  });
+});

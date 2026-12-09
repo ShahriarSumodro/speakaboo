@@ -4,17 +4,28 @@ import { useRouter } from 'expo-router';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Feather } from '@expo/vector-icons';
 import { useAuth } from '../../src/auth';
-import { Stage } from '../../src/avatar/Stage';
+import { api } from '../../src/api';
+import { AvatarStage, AvatarStyle } from '../../src/avatar/AvatarStage';
+import { useAsync } from '../../src/lib/useAsync';
+import { useSelectedCharacter } from '../../src/lib/character';
 import { useAvatar } from '../../src/avatar/useAvatar';
 import { Button, Txt } from '../../src/ui';
 import { fonts, radius, space, useLayout } from '../../src/theme';
 
 /** Home: the character is already in the room when you open the app. Tap once and just talk, hands-free. */
-export default function Talk() {
+export default function TalkRoute() {
+  const id = useSelectedCharacter();
+  return <Talk key={id} characterId={id} />; // a fresh scene and timeline for each character
+}
+
+function Talk({ characterId }: { characterId: string }) {
   const router = useRouter();
   const { isWide } = useLayout();
   const { profile } = useAuth();
-  const a = useAvatar('dr_theo');
+  const a = useAvatar(characterId);
+  const chars = useAsync(() => api.characters(), []);
+  const info = chars.data?.find((c: any) => c.id === characterId);
+  const style: AvatarStyle = (info?.avatar_style as AvatarStyle) ?? (characterId === 'dr_theo' ? 'human_3d' : characterId === 'zappo' ? 'pixel_block' : 'none');
   const ready = a.phase === 'ready';
 
   const status = !a.active
@@ -31,12 +42,12 @@ export default function Talk() {
   return (
     <View style={{ flex: 1, backgroundColor: '#2B2230' }}>
       <Pressable style={{ flex: 1 }} onPress={a.active && a.speaking ? a.interrupt : undefined} accessibilityLabel="Interrupt">
-        <Stage director={a.director} />
+        <AvatarStage style={style} director={a.director} name={a.name || info?.name || ''} />
       </Pressable>
 
       <View pointerEvents="box-none" style={{ position: 'absolute', top: space.md, left: space.lg, right: space.lg, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
         <View style={{ backgroundColor: 'rgba(0,0,0,0.38)', borderRadius: radius.pill, paddingHorizontal: 14, paddingVertical: 7 }}>
-          <Txt style={{ fontFamily: fonts.semibold, fontSize: 14 }} color="#FFFFFF">{a.name || 'Dr. Theo'}{a.phase === 'offline' ? '  ·  offline' : ''}</Txt>
+          <Txt style={{ fontFamily: fonts.semibold, fontSize: 14 }} color="#FFFFFF">{a.name || info?.name || ''}{a.phase === 'offline' ? '  ·  offline' : ''}</Txt>
         </View>
         {profile?.display_name && profile.display_name !== 'Learner' ? <Txt v="small" color="rgba(255,255,255,0.75)">Hi, {profile.display_name}</Txt> : null}
       </View>

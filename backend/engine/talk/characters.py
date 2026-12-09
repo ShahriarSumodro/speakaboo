@@ -46,6 +46,7 @@ class Character:
     feedback_style: str = ""
     ai_disclaimer: str = DEFAULT_AI_DISCLAIMER
     tags: list[str] = field(default_factory=list)
+    avatar_style: str = "none"  # "human_3d" | "pixel_block" | "none"
 
 
 def load_character(character_id: str) -> Character:
@@ -71,7 +72,7 @@ def load_character(character_id: str) -> Character:
         description=data.get("description", ""),
         persona_prompt=data["persona_prompt"],
         speaking_style=data.get("speaking_style", ""),
-        voice_id=data.get("voice_id", ""),
+        voice_id=(f'{data.get("voice_id", "")}@{data["voice_pitch"]}' if data.get("voice_pitch") else data.get("voice_id", "")),
         difficulty_tones=data.get("difficulty_tones", {}),
         greeting=data.get("greeting", "Hello! Let us practice English!"),
         role=data.get("role", "coach"),
@@ -93,6 +94,7 @@ def load_character(character_id: str) -> Character:
         feedback_style=data.get("feedback_style", ""),
         ai_disclaimer=data.get("ai_disclaimer", DEFAULT_AI_DISCLAIMER),
         tags=data.get("tags", []),
+        avatar_style=data.get("avatar_style", "none"),
     )
 
 

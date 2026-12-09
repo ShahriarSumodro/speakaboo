@@ -40,7 +40,7 @@ class TestCharacterLoading:
 
     def test_list_characters(self):
         chars = list_characters()
-        assert len(chars) == 6
+        assert len(chars) == 7
 
     def test_difficulty_tones(self):
         char = load_character("examiner_tariq")

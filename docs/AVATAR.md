@@ -47,3 +47,11 @@ Latency is dominated by the AI providers (about 6 s when healthy; up to 20-60 s 
 
 ## Phones and three.js
 three.js's CommonJS build calls Node's `process.emitWarning` and crashes on phones. `app/metro.config.js` always resolves `three` to its ES module build.
+
+## Characters tab and the second character (Zappo)
+The **Characters** tab lists every character; picking one makes the Talk tab open with them (`app/src/lib/character.ts`, saved on the device).
+`avatar_style` in the character JSON chooses how they are drawn: `human_3d` (Dr. Theo), `pixel_block` (Zappo) or `none` (voice-only portrait, for the older
+coaches). `Zappo` (`backend/content/characters/zappo.json`) is an ORIGINAL small electric creature (purple, yellow bolt tail and ear tips) in a 2D
+block-world scene (`app/src/avatar/Stage2D.tsx`, SVG rectangles, same server timeline: hop-in, mouth from the voice, gestures, sparks). He speaks short A2-B1 English,
+treats practice as quests and XP, and ends replies with a question. His squeaky voice is the TTS voice `hannah` pitched up 1.5x (`voice_pitch` in the JSON,
+`backend/engine/talk/voice.py`); adding a character needs only a JSON file, plus art if it should be animated.

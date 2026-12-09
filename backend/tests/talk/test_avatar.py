@@ -104,3 +104,28 @@ def test_chunks_merge_into_one_gapless_clip():
     merged = merge_wavs([_tone_wav(0.5), _tone_wav(0.25)])
     assert wav_duration_ms(merged) == 750
     assert merge_wavs([]) == b"" and merge_wavs([_tone_wav(0.1)]) == _tone_wav(0.1)
+
+
+# ---- character voices ---------------------------------------------------------
+
+def test_pitch_makes_a_voice_higher_and_shorter_and_plain_voices_are_untouched():
+    from backend.engine.talk.voice import pitch_shift_wav, split_voice
+
+    assert split_voice("hannah@1.5") == ("hannah", 1.5) and split_voice("austin") == ("austin", 1.0)
+    assert split_voice("x@bad") == ("x", 1.0) and split_voice("x@9")[1] == 2.0
+    clip = _tone_wav(1.0)
+    assert pitch_shift_wav(clip, 1.0) == clip
+    assert wav_duration_ms(pitch_shift_wav(clip, 1.5)) in range(660, 675)
+    assert pitch_shift_wav(b"not a wav", 1.5) == b"not a wav"
+
+
+def test_zappo_is_a_pixel_character_with_a_squeaky_voice_and_the_catalog_says_how_to_draw_each(client):
+    chars = {c["id"]: c for c in client.get("/api/characters/").json()}
+    assert chars["zappo"]["avatar_style"] == "pixel_block" and chars["zappo"]["voice_id"] == "hannah@1.5"
+    assert chars["dr_theo"]["avatar_style"] == "human_3d" and chars["examiner_tariq"]["avatar_style"] == "none"
+
+
+def test_zappo_greets_in_his_own_voice(client):
+    uid, token = _login(client)
+    res = client.post("/api/avatar/welcome", headers={"Authorization": f"Bearer {token}"}, json={"character_id": "zappo"}).json()
+    assert res["character"]["id"] == "zappo" and "Zappo" in res["greeting"]

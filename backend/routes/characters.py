@@ -11,6 +11,7 @@ from fastapi import APIRouter, HTTPException, Response
 from pydantic import BaseModel
 
 from backend.engine.talk.characters import list_characters, load_character
+from backend.engine.talk.voice import say as say_in_voice
 from backend.providers.registry import get_ai_switchboard
 
 logger = logging.getLogger("speakaboo.routes.characters")
@@ -44,6 +45,7 @@ class CharacterResponse(BaseModel):
     ai_disclaimer: str = "AI character — can make mistakes. Practice estimate only."
     tags: list[str]
     preview_audio_url: str
+    avatar_style: str = "none"  # how the app draws this character: "human_3d", "pixel_block" or "none" (voice only)
 
 
 def _to_response(c) -> CharacterResponse:
@@ -70,6 +72,7 @@ def _to_response(c) -> CharacterResponse:
         ai_disclaimer=c.ai_disclaimer,
         tags=c.tags,
         preview_audio_url=f"/api/characters/{c.id}/preview-audio",
+        avatar_style=c.avatar_style,
     )
 
 
@@ -106,10 +109,10 @@ async def get_character_preview_audio(character_id: str):
 
     try:
         tts = get_ai_switchboard().voice
-        res = await tts.synthesize(text=c.greeting, voice_id=c.voice_id)
-        if res.audio:
-            _preview_cache[character_id] = res.audio
-        return Response(content=res.audio, media_type="audio/wav")
+        audio = await say_in_voice(tts, c.greeting, c.voice_id)
+        if audio:
+            _preview_cache[character_id] = audio
+        return Response(content=audio, media_type="audio/wav")
     except Exception as e:
         logger.error(f"TTS preview synthesis failed for '{character_id}': {e}")
         raise HTTPException(status_code=502, detail=f"Preview audio not available: {e}")

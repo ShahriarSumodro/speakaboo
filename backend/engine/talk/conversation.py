@@ -18,6 +18,7 @@ from backend.providers.base import (
     Message, ProviderError, RateLimitError, SafetyError,
 )
 from backend.engine.talk.characters import Character, build_system_prompt
+from backend.engine.talk.voice import say as say_in_voice
 from backend.engine.talk.correction import parse_turn_response, TurnResponse
 from backend.engine.talk.safety import check_content_safety, get_redirect_message
 from backend.engine.talk.level import estimate_level
@@ -600,8 +601,7 @@ class ConversationEngine:
                 audio_bytes = self._tts_cache[cache_key]
             else:
                 try:
-                    synth_res = await self._tts.synthesize(chunk, character.voice_id)
-                    audio_bytes = synth_res.audio
+                    audio_bytes = await say_in_voice(self._tts, chunk, character.voice_id)
                     self._tts_cache[cache_key] = audio_bytes
                 except Exception as e:
                     tts_error = str(e)
@@ -737,9 +737,9 @@ class ConversationEngine:
                 continue
 
             try:
-                result = await self._tts.synthesize(chunk, voice_id)
-                self._tts_cache[cache_key] = result.audio
-                audio_chunks.append(result.audio)
+                audio = await say_in_voice(self._tts, chunk, voice_id)
+                self._tts_cache[cache_key] = audio
+                audio_chunks.append(audio)
             except Exception as e:
                 logger.error(f"TTS synthesis error for voice '{voice_id}': {e}")
                 raise
