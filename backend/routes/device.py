@@ -25,6 +25,7 @@ import wave
 from fastapi import APIRouter, HTTPException, Query, WebSocket, WebSocketDisconnect
 
 from backend.engine.account.auth_token import verify_device_token
+from backend.engine.talk.avatar import publish_performance, publish_state
 from backend.engine.talk.characters import load_character
 from backend.providers.base import ProviderError, RateLimitError
 from backend.routes.conversation import _check_entitlements_and_caps, _record_turn_metrics, get_engine
@@ -47,7 +48,9 @@ def pcm16_to_wav(pcm: bytes, sample_rate: int = SAMPLE_RATE) -> bytes:
     return buf.getvalue()
 
 
-async def _send_state(ws: WebSocket, state: str) -> None:
+async def _send_state(ws: WebSocket, state: str, conversation_id: str = "") -> None:
+    if conversation_id and state != "speaking":
+        await publish_state(conversation_id, state)  # other screens follow along
     await ws.send_json({"type": "state", "state": state})
 
 
@@ -102,7 +105,7 @@ async def device_stream(
             if kind == "start":
                 pcm.clear()
                 recording = True
-                await _send_state(ws, "listening")
+                await _send_state(ws, "listening", state.id)
             elif kind == "end":
                 recording = False
                 audio = bytes(pcm)
@@ -117,7 +120,7 @@ async def device_stream(
 
 
 async def _run_turn(ws: WebSocket, engine, state, character, pcm: bytes) -> None:
-    await _send_state(ws, "thinking")
+    await _send_state(ws, "thinking", state.id)
     try:
         await _check_entitlements_and_caps(state, character)
         result = await engine.process_turn(
@@ -128,16 +131,16 @@ async def _run_turn(ws: WebSocket, engine, state, character, pcm: bytes) -> None
         )
     except HTTPException as exc:  # trial over / daily cap reached
         await ws.send_json({"type": "error", "message": str(exc.detail)})
-        await _send_state(ws, "idle")
+        await _send_state(ws, "idle", state.id)
         return
     except RateLimitError:
         await ws.send_json({"type": "error", "message": "Our AI is busy right now. Try again in a moment."})
-        await _send_state(ws, "idle")
+        await _send_state(ws, "idle", state.id)
         return
     except ProviderError as exc:
         logger.error("device turn failed: %s", exc)
         await ws.send_json({"type": "error", "message": "Service temporarily unavailable. Try again."})
-        await _send_state(ws, "idle")
+        await _send_state(ws, "idle", state.id)
         return
 
     await _record_turn_metrics(state, result)
@@ -147,8 +150,10 @@ async def _run_turn(ws: WebSocket, engine, state, character, pcm: bytes) -> None
         "text": result.response.reply,
         "correction": result.response.correction.__dict__ if result.response.correction else None,
     })
+    # The device speaks; the phone and website animate the same timeline silently.
+    await publish_performance(state.id, character.id, result.response.reply, result.audio_chunks, with_audio=False)
     await _send_state(ws, "speaking")
     for chunk in result.audio_chunks:
         await ws.send_bytes(chunk)
     await ws.send_json({"type": "done"})
-    await _send_state(ws, "idle")
+    await _send_state(ws, "idle", state.id)

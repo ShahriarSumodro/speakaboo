@@ -16,6 +16,7 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
 
 from backend.config import load_settings
+from backend.engine.talk.avatar import publish_performance, publish_state
 from backend.engine.talk.characters import load_character
 from backend.engine.talk.conversation import ConversationEngine, TurnResult
 from backend.engine.talk.correction import TurnResponse, categorize_error
@@ -115,6 +116,7 @@ class TurnResponseModel(BaseModel):
     trial_seconds_remaining: Optional[int] = None
     tts_error: Optional[str] = None
     audio_unavailable: bool = False
+    performance: Optional[dict] = None  # the shared animation timeline (mouth, gestures); also sent to every watching screen
 
 
 async def _check_entitlements_and_caps(state, character):
@@ -354,6 +356,7 @@ async def process_turn(
     if not audio_bytes:
         raise HTTPException(status_code=400, detail="Empty audio file")
 
+    await publish_state(conversation_id, "thinking")
     try:
         result = await engine.process_turn(
             conversation_id=conversation_id,
@@ -372,6 +375,7 @@ async def process_turn(
         raise HTTPException(status_code=503, detail="Service temporarily unavailable. Please try again.")
 
     audio_b64 = [base64.b64encode(chunk).decode() for chunk in result.audio_chunks]
+    performance = await publish_performance(conversation_id, character.id, result.response.reply, result.audio_chunks)
 
     await _record_turn_metrics(state, result)
 
@@ -405,6 +409,7 @@ async def process_turn(
         trial_seconds_remaining=trial_seconds_remaining,
         tts_error=result.tts_error,
         audio_unavailable=result.audio_unavailable,
+        performance=performance,
     )
 
 

@@ -1,0 +1,99 @@
+"""The shared character timeline: lips follow the real audio, gestures follow the words, every screen gets the same events."""
+
+import io
+import json
+import math
+import struct
+import uuid
+import wave
+
+from backend.engine.talk.avatar import build_performance, mouth_envelope, pick_gestures, wav_duration_ms
+
+
+def _tone_wav(seconds: float = 1.0, loud: float = 0.6, rate: int = 16000) -> bytes:
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(rate)
+        # half the clip is speech-like, half silence
+        n = int(rate * seconds)
+        frames = [int(32767 * loud * math.sin(2 * math.pi * 220 * i / rate)) if i < n // 2 else 0 for i in range(n)]
+        w.writeframes(struct.pack(f"<{n}h", *frames))
+    return buf.getvalue()
+
+
+def test_mouth_follows_the_loudness_of_the_audio():
+    env = mouth_envelope(_tone_wav(1.0))
+    assert len(env) == 25
+    assert max(env[:10]) > 60  # open while sound is playing
+    assert max(env[-8:]) < 10  # shut in the silence
+
+
+def test_a_silent_clip_keeps_the_mouth_shut_and_duration_is_measured():
+    silent = _tone_wav(0.5, loud=0.0)
+    assert set(mouth_envelope(silent)) == {0}
+    assert wav_duration_ms(silent) == 500
+    assert mouth_envelope(b"not a wav") == []
+
+
+def test_gestures_follow_the_words():
+    g = pick_gestures("Fun fact! That was actually perfect. What did you do next?", 4000)
+    names = [e["gesture"] for e in g]
+    assert "fun_fact" in names and "celebrate" in names and names[-1] == "tilt"  # leans in on a question
+    assert [e["t"] for e in g] == sorted(e["t"] for e in g)
+    assert pick_gestures("Hello there.", 1000, "welcome")[0]["gesture"] == "wave"
+
+
+def test_welcome_performance_walks_in_first_and_the_voice_starts_after():
+    perf = build_performance(conversation_id="c1", character_id="dr_theo", text="Hello!", audio_chunks=[_tone_wav(1.0), _tone_wav(0.5)], kind="welcome", start_at_ms=1000)
+    assert perf["start_at_ms"] == 1000 and perf["gestures"][0]["gesture"] == "walk_in"
+    assert perf["audio_offset_ms"] == 900 and perf["chunk_starts_ms"] == [900, 1900]
+    assert perf["duration_ms"] == 900 + 1500
+    assert len(perf["mouth"]["values"]) == 25 + 13 and perf["events"][-1] == {"t": 2400, "state": "idle"}
+
+
+def test_performance_without_audio_still_has_a_duration():
+    perf = build_performance(conversation_id="c1", character_id="dr_theo", text="one two three four", audio_chunks=[])
+    assert perf["duration_ms"] > 0 and perf["mouth"]["values"] == []
+
+
+# ---- API ------------------------------------------------------------------
+
+def _login(client):
+    r = client.post("/api/auth/device", json={"device_id": f"avatar-{uuid.uuid4().hex[:10]}"})
+    return r.json()["user_id"], r.json()["token"]
+
+
+def test_server_time_is_public(client):
+    assert client.get("/api/avatar/time").json()["server_time_ms"] > 1_700_000_000_000
+
+
+def test_welcome_starts_then_resumes_and_every_screen_gets_the_same_timeline(client):
+    uid, token = _login(client)
+    headers = {"Authorization": f"Bearer {token}"}
+    first = client.post("/api/avatar/welcome", headers=headers, json={"user_id": uid}).json()
+    assert first["character"]["id"] == "dr_theo" and not first["resumed"]
+    cid = first["conversation_id"]
+    assert first["performance"]["gestures"][0]["gesture"] == "walk_in" and first["greeting"]
+
+    with client.websocket_connect(f"/api/avatar/stream?token={token}&conversation_id={cid}&audio=1") as speaker, \
+            client.websocket_connect(f"/api/avatar/stream?token={token}&conversation_id={cid}") as display:
+        assert speaker.receive_json()["type"] == "hello" and display.receive_json()["type"] == "hello"
+        again = client.post("/api/avatar/welcome", headers=headers, json={"conversation_id": cid}).json()
+        assert again["resumed"] and again["conversation_id"] == cid
+        heard, seen = speaker.receive_json(), display.receive_json()
+        assert heard["type"] == seen["type"] == "performance" and heard["id"] == seen["id"] == again["performance"]["id"]
+        assert heard["start_at_ms"] == seen["start_at_ms"]  # one timeline, so one moment
+        assert "audio" in heard and "audio" not in seen  # only the speaker screen gets the voice
+        speaker.send_text(json.dumps({"type": "ping"}))
+        assert speaker.receive_json()["type"] == "pong"
+
+
+def test_stream_rejects_a_bad_token(client):
+    import pytest
+    from starlette.websockets import WebSocketDisconnect
+
+    with pytest.raises(WebSocketDisconnect):
+        with client.websocket_connect("/api/avatar/stream?token=bad&conversation_id=x"):
+            pass

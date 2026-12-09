@@ -20,7 +20,7 @@ from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from backend.config import load_settings, validate_providers
-from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, owner, ielts_speaking, ielts_writing, ielts_listening, ielts_reading, ielts_drills, exams, course, progress, group_chat, device
+from backend.routes import health, auth, characters, conversation, usage, learning, payment, privacy, debug, telemetry as telemetry_routes, owner, ielts_speaking, ielts_writing, ielts_listening, ielts_reading, ielts_drills, exams, course, progress, group_chat, device, avatar
 from backend.engine.account.telemetry import telemetry
 from backend.engine.ielts.rubric_scoring import ScoringUnavailable
 from backend.engine.account.auth_token import assert_secret_configured
@@ -215,6 +215,7 @@ app.include_router(course.router)
 app.include_router(progress.router)
 app.include_router(group_chat.router)
 app.include_router(device.router)
+app.include_router(avatar.router)
 
 
 # ---- The website: the same app, exported for the web (`npm run build:web` in app/), served by this server.
