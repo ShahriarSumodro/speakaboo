@@ -37,3 +37,13 @@ plays the voice; otherwise the phone does). Draw a pixel-art sprite for each `st
 hands and fingers, legs). It runs on Android, iPhone and the web through `@react-three/fiber` (`expo-gl` on phones), with no model file.
 A professionally modelled glTF with face blend-shapes can replace it later; the pose maths (`pose.ts`) is independent of the mesh.
 Verified in headless Chrome only; not yet on a physical phone.
+
+## Hands-free conversation (voice mode)
+Tap the big mic once; then it is fully hands-free: you speak, a pause (about 1.1 s) ends your turn, Dr. Theo answers, then listens again,
+until you tap End. Built in `app/src/avatar/useAvatar.ts` with `vad.ts` (voice activity detection on the microphone level, adaptive to room
+noise, ignores coughs and short pauses between words). The microphone is off while he speaks, so he never hears himself; tap the screen to
+interrupt him. Mute pauses listening. A turn that takes over 45 s is cancelled and listening resumes.
+Latency is dominated by the AI providers (about 6 s when healthy; up to 20-60 s when Groq is rate-limited). Streaming replies (`/api/conversation/stream-turn`) is the next speed-up.
+
+## Phones and three.js
+three.js's CommonJS build calls Node's `process.emitWarning` and crashes on phones. `app/metro.config.js` always resolves `three` to its ES module build.

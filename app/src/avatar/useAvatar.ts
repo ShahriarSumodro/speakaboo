@@ -3,7 +3,9 @@ import { api, client } from '../api';
 import { useAuth } from '../auth';
 import { PreparedClip, prepareWav, stopAudio, useRecorder } from '../lib/audio';
 import { storage } from '../lib/storage';
+import { sfx } from '../lib/sound';
 import { Director, Performance } from './performance';
+import { Vad } from './vad';
 
 const b64ToBytes = (b64: string) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
 
@@ -22,6 +24,7 @@ export function useAvatar(characterId = 'dr_theo') {
   const [heard, setHeard] = useState('');
   const [thinking, setThinking] = useState(false);
   const [needsTap, setNeedsTap] = useState(false);
+  const [speaking, setSpeaking] = useState(false);
   const [error, setError] = useState<unknown>(null);
   const conversation = useRef<string | null>(null);
   const socket = useRef<WebSocket | null>(null);
@@ -29,6 +32,8 @@ export function useAvatar(characterId = 'dr_theo') {
   const clip = useRef<PreparedClip | null>(null);
   const last = useRef<{ perf: Performance; audio: string[] } | null>(null);
   const alive = useRef(true);
+  const endConversationRef = useRef<(() => void) | null>(null);
+  const afterSpeakRef = useRef<((delayMs?: number) => void) | null>(null);
 
   const perform = useCallback(
     async (perf: Performance, audio?: string[]) => {
@@ -41,6 +46,9 @@ export function useAvatar(characterId = 'dr_theo') {
       clip.current = null;
       if (!audio?.length) {
         director.play(perf); // another screen speaks (a device): animate silently on the shared clock
+        busy.current = true;
+        setSpeaking(true);
+        timer.current = setTimeout(() => afterSpeakRef.current?.(), Math.max(0, perf.duration_ms + perf.start_at_ms - director.clock.serverNow(Date.now())) + 300);
         return;
       }
       try {
@@ -51,9 +59,12 @@ export function useAvatar(characterId = 'dr_theo') {
         const begin = () => {
           if (!alive.current) return;
           director.play(perf, Date.now() - perf.audio_offset_ms); // lips start the instant the voice does
-          prepared.start().catch((e) => {
+          busy.current = true;
+          setSpeaking(true);
+          prepared.start().then(() => afterSpeakRef.current?.()).catch((e) => {
             console.warn('voice blocked', e);
             setNeedsTap(true); // browsers need one tap before they allow sound
+            afterSpeakRef.current?.();
           });
         };
         if (wait > 0) {
@@ -99,6 +110,7 @@ export function useAvatar(characterId = 'dr_theo') {
       if (timer.current) clearTimeout(timer.current);
       clip.current?.cancel();
       socket.current?.close();
+      endConversationRef.current?.();
       stopAudio();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -137,30 +149,156 @@ export function useAvatar(characterId = 'dr_theo') {
     ws.onerror = () => ws.close();
   }
 
-  const toggleTalk = useCallback(async () => {
-    setError(null);
+  // ---- hands-free conversation (like the voice mode of ChatGPT or Claude) ----
+  // Tap once to start. Then: you speak -> a pause ends your turn -> he answers -> he listens again, until you end it.
+  // The microphone is off while he speaks (so he never hears himself); tap the screen to interrupt him.
+  const [active, setActive] = useState(false);
+  const [muted, setMuted] = useState(false);
+  const [userSpeaking, setUserSpeaking] = useState(false);
+  const [level, setLevel] = useState(0);
+  const on = useRef(false);
+  const mutedRef = useRef(false);
+  const busy = useRef(false); // a turn is being sent or he is speaking
+  const poll = useRef<ReturnType<typeof setInterval> | null>(null);
+  const vad = useRef(new Vad()).current;
+  const recRef = useRef(rec);
+  recRef.current = rec;
+  const listenSince = useRef(0);
+
+  const stopPolling = () => {
+    if (poll.current) clearInterval(poll.current);
+    poll.current = null;
+  };
+
+  const fatal = (e: unknown) => {
+    const status = (e as { status?: number })?.status;
+    return status === 402 || status === 403 || status === 429 || status === 401;
+  };
+
+  const listen = useCallback(async () => {
+    if (!on.current || mutedRef.current || busy.current || poll.current) return;
     try {
-      if (!rec.recording) {
-        if (timer.current) clearTimeout(timer.current);
-        clip.current?.cancel();
-        stopAudio();
-        director.setLive('listening');
-        await rec.start();
-        return;
-      }
-      const { uri } = await rec.stop();
-      director.setLive('thinking');
-      setThinking(true);
-      const res = await api.turn(conversation.current!, uri);
-      setHeard(res.user_transcript);
-      if (res.performance) await perform(res.performance, res.performance.audio);
-      else setThinking(false);
+      await recRef.current.start();
     } catch (e) {
       setError(e);
+      on.current = false;
+      setActive(false);
+      return;
+    }
+    vad.reset();
+    listenSince.current = Date.now();
+    director.setLive('listening');
+    setUserSpeaking(false);
+    poll.current = setInterval(() => {
+      const r = recRef.current;
+      const lv = r.level();
+      if (lv === null) return;
+      setLevel(Math.max(0, Math.min(1, (lv + 55) / 40)));
+      const ev = vad.push(lv, Date.now());
+      if (ev === 'speech_start') setUserSpeaking(true);
+      else if (ev === 'speech_end') void sendTurn();
+      else if (ev === 'discard') void restartListening();
+      else if (!vad.isSpeaking && Date.now() - listenSince.current > 20000) void restartListening(); // keep the file small while waiting
+    }, 80);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [director]);
+
+  const restartListening = useCallback(async () => {
+    stopPolling();
+    await recRef.current.abort();
+    await listen();
+  }, [listen]);
+
+  const sendTurn = useCallback(async () => {
+    if (busy.current) return;
+    busy.current = true;
+    stopPolling();
+    setUserSpeaking(false);
+    setLevel(0);
+    try {
+      const { uri } = await recRef.current.stop();
+      sfx.recStop();
+      director.setLive('thinking');
+      setThinking(true);
+      const res = await Promise.race([
+        api.turn(conversation.current!, uri),
+        new Promise<never>((_, reject) => setTimeout(() => reject(new Error('That took too long. Please say it again.')), 45000)),
+      ]);
+      setHeard(res.user_transcript);
+      if (res.performance) await perform(res.performance, res.performance.audio);
+      else { setThinking(false); afterSpeak(); }
+    } catch (e) {
       setThinking(false);
       director.setLive('idle');
+      if (fatal(e)) { setError(e); endConversation(); return; }
+      setError(e);
+      afterSpeak(1200); // e.g. "I did not hear anything": just listen again
     }
-  }, [rec, director, perform]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [director, perform]);
+
+  // After he finishes speaking (or a turn fails), go back to listening.
+  function afterSpeak(delayMs = 350) {
+    busy.current = false;
+    setSpeaking(false);
+    if (!on.current) return;
+    setTimeout(() => { if (on.current && !busy.current) { sfx.recStart(); void listen(); } }, delayMs);
+  }
+  afterSpeakRef.current = afterSpeak;
+  endConversationRef.current = endConversation;
+
+  const startConversation = useCallback(async () => {
+    setError(null);
+    on.current = true;
+    mutedRef.current = false;
+    setMuted(false);
+    setActive(true);
+    setNeedsTap(false);
+    if (timer.current) clearTimeout(timer.current);
+    clip.current?.cancel();
+    stopAudio();
+    busy.current = false;
+    sfx.recStart();
+    await listen();
+  }, [listen]);
+
+  function endConversation() {
+    on.current = false;
+    busy.current = false;
+    setSpeaking(false);
+    stopPolling();
+    setActive(false);
+    setUserSpeaking(false);
+    setLevel(0);
+    if (timer.current) clearTimeout(timer.current);
+    clip.current?.cancel();
+    stopAudio();
+    director.setLive('idle');
+    void recRef.current.abort();
+  }
+
+  const toggleMute = useCallback(async () => {
+    const next = !mutedRef.current;
+    mutedRef.current = next;
+    setMuted(next);
+    if (next) { stopPolling(); await recRef.current.abort(); director.setLive('idle'); setUserSpeaking(false); setLevel(0); }
+    else await listen();
+  }, [director, listen]);
+
+  /** Cut him off mid-sentence and start listening (a tap on the screen). */
+  const interrupt = useCallback(async () => {
+    if (!on.current) return;
+    if (timer.current) clearTimeout(timer.current);
+    clip.current?.cancel();
+    stopAudio();
+    director.setLive('listening');
+    busy.current = false;
+    setSpeaking(false);
+    mutedRef.current = false;
+    setMuted(false);
+    sfx.recStart();
+    await listen();
+  }, [director, listen]);
 
   /** Browsers block sound until a tap; this replays the greeting after one. */
   const resumeSound = useCallback(() => {
@@ -176,5 +314,5 @@ export function useAvatar(characterId = 'dr_theo') {
     })().catch((e) => console.warn('resume failed', e));
   }, [director]);
 
-  return { director, phase, name, caption, heard, thinking, needsTap, error, recording: rec.recording, seconds: rec.seconds, toggleTalk, resumeSound };
+  return { director, phase, name, caption, heard, thinking, needsTap, speaking, error, active, muted, userSpeaking, level, startConversation, endConversation, toggleMute, interrupt, resumeSound };
 }

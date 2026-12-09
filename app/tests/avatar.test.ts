@@ -96,3 +96,35 @@ describe('pose', () => {
     expect(cur.open).toBeGreaterThan(0.3); expect(cur.open).toBeLessThanOrEqual(1);
   });
 });
+
+import { Vad } from '../src/avatar/vad';
+
+describe('Vad (hands-free turn taking)', () => {
+  const run = (vad: Vad, levels: number[], step = 80) => {
+    const events: string[] = [];
+    levels.forEach((l, i) => { const e = vad.push(l, i * step); if (e) events.push(`${e}@${i * step}`); });
+    return events;
+  };
+  const quiet = Array(8).fill(-58);
+  const talk = (n: number) => Array(n).fill(-25);
+  const hush = (n: number) => Array(n).fill(-58);
+
+  it('starts when you speak and ends after a pause', () => {
+    const e = run(new Vad(), [...quiet, ...talk(15), ...hush(20)]);
+    expect(e[0].startsWith('speech_start')).toBe(true);
+    expect(e[1].startsWith('speech_end')).toBe(true);
+  });
+  it('ignores a cough or a bump', () => {
+    const e = run(new Vad(), [...quiet, ...talk(3), ...hush(20)]);
+    expect(e.map((x) => x.split('@')[0])).toEqual(['speech_start', 'discard']);
+  });
+  it('does not end the turn on a short pause between words', () => {
+    const e = run(new Vad(), [...quiet, ...talk(10), ...hush(7), ...talk(10), ...hush(20)]);
+    expect(e.filter((x) => x.startsWith('speech_end'))).toHaveLength(1);
+  });
+  it('adapts to a noisy room instead of hearing speech all the time', () => {
+    const e = run(new Vad(), Array(60).fill(-38)); // steady fan noise
+    expect(e).toEqual([]);
+    expect(run(new Vad(), [...Array(8).fill(-38), ...Array(15).fill(-18), ...Array(20).fill(-38)])[0].startsWith('speech_start')).toBe(true);
+  });
+});

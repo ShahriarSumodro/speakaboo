@@ -80,7 +80,7 @@ export async function playWav(bytes: Uint8Array): Promise<void> {
 
 /** Microphone recording that works in the browser and on phones. */
 export function useRecorder() {
-  const recorder = useAudioRecorder(RecordingPresets.HIGH_QUALITY);
+  const recorder = useAudioRecorder({ ...RecordingPresets.HIGH_QUALITY, isMeteringEnabled: true });
   const [recording, setRecording] = useState(false);
   const [seconds, setSeconds] = useState(0);
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -112,5 +112,28 @@ export function useRecorder() {
     return { uri, seconds };
   }, [recorder, seconds]);
 
-  return { recording, seconds, start, stop };
+  /** Live microphone level in dB (about -60 quiet room, -20 normal speech); null until recording. */
+  const level = useCallback((): number | null => {
+    if (!recording) return null;
+    try {
+      const m = recorder.getStatus().metering;
+      return typeof m === 'number' ? m : null;
+    } catch (e) {
+      console.warn('metering unavailable', e);
+      return null;
+    }
+  }, [recorder, recording]);
+
+  /** Stop and throw the recording away (leaving the screen, ending the conversation). */
+  const abort = useCallback(async () => {
+    if (timer.current) clearInterval(timer.current);
+    setRecording(false);
+    try {
+      await recorder.stop();
+    } catch (e) {
+      console.warn('recorder stop', e);
+    }
+  }, [recorder]);
+
+  return { recording, seconds, start, stop, level, abort };
 }
