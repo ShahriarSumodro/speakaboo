@@ -71,12 +71,20 @@ export async function prepareWav(bytes: Uint8Array): Promise<PreparedClip> {
   await file.write(bytes);
   const player = createAudioPlayer({ uri: file.uri });
   let resolveEnd: (() => void) | null = null;
-  const cleanup = () => { try { player.release(); file.delete(); } catch (e) { console.warn('audio cleanup', e); } };
+  let released = false;
+  const handle = { stop: () => { if (!released) { try { player.pause(); } catch (e) { console.warn('audio stop', e); } } resolveEnd?.(); } };
+  const cleanup = () => {
+    if (released) return; // cancel() and the end of playback both call this: release and delete only once
+    released = true;
+    if (current === handle) current = null; // stopAudio must never touch a player that has been released
+    try { player.release(); } catch (e) { console.warn('audio release', e); }
+    try { if (file.exists) file.delete(); } catch (e) { console.warn('audio cleanup', e); }
+  };
   return {
     start: () =>
       new Promise<void>((resolve) => {
         resolveEnd = resolve;
-        current = { stop: () => { player.pause(); resolve(); } };
+        current = handle;
         const sub = player.addListener('playbackStatusUpdate', (st: any) => {
           if (st.didJustFinish) { sub.remove(); resolve(); }
         });
