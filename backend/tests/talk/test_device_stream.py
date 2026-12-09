@@ -16,7 +16,7 @@ def _login(client):
     return r.json()["user_id"], r.json()["token"]
 
 
-def _conversation(client, uid, token, character="rafi_roommate"):
+def _conversation(client, uid, token, character="zappo"):
     r = client.post(
         "/api/conversation/start",
         headers={"Authorization": f"Bearer {token}"},

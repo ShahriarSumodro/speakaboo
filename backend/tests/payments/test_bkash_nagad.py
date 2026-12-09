@@ -65,7 +65,7 @@ def test_payment_idempotent_verification(repo, client):
             "user_id": "u-idem-1",
             "gateway": "nagad",
             "purpose": "pass_30d",
-            "target_id": "professor_anika",
+            "target_id": "zappo",
         },
     )
     pid = c_res.json()["payment_id"]

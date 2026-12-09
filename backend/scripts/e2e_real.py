@@ -6,7 +6,7 @@ Uses Windows SAPI5 speech synthesis (test harness only) to produce real spoken E
 for Whisper STT + Qwen LLM + Orpheus TTS checks:
   1. Health check (/api/health)
   2. Device auth (/api/auth/device) + Profile (/api/auth/profile)
-  3. Characters list (/api/characters) + preview audio (/api/characters/examiner_tariq/preview-audio)
+  3. Characters list (/api/characters) + preview audio (/api/characters/dr_theo/preview-audio)
   4. 8 consecutive conversation turns (/api/conversation/stream-turn) with memory & reply checks
   5. Vocabulary add & list (/api/learning/vocabulary/{user_id})
   6. Real Shadowing (/api/learning/shadowing/evaluate-audio): target passage, wrong speech, silence
@@ -165,7 +165,7 @@ def main() -> int:
         chars = rc.json() if rc.status_code == 200 else []
         record("Characters list", rc.status_code == 200 and len(chars) > 0, f"count={len(chars)}")
 
-        rprev = client.get("/api/characters/examiner_tariq/preview-audio")
+        rprev = client.get("/api/characters/dr_theo/preview-audio")
         if rprev.status_code == 200 and len(rprev.content) > 1000:
             dur = _wav_duration_seconds(rprev.content)
             record("Character preview audio", True, f"WAV {len(rprev.content)} bytes ({dur}s)")
@@ -199,7 +199,7 @@ def main() -> int:
             rstart = client.post(
                 "/api/conversation/start",
                 headers=headers,
-                json={"user_id": user_id, "character_id": "examiner_tariq"},
+                json={"user_id": user_id, "character_id": "dr_theo"},
             )
             if rstart.status_code != 200:
                 record("Conversation start", False, f"HTTP {rstart.status_code} {rstart.text}")

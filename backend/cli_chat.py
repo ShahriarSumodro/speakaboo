@@ -149,7 +149,7 @@ async def audio_chat(engine: ConversationEngine, character_id: str, audio_path: 
 
 def main():
     parser = argparse.ArgumentParser(description="Speakaboo CLI Chat")
-    parser.add_argument("--character", "-c", default="examiner_tariq", help="Character ID")
+    parser.add_argument("--character", "-c", default="dr_theo", help="Character ID")
     parser.add_argument("--provider", "-p", default="mock", choices=["mock", "settings", "test_echo"], help="Provider mode")
     parser.add_argument("--audio", "-a", help="Path to audio file for single-turn mode")
     parser.add_argument("--list-characters", action="store_true", help="List available characters")

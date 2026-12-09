@@ -93,13 +93,13 @@ async def test_character_memory_and_personalized_greeting(repo, auth_headers):
     # Save character memory
     await repo.save_character_memory(
         user_id=user_id,
-        character_id="examiner_tariq",
+        character_id="dr_theo",
         learner_name="Tanvir",
         last_topic="urban transport in Dhaka",
         goal="ielts_prep",
     )
 
-    mem = await repo.get_character_memory(user_id, "examiner_tariq")
+    mem = await repo.get_character_memory(user_id, "dr_theo")
     assert mem is not None
     assert mem["learner_name"] == "Tanvir"
     assert "urban transport" in mem["last_topic"]
@@ -109,7 +109,7 @@ async def test_character_memory_and_personalized_greeting(repo, auth_headers):
         res = await client.post(
             "/api/conversation/start",
             headers=headers,
-            json={"character_id": "examiner_tariq", "user_id": user_id},
+            json={"character_id": "dr_theo", "user_id": user_id},
         )
         assert res.status_code == 200
         data = res.json()

@@ -158,7 +158,7 @@ def main() -> int:
         # 3. LLM: test configured model + available account models + fallback models in plain, json, and full Speakaboo prompt
         extra_models = [m for m in ("openai/gpt-oss-20b", "qwen/qwen3.8-27b") if not available_models or m in available_models or True]
         llm_candidates = list(dict.fromkeys([settings.llm.model, *extra_models, *settings.llm.fallback_models]))
-        real_char = load_character("examiner_tariq")
+        real_char = load_character("dr_theo")
         real_sys_prompt = build_system_prompt(real_char, level="beginner", practice_mode="accuracy", coach_mode="balanced", age_band="teen")
 
         for model in llm_candidates:

@@ -2,22 +2,36 @@
 Tests for Phase 4: Character Experience, Preview-Before-Buy, and 2-Minute Free Trial.
 """
 
+import json
 import uuid
 import pytest
 from fastapi.testclient import TestClient
 
+from backend.engine.talk.characters import CHARACTERS_DIR
 from backend.main import app
 from backend.repositories import get_repository
 from backend.models.user import Entitlement
 
 client = TestClient(app)
 
+_LOCKED = CHARACTERS_DIR / "locked_pal.json"
+
+
+@pytest.fixture(autouse=True)
+def locked_character():
+    """The product ships two free characters, so the paid-character rules are tested with a temporary locked one."""
+    data = json.loads((CHARACTERS_DIR / "zappo.json").read_text(encoding="utf-8"))
+    data.update({"id": "locked_pal", "name": "Locked Pal", "locked": True, "price_bdt": 350, "personality_traits": ["Observant", "Calm"]})
+    _LOCKED.write_text(json.dumps(data), encoding="utf-8")
+    yield
+    _LOCKED.unlink(missing_ok=True)
+
 
 @pytest.mark.asyncio
 async def test_locked_character_allows_2_minute_trial_and_caps():
     repo = await get_repository()
     user_id = f"trial-user-{uuid.uuid4()}"
-    character_id = "dhaka_detective"  # Locked character (350 BDT)
+    character_id = "locked_pal"  # Locked character (350 BDT)
 
     # 1. Before trial, user should be able to start conversation
     res = client.post("/api/conversation/start", json={"user_id": user_id, "character_id": character_id})
@@ -57,17 +71,17 @@ async def test_locked_character_allows_2_minute_trial_and_caps():
 
 @pytest.mark.asyncio
 async def test_character_voice_preview_endpoint():
-    res = client.get("/api/characters/examiner_tariq/preview-audio")
+    res = client.get("/api/characters/dr_theo/preview-audio")
     assert res.status_code == 200
     assert len(res.content) > 0
 
 
 @pytest.mark.asyncio
 async def test_character_detail_metadata():
-    res = client.get("/api/characters/dhaka_detective")
+    res = client.get("/api/characters/locked_pal")
     assert res.status_code == 200
     data = res.json()
-    assert data["name"] == "Detective Kabir"
+    assert data["name"] == "Locked Pal"
     assert data["locked"] is True
     assert data["price_bdt"] == 350
     assert "Observant" in data["personality_traits"]

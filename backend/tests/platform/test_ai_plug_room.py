@@ -155,7 +155,7 @@ async def test_cost_logging_and_daily_limit_enforcement(client, monkeypatch):
         assert len(summary["by_feature"]) == 2
 
         # Daily limit default is 0.25 -> starting conversation works, turn raises 429
-        s_res = client.post("/api/conversation/start", json={"user_id": user_id, "character_id": "examiner_tariq"})
+        s_res = client.post("/api/conversation/start", json={"user_id": user_id, "character_id": "dr_theo"})
         assert s_res.status_code == 200
         cid = s_res.json()["conversation_id"]
 

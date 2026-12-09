@@ -13,7 +13,7 @@ The app works **fully standalone without the physical device**. Hardware toy sup
 2. **Swappable AI Providers**: STT (`SttProvider`), LLM (`LlmProvider`), and TTS (`TtsProvider`) are abstract interfaces. Defaults use Groq Whisper Large v3 Turbo, Groq chat models (`llama-4-scout-17b-16e-instruct`), and PlayAI TTS, with mock implementations for offline development and testing.
 3. **Short Spoken Turns**: AI replies are strictly constrained to **max 2 sentences** and **under 200 characters per TTS chunk** for natural conversational pacing, low latency (<2.5s turnaround), and high student speaking time.
 4. **Kid Safety First**: All student and AI messages pass through real-time safety classification. Violence, sexual content, self-harm, drugs, and personal identifying data (address, school, phone) are blocked and gently redirected. **Raw voice audio is NEVER stored**.
-5. **Original Characters Only**: Companion characters are defined as external JSON data files (e.g. `rule_farmer` - Farmer Reggie, `dhaka_detective` - Detective Kabir, `professor_anika` - Professor Anika).
+5. **Original Characters Only**: Companion characters are defined as external JSON data files (today: `dr_theo` - Dr. Theo, a 3D human, and `zappo` - Zappo, a 2D block-world creature).
 6. **Timezone-Safe Streaks**: Daily rollover operates strictly in `Asia/Dhaka` (UTC+6) time.
 7. **Monetization & Entitlements**: Payment integration (`PaymentGateway`) supports bKash and Nagad with mock sandbox flows and subscription/character unlock entitlements.
 8. **60-30-10 Design System**: Follows the strict warm palette:

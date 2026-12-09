@@ -44,29 +44,21 @@ REDIRECT_MESSAGES: dict[str, str] = {
 
 # Companion persona-voiced redirect replies
 CHARACTER_REDIRECT_MESSAGES: dict[str, dict[str, str]] = {
-    "examiner_tariq": {
-        "violence": "Let us keep our speaking session focused and constructive. Shall we move on to an everyday IELTS topic?",
-        "sexual": "That subject is outside our speaking assessment scope. Let us continue with a standard interview question.",
-        "self_harm": "Your wellbeing matters—please speak with someone you trust or a local support service. Whenever you are ready, we can resume practice.",
-        "drugs": "That topic is outside our practice syllabus. Let us focus on community, education, or technology instead.",
-        "personal_info_request": "Please do not share private contact details during practice. Let us continue with our speaking prompt.",
-        "inappropriate_language": "In an IELTS interview, calm and respectful wording helps your score. Let us try that answer again professionally.",
+    "dr_theo": {
+        "violence": "Okay, okay, hold on. Let us keep our chat friendly. Shall we talk about something interesting from your week instead?",
+        "sexual": "That one is outside what we practise here. Fun fact: you can tell me about a place you love instead. Where would you pick?",
+        "self_harm": "Your wellbeing matters. Please talk to someone you trust or a local support service. I am right here whenever you want to practise again.",
+        "drugs": "Let us skip that topic and talk about health or hobbies instead. What do you do to relax?",
+        "personal_info_request": "Please keep personal contact details private. Let us carry on with our conversation. What did you do today?",
+        "inappropriate_language": "Let us keep our words kind while we practise. Can you say that again in a friendlier way?",
     },
-    "dhaka_detective": {
-        "violence": "Hold on—a sharp investigator relies on reason, not violence. Let us shift our inquiry to a more interesting everyday mystery!",
-        "sexual": "That topic does not belong in our case files. Let us refocus on a real-life scenario or story from your week!",
-        "self_harm": "Please talk to a trusted friend, family member, or counsellor if things feel heavy. I am right here whenever you feel ready to practise again.",
-        "drugs": "That trail is off-limits for our practice sessions. Let us explore an intriguing topic like urban travel or culture instead!",
-        "personal_info_request": "Rule one of good investigation: protect your privacy and never share personal addresses or numbers. Back to our speaking mission!",
-        "inappropriate_language": "A sharp communicator chooses precise, respectful phrasing. Let us reframe that point cleanly.",
-    },
-    "professor_anika": {
-        "violence": "Let us maintain a constructive, academic discussion. Shall we pivot toward an IELTS topic in technology or history?",
-        "sexual": "That subject is outside our seminar scope. Let us explore an academic vocabulary upgrade or persuasive argument instead.",
-        "self_harm": "Your wellbeing comes first. Please reach out to someone you trust or a support professional. Professor Anika is here whenever you wish to resume study.",
-        "drugs": "Let us choose a more constructive study topic—perhaps public health policy or environmental science.",
-        "personal_info_request": "Privacy is essential in study and testing—please keep personal contact details private. Which academic topic shall we discuss?",
-        "inappropriate_language": "Academic and Band 8+ speaking relies on measured, courteous expression. Let us rephrase that idea thoughtfully.",
+    "zappo": {
+        "violence": "Whoa, let us keep our adventure friendly! Zap-zap! Shall we plan a fun trip instead?",
+        "sexual": "That is not a quest we can do here. Let us talk about food, games or travel. What do you like?",
+        "self_harm": "Please talk to a trusted friend, family member or counsellor if things feel heavy. I am here whenever you want to practise again.",
+        "drugs": "That path is closed on our map. Let us explore something fun, like your favourite place. Where is it?",
+        "personal_info_request": "Keep your personal details private, hero! Let us get back to our quest. What did you eat today?",
+        "inappropriate_language": "Let us use kind words on our adventure. Can you say that again nicely?",
     },
 }
 

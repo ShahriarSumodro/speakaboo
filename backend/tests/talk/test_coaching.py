@@ -27,7 +27,7 @@ def client():
 
 def test_build_system_prompt_fluency_vs_accuracy():
     """Test pedagogy prompt customization for fluency vs accuracy mode and 16+ learner profiles."""
-    char = load_character("professor_anika")
+    char = load_character("zappo")
 
     # Fluency mode prompt
     prompt_fluency = build_system_prompt(char, level="beginner", practice_mode="fluency")
@@ -62,7 +62,7 @@ async def test_conversation_hint_and_summary_flow(client):
         "/api/conversation/start",
         json={
             "user_id": user_id,
-            "character_id": "professor_anika",
+            "character_id": "zappo",
             "practice_mode": "fluency",
             "coach_mode": "gentle",
         },

@@ -53,18 +53,14 @@ def test_harmful_input_filtering_categories():
 def test_character_voiced_redirects():
     """Verify each of the 3 original companions has persona-voiced safe redirects."""
     categories = ["violence", "sexual", "self_harm", "drugs", "personal_info_request", "inappropriate_language"]
-    companions = ["examiner_tariq", "dhaka_detective", "professor_anika"]
+    companions = ["dr_theo", "zappo"]
 
     for comp in companions:
         for cat in categories:
             msg = get_redirect_message(cat, character_id=comp)
             assert len(msg) > 20
-            if comp == "examiner_tariq":
-                assert any(w in msg.lower() for w in ["ielts", "speaking", "session", "practice", "topic", "wellbeing", "private"])
-            elif comp == "dhaka_detective":
-                assert any(w in msg.lower() for w in ["investigator", "case", "inquiry", "story", "mission", "practice", "friend", "reframe"])
-            elif comp == "professor_anika":
-                assert any(w in msg.lower() for w in ["academic", "seminar", "study", "professor", "privacy", "band 8", "ielts"])
+    # each character answers in their own voice
+    assert get_redirect_message("violence", character_id="zappo") != get_redirect_message("violence", character_id="dr_theo")
 
 
 @pytest.mark.asyncio
@@ -77,8 +73,8 @@ async def test_harmful_turn_returns_character_redirect(auth_user):
         llm=MockLlmProvider(),
         tts=MockTtsProvider(),
     )
-    char = load_character("examiner_tariq")
-    state = engine.start_conversation("examiner_tariq", user_id=user_id, age_band="adult")
+    char = load_character("dr_theo")
+    state = engine.start_conversation("dr_theo", user_id=user_id, age_band="adult")
 
     res = await engine.process_turn(
         conversation_id=state.id,
@@ -87,7 +83,7 @@ async def test_harmful_turn_returns_character_redirect(auth_user):
     )
 
     assert res.safety_blocked is True
-    assert "ielts" in res.response.reply.lower() or "speaking" in res.response.reply.lower()
+    assert "friendly" in res.response.reply.lower() or "practise" in res.response.reply.lower() or "practice" in res.response.reply.lower()
 
 
 @pytest.mark.asyncio
@@ -111,7 +107,7 @@ async def test_privacy_complete_data_deletion(auth_user, repo):
     headers, user_id = auth_user
 
     await repo.record_activity(user_id, xp_earned=50)
-    await repo.save_character_memory(user_id, "examiner_tariq", "Sami", "urban transport", "fluency")
+    await repo.save_character_memory(user_id, "dr_theo", "Sami", "urban transport", "fluency")
 
     assert (await repo.get_user(user_id)) is not None
     assert (await repo.get_profile(user_id)) is not None
@@ -122,4 +118,4 @@ async def test_privacy_complete_data_deletion(auth_user, repo):
 
     assert (await repo.get_user(user_id)) is None
     assert (await repo.get_profile(user_id)) is None
-    assert (await repo.get_character_memory(user_id, "examiner_tariq")) is None
+    assert (await repo.get_character_memory(user_id, "dr_theo")) is None

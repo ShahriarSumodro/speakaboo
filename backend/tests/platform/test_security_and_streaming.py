@@ -124,16 +124,16 @@ class TestPhase1SecurityAndProfiles:
         res = client.get("/api/characters/")
         assert res.status_code == 200
         chars = res.json()
-        assert len(chars) >= 3
-        examiner = next(c for c in chars if c["id"] == "examiner_tariq")
-        assert examiner["voice_id"] == "austin"
+        assert len(chars) == 2
+        examiner = next(c for c in chars if c["id"] == "dr_theo")
+        assert examiner["voice_id"] == "daniel"
         assert examiner["tagline"]
         assert len(examiner["personality_traits"]) > 0
         assert len(examiner["sample_lines"]) > 0
-        assert examiner["preview_audio_url"] == "/api/characters/examiner_tariq/preview-audio"
+        assert examiner["preview_audio_url"] == "/api/characters/dr_theo/preview-audio"
 
         # Preview audio endpoint
-        audio_res = client.get("/api/characters/examiner_tariq/preview-audio")
+        audio_res = client.get("/api/characters/dr_theo/preview-audio")
         assert audio_res.status_code == 200
         assert audio_res.headers["content-type"] == "audio/wav"
         assert len(audio_res.content) > 100
@@ -142,7 +142,7 @@ class TestPhase1SecurityAndProfiles:
         # Start conversation
         start_res = client.post(
             "/api/conversation/start",
-            json={"user_id": "stream-tester", "character_id": "examiner_tariq"},
+            json={"user_id": "stream-tester", "character_id": "dr_theo"},
         )
         assert start_res.status_code == 200
         conv_id = start_res.json()["conversation_id"]

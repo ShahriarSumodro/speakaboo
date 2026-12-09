@@ -10,26 +10,17 @@ from backend.engine.talk.characters import CHARACTERS_DIR, build_system_prompt, 
 from backend.main import app
 
 
-def test_examiner_coach_friend_mascot_memory_and_zero_code_fourth_character():
-    # 1. Core 3 characters + onboarding mascot all loaded dynamically from JSON
+def test_two_characters_ship_and_a_third_is_one_json_file_with_zero_code():
+    # 1. The product ships exactly two characters, loaded dynamically from JSON
     chars = list_characters(include_mascot=True)
     by_id = {c.id: c for c in chars}
-    assert {"examiner_tariq", "professor_anika", "dhaka_detective", "speakaboo_mascot"}.issubset(by_id.keys())
-    assert len(list_characters()) == 7
+    assert set(by_id) == {"dr_theo", "zappo"}
+    assert len(list_characters()) == 2
+    theo_prompt = build_system_prompt(by_id["dr_theo"], practice_mode="accuracy", target_words=["mitigate"])
+    assert "AI character" in theo_prompt and "Dr. Theo" in theo_prompt
+    assert by_id["zappo"].bangla_greeting
 
-    # Examiner neutrality & Coach/Practice Friend roles
-    examiner = by_id["examiner_tariq"]
-    assert examiner.role == "examiner"
-    ex_prompt = build_system_prompt(examiner, practice_mode="mock", target_words=["mitigate"])
-    assert "no jokes" in ex_prompt.lower()
-    assert "no hints" in ex_prompt.lower() or "mid-session hints" in ex_prompt.lower()
-    assert "AI character — can make mistakes" in ex_prompt
-
-    mascot = by_id["speakaboo_mascot"]
-    assert mascot.role == "mascot"
-    assert mascot.bangla_greeting
-
-    # 2. Prove adding a 4th playable character = 1 JSON file, ZERO code changes, then remove cleanly
+    # 2. Prove adding a 3rd playable character = 1 JSON file, ZERO code changes, then remove cleanly
     temp_id = f"temp_zaman_{uuid.uuid4().hex[:6]}"
     temp_path = CHARACTERS_DIR / f"{temp_id}.json"
     try:

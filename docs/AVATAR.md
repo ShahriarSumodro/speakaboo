@@ -55,3 +55,5 @@ coaches). `Zappo` (`backend/content/characters/zappo.json`) is an ORIGINAL small
 block-world scene (`app/src/avatar/Stage2D.tsx`, SVG rectangles, same server timeline: hop-in, mouth from the voice, gestures, sparks). He speaks short A2-B1 English,
 treats practice as quests and XP, and ends replies with a question. His squeaky voice is the TTS voice `hannah` pitched up 1.5x (`voice_pitch` in the JSON,
 `backend/engine/talk/voice.py`); adding a character needs only a JSON file, plus art if it should be animated.
+
+**Only two characters ship:** Dr. Theo and Zappo. The older coaches (Tariq, Anika, Kabir, Rafi, Tania, Mina) were removed on 2026-12-09; lesson stories may still use first names like Rafi and Tania as fictional people, but they are not selectable characters.

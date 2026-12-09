@@ -57,7 +57,7 @@ def test_bkash_and_nagad_checkout(repo, client):
             "user_id": "u-pay-1",
             "gateway": "nagad",
             "purpose": "pass_30d",
-            "target_id": "dhaka_detective",
+            "target_id": "zappo",
         },
     )
     assert res2.status_code == 200
@@ -131,7 +131,7 @@ async def test_daily_cap_enforcement(repo, client):
     # Start conversation
     s_res = client.post(
         "/api/conversation/start",
-        json={"user_id": "u-capped", "character_id": "examiner_tariq"},
+        json={"user_id": "u-capped", "character_id": "dr_theo"},
     )
     conv_id = s_res.json()["conversation_id"]
 

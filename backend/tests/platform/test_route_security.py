@@ -121,7 +121,7 @@ def test_ai_routes_require_login(client):
         ("/api/ielts-writing/evaluate", {"task_id": "wt1_acad_chart", "essay_text": "x " * 40}),
         ("/api/ielts-writing/evaluate-combined", {"task1_id": "a", "task1_text": "x", "task2_id": "b", "task2_text": "y"}),
         ("/api/ielts-speaking/evaluate", {"set_id": "s", "part": "part1", "mode": "learn", "prompt": "p", "transcript": "t", "duration_seconds": 5}),
-        ("/api/conversation/start", {"user_id": "u", "character_id": "examiner_tariq"}),
+        ("/api/conversation/start", {"user_id": "u", "character_id": "dr_theo"}),
     ):
         assert client.post(path, headers=bad, json=body).status_code == 401, path
 
@@ -166,7 +166,7 @@ def test_active_pass_unlocks_locked_characters_past_the_trial(client):
     uid, headers = _login(client)
     grant_test_pass(client, uid, headers)
     started = client.post(
-        "/api/conversation/start", headers=headers, json={"user_id": uid, "character_id": "dhaka_detective"}
+        "/api/conversation/start", headers=headers, json={"user_id": uid, "character_id": "zappo"}
     )
     assert started.status_code == 200, started.text
     assert started.json().get("is_trial") in (False, None)
