@@ -104,3 +104,50 @@ export function SpeakAnswer({
     </Stack>
   );
 }
+
+/**
+ * A small "type or speak" answer box for short tasks (guided practice). Tap the mic, talk, and the words
+ * appear in the box so they can be fixed; nothing is marked here, the learner compares with the answer.
+ */
+export function ResponseBox({ value, onChange, placeholder = 'Type your answer, or tap the mic and say it…' }: { value: string; onChange: (v: string) => void; placeholder?: string }) {
+  const { c } = useTheme();
+  const rec = useRecorder();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<unknown>(null);
+
+  const toggle = async () => {
+    setError(null);
+    try {
+      if (!rec.recording) {
+        await rec.start();
+        return;
+      }
+      const { uri } = await rec.stop();
+      setBusy(true);
+      const res = await api.transcribe(uri);
+      onChange(value.trim() ? `${value.trim()} ${res.transcript}` : res.transcript);
+    } catch (e) {
+      setError(e);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <Stack gap={8}>
+      <Input value={value} onChangeText={onChange} multiline placeholder={placeholder} style={{ minHeight: 64 }} />
+      <Row gap={10}>
+        <Button
+          label={rec.recording ? `Stop (${fmt(rec.seconds)})` : busy ? 'Listening…' : 'Speak your answer'}
+          icon={rec.recording ? 'square' : 'mic'}
+          variant={rec.recording ? 'danger' : 'secondary'}
+          size="sm"
+          loading={busy}
+          onPress={toggle}
+        />
+        {value ? <Button label="Clear" variant="ghost" size="sm" onPress={() => onChange('')} /> : null}
+      </Row>
+      {error ? <ErrorView error={error} /> : null}
+    </Stack>
+  );
+}

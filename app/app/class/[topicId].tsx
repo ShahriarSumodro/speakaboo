@@ -10,7 +10,7 @@ import { useAsync } from '../../src/lib/useAsync';
 import { speak, stopSpeaking } from '../../src/lib/audio';
 import { Markdown, speakable } from '../../src/ui/Markdown';
 import { QuestionCard } from '../../src/features/QuestionCard';
-import { SpeakAnswer } from '../../src/features/Speak';
+import { ResponseBox, SpeakAnswer } from '../../src/features/Speak';
 import { Badge, Button, Card, Chip, Empty, ErrorView, Input, Loading, ProgressBar, Row, Stack, Txt } from '../../src/ui';
 import { fonts, radius, space, useLayout, useTheme } from '../../src/theme';
 
@@ -292,16 +292,18 @@ function Example({ data }: { data: TopicContent }) {
 function Guided({ data }: { data: TopicContent }) {
   const steps = data.class_plan!.guided;
   const [hints, setHints] = useState<Record<number, number>>({});
+  const [mine, setMine] = useState<Record<number, string>>({});
   return (
     <Stack gap={14}>
-      <Txt soft>Three short tasks. Try each one in your head first, then open the hint, then the answer.</Txt>
+      <Txt soft>Short tasks. Type or say your own answer first, then open the hint, then compare with the answer.</Txt>
       {steps.map((g, i) => {
         const lvl = hints[i] ?? 0;
         return (
           <Card key={i} style={{ gap: 10 }}>
             <Txt v="title" style={{ lineHeight: 24 }}>{i + 1}. {g.prompt}</Txt>
+            <ResponseBox value={mine[i] ?? ''} onChange={(v) => setMine((m) => ({ ...m, [i]: v }))} />
             {lvl >= 1 ? <Card tone="accent" padding={12}><Txt>Hint: {g.hint}</Txt></Card> : null}
-            {lvl >= 2 ? <Card tone="success" padding={12}><Txt style={{ fontFamily: fonts.semibold }}>{g.answer}</Txt></Card> : null}
+            {lvl >= 2 ? <Card tone="success" padding={12}><Txt v="label">A good answer</Txt><Txt style={{ fontFamily: fonts.semibold }}>{g.answer}</Txt></Card> : null}
             {lvl < 2 ? <Button label={lvl === 0 ? 'Show a hint' : 'Show the answer'} variant="secondary" size="sm" onPress={() => setHints((h) => ({ ...h, [i]: lvl + 1 }))} /> : null}
           </Card>
         );
