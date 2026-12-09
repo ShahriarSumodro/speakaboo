@@ -70,7 +70,7 @@ export default function Talk() {
         </View>
         <Txt v="small" color="rgba(255,255,255,0.85)" style={{ textAlign: 'center' }}>{status}</Txt>
         {!a.active ? (
-          <Pressable onPress={() => router.push('/ielts')} accessibilityRole="button" style={{ flexDirection: 'row', gap: 6, alignItems: 'center', paddingVertical: 6 }}>
+          <Pressable onPress={() => router.push('/journey')} accessibilityRole="button" style={{ flexDirection: 'row', gap: 6, alignItems: 'center', paddingVertical: 6 }}>
             <Feather name="book-open" size={14} color="rgba(255,255,255,0.7)" />
             <Txt v="small" color="rgba(255,255,255,0.7)">Open my IELTS journey</Txt>
           </Pressable>

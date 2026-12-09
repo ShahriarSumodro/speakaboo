@@ -5,10 +5,10 @@ import { useRouter } from 'expo-router';
 import { Feather } from '@expo/vector-icons';
 import { api, JOURNEY_COURSE_ID } from '../../src/api';
 import { useAsync, useRefreshOnFocus } from '../../src/lib/useAsync';
-import { PathDay, tapMessage } from '../../src/lib/journey';
+import { nextClass, PathDay, tapMessage } from '../../src/lib/journey';
 import { JourneyPath } from '../../src/features/JourneyPath';
 import { Button, ErrorView, Loading, ProgressBar, Row, Screen, Txt } from '../../src/ui';
-import { radius, space, useTheme } from '../../src/theme';
+import { fonts, radius, space, useTheme } from '../../src/theme';
 
 export default function JourneyTab() {
   const { c, dark } = useTheme();
@@ -63,6 +63,19 @@ export default function JourneyTab() {
               </Row>
               <ProgressBar value={j.done_count / j.total_days} />
             </View>
+            {(() => {
+              const next = nextClass(j);
+              if (!next || next.locked) return null;
+              return (
+                <Row style={{ justifyContent: 'space-between', backgroundColor: c.primarySoft, borderRadius: radius.lg, padding: 14, gap: 12 }}>
+                  <View style={{ flex: 1, gap: 2 }}>
+                    <Txt v="label" color={c.primaryText}>{j.done_count === 0 ? 'Start here' : `Next: Day ${next.day}`}</Txt>
+                    <Txt style={{ fontFamily: fonts.semibold }} numberOfLines={2}>{next.title}</Txt>
+                  </View>
+                  <Button label={j.done_count === 0 ? 'Start' : 'Continue'} icon="arrow-right" onPress={() => router.push(`/class/${next.topic_id}`)} />
+                </Row>
+              );
+            })()}
             <JourneyPath j={j} onOpen={open} onMeasured={onMeasured} />
           </>
         ) : null}

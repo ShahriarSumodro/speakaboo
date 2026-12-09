@@ -13,7 +13,7 @@ import { fonts, radius, space, useLayout, useTheme } from '../../src/theme';
 
 const tabs = [
   { href: '/', match: (p: string) => p === '/' || p === '/index', label: 'Talk', icon: 'message-circle' },
-  { href: '/ielts', match: (p: string) => p.startsWith('/ielts') || p.startsWith('/journey'), label: 'IELTS', icon: 'book-open' },
+  { href: '/journey', match: (p: string) => p.startsWith('/journey'), label: 'IELTS', icon: 'book-open' },
   { href: '/practice', match: (p: string) => p.startsWith('/practice'), label: 'Practice', icon: 'mic' },
   { href: '/me', match: (p: string) => p.startsWith('/me'), label: 'Me', icon: 'user' },
 ] as const;
