@@ -148,6 +148,7 @@ def build_performance(
     audio_chunks: list[bytes],
     kind: str = "reply",
     start_at_ms: Optional[int] = None,
+    device_voice: Optional[dict[str, float]] = None,
 ) -> dict[str, Any]:
     """One timeline for everything the character does for one line of speech (audio chunks play back to back)."""
     mouth: list[int] = []
@@ -166,7 +167,7 @@ def build_performance(
     gestures = pick_gestures(text, duration, kind)
     if lead_in:
         gestures = [{"t": 0, "gesture": "walk_in"}] + [{"t": g["t"] + lead_in, "gesture": g["gesture"]} for g in gestures]
-    return {
+    perf: dict[str, Any] = {
         "id": uuid.uuid4().hex[:12],
         "conversation_id": conversation_id,
         "character_id": character_id,
@@ -180,6 +181,10 @@ def build_performance(
         "gestures": gestures,
         "mouth": {"fps": MOUTH_FPS, "offset_ms": lead_in, "values": mouth},
     }
+    if not audio_chunks:  # no server voice: the screen that speaks reads the words with the device's own voice
+        perf["voice_fallback"] = True
+        perf["device_voice"] = device_voice or {"pitch": 1.0, "rate": 1.0}
+    return perf
 
 
 def state_message(conversation_id: str, state: str) -> dict[str, Any]:
@@ -230,8 +235,8 @@ async def publish_state(conversation_id: str, state: str) -> None:
     await publish(conversation_id, state_message(conversation_id, state))
 
 
-async def publish_performance(conversation_id: str, character_id: str, text: str, audio_chunks: list[bytes], kind: str = "reply", with_audio: bool = True) -> dict[str, Any]:
+async def publish_performance(conversation_id: str, character_id: str, text: str, audio_chunks: list[bytes], kind: str = "reply", with_audio: bool = True, device_voice: Optional[dict[str, float]] = None) -> dict[str, Any]:
     """Build the shared timeline for one spoken line and send it to every screen watching the conversation."""
-    perf = build_performance(conversation_id=conversation_id, character_id=character_id, text=text, audio_chunks=audio_chunks, kind=kind)
+    perf = build_performance(conversation_id=conversation_id, character_id=character_id, text=text, audio_chunks=audio_chunks, kind=kind, device_voice=device_voice)
     await publish(conversation_id, {"type": "performance", **perf}, audio_chunks, with_audio)
     return perf

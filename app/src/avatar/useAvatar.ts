@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { api, client } from '../api';
 import { useAuth } from '../auth';
-import { PreparedClip, prepareWav, stopAudio, useRecorder } from '../lib/audio';
+import { PreparedClip, prepareWav, speakQueued, stopAudio, stopSpeaking, useRecorder } from '../lib/audio';
 import { consumePendingWake, selectCharacter } from '../lib/character';
 import { storage } from '../lib/storage';
 import { sfx } from '../lib/sound';
@@ -45,6 +45,14 @@ export function useAvatar(characterId = 'dr_theo') {
       if (timer.current) clearTimeout(timer.current);
       clip.current?.cancel();
       clip.current = null;
+      if (!audio?.length && (perf as any).voice_fallback) {
+        // The server voice is out of quota: this screen speaks the line with the device's own voice.
+        director.play(perf, Date.now());
+        busy.current = true;
+        setSpeaking(true);
+        speakQueued(perf.text, (perf as any).device_voice).then(() => afterSpeakRef.current?.());
+        return;
+      }
       if (!audio?.length) {
         director.play(perf); // another screen speaks (a device): animate silently on the shared clock
         busy.current = true;
@@ -84,12 +92,14 @@ export function useAvatar(characterId = 'dr_theo') {
   const segTimers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const segClips = useRef<PreparedClip[]>([]);
   const pendingTurn = useRef<{ id: string; timeout: ReturnType<typeof setTimeout> } | null>(null);
+  const deviceChain = useRef<Promise<void> | null>(null); // device-voice lines of the current reply, spoken in order
 
   const cancelSegments = () => {
     segTimers.current.forEach(clearTimeout);
     segTimers.current = [];
     segClips.current.forEach((c) => c.cancel());
     segClips.current = [];
+    if (deviceChain.current) { stopSpeaking(); deviceChain.current = null; }
   };
 
   const performSegment = useCallback(async (perf: Performance & { segment?: number }, audio?: string[]) => {
@@ -100,6 +110,16 @@ export function useAvatar(characterId = 'dr_theo') {
     setCaption((c) => (perf.segment ? `${c} ${perf.text}` : perf.text));
     last.current = { perf, audio: audio ?? [] };
     const voiceAt = director.clock.toLocal(perf.start_at_ms + perf.audio_offset_ms);
+    if (!audio?.length && (perf as any).voice_fallback) {
+      const opts = (perf as any).device_voice;
+      const prev = deviceChain.current ?? Promise.resolve();
+      deviceChain.current = prev.then(() => {
+        if (!alive.current) return;
+        director.play(perf, Date.now()); // lips follow the device voice as it reaches this line
+        return speakQueued(perf.text, opts);
+      });
+      return;
+    }
     if (!audio?.length) { director.queueSegment(perf); return; }
     try {
       const prepared = await prepareWav(b64ToBytes(audio[0]));
@@ -119,6 +139,11 @@ export function useAvatar(characterId = 'dr_theo') {
   /** The whole reply has been sent: listen again once its last piece has finished playing. */
   const finishTurn = useCallback((endsAtServerMs: number) => {
     if (pendingTurn.current) { clearTimeout(pendingTurn.current.timeout); pendingTurn.current = null; }
+    if (deviceChain.current) { // spoken by the device voice: listen again when it has actually finished
+      const chain = deviceChain.current;
+      chain.then(() => { if (deviceChain.current === chain) { deviceChain.current = null; director.setLive('idle'); afterSpeakRef.current?.(); } });
+      return;
+    }
     const wait = Math.max(0, director.clock.toLocal(endsAtServerMs) - Date.now());
     segTimers.current.push(setTimeout(() => { segClips.current = []; afterSpeakRef.current?.(); }, wait + 250));
   }, [director]);

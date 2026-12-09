@@ -85,12 +85,13 @@ class GroqTtsProvider(TtsProvider):
                         f"Groq TTS rate limited (attempt {attempt + 1}/{MAX_RETRIES}), "
                         f"retrying in {retry_after:.1f}s"
                     )
-                    if attempt < MAX_RETRIES - 1:
+                    if attempt < MAX_RETRIES - 1 and retry_after <= 5:
                         await asyncio.sleep(retry_after)
                         backoff *= 2
                         continue
+                    # A long wait means the quota is used up: fail now, the app falls back to the phone's own voice.
                     raise RateLimitError(
-                        "Groq TTS rate limit exceeded after retries",
+                        "Groq TTS rate limit exceeded",
                         provider=self.name,
                         retry_after=retry_after,
                     )

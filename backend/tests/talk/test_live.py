@@ -97,3 +97,28 @@ def test_live_turn_rejects_an_unknown_conversation(client):
     token = _login(client)
     res = client.post("/api/avatar/turn", headers={"Authorization": f"Bearer {token}"}, data={"conversation_id": "nope"}, files={"audio": ("a.wav", _wav(), "audio/wav")})
     assert res.status_code == 404
+
+
+def test_voice_out_of_quota_fails_fast_and_lines_fall_back_to_the_device_voice(monkeypatch):
+    from backend.engine.talk import voice
+    from backend.engine.talk.avatar import build_performance
+    from backend.providers.base import RateLimitError
+
+    class Quota:
+        calls = 0
+
+        async def synthesize(self, text, voice_id):
+            Quota.calls += 1
+            raise RateLimitError("out of quota", provider="groq", retry_after=1560)
+
+    monkeypatch.setattr(voice, "_voice_down_until", 0.0)
+    import pytest
+    with pytest.raises(voice.VoiceUnavailable):
+        asyncio.run(voice.say(Quota(), "Hello there.", "daniel"))
+    assert not voice.voice_available()
+    with pytest.raises(voice.VoiceUnavailable):  # paused: does not even ask again
+        asyncio.run(voice.say(Quota(), "Hello again.", "daniel"))
+    assert Quota.calls == 1
+    perf = build_performance(conversation_id="c", character_id="zappo", text="Zap!", audio_chunks=[], device_voice={"pitch": 1.8, "rate": 1.08})
+    assert perf["voice_fallback"] is True and perf["device_voice"]["pitch"] == 1.8
+    monkeypatch.setattr(voice, "_voice_down_until", 0.0)

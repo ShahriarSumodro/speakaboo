@@ -378,7 +378,7 @@ async def process_turn(
         raise HTTPException(status_code=503, detail="Service temporarily unavailable. Please try again.")
 
     audio_b64 = [base64.b64encode(chunk).decode() for chunk in result.audio_chunks]
-    performance = await publish_performance(conversation_id, character.id, result.response.reply, result.audio_chunks)
+    performance = await publish_performance(conversation_id, character.id, result.response.reply, result.audio_chunks, device_voice=character.device_voice)
 
     await _record_turn_metrics(state, result)
 

@@ -76,3 +76,9 @@ Adding a character: add `wake_words` and `wake_replies` to its JSON; no code. Pr
 - **Care** (`backend/engine/talk/care.py`): sad or stressed learners get listening, not teaching (no corrections that turn). Possible crisis (self-harm words or the AI's mood
   tag): the character answers warmly and the app always adds the Kaan Pete Roi helpline (09612-119911) and 999. Speakaboo is a friend to talk to, not therapy;
   re-confirm helpline details before launch.
+
+## When the server voice runs out (free tiers)
+Groq's free TTS has a quota; when it is used up it answers "retry in ~26 minutes". The voice layer now fails fast (no long sleeps in `groq_tts.py` or
+`ResilientVoice`), pauses itself (`voice_available()` in `backend/engine/talk/voice.py`) and marks lines `voice_fallback` with the character's `device_voice`
+(pitch, rate). The app then speaks them with the phone's own voice (`speakQueued` in `app/src/lib/audio.ts`): free, unlimited, and the conversation never stalls.
+Every voice call also has a time budget (12 s; 8 s for the welcome).

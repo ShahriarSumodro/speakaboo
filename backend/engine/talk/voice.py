@@ -7,7 +7,10 @@ this only reshapes the audio the provider returned.
 """
 
 import array
+import asyncio
 import io
+import logging
+import time
 import wave
 from typing import Any
 
@@ -81,8 +84,44 @@ def normalize_wav(wav_bytes: bytes) -> bytes:
     return buf.getvalue()
 
 
-async def say(tts: Any, text: str, voice_spec: str) -> bytes:
-    """Synthesize text in a character's voice (provider voice plus optional pitch) and return a well-formed WAV."""
+logger = logging.getLogger("speakaboo.engine.voice")
+
+VOICE_BUDGET_S = 12.0  # a free TTS tier can ask us to wait a minute; a conversation cannot
+_voice_down_until = 0.0  # while the voice service is out of quota, do not even ask (the app speaks with the device voice)
+
+
+class VoiceUnavailable(Exception):
+    """The voice service is out of quota or too slow right now; show the words and let the device speak them."""
+
+
+def voice_available() -> bool:
+    return time.time() >= _voice_down_until
+
+
+def _voice_down(seconds: float, why: str) -> None:
+    global _voice_down_until
+    _voice_down_until = max(_voice_down_until, time.time() + min(max(seconds, 30.0), 1800.0))
+    logger.warning("voice service paused for %.0fs (%s); using the device voice meanwhile", _voice_down_until - time.time(), why)
+
+
+async def say(tts: Any, text: str, voice_spec: str, budget_s: float = VOICE_BUDGET_S) -> bytes:
+    """Synthesize text in a character's voice (provider voice plus optional pitch) and return a well-formed WAV.
+
+    Raises VoiceUnavailable when the voice service is out of quota or slower than `budget_s`; callers then send the words
+    with `voice_fallback` so the app speaks them with the device's own voice.
+    """
+    if not voice_available():
+        raise VoiceUnavailable("voice service paused")
     base, pitch = split_voice(voice_spec)
-    result = await tts.synthesize(text, base)
+    try:
+        result = await asyncio.wait_for(tts.synthesize(text, base), timeout=budget_s)
+    except asyncio.TimeoutError:
+        _voice_down(60, "too slow")
+        raise VoiceUnavailable("voice service too slow")
+    except Exception as e:
+        retry = float(getattr(e, "retry_after", 0) or 0)
+        if retry > 5 or getattr(e, "status_code", 0) == 429:
+            _voice_down(retry or 120, "out of quota")
+            raise VoiceUnavailable("voice service out of quota") from e
+        raise
     return pitch_shift_wav(normalize_wav(result.audio), pitch)

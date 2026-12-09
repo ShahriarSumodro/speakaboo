@@ -20,6 +20,21 @@ export function speak(text: string, opts: { rate?: number } = {}): Promise<void>
 }
 export const stopSpeaking = () => Speech.stop();
 
+/** Speak with the device's own voice WITHOUT cutting off what is already being said (lines queue up). Free and offline:
+ * the backup when the server voice is out of quota. Resolves when this line has been spoken (or stopped). */
+export function speakQueued(text: string, opts: { pitch?: number; rate?: number } = {}): Promise<void> {
+  return new Promise((resolve) => {
+    Speech.speak(text, {
+      language: 'en-GB',
+      pitch: opts.pitch ?? 1,
+      rate: (opts.rate ?? 1) * 0.95,
+      onDone: () => resolve(),
+      onStopped: () => resolve(),
+      onError: () => resolve(),
+    });
+  });
+}
+
 let current: { stop: () => void } | null = null;
 export function stopAudio() {
   current?.stop();

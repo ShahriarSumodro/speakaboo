@@ -37,6 +37,7 @@ logger = logging.getLogger("speakaboo.routes.avatar")
 router = APIRouter(prefix="/api/avatar", tags=["avatar"])
 
 DEFAULT_CHARACTER = "dr_theo"
+WELCOME_VOICE_BUDGET_S = 8.0  # never keep the learner looking at an empty room
 BACK_LINES = [
     "Oh, you're back! Okay, okay, tell me everything. What have you been up to?",
     "Hi again! Fun fact: talking every day is the fastest way to improve. So, how was your day?",
@@ -89,11 +90,11 @@ async def welcome(req: WelcomeRequest, current_user_id: str = Depends(get_curren
     tts_error: Optional[str] = None
     chunks: list[bytes] = []
     try:
-        chunks = await engine._synthesize_chunks(greeting, character.voice_id)
-    except (ProviderError, Exception) as e:  # the character still appears and moves; the learner reads the words
+        chunks = await asyncio.wait_for(engine._synthesize_chunks(greeting, character.voice_id), timeout=WELCOME_VOICE_BUDGET_S)
+    except (ProviderError, asyncio.TimeoutError, Exception) as e:  # the character still appears and moves; the learner reads the words
         logger.error("welcome TTS failed: %s", e)
         tts_error = "The voice is unavailable right now."
-    perf = await publish_performance(conversation_id, character.id, greeting, chunks, kind="reply" if req.in_place else "welcome")
+    perf = await publish_performance(conversation_id, character.id, greeting, chunks, kind="reply" if req.in_place else "welcome", device_voice=character.device_voice)
     return {
         "conversation_id": conversation_id,
         "character": {"id": character.id, "name": character.name, "tagline": character.tagline},

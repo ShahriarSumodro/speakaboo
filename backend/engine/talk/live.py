@@ -108,7 +108,7 @@ async def live_turn(
     async def speak_segment(index: int, text: str, wav: Optional[bytes]) -> None:
         nonlocal first_audio_ms
         start = max(now_ms() + LEAD_MS, cursor["ms"])
-        perf = build_performance(conversation_id=state.id, character_id=character.id, text=text, audio_chunks=[wav] if wav else [], kind="reply", start_at_ms=start)
+        perf = build_performance(conversation_id=state.id, character_id=character.id, text=text, audio_chunks=[wav] if wav else [], kind="reply", start_at_ms=start, device_voice=character.device_voice)
         perf.update({"id": f"{turn_id}-{index}", "turn_id": turn_id, "segment": index})
         cursor["ms"] = start + perf["duration_ms"]
         if first_audio_ms is None:

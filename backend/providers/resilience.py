@@ -178,7 +178,8 @@ class ResilientVoice(TtsProvider):
                     self._cache.put(key, res.audio)
                     return res
                 except RateLimitError as e:
-                    if attempt >= self._max_retries:
+                    # A long wait means the quota is used up: give up at once (the app speaks with the device voice).
+                    if attempt >= self._max_retries or float(e.retry_after or 0) > 5:
                         raise RateLimitError(
                             "Voice synthesis is busy right now. Your text reply is still ready.",
                             provider=self.name,

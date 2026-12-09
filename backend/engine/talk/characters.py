@@ -49,6 +49,7 @@ class Character:
     avatar_style: str = "none"  # "human_3d" | "pixel_block" | "none"
     wake_words: list[str] = field(default_factory=list)  # names that wake this character ("theo", "dr theo")
     wake_replies: list[str] = field(default_factory=list)  # short lines said when woken by name
+    device_voice: dict = field(default_factory=lambda: {"pitch": 1.0, "rate": 1.0})  # the phone's own voice when the server voice is unavailable
 
 
 def load_character(character_id: str) -> Character:
@@ -99,6 +100,7 @@ def load_character(character_id: str) -> Character:
         avatar_style=data.get("avatar_style", "none"),
         wake_words=data.get("wake_words", []),
         wake_replies=data.get("wake_replies", []),
+        device_voice=data.get("device_voice", {"pitch": 1.0, "rate": 1.0}),
     )
 
 
