@@ -28,7 +28,7 @@ try {
         npm install
     }
     Write-Host "Starting Expo. Press 'w' for Chrome, or scan the QR code with Expo Go." -ForegroundColor Cyan
-    npx expo start
+    npx expo start --clear
 } finally {
     Pop-Location
     if ($backend -and -not $backend.HasExited) {
