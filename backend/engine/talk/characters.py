@@ -47,6 +47,8 @@ class Character:
     ai_disclaimer: str = DEFAULT_AI_DISCLAIMER
     tags: list[str] = field(default_factory=list)
     avatar_style: str = "none"  # "human_3d" | "pixel_block" | "none"
+    wake_words: list[str] = field(default_factory=list)  # names that wake this character ("theo", "dr theo")
+    wake_replies: list[str] = field(default_factory=list)  # short lines said when woken by name
 
 
 def load_character(character_id: str) -> Character:
@@ -95,6 +97,8 @@ def load_character(character_id: str) -> Character:
         ai_disclaimer=data.get("ai_disclaimer", DEFAULT_AI_DISCLAIMER),
         tags=data.get("tags", []),
         avatar_style=data.get("avatar_style", "none"),
+        wake_words=data.get("wake_words", []),
+        wake_replies=data.get("wake_replies", []),
     )
 
 

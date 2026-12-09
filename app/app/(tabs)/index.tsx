@@ -1,5 +1,5 @@
 import React from 'react';
-import { Pressable, View } from 'react-native';
+import { Pressable, Switch, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Feather } from '@expo/vector-icons';
@@ -29,7 +29,7 @@ function Talk({ characterId }: { characterId: string }) {
   const ready = a.phase === 'ready';
 
   const status = !a.active
-    ? 'Tap once, then just talk. A pause is your turn.'
+    ? a.wakeOn ? (a.userSpeaking ? 'Listening for a name…' : 'Say "Theo" or "Zappo" to start talking') : 'Tap once, then just talk. A pause is your turn.'
     : a.muted ? 'Muted. Tap the mic to talk again.'
     : a.thinking ? `${a.name || 'Theo'} is thinking…`
     : a.speaking ? 'Tap the screen to interrupt'
@@ -80,6 +80,14 @@ function Talk({ characterId }: { characterId: string }) {
           <View style={{ width: 52 }} />
         </View>
         <Txt v="small" color="rgba(255,255,255,0.85)" style={{ textAlign: 'center' }}>{status}</Txt>
+        {!a.active || a.wakeOn ? (
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: 'rgba(255,255,255,0.1)', borderRadius: radius.pill, paddingLeft: 14, paddingRight: 8, paddingVertical: 4 }}>
+            <Feather name="radio" size={14} color="rgba(255,255,255,0.8)" />
+            <Txt v="small" color="rgba(255,255,255,0.9)">Wake by name</Txt>
+            <Switch value={a.wakeOn} onValueChange={a.setWakeEnabled} disabled={!ready} />
+          </View>
+        ) : null}
+        {a.wakeOn && !a.active ? <Txt v="small" color="rgba(255,255,255,0.55)" style={{ textAlign: 'center', maxWidth: 420 }}>Listens only while this screen is open. Short clips are sent to our server to hear the name, and nothing is saved.</Txt> : null}
         {!a.active ? (
           <Pressable onPress={() => router.push('/ielts')} accessibilityRole="button" style={{ flexDirection: 'row', gap: 6, alignItems: 'center', paddingVertical: 6 }}>
             <Feather name="book-open" size={14} color="rgba(255,255,255,0.7)" />

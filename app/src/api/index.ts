@@ -120,7 +120,8 @@ export const api = {
   startConversation: (b: { user_id: string; character_id: string }) => client.json<any>('POST', '/api/conversation/start', b),
   hint: (conversation_id: string) => client.json<any>('POST', '/api/conversation/hint', { conversation_id }),
   summary: (conversation_id: string) => client.json<any>('POST', '/api/conversation/summary', { conversation_id }),
-  avatarWelcome: (b: { character_id?: string; conversation_id?: string }) => client.json<AvatarWelcome>('POST', '/api/avatar/welcome', b),
+  avatarWelcome: (b: { character_id?: string; conversation_id?: string; wake?: boolean; in_place?: boolean }) => client.json<AvatarWelcome>('POST', '/api/avatar/welcome', b),
+  avatarWake: async (uri: string) => client.form<{ character_id: string | null; transcript: string }>('/api/avatar/wake', await audioForm(uri)),
   avatarTime: () => client.json<{ server_time_ms: number }>('GET', '/api/avatar/time'),
   turn: async (conversationId: string, uri: string) =>
     client.form<any>('/api/conversation/turn', await audioForm(uri, { conversation_id: conversationId })),

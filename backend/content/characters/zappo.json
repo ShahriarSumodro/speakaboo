@@ -38,6 +38,8 @@
   "bangla_greeting": "জ্যাপ-জ্যাপ! আমি জ্যাপ্পো! আজ চলো তোমার ইংরেজি লেভেল-আপ করি! সকালে কী খেয়েছ?",
   "face_states": ["idle", "listening", "thinking", "speaking", "celebrating", "encouraging"],
   "avatar_style": "pixel_block",
+  "wake_words": ["zappo", "jappo", "zapo", "zappa", "japo", "sappo", "zeppo", "zappu"],
+  "wake_replies": ["Zap-zap! I'm here! What's up?", "Whoa, you called me! I'm ready. Tell me!", "Zappo reporting! I'm listening!"],
   "locked": false,
   "price_bdt": 0,
   "feedback_style": "Playful and specific: praise one good thing, then one natural way to say it better.",

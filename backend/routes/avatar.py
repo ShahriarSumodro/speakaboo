@@ -13,15 +13,19 @@ together. The screen with `audio=1` is the one that plays the voice.
 
 import base64
 import logging
+import random
+import time
 from typing import Any, Optional
 
-from fastapi import APIRouter, Depends, Query, WebSocket, WebSocketDisconnect
+from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, UploadFile, WebSocket, WebSocketDisconnect
 from pydantic import BaseModel
 
 from backend.engine.account.auth_token import get_current_user_id, verify_device_token
 from backend.engine.talk.avatar import hub, merge_wavs, now_ms, publish_performance
-from backend.engine.talk.characters import load_character
+from backend.engine.talk.characters import list_characters, load_character
+from backend.engine.talk.wake import find_wake
 from backend.providers.base import ProviderError
+from backend.providers.registry import get_ai_switchboard
 from backend.routes.conversation import StartConversationRequest, get_engine, start_conversation
 
 logger = logging.getLogger("speakaboo.routes.avatar")
@@ -50,6 +54,8 @@ class WelcomeRequest(BaseModel):
     user_id: str = ""
     character_id: str = DEFAULT_CHARACTER
     conversation_id: Optional[str] = None
+    wake: bool = False  # the learner called the character by name: answer with a short "I'm here" line instead of a greeting
+    in_place: bool = False  # the character is already on screen (no walk-in)
 
 
 @router.post("/welcome")
@@ -65,6 +71,8 @@ async def welcome(req: WelcomeRequest, current_user_id: str = Depends(get_curren
     else:
         started = await start_conversation(StartConversationRequest(user_id=current_user_id, character_id=character.id), current_user_id)
         conversation_id, greeting, resumed = started.conversation_id, started.greeting, False
+    if req.wake and character.wake_replies:
+        greeting = random.choice(character.wake_replies)
     tts_error: Optional[str] = None
     chunks: list[bytes] = []
     try:
@@ -72,7 +80,7 @@ async def welcome(req: WelcomeRequest, current_user_id: str = Depends(get_curren
     except (ProviderError, Exception) as e:  # the character still appears and moves; the learner reads the words
         logger.error("welcome TTS failed: %s", e)
         tts_error = "The voice is unavailable right now."
-    perf = await publish_performance(conversation_id, character.id, greeting, chunks, kind="welcome")
+    perf = await publish_performance(conversation_id, character.id, greeting, chunks, kind="reply" if req.in_place else "welcome")
     return {
         "conversation_id": conversation_id,
         "character": {"id": character.id, "name": character.name, "tagline": character.tagline},
@@ -82,6 +90,39 @@ async def welcome(req: WelcomeRequest, current_user_id: str = Depends(get_curren
         "tts_error": tts_error,
         "server_time_ms": now_ms(),
     }
+
+
+_wake_calls: dict[str, list[float]] = {}
+WAKE_PER_MINUTE = 40
+MAX_WAKE_BYTES = 600_000  # a few seconds of audio: this is for hearing a name, not for conversations
+
+
+@router.post("/wake")
+async def wake(
+    audio: UploadFile = File(...),
+    audio_format: str = Form("wav"),
+    current_user_id: str = Depends(get_current_user_id),
+) -> dict[str, Any]:
+    """Was a character called by name? Transcribes a short clip and matches it against every character's wake words.
+
+    Only the match is returned (the transcript is not stored). Used while "wake by name" is switched on in the app.
+    """
+    now = time.time()
+    recent = [t for t in _wake_calls.get(current_user_id, []) if now - t < 60]
+    if len(recent) >= WAKE_PER_MINUTE:
+        raise HTTPException(status_code=429, detail="Too many wake checks. Please wait a moment.")
+    _wake_calls[current_user_id] = recent + [now]
+    data = await audio.read()
+    if len(data) < 2000:
+        return {"character_id": None, "transcript": ""}
+    if len(data) > MAX_WAKE_BYTES:
+        return {"character_id": None, "transcript": ""}  # too long to be a call
+    try:
+        result = await get_ai_switchboard().ears.transcribe(data, language="en", format=audio_format)
+    except Exception as exc:
+        raise HTTPException(status_code=502, detail=f"Speech recognition failed: {exc}") from exc
+    text = result.text.strip()
+    return {"character_id": find_wake(text, list_characters()), "transcript": text}
 
 
 @router.websocket("/stream")

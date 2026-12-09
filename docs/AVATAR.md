@@ -57,3 +57,11 @@ treats practice as quests and XP, and ends replies with a question. His squeaky 
 `backend/engine/talk/voice.py`); adding a character needs only a JSON file, plus art if it should be animated.
 
 **Only two characters ship:** Dr. Theo and Zappo. The older coaches (Tariq, Anika, Kabir, Rafi, Tania, Mina) were removed on 2026-12-09; lesson stories may still use first names like Rafi and Tania as fictional people, but they are not selectable characters.
+
+## Wake by name
+A switch on the Talk screen ("Wake by name", off by default, remembered). While it is on and the Talk screen is open, the mic listens for short bursts of speech (the same
+voice-activity detector as conversation mode). Each burst under 7 s is sent to `POST /api/avatar/wake`, which transcribes it and checks whether a character was called
+(`backend/engine/talk/wake.py`: each character lists `wake_words` in its JSON, including spellings speech-to-text tends to produce, such as "Jappo" for "Zappo"; the name must be
+within the first few words, so a sentence merely mentioning Theo does not wake him). If a character is called, they answer with one of their `wake_replies` and the conversation
+starts hands-free; if it is the other character, the screen switches to them first. After 60 s of nobody talking, the conversation ends and wake listening resumes.
+Adding a character: add `wake_words` and `wake_replies` to its JSON; no code. Privacy: audio leaves the device only while the switch is on; the transcript is not stored; 40 checks per minute per user.

@@ -17,7 +17,16 @@ async function load() {
   }
 }
 
-export async function selectCharacter(id: string) {
+let pendingWake = false;
+/** True once after a character was chosen by calling their name: the new screen answers "I'm here" and starts listening. */
+export function consumePendingWake(): boolean {
+  const w = pendingWake;
+  pendingWake = false;
+  return w;
+}
+
+export async function selectCharacter(id: string, opts: { wake?: boolean } = {}) {
+  pendingWake = !!opts.wake;
   current = id;
   await storage.set('character', id);
   listeners.forEach((l) => l(id));

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { api, client } from '../api';
 import { useAuth } from '../auth';
 import { PreparedClip, prepareWav, stopAudio, useRecorder } from '../lib/audio';
+import { consumePendingWake, selectCharacter } from '../lib/character';
 import { storage } from '../lib/storage';
 import { sfx } from '../lib/sound';
 import { Director, Performance } from './performance';
@@ -87,7 +88,8 @@ export function useAvatar(characterId = 'dr_theo') {
       const t0 = Date.now();
       try {
         const saved = await storage.get(`avatar_conversation_${characterId}`);
-        const res = await api.avatarWelcome({ character_id: characterId, conversation_id: saved ?? undefined });
+        const woke = consumePendingWake();
+        const res = await api.avatarWelcome({ character_id: characterId, conversation_id: saved ?? undefined, wake: woke });
         if (cancelled) return;
         director.clock.sample(t0, res.server_time_ms, Date.now());
         conversation.current = res.conversation_id;
@@ -95,7 +97,11 @@ export function useAvatar(characterId = 'dr_theo') {
         setName(res.character.name);
         setPhase('ready');
         connect(res.conversation_id);
+        if (woke) { on.current = true; mutedRef.current = false; setMuted(false); setActive(true); lastActivity.current = Date.now(); } // called by name: carry on straight into the conversation
+        const wakeSaved = await storage.get('wake_mode');
+        if (wakeSaved === '1') { wakeRef.current = true; setWakeOn(true); }
         await perform(res.performance, res.performance.audio);
+        if (!woke && wakeRef.current && !on.current) setTimeout(() => void listen('wake'), 600);
       } catch (e) {
         if (cancelled) return;
         console.warn('avatar welcome failed', e);
@@ -164,6 +170,12 @@ export function useAvatar(characterId = 'dr_theo') {
   const recRef = useRef(rec);
   recRef.current = rec;
   const listenSince = useRef(0);
+  const modeRef = useRef<'conversation' | 'wake'>('conversation');
+  const wakeRef = useRef(false);
+  const [wakeOn, setWakeOn] = useState(false);
+  const lastActivity = useRef(Date.now());
+  const speechStartedAt = useRef(0);
+  const IDLE_MS = 60_000;
 
   const stopPolling = () => {
     if (poll.current) clearInterval(poll.current);
@@ -175,14 +187,16 @@ export function useAvatar(characterId = 'dr_theo') {
     return status === 402 || status === 403 || status === 429 || status === 401;
   };
 
-  const listen = useCallback(async () => {
-    if (!on.current || mutedRef.current || busy.current || poll.current) return;
+  const listen = useCallback(async (mode: 'conversation' | 'wake' = 'conversation') => {
+    if (!alive.current || busy.current || poll.current) return;
+    if (mode === 'conversation' && (!on.current || mutedRef.current)) return;
+    if (mode === 'wake' && (on.current || !wakeRef.current)) return;
+    modeRef.current = mode;
     try {
       await recRef.current.start();
     } catch (e) {
       setError(e);
-      on.current = false;
-      setActive(false);
+      if (mode === 'wake') { wakeRef.current = false; setWakeOn(false); await storage.set('wake_mode', '0'); } else { on.current = false; setActive(false); }
       return;
     }
     vad.reset();
@@ -195,10 +209,11 @@ export function useAvatar(characterId = 'dr_theo') {
       if (lv === null) return;
       setLevel(Math.max(0, Math.min(1, (lv + 55) / 40)));
       const ev = vad.push(lv, Date.now());
-      if (ev === 'speech_start') setUserSpeaking(true);
-      else if (ev === 'speech_end') void sendTurn();
+      if (ev === 'speech_start') { setUserSpeaking(true); lastActivity.current = Date.now(); speechStartedAt.current = Date.now(); }
+      else if (ev === 'speech_end') { if (modeRef.current === 'wake') void sendWake(Date.now() - speechStartedAt.current); else void sendTurn(); }
       else if (ev === 'discard') void restartListening();
       else if (!vad.isSpeaking && Date.now() - listenSince.current > 20000) void restartListening(); // keep the file small while waiting
+      else if (modeRef.current === 'conversation' && !vad.isSpeaking && Date.now() - lastActivity.current > IDLE_MS) endConversation(); // nobody is talking: go back to sleep (wake by name still works)
     }, 80);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [director]);
@@ -206,12 +221,13 @@ export function useAvatar(characterId = 'dr_theo') {
   const restartListening = useCallback(async () => {
     stopPolling();
     await recRef.current.abort();
-    await listen();
+    await listen(modeRef.current);
   }, [listen]);
 
   const sendTurn = useCallback(async () => {
     if (busy.current) return;
     busy.current = true;
+    lastActivity.current = Date.now();
     stopPolling();
     setUserSpeaking(false);
     setLevel(0);
@@ -241,7 +257,12 @@ export function useAvatar(characterId = 'dr_theo') {
   function afterSpeak(delayMs = 350) {
     busy.current = false;
     setSpeaking(false);
-    if (!on.current) return;
+    lastActivity.current = Date.now();
+    if (!alive.current) return;
+    if (!on.current) {
+      if (wakeRef.current) setTimeout(() => void listen('wake'), delayMs);
+      return;
+    }
     setTimeout(() => { if (on.current && !busy.current) { sfx.recStart(); void listen(); } }, delayMs);
   }
   afterSpeakRef.current = afterSpeak;
@@ -274,8 +295,44 @@ export function useAvatar(characterId = 'dr_theo') {
     clip.current?.cancel();
     stopAudio();
     director.setLive('idle');
-    void recRef.current.abort();
+    void recRef.current.abort().then(() => { if (alive.current && wakeRef.current) void listen('wake'); });
   }
+
+  /** A short clip heard while waiting: was a character called by name? If so, they answer and the conversation starts. */
+  const sendWake = useCallback(async (speechMs: number) => {
+    if (busy.current) return;
+    stopPolling();
+    setUserSpeaking(false);
+    setLevel(0);
+    try {
+      const { uri } = await recRef.current.stop();
+      if (speechMs > 7000) { afterSpeak(0); return; } // a long stretch of talking is not someone calling a name
+      const res = await api.avatarWake(uri);
+      if (!res.character_id) { afterSpeak(0); return; }
+      lastActivity.current = Date.now();
+      if (res.character_id === characterId) {
+        busy.current = true;
+        on.current = true; mutedRef.current = false; setActive(true); setMuted(false); setError(null);
+        director.setLive('thinking');
+        const w = await api.avatarWelcome({ character_id: characterId, conversation_id: conversation.current ?? undefined, wake: true, in_place: true });
+        await perform(w.performance, w.performance.audio);
+      } else {
+        await selectCharacter(res.character_id, { wake: true }); // the screen reloads with the character who was called
+      }
+    } catch (e) {
+      console.warn('wake check failed', e);
+      busy.current = false;
+      afterSpeak(2000);
+    }
+  }, [characterId, director, perform]);
+
+  const setWakeEnabled = useCallback(async (enabled: boolean) => {
+    wakeRef.current = enabled;
+    setWakeOn(enabled);
+    await storage.set('wake_mode', enabled ? '1' : '0');
+    if (enabled) { if (!on.current && !busy.current) await listen('wake'); }
+    else if (modeRef.current === 'wake') { stopPolling(); await recRef.current.abort(); setUserSpeaking(false); setLevel(0); director.setLive('idle'); }
+  }, [director, listen]);
 
   const toggleMute = useCallback(async () => {
     const next = !mutedRef.current;
@@ -314,5 +371,5 @@ export function useAvatar(characterId = 'dr_theo') {
     })().catch((e) => console.warn('resume failed', e));
   }, [director]);
 
-  return { director, phase, name, caption, heard, thinking, needsTap, speaking, error, active, muted, userSpeaking, level, startConversation, endConversation, toggleMute, interrupt, resumeSound };
+  return { director, phase, name, caption, heard, thinking, needsTap, speaking, error, active, wakeOn, setWakeEnabled, muted, userSpeaking, level, startConversation, endConversation, toggleMute, interrupt, resumeSound };
 }
