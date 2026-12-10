@@ -85,7 +85,7 @@ export default function Onboarding() {
           {exams && level === 'beginner' ? (
             <Card tone="accent" style={{ gap: 4 }}>
               <Txt v="label">A tip before you start</Txt>
-              <Txt style={{ lineHeight: 22 }}>The IELTS classes explain things in English (with Bangla help, which we will keep on). Spend your first 2 or 3 weeks talking with Theo or Zappo and shadowing, then start Day 1 with more confidence.</Txt>
+              <Txt style={{ lineHeight: 22 }}>The IELTS classes explain things in English (with Bangla help, which we will keep on). Spend your first 2 or 3 weeks talking with Dusty or Zappo and shadowing, then start Day 1 with more confidence.</Txt>
             </Card>
           ) : null}
         </Stack>

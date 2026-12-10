@@ -1,7 +1,7 @@
 """
 Wake by name: which character (if any) did the learner just call?
 
-A short clip is transcribed and checked for a character's name near the start ("Theo", "hey Zappo, are you there?").
+A short clip is transcribed and checked for a character's name near the start ("Dusty", "hey Zappo, are you there?").
 Names are listed per character in `wake_words` (with the spellings speech-to-text tends to produce, like "Jappo" for
 "Zappo"); a close spelling also counts. Pure logic: no I/O.
 """
@@ -34,7 +34,8 @@ def find_wake(transcript: str, characters: Iterable[Character]) -> Optional[str]
                 window = words[i : i + n]
                 if len(window) < n:
                     continue
-                same = all(w == t or (len(t) >= 5 and difflib.SequenceMatcher(None, w, t).ratio() >= FUZZY) for w, t in zip(window, name))
+                # a word that is only the name cut short is usually a real word ("dust" is not "Dusty")
+                same = all(w == t or (len(t) >= 5 and not t.startswith(w) and difflib.SequenceMatcher(None, w, t).ratio() >= FUZZY) for w, t in zip(window, name))
                 if same and (best is None or i < best[0]):
                     best = (i, ch.id)
     return best[1] if best else None

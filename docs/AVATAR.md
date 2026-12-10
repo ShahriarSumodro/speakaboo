@@ -1,12 +1,10 @@
-# The animated character (Dr. Theo) and the synchronized display
+# The animated characters (Sheriff Dusty, Zappo) and the synchronized display
 
 The product's core goal is to get people talking English more and more ([[ROADMAP]]). The home screen is therefore a
 conversation with a character who is already in the room when the app opens. IELTS is a separate section (the IELTS tab).
 
 ## Character
-`backend/content/characters/dr_theo.json`: an ORIGINAL character (a warm, nerdy museum palaeontologist: sweater vest, round
-glasses, "Fun fact!", "Okay, okay, here's the thing..."). Not a likeness of any real person or TV character. Further characters
-are a JSON file plus a model; nothing else changes.
+`backend/content/characters/dr_theo.json`: Sheriff Dusty (see below). Further characters are a JSON file plus art and a pose.
 
 ## Feelings, lips and body (2026-12-10)
 - **Five basic emotions** (happy, sad, angry, surprised, afraid, plus neutral). The server picks one per spoken line (`pick_emotion` in
@@ -14,9 +12,9 @@ are a JSON file plus a model; nothing else changes.
   crisis the face is soft and concerned and cheering/laughing gestures are removed. The feeling lingers about 3.5 s after the line, then fades.
 - **Face channels** are shared (`app/src/avatar/emotion.ts`); each character draws them its own way. **Lip shapes** come from the words
   (`visemes.ts`), advancing only while the voice makes sound; mouth and brow outlines are shared (`face.ts`).
-- Dr. Theo is drawn **anime-style** (`avatar_style: human_anime`): layered SVG line art with cel shading in `AnimeStage.tsx` (springs, blinking),
-  `AnimeHead.tsx`, `AnimeBody.tsx`, `AnimeRoom.tsx`; hand placement and idle habits in `animePose.ts`. The older 3D version (`Theo.tsx`,
-  `human_3d`) is still in the code; change `avatar_style` in `dr_theo.json` to switch back.
+- **Sheriff Dusty** (character id stays `dr_theo`, so history and saved choices carry over) is an ORIGINAL wind-up toy cowboy, not a likeness of
+  any film character: `Cowboy.tsx`, `cowboyPose.ts` (elbows, hat, wind-up key, rope), `PlayRoom.tsx`. Shares the face (`pixelFace.tsx`) with Zappo.
+  The earlier Dr. Theo art (3D and anime) was removed; it is in git history before 2026-12-10.
   Zappo: `Zappo.tsx` (sprite and effects), `BlockWorld.tsx`.
 - **Preview** every emotion and gesture without the AI: Characters tab > "Try expressions" (`/avatar-lab`).
 
@@ -44,12 +42,6 @@ The display is just another watcher: connect to `WS /api/avatar/stream?token=...
 plays the voice; otherwise the phone does). Draw a pixel-art sprite for each `state` and `gesture`, and pick the mouth frame from
 `mouth.values` at `((now_server - start_at_ms - mouth.offset_ms) / 1000) * mouth.fps`. **Not built yet**: it needs the display size and chip.
 
-## The 3D character
-`Theo.tsx` is built in code (tapered head with chin, eyes with lids, brows, nose, ears, lips and teeth, neck, torso, jointed arms with
-hands and fingers, legs). It runs on Android, iPhone and the web through `@react-three/fiber` (`expo-gl` on phones), with no model file.
-A professionally modelled glTF with face blend-shapes can replace it later; the pose maths (`pose.ts`) is independent of the mesh.
-Verified in headless Chrome only; not yet on a physical phone.
-
 ## Hands-free conversation (voice mode)
 Tap the big mic once; then it is fully hands-free: you speak, a pause (about 1.1 s) ends your turn, Dr. Theo answers, then listens again,
 until you tap End. Built in `app/src/avatar/useAvatar.ts` with `vad.ts` (voice activity detection on the microphone level, adaptive to room
@@ -57,18 +49,15 @@ noise, ignores coughs and short pauses between words). The microphone is off whi
 interrupt him. Mute pauses listening. A turn that takes over 45 s is cancelled and listening resumes.
 Latency is dominated by the AI providers (about 6 s when healthy; up to 20-60 s when Groq is rate-limited). Streaming replies (`/api/conversation/stream-turn`) is the next speed-up.
 
-## Phones and three.js
-three.js's CommonJS build calls Node's `process.emitWarning` and crashes on phones. `app/metro.config.js` always resolves `three` to its ES module build.
-
 ## Characters tab and the second character (Zappo)
 The **Characters** tab lists every character; picking one makes the Talk tab open with them (`app/src/lib/character.ts`, saved on the device).
-`avatar_style` in the character JSON chooses how they are drawn: `human_3d` (Dr. Theo), `pixel_block` (Zappo) or `none` (voice-only portrait, for the older
+`avatar_style` in the character JSON chooses how they are drawn: `toy_cowboy` (Sheriff Dusty), `pixel_block` (Zappo) or `none` (voice-only portrait, for the older
 coaches). `Zappo` (`backend/content/characters/zappo.json`) is an ORIGINAL small electric creature (purple, yellow bolt tail and ear tips) in a 2D
 block-world scene (`app/src/avatar/Stage2D.tsx`, SVG rectangles, same server timeline: hop-in, mouth from the voice, gestures, sparks). He speaks short A2-B1 English,
 treats practice as quests and XP, and ends replies with a question. His squeaky voice is the TTS voice `hannah` pitched up 1.5x (`voice_pitch` in the JSON,
 `backend/engine/talk/voice.py`); adding a character needs only a JSON file, plus art if it should be animated.
 
-**Only two characters ship:** Dr. Theo and Zappo. The older coaches (Tariq, Anika, Kabir, Rafi, Tania, Mina) were removed on 2026-12-09; lesson stories may still use first names like Rafi and Tania as fictional people, but they are not selectable characters.
+**Only two characters ship:** Sheriff Dusty and Zappo. The older coaches (Tariq, Anika, Kabir, Rafi, Tania, Mina) were removed on 2026-12-09; lesson stories may still use first names like Rafi and Tania as fictional people, but they are not selectable characters.
 
 ## Wake by name
 A switch on the Talk screen ("Wake by name", off by default, remembered). While it is on and the Talk screen is open, the mic listens for short bursts of speech (the same

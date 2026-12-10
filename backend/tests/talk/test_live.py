@@ -98,7 +98,7 @@ def test_speech_to_text_gets_the_learners_name_as_a_spelling_hint():
     theo = load_character("dr_theo")
     assert "Shakib" in stt_hint(theo, []) and "Sylhet" in stt_hint(theo, [])  # local names our learners use
     hint = stt_hint(theo, ["Name: Rafid", "CSE student"])
-    assert "Rafid" in hint and "Theo" in hint and len(hint) <= 400
+    assert "Rafid" in hint and "Dusty" in hint and len(hint) <= 400
     assert hint.index("Rafid") < hint.index("Dhaka")  # the learner's own facts come first
 
 
@@ -160,7 +160,7 @@ def test_mood_detection_and_care_rules():
     assert "Kaan Pete Roi" in HELPLINE_LINE and "999" in HELPLINE_LINE
 
 
-TANIM = ("I'm really sorry to hear that, Dr. Theo. You're right, setbacks can hurt a lot, and I understand it might feel "
+TANIM = ("I'm really sorry to hear that, Sheriff Dusty. You're right, setbacks can hurt a lot, and I understand it might feel "
          "impossible to find hope right now. Sometimes, I feel like I doubt my worth and consider not wanting to live anymore.")
 
 
@@ -221,7 +221,7 @@ def test_after_a_hard_time_the_next_greeting_checks_in_first():
             seen.append(messages[-1].content)
             return SimpleNamespace(content="Hey Tanim, how are you feeling today?", model="fake")
 
-    theo = SimpleNamespace(name="Dr. Theo", persona_prompt="A kind palaeontologist.")
+    theo = SimpleNamespace(name="Sheriff Dusty", persona_prompt="A kind palaeontologist.")
     notes = ["Name is Tanim", "Failed an exam"]
     assert asyncio.run(personal_greeting(Brain(), theo, notes, "", last_mood="crisis")) == "Hey Tanim, how are you feeling today?"
     assert CHECK_IN in seen[-1]

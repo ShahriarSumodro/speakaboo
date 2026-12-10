@@ -9,7 +9,7 @@ import { Feather } from '@expo/vector-icons';
 import { radius, useTheme } from '../../src/theme';
 
 const LOOK: Record<string, { label: string; icon: any }> = {
-  human_anime: { label: 'Anime', icon: 'user' },
+  toy_cowboy: { label: 'Toy cowboy', icon: 'star' },
   pixel_block: { label: 'Block world', icon: 'grid' },
   none: { label: 'Voice only', icon: 'mic' },
 };

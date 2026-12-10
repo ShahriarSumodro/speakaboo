@@ -17,7 +17,7 @@ def test_two_characters_ship_and_a_third_is_one_json_file_with_zero_code(charact
     assert set(by_id) == {"dr_theo", "zappo"}
     assert len(list_characters()) == 2
     theo_prompt = build_system_prompt(by_id["dr_theo"], practice_mode="accuracy", target_words=["mitigate"])
-    assert "AI character" in theo_prompt and "Dr. Theo" in theo_prompt
+    assert "AI character" in theo_prompt and "Sheriff Dusty" in theo_prompt
     assert by_id["zappo"].bangla_greeting
 
     # 2. Prove adding a 3rd playable character = 1 JSON file, ZERO code changes, then remove cleanly

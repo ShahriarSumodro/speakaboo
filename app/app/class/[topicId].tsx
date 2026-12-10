@@ -16,7 +16,7 @@ import { fonts, radius, space, useLayout, useTheme } from '../../src/theme';
 import { setPendingPractice, useSelectedCharacter } from '../../src/lib/character';
 import { storage } from '../../src/lib/storage';
 
-const CHARACTER_NAMES: Record<string, string> = { dr_theo: 'Dr. Theo', zappo: 'Zappo' };
+const CHARACTER_NAMES: Record<string, string> = { dr_theo: 'Sheriff Dusty', zappo: 'Zappo' };
 
 const styleLabel = (s: string) => (s === 'scenario' ? 'Real-life story' : s === 'contrast' ? 'Wrong vs right' : 'Step by step');
 

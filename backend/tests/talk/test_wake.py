@@ -10,20 +10,20 @@ CHARS = list_characters()
 
 def test_names_and_common_mishearings_wake_the_right_character():
     for text, who in [
-        ("Theo", "dr_theo"), ("Hey Theo, are you there?", "dr_theo"), ("Okay Dr. Theo", "dr_theo"), ("doctor theo can we talk", "dr_theo"),
+        ("Dusty", "dr_theo"), ("Hey Dusty, are you there?", "dr_theo"), ("Okay Sheriff", "dr_theo"), ("sheriff dusty can we talk", "dr_theo"),
         ("Zappo!", "zappo"), ("hey Jappo", "zappo"), ("Zapo, wake up", "zappo"), ("Zappa are you there", "zappo"),
     ]:
         assert find_wake(text, CHARS) == who, text
 
 
 def test_other_speech_does_not_wake_anyone():
-    for text in ["", "what a lovely day", "I went to the market with my friends today", "the theory of everything", "I told my brother about Theo yesterday at the museum"]:
+    for text in ["", "what a lovely day", "I went to the market with my friends today", "the dust on the table", "I told my brother about Dusty yesterday at the museum"]:
         assert find_wake(text, CHARS) is None, text
 
 
 def test_the_earlier_name_wins():
-    assert find_wake("Theo and Zappo", CHARS) == "dr_theo"
-    assert find_wake("Zappo and Theo", CHARS) == "zappo"
+    assert find_wake("Dusty and Zappo", CHARS) == "dr_theo"
+    assert find_wake("Zappo and Dusty", CHARS) == "zappo"
 
 
 def _login(client):

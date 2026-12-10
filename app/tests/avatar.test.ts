@@ -71,32 +71,6 @@ describe('Director', () => {
   });
 });
 
-import { approach, restPose, targetPose } from '../src/avatar/pose';
-
-describe('pose', () => {
-  const frame = (over: object = {}) => ({ present: true, walkIn: 1, state: 'idle' as const, mouth: 0, gestures: [], speaking: false, ...over });
-  it('opens the jaw with the voice and shuts it in silence', () => {
-    expect(targetPose(frame({ state: 'speaking', speaking: true, mouth: 0.9 }), 1).open).toBeGreaterThan(0.8);
-    expect(targetPose(frame({ state: 'speaking', speaking: true, mouth: 0 }), 1).open).toBe(0);
-  });
-  it('raises both arms to celebrate and lifts one finger for a fun fact', () => {
-    const c = targetPose(frame({ gestures: [{ name: 'celebrate', p: 0.4 }] }), 1);
-    expect(c.armL.sx).toBeLessThan(-1.2); expect(c.armR.sx).toBeLessThan(-1.2);
-    const f = targetPose(frame({ gestures: [{ name: 'fun_fact', p: 0.5 }] }), 1);
-    expect(f.armR.point).toBeGreaterThan(0.9); expect(f.armL.point).toBe(0);
-  });
-  it('walks in from the back of the room and ends at the centre', () => {
-    expect(targetPose(frame({ walkIn: 0.1 }), 1).bodyZ).toBeLessThan(-1.5);
-    expect(targetPose(frame({ walkIn: 1 }), 1).bodyZ).toBe(0);
-  });
-  it('moves smoothly toward a target without overshooting', () => {
-    const cur = restPose();
-    const target = { ...restPose(), open: 1 };
-    approach(cur, target, 0.016);
-    expect(cur.open).toBeGreaterThan(0.3); expect(cur.open).toBeLessThanOrEqual(1);
-  });
-});
-
 import { Vad } from '../src/avatar/vad';
 
 describe('Vad (hands-free turn taking)', () => {
@@ -183,14 +157,14 @@ describe('emotions on both characters', () => {
   it('gives all five basic emotions a different face and body', () => {
     const five = EMOTIONS.filter((e) => e !== 'neutral');
     expect(five).toHaveLength(5);
-    const theo = new Set(five.map((e) => { const p = targetPose(frame(e), 1); return [p.corner, p.browInner, p.lidTop, p.lean].map((v) => v.toFixed(1)).join(); }));
+    const dusty = new Set(five.map((e) => { const p = cowboyPose(frame(e), 1, false); return [p.corner, p.left.shoulder, p.left.elbow, p.hatDy].map((v) => v.toFixed(0)).join(); }));
     const zappo = new Set(five.map((e) => { const p = pixelPose(frame(e), 1, false); return [p.corner, p.earL, p.armL].map((v) => v.toFixed(0)).join(); }));
-    expect(theo.size).toBe(5);
+    expect(dusty.size).toBe(5);
     expect(zappo.size).toBe(5);
   });
   it('smiles when happy, frowns when sad, and scales with intensity', () => {
-    expect(targetPose(frame('happy'), 1).corner).toBeGreaterThan(0.8);
-    expect(targetPose(frame('sad'), 1).corner).toBeLessThan(-0.3);
+    expect(cowboyPose(frame('happy'), 1, false).corner).toBeGreaterThan(0.8);
+    expect(cowboyPose(frame('sad'), 1, false).corner).toBeLessThan(-0.3);
     expect(pixelPose(frame('sad'), 1, false).corner).toBeLessThan(0);
     expect(feelingOf({ name: 'sad', level: 0.5 }).tears).toBeCloseTo(FEELINGS.sad.tears / 2);
   });
@@ -222,24 +196,26 @@ describe('lip shapes', () => {
   });
 });
 
-import { animePose, elbowFor, idleHabit } from '../src/avatar/animePose';
 
-describe('anime Dr. Theo movement', () => {
+import { cowboyPose, toyHabit } from '../src/avatar/cowboyPose';
+
+describe('Sheriff Dusty movement', () => {
   const frame = (over: object = {}) => ({ present: true, walkIn: 1, state: 'idle' as const, mouth: 0, gestures: [], speaking: false, ...over });
-  const at = (name: string) => animePose(frame({ gestures: [{ name, p: 0.5 }] }), 2);
-  it('puts the hand where the gesture needs it', () => {
-    expect(at('wave').left.y).toBeLessThan(280);
-    expect(at('fun_fact').left.shape).toBe('point');
-    expect(at('celebrate').right.y).toBeLessThan(200);
-    expect(at('adjust_tie').left.x).toBeCloseTo(182, -1);
-    expect(animePose(frame({ state: 'thinking' }), 2).left.y).toBeLessThan(320); // to his chin
+  const at = (name: string) => cowboyPose(frame({ gestures: [{ name, p: 0.5 }] }), 2, false);
+  it('opens his mouth with the voice and turns his key while talking', () => {
+    const talking = cowboyPose(frame({ state: 'speaking', speaking: true, mouth: 0.8 }), 1.3, false);
+    expect(talking.mouth).toBeCloseTo(0.8);
+    expect(talking.key).not.toBe(0);
   });
-  it('keeps the elbow hanging down when the hand is near the shoulder', () => {
-    const { elbow } = elbowFor([128, 324], [100, 300], 112, 106, -1);
-    expect(elbow[1]).toBeGreaterThan(324);
+  it('raises a hand to wave, points for a fun fact and spins the rope to celebrate', () => {
+    expect(at('wave').right.shoulder).toBeLessThan(-100);
+    expect(at('fun_fact').hand).toBe('point');
+    expect(at('celebrate').lasso).toBeGreaterThan(0.9);
+    expect(at('celebrate').hatDy).toBeLessThan(-5);
   });
-  it('fidgets only now and then, and not while talking', () => {
-    const share = Array.from({ length: 900 }, (_, i) => idleHabit(i / 10)).filter((h) => h.name !== 'none').length / 900;
+  it('waddles in from the left and fidgets only now and then', () => {
+    expect(cowboyPose(frame({ walkIn: 0.05 }), 1, false).x).toBeLessThan(-50);
+    const share = Array.from({ length: 1000 }, (_, i) => toyHabit(i / 10)).filter((h) => h.name !== 'none').length / 1000;
     expect(share).toBeGreaterThan(0.1);
     expect(share).toBeLessThan(0.4);
   });

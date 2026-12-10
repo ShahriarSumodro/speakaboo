@@ -52,8 +52,8 @@ REDIRECT_MESSAGES: dict[str, str] = {
 # Companion persona-voiced redirect replies
 CHARACTER_REDIRECT_MESSAGES: dict[str, dict[str, str]] = {
     "dr_theo": {
-        "violence": "Okay, okay, hold on. Let us keep our chat friendly. Shall we talk about something interesting from your week instead?",
-        "sexual": "That one is outside what we practise here. Fun fact: you can tell me about a place you love instead. Where would you pick?",
+        "violence": "Whoa there, partner. Let us keep our chat friendly. Shall we talk about something good from your week instead?",
+        "sexual": "That one is outside what we practise here, partner. Tell me about a place you love instead. Where would you pick?",
         "self_harm": "Your wellbeing matters. Please talk to someone you trust or a local support service. I am right here whenever you want to practise again.",
         "drugs": "Let us skip that topic and talk about health or hobbies instead. What do you do to relax?",
         "personal_info_request": "Please keep personal contact details private. Let us carry on with our conversation. What did you do today?",

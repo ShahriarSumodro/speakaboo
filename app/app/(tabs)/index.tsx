@@ -25,13 +25,13 @@ function Talk({ characterId }: { characterId: string }) {
   const a = useAvatar(characterId);
   const chars = useAsync(() => api.characters(), []);
   const info = chars.data?.find((c: any) => c.id === characterId);
-  const style: AvatarStyle = (info?.avatar_style as AvatarStyle) ?? (characterId === 'dr_theo' ? 'human_anime' : characterId === 'zappo' ? 'pixel_block' : 'none');
+  const style: AvatarStyle = (info?.avatar_style as AvatarStyle) ?? (characterId === 'dr_theo' ? 'toy_cowboy' : characterId === 'zappo' ? 'pixel_block' : 'none');
   const ready = a.phase === 'ready';
 
   const status = !a.active
-    ? a.wakeOn ? (a.userSpeaking ? 'Listening for a name…' : 'Say "Theo" or "Zappo" to start talking') : 'Tap once, then just talk. A pause is your turn.'
+    ? a.wakeOn ? (a.userSpeaking ? 'Listening for a name…' : 'Say "Dusty" or "Zappo" to start talking') : 'Tap once, then just talk. A pause is your turn.'
     : a.muted ? 'Muted. Tap the mic to talk again.'
-    : a.thinking ? `${a.name || 'Theo'} is thinking…`
+    : a.thinking ? `${a.name || 'Dusty'} is thinking…`
     : a.speaking ? 'Tap the screen to interrupt'
     : a.userSpeaking ? 'Listening…'
     : 'Go ahead, I am listening';
@@ -60,7 +60,7 @@ function Talk({ characterId }: { characterId: string }) {
           </View>
         ) : null}
         {a.error ? <Txt v="small" color="#FF9A9A" style={{ textAlign: 'center' }} numberOfLines={3}>{(a.error as Error).message}</Txt> : null}
-        {a.needsTap && !a.active ? <Button label="Tap to hear Theo" icon="volume-2" variant="accent" onPress={a.resumeSound} /> : null}
+        {a.needsTap && !a.active ? <Button label="Tap to hear Dusty" icon="volume-2" variant="accent" onPress={a.resumeSound} /> : null}
 
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 22 }}>
           {a.active ? (

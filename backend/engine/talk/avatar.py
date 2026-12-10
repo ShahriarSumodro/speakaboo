@@ -113,7 +113,7 @@ _GESTURE_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"\b(haha|funny|joke|laugh)\b", re.I), "laugh"),
     (re.compile(r"\b(hello|hi,? hi|welcome back|good (morning|afternoon|evening)|nice to (see|meet))\b", re.I), "wave"),
     (re.compile(r"\b(actually|technically|erm|um)\b", re.I), "adjust_glasses"),
-    (re.compile(r"\b(i'?m dr\.? theo|let me|as a scientist)\b", re.I), "adjust_tie"),
+    (re.compile(r"\b(i'?m (sheriff )?dusty|let me|sheriff on duty)\b", re.I), "adjust_tie"),
     (re.compile(r"\b(zap|level up|let'?s go|power up)\b", re.I), "excited"),
 ]
 

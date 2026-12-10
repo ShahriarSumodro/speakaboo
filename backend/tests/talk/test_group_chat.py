@@ -17,7 +17,7 @@ class FakeBrain:
 
     async def chat(self, messages, max_tokens=256, temperature=0.7, json_mode=False):
         system = messages[0].content
-        who = next(n for n in ("Zappo", "Dr. Theo") if f"you are {n}" in system)
+        who = next(n for n in ("Zappo", "Sheriff Dusty") if f"you are {n}" in system)
         self.calls.append(who)
         text = self.lines.get(who, f"This is {who} speaking. First sentence. Second sentence. Third sentence is too much.")
         return types.SimpleNamespace(content=text, tokens_in=10, tokens_out=10, model="fake")
@@ -39,7 +39,7 @@ def test_group_needs_two_or_three_distinct_characters():
 
 def test_addressed_character_answers_first_and_at_most_two_reply():
     g = _group("zappo", "dr_theo")
-    order = choose_speakers(g, "Theo, what do you think?")
+    order = choose_speakers(g, "Dusty, what do you think?")
     assert order[0].id == "dr_theo"
     assert len(order) <= group_chat.MAX_SPEAKERS_PER_TURN
 

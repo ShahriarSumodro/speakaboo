@@ -63,7 +63,7 @@ class PracticeClass(BaseModel):
     words: list[str] = Field(default_factory=list, max_length=8)
 
 
-PRACTICE_LEADS = {"dr_theo": "Okay, okay, let's put today's class to work!", "zappo": "Zap-zap! Practice quest time!"}
+PRACTICE_LEADS = {"dr_theo": "Howdy, partner! Let's put today's class to work!", "zappo": "Zap-zap! Practice quest time!"}
 
 
 def practice_greeting(character_id: str, practice: PracticeClass) -> str:

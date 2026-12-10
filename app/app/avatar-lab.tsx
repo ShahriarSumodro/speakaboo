@@ -17,7 +17,7 @@ const LINES: Record<EmotionName, string> = {
   afraid: 'Oh no, a big spider! I am a little bit scared.',
 };
 const GESTURES = (Object.keys(GESTURE_MS) as GestureName[]).filter((g) => g !== 'walk_in');
-const WHO = [{ style: 'human_anime' as const, id: 'dr_theo', name: 'Dr. Theo' }, { style: 'pixel_block' as const, id: 'zappo', name: 'Zappo' }];
+const WHO = [{ style: 'toy_cowboy' as const, id: 'dr_theo', name: 'Sheriff Dusty' }, { style: 'pixel_block' as const, id: 'zappo', name: 'Zappo' }];
 
 /** Try every expression, gesture and way of talking on both characters, without a conversation or the AI. */
 export default function AvatarLab() {

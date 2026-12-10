@@ -45,7 +45,7 @@ class CharacterResponse(BaseModel):
     ai_disclaimer: str = "AI character — can make mistakes. Practice estimate only."
     tags: list[str]
     preview_audio_url: str
-    avatar_style: str = "none"  # how the app draws this character: "human_anime", "pixel_block" or "none" (voice only)
+    avatar_style: str = "none"  # how the app draws this character: "toy_cowboy", "pixel_block" or "none" (voice only)
 
 
 def _to_response(c) -> CharacterResponse:
