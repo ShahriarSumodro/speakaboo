@@ -14,7 +14,9 @@ are a JSON file plus a model; nothing else changes.
   crisis the face is soft and concerned and cheering/laughing gestures are removed. The feeling lingers about 3.5 s after the line, then fades.
 - **Face channels** are shared (`app/src/avatar/emotion.ts`); each character draws them its own way. **Lip shapes** come from the words
   (`visemes.ts`), advancing only while the voice makes sound; mouth and brow outlines are shared (`face.ts`).
-- Dr. Theo: `Theo.tsx` (body), `TheoFace.tsx` (eyes with two lids, brows, lips/teeth/tongue, blush, tears), `Room.tsx`.
+- Dr. Theo is drawn **anime-style** (`avatar_style: human_anime`): layered SVG line art with cel shading in `AnimeStage.tsx` (springs, blinking),
+  `AnimeHead.tsx`, `AnimeBody.tsx`, `AnimeRoom.tsx`; hand placement and idle habits in `animePose.ts`. The older 3D version (`Theo.tsx`,
+  `human_3d`) is still in the code; change `avatar_style` in `dr_theo.json` to switch back.
   Zappo: `Zappo.tsx` (sprite and effects), `BlockWorld.tsx`.
 - **Preview** every emotion and gesture without the AI: Characters tab > "Try expressions" (`/avatar-lab`).
 

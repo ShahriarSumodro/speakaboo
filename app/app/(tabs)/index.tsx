@@ -25,7 +25,7 @@ function Talk({ characterId }: { characterId: string }) {
   const a = useAvatar(characterId);
   const chars = useAsync(() => api.characters(), []);
   const info = chars.data?.find((c: any) => c.id === characterId);
-  const style: AvatarStyle = (info?.avatar_style as AvatarStyle) ?? (characterId === 'dr_theo' ? 'human_3d' : characterId === 'zappo' ? 'pixel_block' : 'none');
+  const style: AvatarStyle = (info?.avatar_style as AvatarStyle) ?? (characterId === 'dr_theo' ? 'human_anime' : characterId === 'zappo' ? 'pixel_block' : 'none');
   const ready = a.phase === 'ready';
 
   const status = !a.active

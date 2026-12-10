@@ -46,7 +46,7 @@ class Character:
     feedback_style: str = ""
     ai_disclaimer: str = DEFAULT_AI_DISCLAIMER
     tags: list[str] = field(default_factory=list)
-    avatar_style: str = "none"  # "human_3d" | "pixel_block" | "none"
+    avatar_style: str = "none"  # "human_anime" | "pixel_block" | "none"
     wake_words: list[str] = field(default_factory=list)  # names that wake this character ("theo", "dr theo")
     wake_replies: list[str] = field(default_factory=list)  # short lines said when woken by name
     device_voice: dict = field(default_factory=lambda: {"pitch": 1.0, "rate": 1.0})  # the phone's own voice when the server voice is unavailable

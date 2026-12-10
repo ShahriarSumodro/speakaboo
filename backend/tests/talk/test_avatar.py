@@ -122,7 +122,7 @@ def test_pitch_makes_a_voice_higher_and_shorter_and_plain_voices_are_untouched()
 def test_zappo_is_a_pixel_character_with_a_squeaky_voice_and_the_catalog_says_how_to_draw_each(client):
     chars = {c["id"]: c for c in client.get("/api/characters/").json()}
     assert chars["zappo"]["avatar_style"] == "pixel_block" and chars["zappo"]["voice_id"] == "hannah@1.5"
-    assert chars["dr_theo"]["avatar_style"] == "human_3d" and set(chars) == {"dr_theo", "zappo"}
+    assert chars["dr_theo"]["avatar_style"] == "human_anime" and set(chars) == {"dr_theo", "zappo"}
 
 
 def test_zappo_greets_in_his_own_voice(client):

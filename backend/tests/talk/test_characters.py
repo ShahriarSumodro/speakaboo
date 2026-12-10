@@ -13,7 +13,7 @@ class TestCharacterLoading:
         assert char.id == "dr_theo"
         assert char.name == "Dr. Theo"
         assert char.role == "practice_friend"
-        assert char.avatar_style == "human_3d"
+        assert char.avatar_style == "human_anime"
         assert char.persona_prompt
         assert char.voice_id
         assert not char.locked
@@ -25,7 +25,7 @@ class TestCharacterLoading:
     def test_the_two_shipped_characters_exist(self):
         chars = list_characters()
         assert {c.id for c in chars} == {"dr_theo", "zappo"}
-        assert {c.avatar_style for c in chars} == {"human_3d", "pixel_block"}
+        assert {c.avatar_style for c in chars} == {"human_anime", "pixel_block"}
 
     def test_characters_have_vocabulary_focus(self):
         chars = list_characters()

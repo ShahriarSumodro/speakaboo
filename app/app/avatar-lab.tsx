@@ -17,15 +17,22 @@ const LINES: Record<EmotionName, string> = {
   afraid: 'Oh no, a big spider! I am a little bit scared.',
 };
 const GESTURES = (Object.keys(GESTURE_MS) as GestureName[]).filter((g) => g !== 'walk_in');
-const WHO = [{ style: 'human_3d' as const, id: 'dr_theo', name: 'Dr. Theo' }, { style: 'pixel_block' as const, id: 'zappo', name: 'Zappo' }];
+const WHO = [{ style: 'human_anime' as const, id: 'dr_theo', name: 'Dr. Theo' }, { style: 'pixel_block' as const, id: 'zappo', name: 'Zappo' }];
 
 /** Try every expression, gesture and way of talking on both characters, without a conversation or the AI. */
 export default function AvatarLab() {
   const { c } = useTheme();
-  const params = useLocalSearchParams<{ character?: string; emotion?: string; talk?: string; gesture?: string; bare?: string }>();
+  const params = useLocalSearchParams<{ character?: string; emotion?: string; talk?: string; gesture?: string; bare?: string; freeze?: string }>();
   const [who, setWho] = useState(params.character === 'zappo' ? 1 : 0);
   const [emotion, setEmotion] = useState<EmotionName>(isEmotion(params.emotion) ? params.emotion : 'neutral');
-  const director = useMemo(() => new Director(), [who]);
+  const director = useMemo(() => {
+    const d = new Director();
+    if (params.freeze && params.gesture) { // hold a gesture at its peak, to look at it (or screenshot it)
+      const live = d.frame.bind(d);
+      d.frame = (now: number) => ({ ...live(now), gestures: [{ name: params.gesture as GestureName, p: 0.5 }] });
+    }
+    return d;
+  }, [who, params.freeze, params.gesture]);
 
   const play = useCallback((feel: EmotionName, talk: boolean, gesture?: GestureName) => {
     const text = LINES[feel];

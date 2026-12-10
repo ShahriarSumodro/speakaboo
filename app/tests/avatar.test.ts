@@ -221,3 +221,26 @@ describe('lip shapes', () => {
     expect(mouthOutline({ ...base, open: 0, corner: 1 }).innerTop[0][1]).toBeGreaterThan(mouthOutline({ ...base, open: 0, corner: -1 }).innerTop[0][1]);
   });
 });
+
+import { animePose, elbowFor, idleHabit } from '../src/avatar/animePose';
+
+describe('anime Dr. Theo movement', () => {
+  const frame = (over: object = {}) => ({ present: true, walkIn: 1, state: 'idle' as const, mouth: 0, gestures: [], speaking: false, ...over });
+  const at = (name: string) => animePose(frame({ gestures: [{ name, p: 0.5 }] }), 2);
+  it('puts the hand where the gesture needs it', () => {
+    expect(at('wave').left.y).toBeLessThan(280);
+    expect(at('fun_fact').left.shape).toBe('point');
+    expect(at('celebrate').right.y).toBeLessThan(200);
+    expect(at('adjust_tie').left.x).toBeCloseTo(182, -1);
+    expect(animePose(frame({ state: 'thinking' }), 2).left.y).toBeLessThan(320); // to his chin
+  });
+  it('keeps the elbow hanging down when the hand is near the shoulder', () => {
+    const { elbow } = elbowFor([128, 324], [100, 300], 112, 106, -1);
+    expect(elbow[1]).toBeGreaterThan(324);
+  });
+  it('fidgets only now and then, and not while talking', () => {
+    const share = Array.from({ length: 900 }, (_, i) => idleHabit(i / 10)).filter((h) => h.name !== 'none').length / 900;
+    expect(share).toBeGreaterThan(0.1);
+    expect(share).toBeLessThan(0.4);
+  });
+});
