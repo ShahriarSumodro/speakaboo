@@ -5,6 +5,9 @@
  * No UI code here (src/lib-style rule): it is plain TypeScript and unit-tested.
  */
 
+import { Emotion, isEmotion, NEUTRAL } from './emotion';
+import { LipShape, LipTrack, SHAPES } from './visemes';
+
 export type AvatarState = 'idle' | 'listening' | 'thinking' | 'speaking';
 export type GestureName = 'wave' | 'walk_in' | 'hold_on' | 'fun_fact' | 'excited' | 'celebrate' | 'sigh' | 'adjust_glasses' | 'adjust_tie' | 'laugh' | 'tilt' | 'nod';
 
@@ -21,6 +24,7 @@ export interface Performance {
   gestures: { t: number; gesture: string }[];
   mouth: { fps: number; offset_ms: number; values: number[] };
   audio?: string[];
+  emotion?: { name: string; level: number }; // how the character feels while saying this line
 }
 
 export const GESTURE_MS: Record<GestureName, number> = {
@@ -45,7 +49,12 @@ export interface RigFrame {
   mouth: number; // 0..1
   gestures: { name: GestureName; p: number }[]; // gestures happening now, p = how far through (0..1)
   speaking: boolean;
+  emotion?: Emotion;
+  lips?: LipShape; // which shape the lips make right now
 }
+
+/** How long a feeling stays on the face after the line ends (ms). */
+export const AFTERGLOW_MS = 3500;
 
 /** Measures how far this device's clock is from the server's, using the quickest round trip seen. */
 export class ClockSync {
@@ -76,6 +85,8 @@ export class Director {
   private shownAt: number | null = null; // when the character walked in
   private forcedPresent = false;
   private seen = new Set<string>();
+  private lipTrack: { id: string; track: LipTrack } | null = null;
+  private mood: { emotion: Emotion; until: number } | null = null;
 
   /** True the first time a performance id is offered, so the same line arriving twice only plays once. */
   isNew(id: string) {
@@ -147,6 +158,7 @@ export class Director {
     let mouth = 0;
     const gestures: RigFrame['gestures'] = [];
     let speaking = false;
+    let lips = SHAPES.rest;
     if (perf && started) {
       state = 'idle';
       for (const e of perf.events) if (t >= e.t) state = (['idle', 'listening', 'thinking', 'speaking'].includes(e.state) ? e.state : 'idle') as AvatarState;
@@ -163,6 +175,13 @@ export class Director {
       } else if (speaking) {
         mouth = 0.35 + 0.3 * Math.abs(Math.sin(t / 120)); // no audio track: a plausible talking motion
       }
+      if (speaking) {
+        if (this.lipTrack?.id !== perf.id) this.lipTrack = { id: perf.id, track: new LipTrack(perf.text, perf.mouth.values) };
+        lips = this.lipTrack.track.at(((t - perf.mouth.offset_ms) / 1000) * perf.mouth.fps, t / Math.max(1, perf.duration_ms));
+      }
+      const e = perf.emotion;
+      if (e && isEmotion(e.name)) this.mood = { emotion: { name: e.name, level: e.level }, until: this.localStart + perf.duration_ms + AFTERGLOW_MS };
+      else this.mood = null;
       for (const g of perf.gestures) {
         if (!known(g.gesture)) continue;
         const p = (t - g.t) / GESTURE_MS[g.gesture];
@@ -170,6 +189,12 @@ export class Director {
       }
       if (t > perf.duration_ms + 400) this.perf = null;
     }
-    return { present, walkIn, state, mouth, gestures, speaking };
+    // the feeling lingers a moment after the words, fading out
+    let emotion = NEUTRAL;
+    if (this.mood && nowMs < this.mood.until) {
+      const fade = Math.min(1, (this.mood.until - nowMs) / 1200);
+      emotion = { name: this.mood.emotion.name, level: this.mood.emotion.level * fade };
+    }
+    return { present, walkIn, state, mouth, gestures, speaking, emotion, lips };
   }
 }

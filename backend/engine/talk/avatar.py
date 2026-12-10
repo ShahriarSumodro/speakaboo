@@ -118,6 +118,31 @@ _GESTURE_RULES: list[tuple[re.Pattern[str], str]] = [
 ]
 
 
+EMOTIONS = ("neutral", "happy", "sad", "angry", "surprised", "afraid")
+
+# First match wins, so the more specific feelings come before plain happiness ("Oh no, how wonderful" is rare; "Wow, great" is surprise).
+_EMOTION_RULES: list[tuple[re.Pattern[str], str, float]] = [
+    (re.compile(r"\b(i'?m (so |really )?sorry|so sorry|sorry to hear|that'?s (really |so )?(hard|sad|tough)|that sounds (really |so )?(hard|sad|tough|lonely|painful|stressful)|i miss|that'?s a shame|unfortunately)\b", re.I), "sad", 0.8),
+    (re.compile(r"\b(scary|scared|afraid|spooky|terrifying|frightening|yikes|eek)\b", re.I), "afraid", 0.85),
+    (re.compile(r"\b(gr+|not fair|so unfair|how rude|how annoying|so annoying|so frustrating|that makes me (cross|angry|mad))\b", re.I), "angry", 0.75),
+    (re.compile(r"\b(wow|whoa|really\?|no way|what\?|seriously|i can'?t believe|oh my|incredible|unbelievable)", re.I), "surprised", 0.85),
+    (re.compile(r"\b(great|good job|well done|brilliant|amazing|perfect|excellent|fantastic|awesome|nice|love (it|that)|proud|happy|glad|yay|hooray|haha|fun fact|exciting|level up|welcome back)\b", re.I), "happy", 0.85),
+]
+_CHEERY_GESTURES = {"celebrate", "excited", "laugh", "fun_fact"}
+
+
+def pick_emotion(text: str, mood: str = "ok") -> dict[str, Any]:
+    """How the character feels while saying this line. A learner who is struggling gets a soft, concerned face, whatever the words."""
+    if mood == "crisis":
+        return {"name": "sad", "level": 0.4}
+    if mood == "low":
+        return {"name": "sad", "level": 0.5}
+    for pattern, name, level in _EMOTION_RULES:
+        if pattern.search(text):
+            return {"name": name, "level": level}
+    return {"name": "happy", "level": 0.3} if "!" in text else {"name": "neutral", "level": 0.0}
+
+
 def pick_gestures(text: str, duration_ms: int, kind: str = "reply") -> list[dict[str, Any]]:
     """Timed gestures for a line: keyword-driven, placed where the words are in the sentence, plus a nod/tilt."""
     events: list[dict[str, Any]] = []
@@ -149,6 +174,7 @@ def build_performance(
     kind: str = "reply",
     start_at_ms: Optional[int] = None,
     device_voice: Optional[dict[str, float]] = None,
+    mood: str = "ok",
 ) -> dict[str, Any]:
     """One timeline for everything the character does for one line of speech (audio chunks play back to back)."""
     mouth: list[int] = []
@@ -166,6 +192,8 @@ def build_performance(
     lead_in = 900 if kind == "welcome" else 0  # the welcome starts with the character walking in
     events = [{"t": 0, "state": "speaking"}, {"t": duration + lead_in, "state": "idle"}]
     gestures = pick_gestures(text, duration, kind)
+    if mood != "ok":  # no cheering or laughing at someone who is struggling
+        gestures = [g for g in gestures if g["gesture"] not in _CHEERY_GESTURES]
     if lead_in:
         gestures = [{"t": 0, "gesture": "walk_in"}] + [{"t": g["t"] + lead_in, "gesture": g["gesture"]} for g in gestures]
     perf: dict[str, Any] = {
@@ -180,6 +208,7 @@ def build_performance(
         "chunk_starts_ms": [lead_in + s for s in chunk_starts],
         "events": events,
         "gestures": gestures,
+        "emotion": pick_emotion(text, mood),
         "mouth": {"fps": MOUTH_FPS, "offset_ms": lead_in, "values": mouth},
     }
     if not audio_chunks:  # no server voice: the screen that speaks reads the words with the device's own voice

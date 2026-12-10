@@ -264,7 +264,7 @@ async def live_turn(
         voice = dict(character.device_voice)
         if getattr(state, "slow_speech", False):
             voice["rate"] = round(float(voice.get("rate", 1.0)) * SLOW_RATE, 2)
-        perf = build_performance(conversation_id=state.id, character_id=character.id, text=text, audio_chunks=[wav] if wav else [], kind="reply", start_at_ms=start, device_voice=voice)
+        perf = build_performance(conversation_id=state.id, character_id=character.id, text=text, audio_chunks=[wav] if wav else [], kind="reply", start_at_ms=start, device_voice=voice, mood=cursor.get("mood", "ok"))
         perf.update({"id": f"{turn_id}-{index}", "turn_id": turn_id, "segment": index})
         cursor["ms"] = start + perf["duration_ms"]
         if first_audio_ms is None:
@@ -309,6 +309,7 @@ async def live_turn(
 
     # 2. Safety and care (a learner in crisis is answered with care, never with a canned redirect)
     blocked, mood = safety_with_care(check_content_safety(user_text, is_user_message=True, age_band=state.age_band), user_text)
+    cursor["mood"] = mood  # the character's face follows how the learner seems
     if blocked and blocked != "self_harm":
         line = get_redirect_message(blocked, character_id=character.id)
         await say_lines([line])
@@ -321,6 +322,7 @@ async def live_turn(
     state.user_transcripts.append(user_text)
     level = estimate_level(state.user_transcripts)
     care_mood = mood if mood != "ok" else ("low" if session_mood in ("low", "crisis") else "ok")
+    cursor["mood"] = care_mood
     if wants_slow_speech(user_text) and not state.slow_speech:
         state.slow_speech = True  # stays on for the rest of this conversation
         logger.info("live turn %s: the learner asked for slower speech; slow mode on", turn_id)

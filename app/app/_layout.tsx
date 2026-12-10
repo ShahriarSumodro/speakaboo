@@ -51,6 +51,7 @@ function RootStack() {
         <Stack.Screen name="review" options={{ title: 'Daily review' }} />
         <Stack.Screen name="paywall" options={{ title: 'IELTS Pass', presentation: 'modal' }} />
         <Stack.Screen name="notebook" options={{ title: "Notebook" }} />
+        <Stack.Screen name="avatar-lab" options={{ title: "Expressions" }} />
       </Stack>
     </>
   );

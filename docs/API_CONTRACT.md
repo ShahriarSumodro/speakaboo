@@ -100,4 +100,4 @@ All REST and SSE endpoints exposed by `backend/routes/*.py` and consumed by the 
 |---|---|---|
 | GET | `/api/avatar/time` | Server clock in ms, for syncing screens |
 | POST | `/api/avatar/welcome` | Open the app: start or resume the conversation; returns the greeting performance (timeline + audio). With `practice: {title, can_do, words}` it starts a NEW conversation whose goal is that finished class |
-| WS | `/api/avatar/stream?token&conversation_id[&audio=1]` | Every screen watching a conversation receives `performance` and `state` messages |
+| WS | `/api/avatar/stream?token&conversation_id[&audio=1]` | Every screen watching a conversation receives `performance` and `state` messages. A `performance` carries `emotion: {name: neutral|happy|sad|angry|surprised|afraid, level: 0..1}` |

@@ -7,7 +7,7 @@ import struct
 import uuid
 import wave
 
-from backend.engine.talk.avatar import build_performance, merge_wavs, mouth_envelope, pick_gestures, wav_duration_ms
+from backend.engine.talk.avatar import EMOTIONS, build_performance, merge_wavs, mouth_envelope, pick_emotion, pick_gestures, wav_duration_ms
 
 
 def _tone_wav(seconds: float = 1.0, loud: float = 0.6, rate: int = 16000) -> bytes:
@@ -156,3 +156,24 @@ def test_a_streamed_wav_with_an_unknown_length_header_gets_its_real_length():
     assert wav_duration_ms(broken) == 1000
     fixed = normalize_wav(broken)
     assert fixed[4:8] != b"\xff\xff\xff\xff" and wav_duration_ms(fixed) == 1000
+
+
+def test_each_basic_emotion_is_chosen_from_what_the_character_says():
+    lines = {
+        "happy": "Well done, that was brilliant!",
+        "sad": "I'm so sorry. That sounds really hard.",
+        "angry": "Grr, those tricky verbs are so annoying!",
+        "surprised": "Wow, you cooked all of it yourself?",
+        "afraid": "A spider in your shoe? How scary.",
+        "neutral": "What did you do this morning?",
+    }
+    for name, line in lines.items():
+        assert pick_emotion(line)["name"] == name, line
+    assert set(lines) == set(EMOTIONS)
+
+
+def test_a_struggling_learner_never_gets_a_cheering_character():
+    for mood in ("low", "crisis"):
+        perf = build_performance(conversation_id="c", character_id="zappo", text="Wow, great! Haha, fun fact!", audio_chunks=[], mood=mood)
+        assert perf["emotion"]["name"] == "sad" and perf["emotion"]["level"] <= 0.5
+        assert not {g["gesture"] for g in perf["gestures"]} & {"celebrate", "excited", "laugh", "fun_fact"}

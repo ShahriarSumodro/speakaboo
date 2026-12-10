@@ -173,3 +173,51 @@ describe('Director with a streamed reply', () => {
 function perfFor(id: string) {
   return { id, conversation_id: 'c', character_id: 'dr_theo', kind: 'reply', text: 'Hi there friend.', start_at_ms: 0, audio_offset_ms: 0, duration_ms: 1500, events: [{ t: 0, state: 'speaking' }, { t: 1500, state: 'idle' }], gestures: [], mouth: { fps: 25, offset_ms: 0, values: [50, 50] } };
 }
+
+import { EMOTIONS, feelingOf, FEELINGS } from '../src/avatar/emotion';
+import { lipSequence, LipTrack } from '../src/avatar/visemes';
+import { mouthOutline } from '../src/avatar/face';
+
+describe('emotions on both characters', () => {
+  const frame = (name: string, level = 1) => ({ present: true, walkIn: 1, state: 'idle' as const, mouth: 0, gestures: [], speaking: false, emotion: { name: name as any, level } });
+  it('gives all five basic emotions a different face and body', () => {
+    const five = EMOTIONS.filter((e) => e !== 'neutral');
+    expect(five).toHaveLength(5);
+    const theo = new Set(five.map((e) => { const p = targetPose(frame(e), 1); return [p.corner, p.browInner, p.lidTop, p.lean].map((v) => v.toFixed(1)).join(); }));
+    const zappo = new Set(five.map((e) => { const p = pixelPose(frame(e), 1, false); return [p.corner, p.earL, p.armL].map((v) => v.toFixed(0)).join(); }));
+    expect(theo.size).toBe(5);
+    expect(zappo.size).toBe(5);
+  });
+  it('smiles when happy, frowns when sad, and scales with intensity', () => {
+    expect(targetPose(frame('happy'), 1).corner).toBeGreaterThan(0.8);
+    expect(targetPose(frame('sad'), 1).corner).toBeLessThan(-0.3);
+    expect(pixelPose(frame('sad'), 1, false).corner).toBeLessThan(0);
+    expect(feelingOf({ name: 'sad', level: 0.5 }).tears).toBeCloseTo(FEELINGS.sad.tears / 2);
+  });
+  it('lets a feeling linger after the line and then fade', () => {
+    const d = new Director();
+    d.clock.offsetMs = 0;
+    d.play(perf({ emotion: { name: 'happy', level: 1 } }));
+    expect(d.frame(10_500).emotion).toEqual({ name: 'happy', level: 1 });
+    d.frame(12_500);
+    expect(d.frame(13_000).emotion?.name).toBe('happy');
+    expect(d.frame(30_000).emotion?.name).toBe('neutral');
+  });
+});
+
+describe('lip shapes', () => {
+  it('closes the lips on m/b/p and rounds them for oo', () => {
+    expect(lipSequence('mama').map((s) => s.name)).toEqual(['mbp', 'a', 'mbp', 'a']);
+    expect(lipSequence('zoo')[1].name).toBe('u');
+  });
+  it('does not run ahead through a silence', () => {
+    const track = new LipTrack('ma oo', [50, 50, 0, 0, 0, 0, 0, 0, 50, 50]);
+    expect(track.at(2)).toEqual(track.at(7)); // quiet frames hold the same place in the words
+  });
+  it('draws a wider gap when the jaw opens and none when the lips press', () => {
+    const base = { corner: 0, wide: 0, round: 0, press: 0, bite: 0 };
+    expect(mouthOutline({ ...base, open: 1 }).gap).toBeGreaterThan(0.6);
+    expect(mouthOutline({ ...base, open: 1, press: 1 }).gap).toBeLessThan(0.15);
+    expect(mouthOutline({ ...base, open: 0, corner: 1 }).innerTop[0][1]).toBeGreaterThan(mouthOutline({ ...base, open: 0, corner: -1 }).innerTop[0][1]);
+  });
+});

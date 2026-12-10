@@ -3,6 +3,7 @@
  * three.js, so it is unit-tested. Conventions: the character faces +z; a shoulder's rotation.x NEGATIVE swings an
  * arm forward, rotation.z swings it sideways (positive = towards +x, the character's left).
  */
+import { feelingOf } from './emotion';
 import type { GestureName, RigFrame } from './performance';
 
 export interface Arm {
@@ -27,6 +28,15 @@ export interface Pose {
   step: number; // leg swing phase (radians); stepAmp = how far
   stepAmp: number;
   armL: Arm; armR: Arm;
+  // face
+  browInner: number; browOuter: number; browPinch: number;
+  lidTop: number; lidLow: number; pupil: number;
+  corner: number; // mouth corners, -1 frown .. 1 smile
+  wide: number; round: number; press: number; bite: number; tongue: number; teeth: number;
+  blush: number; tears: number;
+  // body
+  sway: number; // hips side to side
+  twist: number; // torso turns
 }
 
 const arm = (sx = 0.05, sz = 0.08, ex = -0.18, curl = 0.35, sy = 0, point = 0): Arm => ({ sx, sy, sz, ex, curl, point });
@@ -34,6 +44,7 @@ const arm = (sx = 0.05, sz = 0.08, ex = -0.18, curl = 0.35, sy = 0, point = 0): 
 export const restPose = (): Pose => ({
   headX: 0, headY: 0, headZ: 0, lean: 0, brow: 0, browTilt: 0, smile: 0.25, open: 0, eyeX: 0, eyeY: 0, blink: 0, shrug: 0, bodyY: 0, bodyZ: 0, step: 0, stepAmp: 0,
   armL: arm(0.05, 0.08), armR: arm(0.05, -0.08),
+  browInner: 0, browOuter: 0, browPinch: 0, lidTop: 0, lidLow: 0, pupil: 0, corner: 0.25, wide: 0, round: 0, press: 0, bite: 0, tongue: 0, teeth: 0, blush: 0, tears: 0, sway: 0, twist: 0,
 });
 
 const sin = Math.sin;
@@ -144,7 +155,44 @@ export function targetPose(frame: RigFrame, t: number): Pose {
     pose.armR.sx = 0.05 - (0.3 + 0.35 * sin(t * 1.4 + 2)) * energy; pose.armR.sz = -0.1 - 0.15 * energy; pose.armR.ex = -0.2 - (0.8 + 0.4 * sin(t * 2.1)) * energy;
   }
 
+  pose.sway = 0.012 * sin(t * 0.45); pose.twist = 0.03 * sin(t * 0.31);
+  // eyes make small quick jumps, as real eyes do
+  const jump = Math.floor(t * 1.4);
+  pose.eyeX += 0.07 * sin(jump * 12.9898); pose.eyeY += 0.04 * sin(jump * 78.233);
+
+  // what he feels: face first, then the whole body
+  const f = feelingOf(frame.emotion);
+  pose.browInner = f.browInner; pose.browOuter = f.browOuter; pose.browPinch = f.browPinch;
+  pose.brow += f.browLift; pose.lidTop = f.lidTop; pose.lidLow = f.lidLow; pose.pupil = f.pupil;
+  pose.blush = f.blush; pose.tears = f.tears;
+  pose.headX += f.headX; pose.headZ += f.headZ; pose.lean += f.lean; pose.shrug += 0.028 * f.shoulders;
+  pose.eyeY += 0.5 * f.gazeY;
+  pose.bodyY += 0.012 * f.bounce * Math.abs(sin(t * 5.2));
+  pose.sway += 0.025 * f.bounce * sin(t * 2.6);
+  if (f.tremble > 0) { pose.headY += 0.025 * f.tremble * sin(t * 37); pose.sway += 0.004 * f.tremble * sin(t * 43); }
+  for (const [a, s] of [[pose.armL, 1], [pose.armR, -1]] as const) {
+    a.sz += s * 0.28 * f.armsOut; a.ex -= 0.75 * f.armsOut; a.curl = a.curl * (1 - f.fists) + f.fists;
+    a.sx -= 0.2 * f.armsOut;
+    a.sz += s * 0.012 * f.tremble * sin(t * 31 + s);
+  }
+  if (frame.emotion?.name === 'afraid') { // hands drawn in to the chest
+    const k = frame.emotion.level;
+    for (const [a, s] of [[pose.armL, 1], [pose.armR, -1]] as const) { a.sx -= 0.55 * k; a.sz -= s * 0.2 * k; a.ex -= 1.0 * k; }
+  }
+
   for (const g of frame.gestures) GESTURES[g.name](pose, g.p, t);
+
+  // the mouth: smile or frown from the feeling and gestures, lip shape from the word being said
+  pose.corner = Math.max(-1, Math.min(1, pose.smile + f.corner - 0.15 * (f.corner < 0 ? 1 : 0)));
+  const lips = frame.speaking ? frame.lips : undefined;
+  if (lips) {
+    pose.open = Math.min(1, pose.open * lips.open);
+    pose.press = lips.press; pose.bite = lips.bite; pose.tongue = lips.tongue;
+  }
+  pose.wide = Math.min(1, (lips?.wide ?? 0) * 0.7 + f.wide);
+  pose.round = Math.min(1, (lips?.round ?? 0) + (frame.speaking ? 0.35 : 1) * f.round);
+  if (!frame.speaking) pose.open = Math.max(pose.open, f.openBias);
+  pose.teeth = Math.min(1, Math.max(f.teeth, pose.open * 1.6));
 
   if (frame.walkIn < 1) {
     const w = ease(frame.walkIn);
@@ -157,14 +205,15 @@ export function targetPose(frame: RigFrame, t: number): Pose {
   return pose;
 }
 
-const numericKeys: (keyof Pose)[] = ['headX', 'headY', 'headZ', 'lean', 'brow', 'browTilt', 'smile', 'open', 'eyeX', 'eyeY', 'blink', 'shrug', 'bodyY', 'bodyZ', 'step', 'stepAmp'];
+const numericKeys: (keyof Pose)[] = ['headX', 'headY', 'headZ', 'lean', 'brow', 'browTilt', 'smile', 'open', 'eyeX', 'eyeY', 'blink', 'shrug', 'bodyY', 'bodyZ', 'step', 'stepAmp',
+  'browInner', 'browOuter', 'browPinch', 'lidTop', 'lidLow', 'pupil', 'corner', 'wide', 'round', 'press', 'bite', 'tongue', 'teeth', 'blush', 'tears', 'sway', 'twist'];
 const armKeys: (keyof Arm)[] = ['sx', 'sy', 'sz', 'ex', 'curl', 'point'];
 
 /** Move `cur` toward `target`. `rate` is how fast (per second); the mouth follows quickly so lips stay locked to the voice. */
 export function approach(cur: Pose, target: Pose, dt: number): Pose {
   const k = (rate: number) => 1 - Math.exp(-rate * dt);
   for (const key of numericKeys) {
-    const rate = key === 'open' ? 38 : key === 'blink' ? 30 : key === 'bodyZ' || key === 'step' || key === 'stepAmp' ? 60 : 9;
+    const rate = key === 'open' || key === 'press' ? 38 : key === 'wide' || key === 'round' || key === 'bite' || key === 'tongue' ? 22 : key === 'eyeX' || key === 'eyeY' ? 25 : key === 'blink' ? 30 : key === 'bodyZ' || key === 'step' || key === 'stepAmp' ? 60 : 9;
     (cur[key] as number) += ((target[key] as number) - (cur[key] as number)) * k(rate);
   }
   for (const side of ['armL', 'armR'] as const) {

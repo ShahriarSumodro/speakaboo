@@ -8,6 +8,16 @@ conversation with a character who is already in the room when the app opens. IEL
 glasses, "Fun fact!", "Okay, okay, here's the thing..."). Not a likeness of any real person or TV character. Further characters
 are a JSON file plus a model; nothing else changes.
 
+## Feelings, lips and body (2026-12-10)
+- **Five basic emotions** (happy, sad, angry, surprised, afraid, plus neutral). The server picks one per spoken line (`pick_emotion` in
+  `engine/talk/avatar.py`) and sends `emotion: {name, level}` in the performance, so every screen feels the same. When the learner seems low or in
+  crisis the face is soft and concerned and cheering/laughing gestures are removed. The feeling lingers about 3.5 s after the line, then fades.
+- **Face channels** are shared (`app/src/avatar/emotion.ts`); each character draws them its own way. **Lip shapes** come from the words
+  (`visemes.ts`), advancing only while the voice makes sound; mouth and brow outlines are shared (`face.ts`).
+- Dr. Theo: `Theo.tsx` (body), `TheoFace.tsx` (eyes with two lids, brows, lips/teeth/tongue, blush, tears), `Room.tsx`.
+  Zappo: `Zappo.tsx` (sprite and effects), `BlockWorld.tsx`.
+- **Preview** every emotion and gesture without the AI: Characters tab > "Try expressions" (`/avatar-lab`).
+
 ## One timeline for every screen
 The server owns the character. A **performance** is one spoken line: `start_at_ms` (SERVER clock), `audio_offset_ms`, `duration_ms`,
 `events` (state changes), `gestures` (timed: wave, walk_in, hold_on, fun_fact, excited, celebrate, sigh, adjust_glasses,

@@ -35,6 +35,7 @@ export default function Characters() {
       </View>
       {loading && !data ? <Loading /> : error && !data ? <ErrorView error={error} onRetry={reload} /> : (
         <View style={{ gap: 14 }}>
+          <Button label="Try expressions" icon="smile" variant="secondary" onPress={() => router.push('/avatar-lab')} />
           {(data ?? []).map((ch: any) => {
             const look = LOOK[ch.avatar_style] ?? LOOK.none;
             const on = ch.id === current;
