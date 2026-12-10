@@ -60,6 +60,7 @@ function Talk({ characterId }: { characterId: string }) {
           </View>
         ) : null}
         {a.error ? <Txt v="small" color="#FF9A9A" style={{ textAlign: 'center' }} numberOfLines={3}>{(a.error as Error).message}</Txt> : null}
+        {a.phoneVoice ? <Txt v="small" color="rgba(255,255,255,0.65)" style={{ textAlign: 'center' }}>The free character voice has run out for now, so your phone's voice is speaking.</Txt> : null}
         {a.needsTap && !a.active ? <Button label="Tap to hear Dusty" icon="volume-2" variant="accent" onPress={a.resumeSound} /> : null}
 
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 22 }}>

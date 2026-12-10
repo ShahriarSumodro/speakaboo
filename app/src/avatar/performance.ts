@@ -85,6 +85,7 @@ export class Director {
   private shownAt: number | null = null; // when the character walked in
   private forcedPresent = false;
   private seen = new Set<string>();
+  private reading: { id: string; ms: number } | null = null; // expected length of a device-voice line
   private lipTrack: { id: string; track: LipTrack } | null = null;
   private mood: { emotion: Emotion; until: number } | null = null;
 
@@ -114,6 +115,29 @@ export class Director {
     }
     this.queue.push({ perf, start });
     this.queue.sort((a, b) => a.start - b.start);
+  }
+
+  /**
+   * The sound of a line has really started: move its timeline to match. A phone takes a moment (sometimes half a second)
+   * between "play" and sound, and the lips must follow the sound, not the request.
+   */
+  sync(perf: Performance, localStartMs: number) {
+    const later = this.queue.filter((q) => q.perf.id !== perf.id && q.start > localStartMs);
+    this.perf = perf;
+    this.localStart = localStartMs;
+    this.queue = later;
+    this.live = 'idle';
+  }
+
+  /** A line spoken by the device's own voice, whose length we cannot know: talk until `finish` says it is over. */
+  speakUntilDone(perf: Performance, localStartMs: number) {
+    const events = [{ t: 0, state: 'speaking' }];
+    this.sync({ ...perf, events, duration_ms: Math.max(perf.duration_ms, 600) * 3, mouth: { ...perf.mouth, values: [] }, audio_offset_ms: 0 }, localStartMs);
+    this.reading = { id: perf.id, ms: Math.max(600, perf.duration_ms) };
+  }
+
+  finish(id: string) {
+    if (this.perf?.id === id) this.perf = null;
   }
 
   /** The learner is talking or the character is thinking (not part of a performance). */
@@ -177,7 +201,8 @@ export class Director {
       }
       if (speaking) {
         if (this.lipTrack?.id !== perf.id) this.lipTrack = { id: perf.id, track: new LipTrack(perf.text, perf.mouth.values) };
-        lips = this.lipTrack.track.at(((t - perf.mouth.offset_ms) / 1000) * perf.mouth.fps, t / Math.max(1, perf.duration_ms));
+        const expected = this.reading?.id === perf.id ? this.reading.ms : perf.duration_ms;
+        lips = this.lipTrack.track.at(((t - perf.mouth.offset_ms) / 1000) * perf.mouth.fps, t / Math.max(1, expected));
       }
       const e = perf.emotion;
       if (e && isEmotion(e.name)) this.mood = { emotion: { name: e.name, level: e.level }, until: this.localStart + perf.duration_ms + AFTERGLOW_MS };

@@ -355,3 +355,12 @@ def test_voice_out_of_quota_fails_fast_and_lines_fall_back_to_the_device_voice(m
     perf = build_performance(conversation_id="c", character_id="zappo", text="Zap!", audio_chunks=[], device_voice={"pitch": 1.8, "rate": 1.08})
     assert perf["voice_fallback"] is True and perf["device_voice"]["pitch"] == 1.8
     monkeypatch.setattr(voice, "_voice_down_until", 0.0)
+
+
+def test_a_question_from_the_learner_is_recognised_so_the_reply_stays_on_it():
+    from backend.engine.talk.live import asks_something
+
+    for said in ("What is the third law of Newton", "so why does a rocket fly", "Can you explain gravity?", "tell me a joke", "You like cricket?"):
+        assert asks_something(said), said
+    for said in ("I went to university today.", "I ate cake this morning.", "My teacher said it was good", ""):
+        assert not asks_something(said), said

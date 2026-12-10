@@ -20,12 +20,24 @@ export function speak(text: string, opts: { rate?: number } = {}): Promise<void>
 }
 export const stopSpeaking = () => Speech.stop();
 
+/** The most natural English voice this device offers (phones often default to the flattest one). */
+let bestVoice: string | undefined;
+Speech.getAvailableVoicesAsync()
+  .then((voices) => {
+    const english = voices.filter((v) => /^en[-_](GB|US)/i.test(v.language));
+    const score = (v: (typeof voices)[number]) => (v.quality === 'Enhanced' ? 4 : 0) + (/natural|neural|premium|enhanced|network/i.test(`${v.identifier} ${v.name}`) ? 2 : 0) + (/GB/i.test(v.language) ? 1 : 0);
+    bestVoice = english.sort((a, b) => score(b) - score(a))[0]?.identifier;
+  })
+  .catch((e) => console.warn('could not list device voices', e));
+
 /** Speak with the device's own voice WITHOUT cutting off what is already being said (lines queue up). Free and offline:
  * the backup when the server voice is out of quota. Resolves when this line has been spoken (or stopped). */
-export function speakQueued(text: string, opts: { pitch?: number; rate?: number } = {}): Promise<void> {
+export function speakQueued(text: string, opts: { pitch?: number; rate?: number } = {}, onSound?: () => void): Promise<void> {
   return new Promise((resolve) => {
     Speech.speak(text, {
       language: 'en-GB',
+      voice: bestVoice,
+      onStart: () => { onSound?.(); },
       pitch: opts.pitch ?? 1,
       rate: (opts.rate ?? 1) * 0.95,
       onDone: () => resolve(),
@@ -43,7 +55,9 @@ export function stopAudio() {
 
 /** A WAV clip that is loaded and ready, so `start()` begins playback at an exact moment (used to sync the character's lips). */
 export interface PreparedClip {
-  start: () => Promise<void>; // resolves when playback ends; rejects if the browser blocks sound until the user taps
+  /** Resolves when playback ends; rejects if the browser blocks sound until the user taps. `onSound` fires once, when
+   * sound is really coming out, with how far into the clip it already is. */
+  start: (onSound?: (positionMs: number) => void) => Promise<void>;
   cancel: () => void;
 }
 
@@ -55,9 +69,10 @@ export async function prepareWav(bytes: Uint8Array): Promise<PreparedClip> {
     let finish: (() => void) | null = null;
     const done = () => { URL.revokeObjectURL(url); finish?.(); };
     return {
-      start: () =>
+      start: (onSound) =>
         new Promise<void>((resolve, reject) => {
           finish = resolve;
+          el.onplaying = () => { el.onplaying = null; onSound?.(el.currentTime * 1000); };
           el.onended = done;
           el.onerror = () => reject(new Error('The browser could not play this audio.'));
           current = { stop: () => { el.pause(); done(); } };
@@ -69,7 +84,7 @@ export async function prepareWav(bytes: Uint8Array): Promise<PreparedClip> {
   await setAudioModeAsync({ playsInSilentMode: true, allowsRecording: false });
   const file = new File(Paths.cache, `speakaboo-${Date.now()}-${Math.floor(Math.random() * 1e6)}.wav`);
   await file.write(bytes);
-  const player = createAudioPlayer({ uri: file.uri });
+  const player = createAudioPlayer({ uri: file.uri }, { updateInterval: 40 }); // frequent, to catch the moment sound starts
   let resolveEnd: (() => void) | null = null;
   let released = false;
   const handle = { stop: () => { if (!released) { try { player.pause(); } catch (e) { console.warn('audio stop', e); } } resolveEnd?.(); } };
@@ -81,11 +96,13 @@ export async function prepareWav(bytes: Uint8Array): Promise<PreparedClip> {
     try { if (file.exists) file.delete(); } catch (e) { console.warn('audio cleanup', e); }
   };
   return {
-    start: () =>
+    start: (onSound) =>
       new Promise<void>((resolve) => {
         resolveEnd = resolve;
+        let heard = false;
         current = handle;
         const sub = player.addListener('playbackStatusUpdate', (st: any) => {
+          if (!heard && st.playing && st.currentTime > 0) { heard = true; onSound?.(st.currentTime * 1000); }
           if (st.didJustFinish) { sub.remove(); resolve(); }
         });
         player.play();

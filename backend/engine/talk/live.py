@@ -43,19 +43,24 @@ SPEECH_FORMAT = """OUTPUT FORMAT (this is spoken aloud, so the words come first)
 2. Then a new line containing exactly: ###
 3. Then ONE line of JSON: {"correction": {"original": "...", "better": "...", "reason_short": "..."} or null, "new_words": [], "mood": "ok" | "low" | "crisis"}
 Set "mood" to how the learner seems right now. Never put the JSON before the spoken reply.
+STAY ON THEIR TOPIC (this matters more than any other habit): what they said LAST decides what you talk about. If they ask
+you something or change the subject, answer it and stay on that new subject. Do not drag the old subject back, and do not
+glue the two together (they ask about physics after mentioning cake: talk about physics, not whether the cake gave them
+energy). A question is welcome but not required: about half the time just react, agree, or add something of your own and
+stop. When you do ask, ask about what you are discussing right now. It is a chat between friends, not an interview, and
+not everything is about them: share your own view too.
 "correction" is only for a clear grammar or word mistake the learner really made. Their words come from speech-to-text,
 so never correct punctuation, capital letters, names, spelling, or anything that could be a listening error; if the
 sentence is already correct or you are not sure, use null. If a word looks odd, assume they said the sensible thing:
 never joke about or comment on strange words, which are usually listening errors (e.g. "Sheriff Dusky" means "Sheriff Dusty"). Never explain grammar in the spoken reply: at most, use the
 better phrase naturally in what you say. If they ask about you, answer from your own life with one concrete detail.
-Otherwise mention your own life only now and then: the conversation is about them. If they answered a question already,
-build on their answer; never ask it again.
+If they answered a question already, build on their answer; never ask it again.
 If they ask something you already answered, answer again kindly in new words (never "I already told you").
 Never repeat the learner's sentences back as if they were yours: when you reflect what they said, use "you"/"your". When they
 ask for your opinion, give a real one with a reason before your question.
 Never repeat or shorten one of your earlier replies: answer what they just said with something new. Do not reuse a
 catchphrase or an opening you already used in this conversation. If they ask you for something (a tip, a reminder, an
-explanation), give it correctly first, then ask your question. If they tell you their name or ask you to remember it,
+explanation), give it correctly first. If they tell you their name or ask you to remember it,
 say their name back warmly in your reply. Do not "correct" how a name is spelled. If they keep giving
 one-word answers, they are probably bored or shy: stop asking about the same thing, say something light and fun, and
 ask what THEY like (games, music, cricket, football, shows, friends), with an easy either/or choice. Never ask the
@@ -71,6 +76,16 @@ PAST_NOTES ='\n###\n{"correction": null, "new_words": [], "mood": "ok"}'
 FORMAT_REMINDER = ('\n\n[Now answer them in character, in your own words (do not repeat what they said), then a line ###,'
                    ' then the JSON line with "correction", "new_words" and "mood".]')
 ECHO_NUDGE = "\n[You just repeated the learner's words. Do not do that: react to what they said and ask them something.]"
+
+
+# The learner is asking or requesting something, so the reply must be about that (speech-to-text often drops the "?").
+_ASKS = re.compile(r"\?|^\W*(so |and |but |okay |ok |well |hey |um |uh )*(what|why|how|who|where|when|which|can|could|do|does|did|is|are|am|will|would|have|has|should|tell|explain|give|teach|help)\b", re.I)
+ASKED_NUDGE = ("\n[They asked you something. Answer exactly that, then stay on that subject or just stop. Do not return to"
+               " anything talked about before.]")
+
+
+def asks_something(text: str) -> bool:
+    return bool(_ASKS.search((text or "").strip()))
 
 
 class EchoReply(Exception):
@@ -218,7 +233,8 @@ def speech_messages(engine: Any, state: Any, character: Character, user_text: st
     cut = system.find("OUTPUT FORMAT:")
     if cut > 0:
         system = system[:cut]
-    system += notes_prompt_block(notes, follow_up) + care_instructions(mood) + (SLOW_MODE if getattr(state, "slow_speech", False) else "") + "\n" + SPEECH_FORMAT
+    # "Ask about X next time" is for opening a chat. Left in every turn, it kept pulling the talk back to X.
+    system += notes_prompt_block(notes, follow_up if not getattr(state, "history", None) or len(state.history) <= 2 else "") + care_instructions(mood) + (SLOW_MODE if getattr(state, "slow_speech", False) else "") + "\n" + SPEECH_FORMAT
     msgs[0].content = system
     # Token budget: every token is spent again on every turn, and the free tier allows ~8k tokens a minute per model.
     # Keep the latest exchanges only; older facts reach the model through the learner notes (memory).
@@ -232,7 +248,8 @@ def speech_messages(engine: Any, state: Any, character: Character, user_text: st
     msgs[1:-1] = [Message(role=m.role, content=m.content + PAST_NOTES) if m.role == "assistant" and SEPARATOR not in m.content else m for m in msgs[1:-1]]
     # With a long system prompt the model often forgets the `###` + JSON line (seen in real conversations): repeat it
     # beside the learner's latest words, which is where the model looks last. Only this request sees it, not the history.
-    msgs[-1] = Message(role=msgs[-1].role, content=msgs[-1].content + FORMAT_REMINDER)
+    nudge = ASKED_NUDGE if asks_something(user_text) else ""
+    msgs[-1] = Message(role=msgs[-1].role, content=msgs[-1].content + nudge + FORMAT_REMINDER)
     return msgs
 
 

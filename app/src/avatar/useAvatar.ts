@@ -30,6 +30,7 @@ export function useAvatar(characterId = 'dr_theo') {
   const [heard, setHeard] = useState('');
   const [thinking, setThinking] = useState(false);
   const [needsTap, setNeedsTap] = useState(false);
+  const [phoneVoice, setPhoneVoice] = useState(false); // the server voice has run out: say so, so the change is not a mystery
   const [speaking, setSpeaking] = useState(false);
   const [error, setError] = useState<unknown>(null);
   const conversation = useRef<string | null>(null);
@@ -52,10 +53,12 @@ export function useAvatar(characterId = 'dr_theo') {
       clip.current = null;
       if (!audio?.length && (perf as any).voice_fallback) {
         // The server voice is out of quota: this screen speaks the line with the device's own voice.
+        setPhoneVoice(true);
         director.play(perf, Date.now());
         busy.current = true;
         setSpeaking(true);
-        speakQueued(perf.text, (perf as any).device_voice).then(() => afterSpeakRef.current?.());
+        speakQueued(perf.text, (perf as any).device_voice, () => director.speakUntilDone(perf, Date.now()))
+          .then(() => { director.finish(perf.id); afterSpeakRef.current?.(); });
         return;
       }
       if (!audio?.length) {
@@ -72,10 +75,11 @@ export function useAvatar(characterId = 'dr_theo') {
         const wait = voiceAt - Date.now();
         const begin = () => {
           if (!alive.current) return;
-          director.play(perf, Date.now() - perf.audio_offset_ms); // lips start the instant the voice does
+          director.play(perf, Date.now() - perf.audio_offset_ms);
           busy.current = true;
           setSpeaking(true);
-          prepared.start().then(() => afterSpeakRef.current?.()).catch((e) => {
+          setPhoneVoice(false);
+          prepared.start((at) => director.sync(perf, Date.now() - at - perf.audio_offset_ms)).then(() => afterSpeakRef.current?.()).catch((e) => {
             console.warn('voice blocked', e);
             setNeedsTap(true); // browsers need one tap before they allow sound
             afterSpeakRef.current?.();
@@ -120,8 +124,10 @@ export function useAvatar(characterId = 'dr_theo') {
       const prev = deviceChain.current ?? Promise.resolve();
       deviceChain.current = prev.then(() => {
         if (!alive.current) return;
-        director.play(perf, Date.now()); // lips follow the device voice as it reaches this line
-        return speakQueued(perf.text, opts);
+        setPhoneVoice(true);
+        director.play(perf, Date.now());
+        // lips start when the phone's voice does and stop when it stops
+        return speakQueued(perf.text, opts, () => director.speakUntilDone(perf, Date.now())).then(() => director.finish(perf.id));
       });
       return;
     }
@@ -133,7 +139,8 @@ export function useAvatar(characterId = 'dr_theo') {
       const wait = Math.max(0, voiceAt - Date.now());
       director.queueSegment(perf, Date.now() + wait - perf.audio_offset_ms);
       segTimers.current.push(setTimeout(() => {
-        prepared.start().catch((e) => { console.warn('voice blocked', e); setNeedsTap(true); });
+        setPhoneVoice(false);
+        prepared.start((at) => director.sync(perf, Date.now() - at - perf.audio_offset_ms)).catch((e) => { console.warn('voice blocked', e); setNeedsTap(true); });
       }, wait));
     } catch (e) {
       console.warn('could not prepare a reply piece', e);
@@ -478,5 +485,5 @@ export function useAvatar(characterId = 'dr_theo') {
     })().catch((e) => console.warn('resume failed', e));
   }, [director]);
 
-  return { director, phase, name, caption, heard, thinking, needsTap, speaking, error, active, wakeOn, setWakeEnabled, muted, userSpeaking, level, startConversation, endConversation, toggleMute, interrupt, resumeSound };
+  return { director, phase, name, caption, heard, thinking, needsTap, phoneVoice, speaking, error, active, wakeOn, setWakeEnabled, muted, userSpeaking, level, startConversation, endConversation, toggleMute, interrupt, resumeSound };
 }

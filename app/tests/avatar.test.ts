@@ -220,3 +220,35 @@ describe('Sheriff Dusty movement', () => {
     expect(share).toBeLessThan(0.4);
   });
 });
+
+import { createElement, Fragment } from 'react';
+import { flattenRects } from '../src/avatar/flatten';
+
+describe('drawing cheaply on a phone', () => {
+  it('joins neighbouring blocks of one colour and keeps the order of colours', () => {
+    const r = (x: number, fill: string) => createElement('rect', { x, y: 0, width: 2, height: 2, fill, key: x });
+    const Part = () => createElement(Fragment, null, r(4, 'red'), r(6, 'blue'));
+    const out = flattenRects([r(0, 'red'), r(2, 'red'), createElement(Part, { key: 'p' }), r(8, 'red')], 'rect', 'path') as any[];
+    expect(out.map((e) => e.props.fill)).toEqual(['red', 'blue', 'red']);
+    expect(out[0].props.d.match(/M/g)).toHaveLength(3);
+  });
+});
+
+describe('lips follow the sound', () => {
+  const line = () => perf({ id: 'z', gestures: [] });
+  it('moves the timeline to when the audio really started', () => {
+    const d = new Director();
+    d.clock.offsetMs = 0;
+    d.play(line(), 1000);
+    d.sync(line(), 1500); // sound came out half a second late
+    expect(d.frame(1400).speaking).toBe(false);
+    expect(d.frame(1540).mouth).toBeCloseTo(1, 1);
+  });
+  it('keeps talking with the phone voice until it says it has finished', () => {
+    const d = new Director();
+    d.speakUntilDone(line(), 0);
+    expect(d.frame(3000).speaking).toBe(true); // longer than the guessed 2 s
+    d.finish('z');
+    expect(d.frame(3001).speaking).toBe(false);
+  });
+});

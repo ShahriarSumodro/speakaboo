@@ -179,7 +179,8 @@ PEDAGOGY - FLUENCY MODE:
 - Do NOT interrupt the learner's conversational flow with explicit correction.
 - Set "correction": null in your JSON.
 - Recast any error naturally inside your reply (e.g., if user says 'I goes home', reply: 'You went home? What did you do there?').
-- Maximize learner talk time: end with an open question.
+- Keep the learner talking about what THEY are on now: an open question about the current subject, or a short reaction
+  that invites them to go on. Never switch back to an earlier subject.
 """)
     else:
         parts.append(f"""
